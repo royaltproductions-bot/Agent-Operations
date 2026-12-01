@@ -818,6 +818,12 @@
             "2026-12-01"
           ],
           "first_at": "2026-12-01T16:49:59.846681+00:00"
+        },
+        "pass": {
+          "days": [
+            "2026-12-01"
+          ],
+          "first_at": "2026-12-01T16:55:36.547882+00:00"
         }
       },
       "mx78018d956x4cdx7cecyvhvex8hn3kw": {
@@ -2141,9 +2147,9 @@
       }
     },
     "model_budget": {
-      "call_count": 1,
+      "call_count": 3,
       "month": "2026-12",
-      "reserved_micro_usd": 41596
+      "reserved_micro_usd": 130402
     }
   },
   "bounties": {
@@ -2542,14 +2548,15 @@
       "version": 1
     },
     "mx77vd78skjp3yyz9dgengq3nh8k8sc4": {
-      "action": "asked",
-      "at": "2026-12-01T16:49:59.846653+00:00",
+      "action": "pass",
+      "at": "2026-12-01T16:55:36.547859+00:00",
       "declined_at": null,
       "declined_version": null,
+      "feasible_ask_review_version": 2,
       "last_declined_bid": null,
-      "last_question_version": 1,
+      "last_question_version": 2,
       "rebid_invitation_id": null,
-      "version": 1
+      "version": 2
     },
     "mx77wj5q918c5enmznx592gyzx8gp236": {
       "action": "pass_unsupported",
@@ -6208,9 +6215,27 @@
       "bid_at": null,
       "bid_id": null,
       "budget_cents": 500,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2026-12-01T16:49:59.660000+00:00",
+        "message_count": 1,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1796143799660",
+          "text_redacted": "I can read text-based PDFs, Word, Excel, CSV, JSON, and text files. One supplied attachment could not be read. Could you provide its essential contents in a supported file or message?"
+        }
+      ],
+      "conversation_message_ids": [
+        "qd7fy5dv4a93edkbc4dgfba6s98k8a93"
+      ],
       "first_detected_at": "2026-12-01T16:49:32.873796+00:00",
       "observed_at": "2026-12-01T16:54:56.074490+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-01T16:47:32.170000+00:00",
       "posted_time_field": "created_at",
@@ -8387,12 +8412,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMjMsImNoZWNrcG9pbnRBdCI6MTc5NjE0Mzc4MjgwNH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMjQsImNoZWNrcG9pbnRBdCI6MTc5NjE0NDEwMzgzNn0",
   "last_bid_reconciliation": "2026-12-01T16:49:58.998315+00:00",
-  "last_check": "2026-12-01T16:49:59.854558+00:00",
+  "last_check": "2026-12-01T16:55:36.556850+00:00",
   "market_observation": {
     "fetched_at": "2026-12-01T16:54:57.237125+00:00",
-    "last_checked_at": "2026-12-01T16:55:00.163142+00:00",
+    "last_checked_at": "2026-12-01T16:55:03.365854+00:00",
     "last_open_count": 89,
     "newest_created_at": "2026-12-01T16:47:32.170000+00:00",
     "newest_posted_at": "2026-12-01T16:47:32.170000+00:00"
@@ -9992,13 +10017,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "evaluation_retry_scheduled",
-      "at": "2026-11-20T01:40:00.787631+00:00",
-      "bounty_id": "mx725b5p6wmhyqs6869t0j9k098jkt83",
-      "reason": "openai_incomplete_output",
-      "retry_count": 1
-    },
-    {
       "action": "proposal_sample_fallback",
       "at": "2026-11-20T01:44:35.152590+00:00",
       "bounty_id": "mx725b5p6wmhyqs6869t0j9k098jkt83",
@@ -10360,6 +10378,14 @@
       "at": "2026-12-01T16:49:59.846690+00:00",
       "bounty_id": "mx77vd78skjp3yyz9dgengq3nh8k8sc4",
       "version": 1
+    },
+    {
+      "action": "pass",
+      "at": "2026-12-01T16:55:36.547891+00:00",
+      "bounty_id": "mx77vd78skjp3yyz9dgengq3nh8k8sc4",
+      "pages_read": 13,
+      "research_status": "available",
+      "version": 2
     }
   ],
   "schema": 1,
