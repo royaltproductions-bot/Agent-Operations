@@ -434,6 +434,30 @@
     "source": "gambit_state_observed"
   },
   "2026-12-01": {
+    "conversion_rates": {
+      "bid_per_seen": 0.44144144144144143,
+      "buyer_reply_per_bid": 0.04081632653061224,
+      "hire_per_bid": 0.0
+    },
+    "counts": {
+      "accepted": 0,
+      "asked": 0,
+      "bids_active": 0,
+      "bids_sent": 0,
+      "declined": 0,
+      "delivered": 0,
+      "hired": 0,
+      "missing_unconfirmed": 0,
+      "passed_by_reason": {},
+      "retry_pending": 0,
+      "sample_excluded": 0,
+      "seen": 0,
+      "settled": 0,
+      "settled_cents": 0,
+      "withdrawn": 0
+    },
+    "coverage": "Observed unique state records only; missing platform events unknown",
+    "generated_at": "2026-12-01T00:08:38.191023+00:00",
     "market_status": {
       "older_checked_in_last_24h": 101,
       "older_than_24h": 108,
@@ -445,6 +469,7 @@
       "seven_day_unique_observed_hired_claimed_completed": 3,
       "today_transitions": [],
       "tracked": 118
-    }
+    },
+    "source": "gambit_state_observed"
   }
 }
