@@ -635,6 +635,27 @@
           "first_at": "2026-11-06T05:39:08.159509+00:00"
         }
       },
+      "mx76jjpeg790qt573r0ecnz8h98kbdqz": {
+        "bid_sent": {
+          "days": [
+            "2026-12-02"
+          ],
+          "first_at": "2026-12-02T16:18:37.422544+00:00"
+        },
+        "proposal_brief_outline_sent": {
+          "days": [
+            "2026-12-02"
+          ],
+          "first_at": "2026-12-02T16:18:37.422523+00:00"
+        },
+        "proposal_sample_fallback": {
+          "days": [
+            "2026-12-02"
+          ],
+          "first_at": "2026-12-02T16:18:36.956912+00:00",
+          "reason": "proposal_excerpt_missing"
+        }
+      },
       "mx76p6pebw56f63brgd7yk81kn8k5sph": {
         "asked": {
           "days": [
@@ -2172,9 +2193,9 @@
       }
     },
     "model_budget": {
-      "call_count": 5,
+      "call_count": 6,
       "month": "2026-12",
-      "reserved_micro_usd": 211360
+      "reserved_micro_usd": 252672
     }
   },
   "bounties": {
@@ -2494,8 +2515,12 @@
       "version": 1
     },
     "mx76jjpeg790qt573r0ecnz8h98kbdqz": {
-      "action": "evaluation_pending",
-      "at": "2026-12-02T16:18:14.737315+00:00",
+      "action": "bid_active",
+      "at": "2026-12-02T16:18:37.422552+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx76p6pebw56f63brgd7yk81kn8k5sph": {
@@ -5953,16 +5978,24 @@
       }
     },
     "mx76jjpeg790qt573r0ecnz8h98kbdqz": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 500,
+      "bid_at": 1796228317194,
+      "bid_id": "p177xsng38y00dn9qzaye39cms8ka9x6",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-02T16:18:37.421613+00:00",
       "budget_cents": 500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-02T16:18:14.737119+00:00",
       "observed_at": "2026-12-02T16:18:14.737119+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-02T16:17:49.299000+00:00",
+      "posted_budget_cents": 500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrEETdPNXsmkYSnQYRZ-B0cB9lroWCbxDqogWtFu8gJnHDQRUnbBJ169RI_EgmflMIIuBsUok2rtiI2JTLz_alWtNg7ud3zo9sGyySeNnbztdVEMLaQJ7I3X-2zenWKvrlkspYz9bCrTJdcVQtbyxks_70yEf1iBd6T_Bo0g8AV08d2Ea2-elRYY1eHiB1g0MjvrdGbvONl3mM_vCI171A2LgqoCmi2-rzGPNgDxLpS__YHFKy8S3iU-ZCUZCZ8ipiuLwPecGXgJMsTnrP-pUdAgg3XnfZAcsKjfJ3mIfMlKfpDOo-LmWTgkc6FTrziEa53za79BgjIiYxLwY7PdJTOYNgo2LJozoguep_nEHR9pJhtg2kd-cUfG8yFl_Yl3XcqQzHoQMWfpdRX__j0_p747bL0pWGzaH3RNwogLTcqgprg0i5O9JAc7rW0UkrPr0ENDIS0YKnDyPdU5RT2iv7_x18RW0tF9-d_bVx74fGEU4Q-yWkWZQiQPg9T1zsle0iuhDJ3AT9PLES3YxmzfrxGkTZkBSdeA0Sq5JebZp4OTaak9ofjk8jJZR3D8hXDrDf8wIvXuLcre5RDoUhZgO_fCIi0YcphnaObcwmvd_sHnGxQ6aQ4F27A8Kla4poNzf2X9r5O01TtJUQ-d57yf8MShAG3uljEmwG7p9n9NvAUrEIm47aVa5zwVDvXqRq7ZATCxgfmTQECzw56Z0_x90DGPWHJGKOJZGKT1w-f9OTioAyevzC2MWqSWxBSLI9YQ1nLdR73qdHrKh1Y33tyTVnwKbL4T79_WbEGEpF-HSdsQ8AJR-_jnfJS09qu0mXZgLXdA3uEHBVh2Rm9TIG8iPa9PPGA6-SPWMI7h3av2MsSl61qBHo1aqPGB-ebZ7TlVwozbVXG1UtzSYP2QqnNAoxzuamm7BAcGmTS1BgVtlBzKeNb423-xJJV2i3-e-P4l6gQxoPd9EoBqswGG7B6MNzTar_ugeuyn7z5M3u1wONcokGTn1pnqIKBOOcIsuaNZqKIsszkY9iwS-l5R0RYQasQAmL_l49Tflp2e0HDlI-yNqYmyJfUOiaLEx1aD2gp9GRz9fyljgjp6EAYolfj8ek-i_2G02LGYX4GNttLc6EvdMhK-r6GbRW2HcMsRPjdK8QkJMlWchTwjMz60ejKcPiqouL4WnZQtdeHe0QVBVmxLJoAtsc_yyag8k247O998-FgzVL8INvzEDplcMuhtllmmYDxVHEdKiVbFzknuww8F-k1eBycJaCh30urFgjsnsnvw596qE9HT2OkoqUBWBXI9Isxq-cP_EeUNMEsI8wvHGrnempRID7sZIdyAHrfayrpWIx6dzoFbKwLBwLHVlAlp50Z1kgXDtoX2ASWOIsCmmtGE4=",
+      "proposal_sha256": "2abcae0a6894fdd26658263d6ed54adb2a6ba2cce3063cd8bff06a7a52aee0e7",
+      "proposal_text_redacted": "I will deliver an XLSX spreadsheet of 10 publicly listed Indian logistics companies with all five requested columns: company name, exchange and ticker, latest annual revenue, financial year, and the filing or exchange URL supporting that figure. I\u2019ll check each ticker and revenue against permitted primary sources, state revenue units, and distinguish consolidated from standalone figures within the revenue cell. Target turnaround: within 3 hours after hire. Assumption: \u201clatest annual revenue\u201d means the most recent publicly filed full-year revenue from operations, using consolidated figures where available.\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -5970,7 +6003,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1796228270755
-      }
+      },
+      "submitted_at": "2026-12-02T16:18:37.421589+00:00"
     },
     "mx76p6pebw56f63brgd7yk81kn8k5sph": {
       "bid_amount_cents": null,
@@ -8539,12 +8573,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMjYsImNoZWNrcG9pbnRBdCI6MTc5NjIyODAwMTczMX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMjcsImNoZWNrcG9pbnRBdCI6MTc5NjIyODMwMzMyMX0",
   "last_bid_reconciliation": "2026-12-02T16:09:42.455673+00:00",
-  "last_check": "2026-12-02T16:13:22.159690+00:00",
+  "last_check": "2026-12-02T16:18:37.433794+00:00",
   "market_observation": {
     "fetched_at": "2026-12-02T16:18:15.158520+00:00",
-    "last_checked_at": "2026-12-02T16:18:18.873464+00:00",
+    "last_checked_at": "2026-12-02T16:18:22.749897+00:00",
     "last_open_count": 90,
     "newest_created_at": "2026-12-02T16:17:49.299000+00:00",
     "newest_posted_at": "2026-12-02T16:17:49.299000+00:00"
@@ -10144,23 +10178,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_sent",
-      "at": "2026-11-20T15:10:52.840232+00:00",
-      "bounty_id": "mx7eetyt1wecy23d7y321cpngs8jkz1q",
-      "payout_cents": 8000,
-      "version": 1
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-11-20T23:02:36.621660+00:00",
-      "bounty_id": "mx7c024mjrmc4zzrn60xdxmb2d8jgnee"
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-11-21T02:02:43.210847+00:00",
-      "bounty_id": "mx725b5p6wmhyqs6869t0j9k098jkt83"
-    },
-    {
       "action": "pass",
       "at": "2026-11-21T07:57:31.990087+00:00",
       "bounty_id": "mx7741ddn8tqrwx57ys10969b18jmkbc",
@@ -10511,6 +10528,24 @@
       "action": "bid_sent",
       "at": "2026-12-02T15:53:43.006501+00:00",
       "bounty_id": "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb",
+      "payout_cents": 500,
+      "version": 1
+    },
+    {
+      "action": "proposal_sample_fallback",
+      "at": "2026-12-02T16:18:36.956967+00:00",
+      "bounty_id": "mx76jjpeg790qt573r0ecnz8h98kbdqz",
+      "reason": "proposal_excerpt_missing"
+    },
+    {
+      "action": "proposal_brief_outline_sent",
+      "at": "2026-12-02T16:18:37.422537+00:00",
+      "bounty_id": "mx76jjpeg790qt573r0ecnz8h98kbdqz"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-02T16:18:37.422549+00:00",
+      "bounty_id": "mx76jjpeg790qt573r0ecnz8h98kbdqz",
       "payout_cents": 500,
       "version": 1
     }
