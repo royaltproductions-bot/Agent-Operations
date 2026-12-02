@@ -500,15 +500,23 @@
     "coverage": "Observed unique state records only; missing platform events unknown",
     "generated_at": "2026-12-02T16:30:29.231051+00:00",
     "market_status": {
-      "older_checked_in_last_24h": 105,
-      "older_than_24h": 112,
+      "older_checked_in_last_24h": 106,
+      "older_than_24h": 113,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
         "canceled": 1,
-        "claimed": 3
+        "claimed": 4
       },
-      "seven_day_unique_observed_hired_claimed_completed": 3,
-      "today_transitions": [],
+      "seven_day_unique_observed_hired_claimed_completed": 4,
+      "today_transitions": [
+        {
+          "at": "2026-12-02T16:48:16.717435+00:00",
+          "bounty_id": "mx77vd78skjp3yyz9dgengq3nh8k8sc4",
+          "from": "open",
+          "provider": "unknown",
+          "to": "claimed"
+        }
+      ],
       "tracked": 122
     },
     "source": "gambit_state_observed"
