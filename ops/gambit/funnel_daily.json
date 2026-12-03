@@ -530,7 +530,7 @@
     "counts": {
       "accepted": 0,
       "asked": 0,
-      "bids_active": 3,
+      "bids_active": 2,
       "bids_sent": 4,
       "declined": 0,
       "delivered": 0,
@@ -545,13 +545,13 @@
       "withdrawn": 0
     },
     "coverage": "Observed unique state records only; missing platform events unknown",
-    "generated_at": "2026-12-03T13:32:35.877820+00:00",
+    "generated_at": "2026-12-03T13:33:16.633131+00:00",
     "market_status": {
       "older_checked_in_last_24h": 106,
       "older_than_24h": 113,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 2,
+        "canceled": 3,
         "claimed": 1
       },
       "seven_day_unique_observed_hired_claimed_completed": 1,
@@ -559,6 +559,13 @@
         {
           "at": "2026-12-03T11:32:27.255557+00:00",
           "bounty_id": "mx72qqk9ect3d80f2mxw1ra8f58kcb29",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        },
+        {
+          "at": "2026-12-03T13:33:16.258130+00:00",
+          "bounty_id": "mx7ffs8f8r8q51c61gwqfz12sx8kds1k",
           "from": "open",
           "provider": "unknown",
           "to": "canceled"
