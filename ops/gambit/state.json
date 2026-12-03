@@ -2056,6 +2056,7 @@
       "mx7f3d5mtppbym4yn59zmgzzw58hw11v",
       "mx7f8sysgjjj265c6fzwmp2a7x8jd2ww",
       "mx7fd33g42mc9yk8gwajwd4gn98kd57h",
+      "mx7ffs8f8r8q51c61gwqfz12sx8kds1k",
       "mx7fy556ex1k9c7jcpzs2fyq2d8j94a6"
     ],
     "bid_keys_seen": [
@@ -8831,14 +8832,35 @@
     "mx7ffs8f8r8q51c61gwqfz12sx8kds1k": {
       "bid_amount_cents": 4800,
       "bid_at": 1796302628104,
+      "bid_created_at": 1796302628104,
       "bid_id": "p17bg9qk071bhdqv4py9f8qz558kdh6x",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-03T12:57:08.347726+00:00",
+      "bid_updated_at": null,
       "budget_cents": 6000,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2026-12-03T12:57:07.675000+00:00",
+        "message_count": 1,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1796302627675",
+          "text_redacted": "Preliminary design sample for your brief; final delivery follows hire."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-03T13:12:57.782834+00:00",
+      "conversation_message_ids": [
+        "qd77gyrv6qsmkjzq5skwbmbry98kcspt"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-03T12:56:21.432418+00:00",
       "observed_at": "2026-12-03T12:56:21.432418+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-03T12:54:43.876000+00:00",
       "posted_budget_cents": 6000,
@@ -8933,13 +8955,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzEsImNoZWNrcG9pbnRBdCI6MTc5NjMwMjU5MDU2OX0",
-  "last_bid_reconciliation": "2026-12-03T12:52:44.582285+00:00",
-  "last_check": "2026-12-03T12:57:08.355894+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzEsImNoZWNrcG9pbnRBdCI6MTc5NjMwMzU3NzMyOX0",
+  "last_bid_reconciliation": "2026-12-03T13:13:15.782135+00:00",
+  "last_check": "2026-12-03T13:13:15.791355+00:00",
   "market_observation": {
     "fetched_at": "2026-12-03T13:11:50.850874+00:00",
+    "last_checked_at": "2026-12-03T13:12:36.842239+00:00",
     "last_open_count": 93,
-    "newest_created_at": "2026-12-03T12:54:43.876000+00:00"
+    "newest_created_at": "2026-12-03T12:54:43.876000+00:00",
+    "newest_posted_at": "2026-12-03T12:54:43.876000+00:00"
   },
   "market_observation_history": [
     {
@@ -10387,7 +10411,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-03T12:12:04.313639+00:00",
+      "checked_at": "2026-12-03T13:12:36.109298+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
