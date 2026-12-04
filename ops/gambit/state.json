@@ -1741,6 +1741,15 @@
           "first_at": "2026-11-19T16:37:45.889319+00:00"
         }
       },
+      "mx7eazg0705hr74tyn2k5x56yh8kfvvr": {
+        "pass_unsupported": {
+          "days": [
+            "2026-12-04"
+          ],
+          "first_at": "2026-12-04T06:19:21.224560+00:00",
+          "reason": "bulk_research_without_sources"
+        }
+      },
       "mx7ee81rmhnjzj4h2m9gs07s0s8g9ms3": {
         "bid_followup_sent": {
           "days": [
@@ -3270,8 +3279,9 @@
       "version": 1
     },
     "mx7eazg0705hr74tyn2k5x56yh8kfvvr": {
-      "action": "evaluation_pending",
-      "at": "2026-12-04T06:19:13.439114+00:00",
+      "action": "pass_unsupported",
+      "at": "2026-12-04T06:19:21.224553+00:00",
+      "reason": "bulk_research_without_sources",
       "version": 2
     },
     "mx7ee81rmhnjzj4h2m9gs07s0s8g9ms3": {
@@ -9298,12 +9308,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzYsImNoZWNrcG9pbnRBdCI6MTc5NjM2NDI2MTUyMH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzcsImNoZWNrcG9pbnRBdCI6MTc5NjM2NTE2MDgwOX0",
   "last_bid_reconciliation": "2026-12-04T06:04:37.883382+00:00",
-  "last_check": "2026-12-04T06:04:51.206730+00:00",
+  "last_check": "2026-12-04T06:19:21.234357+00:00",
   "market_observation": {
     "fetched_at": "2026-12-04T06:19:13.440893+00:00",
-    "last_checked_at": "2026-12-04T06:19:16.660784+00:00",
+    "last_checked_at": "2026-12-04T06:19:20.290609+00:00",
     "last_open_count": 98,
     "newest_created_at": "2026-12-04T06:15:25.241000+00:00",
     "newest_posted_at": "2026-12-04T06:15:25.241000+00:00"
@@ -10904,11 +10914,6 @@
   "recent_outcomes": [
     {
       "action": "bid_followup_sent",
-      "at": "2026-11-25T01:24:23.061290+00:00",
-      "bounty_id": "mx78kts0nkr5r6cw6qeer2v9mx8jvk1t"
-    },
-    {
-      "action": "bid_followup_sent",
       "at": "2026-11-25T03:44:24.645796+00:00",
       "bounty_id": "mx77qzd4wamcen87dbhwyq2fj98jv5eb"
     },
@@ -11272,6 +11277,13 @@
       "pages_read": 0,
       "research_status": "deferred",
       "version": 1
+    },
+    {
+      "action": "pass_unsupported",
+      "at": "2026-12-04T06:19:21.224594+00:00",
+      "bounty_id": "mx7eazg0705hr74tyn2k5x56yh8kfvvr",
+      "reason": "bulk_research_without_sources",
+      "version": 2
     }
   ],
   "schema": 1,
