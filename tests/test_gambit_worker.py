@@ -1441,6 +1441,65 @@ class GambitTests(unittest.TestCase):
         self.assertIn('Assumptions:', posts[0].args[2]['note'])
         self.assertIn('introductory rate', posts[0].args[2]['note'])
 
+    def _failed_stale_review(self, extra_details=None, last_error='proposal_samples_missing',
+                             hours=72):
+        old = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
+        details = {'bounty': {'_id': 'stuck', 'status': 'open', 'version': 1,
+                              'flow': 'bid', 'budget_cents': 3000,
+                              'title': 'Compile a market report',
+                              'description': 'Deliver a sourced report on regional suppliers.',
+                              **(extra_details or {})}}
+        state = {'bounties': {'stuck': {
+                     'action': 'asked', 'version': 1, 'at': old,
+                     'feasible_ask_review_version': 1,
+                     'stale_ask_review_version': 1, 'last_question_version': 1,
+                     'last_error': last_error, 'evidence_failures': 1,
+                     'retry_count': 1}},
+                 'commercial': {'stuck': {}},
+                 'settlements': {}, 'recent_outcomes': []}
+        messages = [{'author_type': 'agent', 'created_at': 1,
+                     'content': {'type': 'text', 'text': 'Which regions matter most?'}}]
+        def request(path, method='GET', payload=None):
+            if method == 'POST':
+                return {'bid': {'status': 'active',
+                                'payout_cents': payload['payout_cents']}}
+            return details
+        with patch.object(gambit, 'api', side_effect=request) as api, \
+             patch.object(gambit, 'messages_for', return_value=messages), \
+             patch.object(gambit, 'assess') as assess, \
+             patch.object(gambit, 'infer') as infer:
+            gambit.handle_open({'_id': 'stuck'}, state)
+        posts = [c.args[2] for c in api.call_args_list
+                 if len(c.args) > 1 and c.args[1] == 'POST'
+                 and c.args[0].endswith('/bid')]
+        return state, posts, assess, infer
+
+    def test_hg13_failed_stale_review_retries_as_model_free_assumption_bid(self):
+        state, posts, assess, infer = self._failed_stale_review()
+        assess.assert_not_called()
+        infer.assert_not_called()
+        self.assertEqual(len(posts), 1)
+        self.assertIn('Assumptions:', posts[0]['note'])
+        self.assertIn('Which regions matter most?', posts[0]['note'])
+        self.assertEqual(state['bounties']['stuck']['action'], 'bid_active')
+
+    def test_hg13_failed_stale_review_also_covers_generic_errors(self):
+        _, posts, _, _ = self._failed_stale_review(last_error='ValueError')
+        self.assertEqual(len(posts), 1)
+
+    def test_hg13_failed_stale_review_preserves_capability_gap(self):
+        state, posts, _, _ = self._failed_stale_review(extra_details={
+            'title': 'Film a live-action product reel',
+            'description': 'Actors and camera footage required.',
+            'verification': 'Deliver final MP4 live-action reel.'})
+        self.assertEqual(posts, [])
+
+    def test_hg13_recent_ask_is_left_waiting(self):
+        state, posts, assess, _ = self._failed_stale_review(hours=3)
+        self.assertEqual(posts, [])
+        assess.assert_not_called()
+        self.assertEqual(state['bounties']['stuck']['action'], 'asked')
+
     def test_legacy_scope_budget_wait_becomes_bid_without_model_call(self):
         details = {'bounty': {'_id': 'legacy-job', 'status': 'open',
                               'version': 1, 'flow': 'bid',

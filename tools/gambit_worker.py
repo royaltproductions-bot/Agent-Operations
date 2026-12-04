@@ -2090,6 +2090,10 @@ def handle_open(item, state):
                      legacy_scope_recheck))
     new_owner_statement_id = None
     stale_ask = False
+    # H-G13: a stale-ask review that already ran for this version but ended in
+    # an error (e.g. legacy proposal_samples_missing) left the listing "asked"
+    # forever. Retry it on the model-free assumption-bid path.
+    failed_stale_review = False
     if prebid_asked:
         previous["last_question_version"] = version
         previous["last_asked_review_at"] = timestamp()
@@ -2110,9 +2114,13 @@ def handle_open(item, state):
         elif not latest or last_id == previous.get("last_owner_reply_id"):
             try:
                 asked_at = datetime.fromisoformat(previous.get("at") or "")
-                stale_ask = (asked_at.tzinfo is not None and
-                             datetime.now(timezone.utc) - asked_at >= timedelta(hours=24) and
+                old_enough = (asked_at.tzinfo is not None and
+                              datetime.now(timezone.utc) - asked_at >= timedelta(hours=24))
+                stale_ask = (old_enough and
                              previous.get("stale_ask_review_version") != version)
+                if (old_enough and not stale_ask and previous.get("last_error") and
+                        previous.get("stale_ask_review_version") == version):
+                    stale_ask = failed_stale_review = True
             except (TypeError, ValueError):
                 pass
         if (not latest or last_id == previous.get("last_owner_reply_id")) and not (migrate_ask or stale_ask):
@@ -2168,7 +2176,8 @@ def handle_open(item, state):
         commercial.record_conversation(state, bounty_id, messages)
     sources, unreadable = text_sources(details, messages)
     model_free_scope_recovery = (
-        prebid_asked and stale_ask and legacy_scope_recheck and not gap)
+        prebid_asked and stale_ask and (legacy_scope_recheck or failed_stale_review)
+        and not gap)
     if model_free_scope_recovery:
         outgoing_questions = [
             str((m.get("content") or {}).get("text") or "").strip()
