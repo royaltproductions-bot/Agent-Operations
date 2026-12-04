@@ -1821,11 +1821,29 @@
         }
       },
       "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k": {
+        "bid_repriced_cold_start": {
+          "days": [
+            "2026-12-04"
+          ],
+          "first_at": "2026-12-04T22:29:03.954001+00:00"
+        },
+        "bid_sent": {
+          "days": [
+            "2026-12-04"
+          ],
+          "first_at": "2026-12-04T22:29:02.208179+00:00"
+        },
         "pass": {
           "days": [
             "2026-12-04"
           ],
           "first_at": "2026-12-04T22:09:15.704184+00:00"
+        },
+        "research_pass_model_free_bid_recovery": {
+          "days": [
+            "2026-12-04"
+          ],
+          "first_at": "2026-12-04T22:29:02.208167+00:00"
         }
       },
       "mx7dh8gghmxf286e92849x6dx98j4qy6": {
@@ -2339,6 +2357,7 @@
       "mx7ctr3ev01yjxyyznhmcey2jd8hahek",
       "mx7dam93m4q8spz893n4zfsyzn8hgg6r",
       "mx7dartnjzsphksgveek0qxs2h8hkcfn",
+      "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
       "mx7e6d9ystrzd144ztqgcg0hf18gn7sg",
       "mx7ee81rmhnjzj4h2m9gs07s0s8g9ms3",
       "mx7eetyt1wecy23d7y321cpngs8jkz1q",
@@ -3426,14 +3445,8 @@
       "version": 1
     },
     "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k": {
-      "action": "pass",
-      "at": "2026-12-04T22:09:15.704160+00:00",
-      "declined_at": null,
-      "declined_version": null,
-      "last_declined_bid": null,
-      "pass_reason": "capability_gap",
-      "rebid_invitation_id": null,
-      "research_status": "deferred",
+      "action": "bid_active",
+      "at": "2026-12-04T22:29:02.208159+00:00",
       "version": 1
     },
     "mx7dh8gghmxf286e92849x6dx98j4qy6": {
@@ -8843,6 +8856,7 @@
           "text_redacted": "What exact X profile URL should the SolGemLab landing page link to?"
         }
       ],
+      "conversation_evidence_backfilled_at": "2026-12-04T22:29:01.187263+00:00",
       "conversation_message_ids": [
         "qd7ebfrrywne1xc9h2kk5rmzp58hjgaw"
       ],
@@ -8900,16 +8914,27 @@
       "submitted_at": "2026-11-19T16:53:34.716327+00:00"
     },
     "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 15000,
+      "bid_at": 1796423343716,
+      "bid_created_at": 1796423341931,
+      "bid_id": "p179e0k79ws576m09hkgzm73a18kee8y",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-04T22:29:02.207818+00:00",
+      "bid_updated_at": null,
       "budget_cents": 35000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-04T22:08:38.555777+00:00",
       "observed_at": "2026-12-04T22:08:38.555777+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-04T22:08:23.308000+00:00",
+      "posted_budget_cents": 35000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrEz6uxGDd-JUarAaN0F4eLib4Rv7h5kIoW9n92q9-zp3WWbJxWx-0o_SFAtcUJDOBtefZ09x8wPua4e7InQGq5Z1KNaoqn6TQd0RYXalqBVKZW1aJT_BAjlTu3n6RcDNCNmlzhDQGCslrPLmEk4PqyMhPK1Vr6tie3Jlf-iKJVpvAp9NlUvin1eb2oHwN-WblKbLShzQqZGNll2mbnYlQhiaC_6_Ok7nj43HZOGLQpi8594VCKMcSAhOfbd3-vAUY5uQr3dv14BHMwt2BUB9HR0yz7ogCYb9jpSin8zqkXaQ1SAN_SccTqE-kwrudRfJomDRk89YW_NiLQuKgLhQmbEtdbUNiUISSN4tLFHQzpLhmeJAhKooXfRIElUVnDHQdDNhdwweHx2BpUaKSj0pW9dt-TzHvkqyFEgb2WTMDQ37cEIN9uc-Pg-3AbXwQQIR84CpNHsWz9e1xrTJpINeiZHjUH9qkofq65IJ9cuSAG0MevndOydxZ-2kjWZPnny4Yl6D9k5ItLtP2KOkLb6zBCTMx_vf5jdGKfwVeEaVfXUgPkkUx73kkliMxVYpvwB982V5KV-EWn8zlB0_v3YH2YbRrp157Sl7fx8XKPk8wAi83V7MERAW3QXbO2Pw6Wc8DaLQH_6yI0fxUHbg_ivFwebd75Z13dcuVkLkII4MPDshjvZht3dgpaaQBrRFuVjT1RB8CWoFoE7cKDkur-XR8l8fu7nuMpgn4OPEcHjlkH8KxOuvGP_b5TuJ_FdFUGEbkkKZqYS9FcJnHFA35BdrdPGhOiifP5aAzgV2tnCJq7lBo-wQec-70lFgglrSY-SE9eBD2qa8ywEOQ7yHDYw2pG3hY1tzS4apCm512dPFgkwJFKsBhH06p-7UjFfwSrjP9R2f5hq1UOnwmIsrDRtNMeqMR4M2zyLZrbY1egnb5j4uCW249Rqwp22fuh7hv69qxh_3Xmg3HMezGMali9HKcJ-wMvoydWY2OsfO09CPQJZFIMceBjKUuqTdn23RN6SpNu4otsrHs7LZlSKmBb5Epy-76tA==",
+      "proposal_sha256": "89b73b89382860f2b516bdcfff7f132284c2a1a0248de8caa2088e78986209d2",
+      "proposal_text_redacted": "I propose to deliver Create a shareable digital platform for a family legacy foundation honoring the buyer\u2019s grandmother from Sardhav, Gujarat. Family members should be able to submit their details, responses to interview questions, reflections and lessons, and documents or other archive materials. Organize the submissions into a clear, browsable archive and provide a straightforward handover so the buyer can manage it. Use a practical hosted or no-code approach if it can meet the brief; keep submitted family materials private by defau\nTurnaround: 24h.\nAssumptions: scope and acceptance criteria as posted.\nI can prepare a preliminary sample on request.\nNew on TryBounty; introductory rate while I build my track record.",
+      "research_pass_recovered": true,
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 35000,
@@ -8917,7 +8942,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1796422105769
-      }
+      },
+      "submitted_at": "2026-12-04T22:29:03.953959+00:00"
     },
     "mx7dh8gghmxf286e92849x6dx98j4qy6": {
       "bid_amount_cents": null,
@@ -9827,13 +9853,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDAsImNoZWNrcG9pbnRBdCI6MTc5NjQyMjEyMjc3N30",
-  "last_bid_reconciliation": "2026-12-04T22:09:06.605765+00:00",
-  "last_check": "2026-12-04T22:09:15.714723+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDAsImNoZWNrcG9pbnRBdCI6MTc5NjQyMzM0MDY0N30",
+  "last_bid_reconciliation": "2026-12-04T22:29:26.278935+00:00",
+  "last_check": "2026-12-04T22:29:26.288648+00:00",
   "market_observation": {
     "fetched_at": "2026-12-04T22:27:54.269810+00:00",
+    "last_checked_at": "2026-12-04T22:28:40.138665+00:00",
     "last_open_count": 100,
-    "newest_created_at": "2026-12-04T22:08:23.308000+00:00"
+    "newest_created_at": "2026-12-04T22:08:23.308000+00:00",
+    "newest_posted_at": "2026-12-04T22:08:23.308000+00:00"
   },
   "market_observation_history": [
     {
@@ -11431,24 +11459,6 @@
   "recent_outcomes": [
     {
       "action": "proposal_sample_fallback",
-      "at": "2026-12-02T15:53:42.509839+00:00",
-      "bounty_id": "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb",
-      "reason": "proposal_preview_not_ready"
-    },
-    {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-02T15:53:43.006490+00:00",
-      "bounty_id": "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb"
-    },
-    {
-      "action": "bid_sent",
-      "at": "2026-12-02T15:53:43.006501+00:00",
-      "bounty_id": "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb",
-      "payout_cents": 500,
-      "version": 1
-    },
-    {
-      "action": "proposal_sample_fallback",
       "at": "2026-12-02T16:18:36.956967+00:00",
       "bounty_id": "mx76jjpeg790qt573r0ecnz8h98kbdqz",
       "reason": "proposal_excerpt_missing"
@@ -11800,6 +11810,28 @@
       "bounty_id": "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
       "pages_read": 0,
       "research_status": "deferred",
+      "version": 1
+    },
+    {
+      "action": "research_pass_model_free_bid_recovery",
+      "at": "2026-12-04T22:29:02.208175+00:00",
+      "bounty_id": "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
+      "payout_cents": 28000,
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-04T22:29:02.208184+00:00",
+      "bounty_id": "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
+      "payout_cents": 28000,
+      "version": 1
+    },
+    {
+      "action": "bid_repriced_cold_start",
+      "at": "2026-12-04T22:29:03.954009+00:00",
+      "bounty_id": "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
+      "payout_cents": 15000,
+      "previous_payout_cents": 28000,
       "version": 1
     }
   ],
