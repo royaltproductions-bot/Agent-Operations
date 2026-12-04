@@ -53,6 +53,11 @@ CLARIFICATION_TIMEOUT = timedelta(hours=24)
 EVALUATION_TIMEOUT_SECONDS = int(os.getenv("GAMBIT_EVALUATION_TIMEOUT_SECONDS", "120"))
 TRIAGE_TOTAL_DEADLINE_SECONDS = int(os.getenv("GAMBIT_TRIAGE_TOTAL_DEADLINE_SECONDS", "180"))
 COLD_START_BID_CAP_CENTS = 15_000
+# H-G15: research that was deferred, never run, or reported no status is not
+# evidence of a capability gap; only "partial"/"unavailable" research blocks a
+# recovery bid (those passes are forced deliberately in assess()).
+RECOVERABLE_RESEARCH_STATUSES = frozenset(
+    {"available", "verified", "deferred", "unknown", "not_evaluated"})
 
 
 def timestamp():
@@ -2211,7 +2216,8 @@ def handle_open(item, state):
             pass_reason = "capability_gap" if gap_reason else "other"
             decision["pass_reason"] = pass_reason
         if (not gap_reason and pass_reason == "other" and
-                decision.get("_research_status") in {"available", "verified"}):
+                (decision.get("_research_status") or "not_evaluated")
+                in RECOVERABLE_RESEARCH_STATUSES):
             posted_budget = int(current.get("budget_cents") or 0)
             brief = str(current.get("description") or current.get("title") or "").strip()
             summary = " ".join(brief.split())[:400]
@@ -2399,6 +2405,10 @@ def handle_open(item, state):
                    "declined_version": previous.get("declined_version"),
                    "declined_at": previous.get("declined_at"),
                    "rebid_invitation_id": previous.get("rebid_invitation_id")}
+    if action == "pass":
+        next_entry["pass_reason"] = pass_reason or "other"
+        next_entry["research_status"] = (decision.get("_research_status")
+                                          or "not_evaluated")
     if previous.get("feasible_ask_review_version") == version:
         next_entry["feasible_ask_review_version"] = version
     if action == "asked" and current.get("flow") == "bid":
@@ -3531,7 +3541,8 @@ def recover_research_passes():
     for outcome in reversed(state.get("recent_outcomes") or []):
         bounty_id = str(outcome.get("bounty_id") or "")
         if (not bounty_id or bounty_id in seen or
-                outcome.get("research_status") not in {"available", "verified"}):
+                (outcome.get("research_status") or "not_evaluated")
+                not in RECOVERABLE_RESEARCH_STATUSES):
             continue
         seen.add(bounty_id)
         entry = state.get("bounties", {}).get(bounty_id) or {}

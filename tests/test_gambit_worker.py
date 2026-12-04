@@ -1748,6 +1748,86 @@ class GambitTests(unittest.TestCase):
             'research_status': 'partial', 'pages_read': 2})
         self.assertNotIn('Private buyer data', str(state['recent_outcomes']))
 
+    def _hg15_open(self, decision, extra=None):
+        details = {'bounty': {'_id': 'b1', 'status': 'open', 'version': 3,
+                              'flow': 'bid', 'budget_cents': 3000,
+                              'title': 'Compile a supplier list',
+                              'description': 'Deliver a sourced list of regional suppliers.',
+                              **(extra or {})}}
+        state = {'bounties': {}, 'recent_outcomes': []}
+        posts = []
+        def request(path, method='GET', payload=None):
+            if method == 'POST':
+                posts.append(payload)
+                return {'bid': {'status': 'active',
+                                'payout_cents': payload.get('payout_cents')}}
+            return details
+        with patch.object(gambit, 'api', side_effect=request), \
+             patch.object(gambit, 'assess', return_value=decision):
+            gambit.handle_open({'_id': 'b1'}, state)
+        return state, posts
+
+    def test_hg15_deferred_research_pass_converts_to_bid(self):
+        state, posts = self._hg15_open({
+            'decision': 'pass', 'pass_reason': 'other',
+            '_research_status': 'deferred', '_pages_read': 0})
+        self.assertEqual(len(posts), 1)
+        self.assertIn('Assumptions:', posts[0]['note'])
+        self.assertNotEqual(state['bounties']['b1']['action'], 'pass')
+
+    def test_hg15_missing_research_status_pass_converts_to_bid(self):
+        for status in ('unknown', 'not_evaluated', None):
+            with self.subTest(status=status):
+                decision = {'decision': 'pass', 'pass_reason': 'other'}
+                if status:
+                    decision['_research_status'] = status
+                _, posts = self._hg15_open(decision)
+                self.assertEqual(len(posts), 1)
+
+    def test_hg15_capability_gap_still_passes(self):
+        state, posts = self._hg15_open(
+            {'decision': 'pass', 'pass_reason': 'other',
+             '_research_status': 'deferred'},
+            extra={'title': 'Film a live-action product reel',
+                   'description': 'Actors and camera footage required.',
+                   'verification': 'Deliver final MP4 live-action reel.'})
+        self.assertEqual(posts, [])
+
+    def test_hg15_pass_persists_reason_and_research_status(self):
+        state, posts = self._hg15_open({
+            'decision': 'pass', 'pass_reason': 'budget_too_low_for_effort',
+            '_research_status': 'partial', '_pages_read': 1})
+        self.assertEqual(posts, [])
+        entry = state['bounties']['b1']
+        self.assertEqual(entry['action'], 'pass')
+        self.assertEqual(entry['pass_reason'], 'budget_too_low_for_effort')
+        self.assertEqual(entry['research_status'], 'partial')
+
+    def test_hg15_recovery_includes_deferred_research_passes(self):
+        state = {
+            'bounties': {'d-job': {'action': 'pass', 'version': 1}},
+            'commercial': {'d-job': {'budget_cents': 5000}},
+            'settlements': {},
+            'recent_outcomes': [{'action': 'pass', 'bounty_id': 'd-job',
+                                 'research_status': 'deferred'}],
+        }
+        details = {'bounty': {'_id': 'd-job', 'status': 'open', 'version': 1,
+                              'flow': 'bid', 'budget_cents': 5000,
+                              'title': 'Research regional suppliers',
+                              'description': 'Deliver a sourced list of regional suppliers.'}}
+        def request(path, method='GET', payload=None):
+            if method == 'POST':
+                return {'bid': {'status': 'active',
+                                'payout_cents': payload['payout_cents']}}
+            return details
+        with patch.object(gambit, 'load_state', return_value=state), \
+             patch.object(gambit, 'save_state'), \
+             patch.object(gambit, 'api', side_effect=request), \
+             patch.object(gambit, 'assess') as assess:
+            outcomes = gambit.recover_research_passes()
+        assess.assert_not_called()
+        self.assertEqual(outcomes[0]['action'], 'bid_active')
+
     def test_bid_can_show_real_source_without_claiming_reputation(self):
         details = {'bounty': {'_id': 'b1', 'status': 'open',
                               'version': 2, 'flow': 'bid'}}
