@@ -1920,6 +1920,15 @@
           "reason": "proposal_preview_not_ready"
         }
       },
+      "mx7eh89b49gd7ehz01h1mb7c2s8keafc": {
+        "pass_unsupported": {
+          "days": [
+            "2026-12-04"
+          ],
+          "first_at": "2026-12-04T21:12:59.230585+00:00",
+          "reason": "video_production"
+        }
+      },
       "mx7en8exza6pf0gyt353wdy0rs8jhycq": {
         "pass_unsupported": {
           "days": [
@@ -3414,8 +3423,9 @@
       "version": 1
     },
     "mx7eh89b49gd7ehz01h1mb7c2s8keafc": {
-      "action": "evaluation_pending",
-      "at": "2026-12-04T21:12:48.968122+00:00",
+      "action": "pass_unsupported",
+      "at": "2026-12-04T21:12:59.230576+00:00",
+      "reason": "video_production",
       "version": 1
     },
     "mx7ejbyr9v0ygxjws98fqpt2098gae1x": {
@@ -9631,12 +9641,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzgsImNoZWNrcG9pbnRBdCI6MTc5NjQxODUzNTkxOX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzksImNoZWNrcG9pbnRBdCI6MTc5NjQxODc3ODgxNn0",
   "last_bid_reconciliation": "2026-12-04T21:09:18.428082+00:00",
-  "last_check": "2026-12-04T21:09:18.438197+00:00",
+  "last_check": "2026-12-04T21:12:59.240910+00:00",
   "market_observation": {
     "fetched_at": "2026-12-04T21:12:50.753934+00:00",
-    "last_checked_at": "2026-12-04T21:12:54.343321+00:00",
+    "last_checked_at": "2026-12-04T21:12:58.172923+00:00",
     "last_open_count": 99,
     "newest_created_at": "2026-12-04T21:10:30.508000+00:00",
     "newest_posted_at": "2026-12-04T21:10:30.508000+00:00"
@@ -11236,12 +11246,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "event_target_unavailable",
-      "at": "2026-11-26T17:14:20.207160+00:00",
-      "bounty_id": "mx7a33yy2vkzbfcp6m8pbc7zg98jz972",
-      "reason": "bounty_api_BOUNTY_NOT_FOUND"
-    },
-    {
       "action": "proposal_sample_fallback",
       "at": "2026-11-27T00:10:53.203204+00:00",
       "bounty_id": "mx7egk0fexmbahczt21zbg5x458k05v9",
@@ -11619,6 +11623,13 @@
       "at": "2026-12-04T15:07:44.854027+00:00",
       "bounty_id": "mx7dn2jvrqxevkvkbvrfeftc1s8ke22x",
       "reason": "bounty_api_BOUNTY_NOT_FOUND"
+    },
+    {
+      "action": "pass_unsupported",
+      "at": "2026-12-04T21:12:59.230616+00:00",
+      "bounty_id": "mx7eh89b49gd7ehz01h1mb7c2s8keafc",
+      "reason": "video_production",
+      "version": 1
     }
   ],
   "schema": 1,
