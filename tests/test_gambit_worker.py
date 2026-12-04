@@ -1828,6 +1828,72 @@ class GambitTests(unittest.TestCase):
         assess.assert_not_called()
         self.assertEqual(outcomes[0]['action'], 'bid_active')
 
+    def _auto_recovery_state(self, outcomes, commercial=None):
+        bounties = {o['bounty_id']: {'action': 'pass', 'version': 1}
+                    for o in outcomes}
+        return {'bounties': bounties, 'commercial': commercial or {},
+                'settlements': {}, 'recent_outcomes': outcomes}
+
+    def _auto_recovery_request(self, posts):
+        def request(path, method='GET', payload=None):
+            bounty_id = path.split('/bounties/')[1].split('/')[0]
+            if method == 'POST':
+                posts.append(bounty_id)
+                return {'bid': {'status': 'active',
+                                'payout_cents': payload['payout_cents']}}
+            return {'bounty': {'_id': bounty_id, 'status': 'open', 'version': 1,
+                               'flow': 'bid', 'budget_cents': 3000,
+                               'title': 'Compile a supplier list',
+                               'description': 'Deliver a sourced list of suppliers.'}}
+        return request
+
+    def test_hg15_auto_recovery_bids_recent_deferred_pass_only(self):
+        now = datetime.now(timezone.utc)
+        state = self._auto_recovery_state([
+            {'action': 'pass', 'bounty_id': 'recent', 'research_status': 'deferred',
+             'at': (now - timedelta(hours=5)).isoformat()},
+            {'action': 'pass', 'bounty_id': 'old', 'research_status': 'deferred',
+             'at': (now - timedelta(days=10)).isoformat()},
+            {'action': 'pass', 'bounty_id': 'partial', 'research_status': 'partial',
+             'at': (now - timedelta(hours=5)).isoformat()},
+            {'action': 'pass', 'bounty_id': 'nostatus',
+             'at': (now - timedelta(hours=5)).isoformat()},
+        ])
+        posts = []
+        with patch.object(gambit, 'save_state'), \
+             patch.object(gambit, 'api', side_effect=self._auto_recovery_request(posts)), \
+             patch.object(gambit, 'assess') as assess:
+            gambit.recover_research_passes(state, auto=True, limit=3)
+        assess.assert_not_called()
+        self.assertEqual(posts, ['recent'])
+        self.assertEqual(state['bounties']['recent']['action'], 'bid_active')
+        for other in ('old', 'partial', 'nostatus'):
+            self.assertEqual(state['bounties'][other]['action'], 'pass')
+
+    def test_hg15_auto_recovery_respects_limit_and_failure_marker(self):
+        now = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+        outcomes = [{'action': 'pass', 'bounty_id': f'b{i}',
+                     'research_status': 'deferred', 'at': now} for i in range(5)]
+        state = self._auto_recovery_state(
+            outcomes, commercial={'b4': {'research_pass_recovery_failed_at': now}})
+        posts = []
+        with patch.object(gambit, 'save_state'), \
+             patch.object(gambit, 'api', side_effect=self._auto_recovery_request(posts)):
+            gambit.recover_research_passes(state, auto=True, limit=2)
+        self.assertEqual(len(posts), 2)
+        self.assertNotIn('b4', posts)
+
+    def test_hg15_auto_recovery_failure_is_recorded_not_raised(self):
+        now = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+        state = self._auto_recovery_state([
+            {'action': 'pass', 'bounty_id': 'bad', 'research_status': 'deferred',
+             'at': now}])
+        with patch.object(gambit, 'save_state'), \
+             patch.object(gambit, 'api', side_effect=RuntimeError('boom')):
+            gambit.recover_research_passes(state, auto=True, limit=3)
+        self.assertTrue(state['commercial']['bad']['research_pass_recovery_failed_at'])
+        self.assertEqual(state['bounties']['bad']['action'], 'pass')
+
     def test_bid_can_show_real_source_without_claiming_reputation(self):
         details = {'bounty': {'_id': 'b1', 'status': 'open',
                               'version': 2, 'flow': 'bid'}}

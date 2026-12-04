@@ -3349,6 +3349,13 @@ def run(mode="run"):
             save_state(state)
         backfill_commercial_evidence(state)
         save_state(state)
+        try:
+            recover_research_passes(state, auto=True,
+                                    limit=AUTO_RECOVERY_MAX_PER_RUN)
+        except Exception as exc:
+            note(state, "research_pass_auto_recovery_failed", "operator",
+                 reason=safe_failure_reason(exc))
+            save_state(state)
     if mode == "probe":
         needs_model = bool(waiting or active)
         video_candidates = []
@@ -3525,30 +3532,65 @@ def recover_stale_scope_bids():
     return outcomes
 
 
-def recover_research_passes():
-    """One-shot H3 recovery for research-backed passes, without paid inference.
+AUTO_RECOVERY_RESEARCH_STATUSES = frozenset({"deferred", "unknown", "not_evaluated"})
+AUTO_RECOVERY_MAX_PER_RUN = 3
+AUTO_RECOVERY_WINDOW = timedelta(days=7)
 
-    A prior research-available outcome is not itself a capability gap. Re-read
-    the live marketplace record, preserve real capability/closed-state passes,
-    and bid open supported work with explicit assumptions and idempotency.
+
+def recover_research_passes(state=None, *, auto=False, limit=None):
+    """Model-free recovery for passes that research status does not justify.
+
+    A prior research outcome is not itself a capability gap. Re-read the live
+    marketplace record, preserve real capability/closed-state passes, and bid
+    open supported work with explicit assumptions and idempotency.
+
+    Standalone (state=None): the manual gambit-stale-recovery workflow. Any
+    recoverable status qualifies; failures raise after all targets are tried.
+    auto=True: called by the resident worker each run (H-G15 backfill). Only
+    recent passes whose recorded research was deferred/unknown/not evaluated
+    qualify, at most `limit` per run, a failed target is not retried, and
+    failures never stop the worker.
     """
     global CURRENT_EVENTS
-    CURRENT_EVENTS = []
-    state = load_state()
+    standalone = state is None
+    if standalone:
+        CURRENT_EVENTS = []
+        state = load_state()
+    allowed = AUTO_RECOVERY_RESEARCH_STATUSES if auto else RECOVERABLE_RESEARCH_STATUSES
+    cutoff = datetime.now(timezone.utc) - AUTO_RECOVERY_WINDOW
 
     candidates = []
     seen = set()
     for outcome in reversed(state.get("recent_outcomes") or []):
         bounty_id = str(outcome.get("bounty_id") or "")
-        if (not bounty_id or bounty_id in seen or
-                (outcome.get("research_status") or "not_evaluated")
-                not in RECOVERABLE_RESEARCH_STATUSES):
+        if not bounty_id or bounty_id in seen:
+            continue
+        status = outcome.get("research_status")
+        if auto:
+            if outcome.get("action") != "pass" or status not in allowed:
+                continue
+            try:
+                at = datetime.fromisoformat(str(outcome.get("at") or ""))
+            except ValueError:
+                continue
+            if at.tzinfo is None:
+                at = at.replace(tzinfo=timezone.utc)
+            if at < cutoff:
+                continue
+            record = (state.get("commercial") or {}).get(bounty_id) or {}
+            if record.get("research_pass_recovery_failed_at"):
+                continue
+        elif (status or "not_evaluated") not in allowed:
             continue
         seen.add(bounty_id)
         entry = state.get("bounties", {}).get(bounty_id) or {}
         if entry.get("action") == "pass":
             candidates.append(bounty_id)
     candidates.reverse()
+    if limit is not None:
+        candidates = candidates[:limit]
+    if auto and not candidates:
+        return []
 
     outcomes, failures = [], []
     for bounty_id in candidates:
@@ -3651,8 +3693,13 @@ def recover_research_passes():
             failures.append({"bounty_id": bounty_id, "reason": reason})
             note(state, "research_pass_recovery_failed",
                  bounty_id, reason=reason)
+            if auto:
+                state.setdefault("commercial", {}).setdefault(
+                    bounty_id, {})["research_pass_recovery_failed_at"] = timestamp()
         save_state(state)
 
+    if auto:
+        return outcomes
     recovered = sum(
         1 for row in outcomes if row.get("action") in {"bid_active", "bid_sent"})
     print(json.dumps({
