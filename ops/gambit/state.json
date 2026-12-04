@@ -1274,6 +1274,14 @@
           "first_at": "2026-11-24T10:56:24.306417+00:00"
         }
       },
+      "mx7apjtwhtgsv2vgwchs4pmtz98ke72j": {
+        "bid_sent": {
+          "days": [
+            "2026-12-04"
+          ],
+          "first_at": "2026-12-04T02:59:08.029916+00:00"
+        }
+      },
       "mx7ay79vzjkqxk37ewe8ewfq1x8j4n0j": {
         "event_target_unavailable": {
           "days": [
@@ -2325,9 +2333,9 @@
       }
     },
     "model_budget": {
-      "call_count": 13,
+      "call_count": 14,
       "month": "2026-12",
-      "reserved_micro_usd": 539136
+      "reserved_micro_usd": 581448
     }
   },
   "bounties": {
@@ -3011,8 +3019,12 @@
       "version": 1
     },
     "mx7apjtwhtgsv2vgwchs4pmtz98ke72j": {
-      "action": "evaluation_pending",
-      "at": "2026-12-04T02:58:43.161961+00:00",
+      "action": "bid_active",
+      "at": "2026-12-04T02:59:08.029935+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx7aw00zmf8ksqwqw2w284hx3d8gptjp": {
@@ -7672,16 +7684,24 @@
       "submitted_at": "2026-11-24T10:56:24.305545+00:00"
     },
     "mx7apjtwhtgsv2vgwchs4pmtz98ke72j": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 700,
+      "bid_at": 1796353147808,
+      "bid_id": "p17dj5bzxsfh871dvdsv984vq58kf4s3",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-04T02:59:08.028978+00:00",
       "budget_cents": 850,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-04T02:58:43.161743+00:00",
       "observed_at": "2026-12-04T02:58:43.161743+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-04T02:56:02.643000+00:00",
+      "posted_budget_cents": 850,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrEix8Q40MNRsP7SDZGcmgJwm8todTkvopo14jqFVYLi1pTqaNHNXlbLu57g_7mkp9OrU74uurK-BfYUDgh2oonwUHD2XTmRaS5h2KkUGoPkAPaDJV_a1sLtoyX9qJPN8lsV4bZ7Tsj_3y53e8hEAMHLRqtf_sIYX0xoRo2JbjU-cIXtmHC8Xu88q8s47v6Kqt377ESwwY8d56bJASw_RyPNCUjnjy9jZR4-ysJOL2LEAPd82zVaXjeDI33wpQaUN5wd4Hmc5F3S6iVVlmOm7iN_t90KZOEt4nzmb9KAUGz3ltIiykL39zyb3PnUZt7Skmr06w9CKIPu0k_S365VYUvcUHZQ6OGCzygXGg89kn9FxYJfq608BlLKYQ_bbij6rVWajHxIxOOULDY5TPjDZLf-kBmMHVpQNaohyaOyUDXR7KJ6dl6BkYIKf4F2Nl2KbiuTrjNwOixTwZDjE1W8GbjL0x5Xh4WxqipaxgVesbc2sDvV49z1rjHeltLUjR-FEvXwOFIPNc3QSVFbKkAlfpzLFv23oj4473ISaM1BAgyp9-p-7QCIsfcV0eVYI4PV0m3_rxwtwdeaJhRi1pmq15QKgHffL3Vuyqge3b9Rfnhw8Dl8hhi1mel65YUcpnEvcI4koEYBmrKFeHZYXOcFusA_ssbRmd9ocYgXF_HXpg-QF7yXdvIrzHuoVBwwg4SZOu4uAWvhlqbPeyeDwA8lXA2ny7WWc_d46O0Y57Aql5VBWvQrg0ZkF3kItkp6ifFotmMQ_bECEnq3mpA-vnSJ90T7jHC6IrxupaETwnm0fMbSffG4ugaUjhhjdy2i0L6FGIM0QJ-5oQuZRiVKDoNIGKej6KbW-CCHhpiEhKCsihyRjRj0z49Rw8SEC6MUZrrqO16Cq8pPQmJLmWrjZKZpTw90vDUewbv8XaIYie4grxfoHkOqiIHsPcX869GqKft3MXYP1SVUThaYQkF56wylwKAfQ3IX23YCvZE2F4AvTvID0vUPJVB9y1z9bu1NNQseS1HfJkEssmr7qCJcm6zh5C25B78Pr-1weohbYEJ5GJ69ahebTQLPn46IPqUxNFLIgXRrp_o981urOreEoSbwWmoebas4BXxfePcFT9sKO9UmVRcTGT7v_hSh4HOSQxhKDek-OPAQEidYi6JJ6olmy0djfAjQwn5B1UWHzjHwCyf_M7es7iaji4MbEykya0Mqp1MY2dd-Hc-sNq_E1xcL7hiMrtGeuCTUqCYtG-baXkJEp9vPLm083ZF4Is0-cuLiKiIwbFT7ZC8nY-AGpurNUhlobq47gOXCJqdmLGK2whEwtzwAQ-KwyRCHHmGM7UUuax7RweA-NO-Gsx5yOza39gaacBrEjwRJ9aQBCU-RxEwuZ49PZoPnSVxP8ypHozVLE7IqlgTMv4RsxpCymmZT2jyPEK8U9BoypGFU706g7WzuJChrT8A7WqQxrdvPnKmOZynB9pJZ_Ylcu6ARfe6sM5M4QhTvziCBbn02Er4EdZ4iE1luAvWHlYkoegiYPPN7KLEijt3MAOweMh3Md0a6pr9z12XyirRL_7hAqRw22JJfK1lyisEWR_zekhy5upKYA5sVgIWsKClEuDwwro4zr1NmYQyoh3cBlOkrnK7QiDtqXXqsryWWmu3afWJwKc9LP8nqGg92ZRJbiAli0psGxmYMaOAPblb2CoJuc3HzyS8S8imUAJvezo3DtlSYpLcX018j34TDiOChDdHSb4u5e_nZue74bxeJnG87UpZ0tOOXzhzDFAos3nnK-UQ1cnZoiJlpc4",
+      "proposal_sha256": "5dc445363c9c6412965a56628ac68325d0346acbc398616d87773f4d3a1b6515",
+      "proposal_text_redacted": "I will deliver editable, physician-facing talking points in plain text within two hours after hire, structured for a short video following the NP evaluation. The points will explain Health Bridge\u2019s transitional care and transitional primary care, post-hospital follow-up including patients receiving home health services, monitoring devices, and support from telehealth nurses and clinical providers. I\u2019ll include a warm introduction and an invitation to discuss ongoing care, then check every requirement and read the wording aloud for clarity. The wording will not imply that a video alone establishes a care relationship or billing eligibility.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary excerpt: \u201cHello, I\u2019m Dr. [Name] with Health Bridge. Following your evaluation with our nurse practitioner, I\u2019d like to introduce how our team can support you after your hospital stay. Depending on your needs, support may include a blood pressure cuff, a finger device that measures oxygen levels, or a scale to track your weight, along with telehealth nurses and providers such as nurse practitioners. What questions or concerns would you like us to discuss as we consider whether ongoing care with Health Bridge is right for you?\u201d",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 850,
@@ -7689,7 +7709,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1796352963886
-      }
+      },
+      "submitted_at": "2026-12-04T02:59:08.028957+00:00"
     },
     "mx7aw00zmf8ksqwqw2w284hx3d8gptjp": {
       "bid_amount_cents": 4000,
@@ -9175,12 +9196,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzQsImNoZWNrcG9pbnRBdCI6MTc5NjM1MjI5MDAzNn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxMzUsImNoZWNrcG9pbnRBdCI6MTc5NjM1MzEzMTEyNn0",
   "last_bid_reconciliation": "2026-12-04T02:45:05.842267+00:00",
-  "last_check": "2026-12-04T02:45:05.854111+00:00",
+  "last_check": "2026-12-04T02:59:08.041833+00:00",
   "market_observation": {
     "fetched_at": "2026-12-04T02:58:44.729415+00:00",
-    "last_checked_at": "2026-12-04T02:58:47.682975+00:00",
+    "last_checked_at": "2026-12-04T02:58:50.691091+00:00",
     "last_open_count": 96,
     "newest_created_at": "2026-12-04T02:56:02.643000+00:00",
     "newest_posted_at": "2026-12-04T02:56:02.643000+00:00"
@@ -10780,11 +10801,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-11-24T16:12:01.244929+00:00",
-      "bounty_id": "mx734bgdb3r4kjbccpvj068y098jt6x8"
-    },
-    {
       "action": "bid_sent",
       "at": "2026-11-24T16:12:01.244939+00:00",
       "bounty_id": "mx734bgdb3r4kjbccpvj068y098jt6x8",
@@ -11145,6 +11161,13 @@
       "at": "2026-12-04T00:48:59.368500+00:00",
       "bounty_id": "mx7enmef277d4aav27t8c6cq1d8kf0n0",
       "reason": "bulk_research_without_sources",
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-04T02:59:08.029929+00:00",
+      "bounty_id": "mx7apjtwhtgsv2vgwchs4pmtz98ke72j",
+      "payout_cents": 700,
       "version": 1
     }
   ],
