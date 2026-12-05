@@ -9877,13 +9877,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDAsImNoZWNrcG9pbnRBdCI6MTc5NjQ0NTAwMTU1OX0",
-  "last_bid_reconciliation": "2026-12-05T04:30:19.236002+00:00",
-  "last_check": "2026-12-05T04:30:19.244229+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDAsImNoZWNrcG9pbnRBdCI6MTc5NjQ0NjIwNDc1OX0",
+  "last_bid_reconciliation": "2026-12-05T04:50:22.544955+00:00",
+  "last_check": "2026-12-05T04:50:22.552701+00:00",
   "market_observation": {
     "fetched_at": "2026-12-05T04:48:58.649517+00:00",
+    "last_checked_at": "2026-12-05T04:49:44.362649+00:00",
     "last_open_count": 100,
-    "newest_created_at": "2026-12-04T22:08:23.308000+00:00"
+    "newest_created_at": "2026-12-04T22:08:23.308000+00:00",
+    "newest_posted_at": "2026-12-04T22:08:23.308000+00:00"
   },
   "market_observation_history": [
     {
@@ -11331,17 +11333,61 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-05T03:49:20.564990+00:00",
+      "checked_at": "2026-12-05T04:49:43.264091+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
     },
     "github_bounty": {
       "bidding_status": "platform_native_claim_not_verified",
-      "checked_at": "2026-12-05T02:49:16.770249+00:00",
+      "checked_at": "2026-12-05T04:49:43.415816+00:00",
       "listings": [],
       "open_count": 0,
       "rejected": [
+        {
+          "id": "6806808387",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806796823",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806796463",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806795638",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806794742",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806794224",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806793734",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806657271",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806570255",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6806558746",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "6805752997",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
         {
           "id": "6805488316",
           "reason": "payer_mechanism_unverified"
@@ -11417,50 +11463,6 @@
         {
           "id": "6804097711",
           "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6804075281",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6804008368",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6803966781",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6803833734",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6803552034",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6803533016",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6803243816",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6802985535",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6802903011",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6802805593",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "6802688323",
-          "reason": "payer_mechanism_unverified"
         }
       ],
       "search_result_count": 30,
