@@ -596,6 +596,12 @@
         }
       },
       "mx74mech9v12ygeyj8aajahfhd8ke8jp": {
+        "bid_followup_sent": {
+          "days": [
+            "2026-12-05"
+          ],
+          "first_at": "2026-12-05T07:50:29.242978+00:00"
+        },
         "bid_sent": {
           "days": [
             "2026-12-04"
@@ -2863,6 +2869,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -6479,6 +6486,8 @@
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-04T07:29:37.733957+00:00",
+      "followup_sent_at": "2026-12-05T07:50:29.242951+00:00",
+      "last_outgoing_at": "2026-12-05T07:50:29.242972+00:00",
       "market_status_checked_at": "2026-12-05T07:49:04.161648+00:00",
       "observed_at": "2026-12-04T07:29:37.733957+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
@@ -9898,12 +9907,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDAsImNoZWNrcG9pbnRBdCI6MTc5NjQ1NTgwNzkwNX0",
-  "last_bid_reconciliation": "2026-12-05T07:30:25.826080+00:00",
-  "last_check": "2026-12-05T07:30:25.834376+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDAsImNoZWNrcG9pbnRBdCI6MTc5NjQ1NzAxMTExMH0",
+  "last_bid_reconciliation": "2026-12-05T07:50:28.616791+00:00",
+  "last_check": "2026-12-05T07:50:29.252122+00:00",
   "market_observation": {
     "fetched_at": "2026-12-05T07:49:05.327764+00:00",
-    "last_checked_at": "2026-12-05T07:49:28.011023+00:00",
+    "last_checked_at": "2026-12-05T07:49:50.729495+00:00",
     "last_open_count": 100,
     "newest_created_at": "2026-12-04T22:08:23.308000+00:00",
     "newest_posted_at": "2026-12-04T22:08:23.308000+00:00"
@@ -11354,7 +11363,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-05T06:49:46.795614+00:00",
+      "checked_at": "2026-12-05T07:49:50.077715+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -11502,11 +11511,6 @@
     }
   },
   "recent_outcomes": [
-    {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-02T16:18:37.422537+00:00",
-      "bounty_id": "mx76jjpeg790qt573r0ecnz8h98kbdqz"
-    },
     {
       "action": "bid_sent",
       "at": "2026-12-02T16:18:37.422549+00:00",
@@ -11877,6 +11881,11 @@
       "action": "bid_followup_sent",
       "at": "2026-12-05T03:10:03.582587+00:00",
       "bounty_id": "mx7apjtwhtgsv2vgwchs4pmtz98ke72j"
+    },
+    {
+      "action": "bid_followup_sent",
+      "at": "2026-12-05T07:50:29.242989+00:00",
+      "bounty_id": "mx74mech9v12ygeyj8aajahfhd8ke8jp"
     }
   ],
   "schema": 1,
