@@ -1749,6 +1749,9 @@ def buyer_message_id(message):
                key("buyer-message", (message.get("content") or {}).get("text") or ""))
 
 
+EMPTY_BUYER_REPLY_MAX_ATTEMPTS = 2
+
+
 def buyer_is_asking(message):
     text = str((message.get("content") or {}).get("text") or "").strip().lower()
     return bool("?" in text or re.match(
@@ -2047,21 +2050,51 @@ def handle_open(item, state):
                         note(state, "agent_replied_to_buyer", bounty_id)
                         commercial_row = state.setdefault("commercial", {}).setdefault(bounty_id, {})
                         commercial_row["last_outgoing_at"] = sent_at
+                        commercial_row.pop("empty_reply_attempts", None)
                         conversation = commercial_row.setdefault("conversation", {})
                         conversation["last_outgoing_at"] = sent_at
                         conversation["unanswered"] = False
                         conversation["message_count"] = int(conversation.get("message_count") or 0) + 1
-                    last_reply_id = current_reply_id
+                        last_reply_id = current_reply_id
+                    elif repriced:
+                        last_reply_id = current_reply_id
+                    else:
+                        # Never drop a buyer message silently. A question that
+                        # got an empty model reply is retried on the next run
+                        # (bounded); anything else is recorded as needing no
+                        # reply so the outcome is visible in recent_outcomes.
+                        commercial_row = state.setdefault("commercial", {}).setdefault(bounty_id, {})
+                        attempts = commercial_row.get("empty_reply_attempts") or {}
+                        if not isinstance(attempts, dict) or set(attempts) - {current_reply_id}:
+                            attempts = {}
+                        count = int(attempts.get(current_reply_id) or 0) + 1
+                        if buyer_is_asking(latest) and count < EMPTY_BUYER_REPLY_MAX_ATTEMPTS:
+                            commercial_row["empty_reply_attempts"] = {current_reply_id: count}
+                            commercial_row.setdefault("conversation", {})["unanswered"] = True
+                            note(state, "buyer_reply_empty_retry", bounty_id,
+                                 reason="empty_model_reply")
+                        else:
+                            commercial_row.pop("empty_reply_attempts", None)
+                            note(state, "buyer_message_unanswered", bounty_id,
+                                 reason=("empty_model_reply" if buyer_is_asking(latest)
+                                         else "no_reply_needed"))
+                            last_reply_id = current_reply_id
         commercial_record = state.setdefault("commercial", {}).setdefault(bounty_id, {})
         if not owner_trigger and commercial.followup_due(commercial_record):
             follow_text = (
                 "Following up on my proposal. I can answer questions about the "
                 "scope or provide a preliminary sample or preview where the brief supports one.")
             gambit_agent_card.check_outbound_text(follow_text)
-            api(f"/v1/agent/bounties/{urllib.parse.quote(bounty_id, safe='')}/messages", "POST", {
+            sent = api(f"/v1/agent/bounties/{urllib.parse.quote(bounty_id, safe='')}/messages", "POST", {
                 "content": {"type": "text", "text": follow_text},
                 "idempotency_key": key("bid-followup", bounty_id,
                                        commercial_record.get("bid_id") or version)})
+            if isinstance(sent, dict):
+                nested = sent.get("message") if isinstance(sent.get("message"), dict) else {}
+                message_id = (sent.get("message_id") or sent.get("_id") or sent.get("id") or
+                              nested.get("_id") or nested.get("id"))
+                if message_id:
+                    commercial_record["followup_message_id"] = str(message_id)
             commercial_record["followup_sent_at"] = timestamp()
             commercial_record["last_outgoing_at"] = timestamp()
             note(state, "bid_followup_sent", bounty_id)

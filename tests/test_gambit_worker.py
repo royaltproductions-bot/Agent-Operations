@@ -1088,6 +1088,89 @@ class GambitTests(unittest.TestCase):
         self.assertIn('agent_replied_to_buyer',
                       [r['action'] for r in state['recent_outcomes']])
 
+    def _active_bid_with_buyer_message(self, text):
+        details = {'bounty': {'_id': 'b1', 'status': 'open', 'version': 1,
+                              'flow': 'bid', 'title': 'Write a product FAQ',
+                              'verification': 'Deliver a markdown FAQ.'},
+                   'bid': {'status': 'active', 'bounty_version': 1}}
+        latest = {'_id': 'buyer-msg-2', 'author_type': 'user',
+                  'content': {'type': 'text', 'text': text}}
+        state = {'bounties': {'b1': {'action': 'bid_active', 'version': 1,
+                                    'last_owner_reply_id': 'buyer-msg-1'}},
+                 'commercial': {'b1': {'conversation': {'unanswered': True}}},
+                 'recent_outcomes': []}
+        def request(path, method='GET', payload=None):
+            return details if method == 'GET' else {'message_id': 'agent-reply'}
+        return details, latest, state, request
+
+    def _run_active_bid(self, state, request, latest, reply_text):
+        with patch.object(gambit, 'api', side_effect=request) as api, \
+             patch.object(gambit, 'CURRENT_EVENTS', []), \
+             patch.object(gambit, 'messages_for', return_value=[latest]), \
+             patch.object(gambit, 'apply_buyer_reoffer', return_value=False), \
+             patch.object(gambit, 'respond_to_buyer',
+                          return_value={'reply_text': reply_text}) as respond:
+            gambit.handle_open({'_id': 'b1'}, state)
+        posts = [c for c in api.call_args_list if len(c.args) > 1 and c.args[1] == 'POST']
+        return posts, respond
+
+    def test_empty_reply_to_buyer_question_is_retried_not_discarded(self):
+        _, latest, state, request = self._active_bid_with_buyer_message(
+            'Can you include pricing questions?')
+        posts, respond = self._run_active_bid(state, request, latest, '')
+        self.assertEqual(posts, [])
+        self.assertEqual(state['bounties']['b1']['last_owner_reply_id'], 'buyer-msg-1')
+        self.assertTrue(state['commercial']['b1']['conversation']['unanswered'])
+        self.assertEqual(state['recent_outcomes'][-1]['action'], 'buyer_reply_empty_retry')
+        # Next run retries the same message and the reply is sent.
+        posts, respond = self._run_active_bid(state, request, latest, 'Yes, I can.')
+        self.assertEqual(len(posts), 1)
+        self.assertEqual(state['bounties']['b1']['last_owner_reply_id'], 'buyer-msg-2')
+        self.assertNotIn('empty_reply_attempts', state['commercial']['b1'])
+
+    def test_repeated_empty_reply_is_recorded_and_bounded(self):
+        _, latest, state, request = self._active_bid_with_buyer_message(
+            'Can you include pricing questions?')
+        self._run_active_bid(state, request, latest, '')
+        posts, _ = self._run_active_bid(state, request, latest, '')
+        self.assertEqual(posts, [])
+        self.assertEqual(state['bounties']['b1']['last_owner_reply_id'], 'buyer-msg-2')
+        last = state['recent_outcomes'][-1]
+        self.assertEqual(last['action'], 'buyer_message_unanswered')
+        self.assertEqual(last.get('reason'), 'empty_model_reply')
+        _, respond = self._run_active_bid(state, request, latest, '')
+        respond.assert_not_called()
+
+    def test_non_question_without_reply_is_recorded(self):
+        _, latest, state, request = self._active_bid_with_buyer_message('Thanks.')
+        posts, _ = self._run_active_bid(state, request, latest, '')
+        self.assertEqual(posts, [])
+        self.assertEqual(state['bounties']['b1']['last_owner_reply_id'], 'buyer-msg-2')
+        last = state['recent_outcomes'][-1]
+        self.assertEqual(last['action'], 'buyer_message_unanswered')
+        self.assertEqual(last.get('reason'), 'no_reply_needed')
+
+    def test_followup_records_message_id_and_sends_once(self):
+        details = {'bounty': {'_id': 'b2', 'status': 'open', 'version': 1,
+                              'flow': 'bid', 'title': 'Write a product FAQ',
+                              'verification': 'Deliver a markdown FAQ.'},
+                   'bid': {'status': 'active', 'bounty_version': 1}}
+        state = {'bounties': {'b2': {'action': 'bid_active', 'version': 1}},
+                 'commercial': {'b2': {'bid_at': '2026-11-01T00:00:00+00:00',
+                                       'bid_id': 'bid-9'}},
+                 'recent_outcomes': []}
+        def request(path, method='GET', payload=None):
+            return details if method == 'GET' else {'message': {'_id': 'fu-msg-1'}}
+        with patch.object(gambit, 'api', side_effect=request) as api, \
+             patch.object(gambit, 'CURRENT_EVENTS', []), \
+             patch.object(gambit, 'messages_for', return_value=[]):
+            gambit.handle_open({'_id': 'b2'}, state)
+            gambit.handle_open({'_id': 'b2'}, state)
+        posts = [c for c in api.call_args_list if len(c.args) > 1 and c.args[1] == 'POST']
+        self.assertEqual(len(posts), 1)
+        self.assertEqual(state['commercial']['b2']['followup_message_id'], 'fu-msg-1')
+        self.assertIn('bid_followup_sent', [r['action'] for r in state['recent_outcomes']])
+
     def test_flagged_bid_without_buyer_message_stays_silent(self):
         details = {'bounty': {'_id': 'video1', 'status': 'open',
                               'version': 2, 'flow': 'bid',
