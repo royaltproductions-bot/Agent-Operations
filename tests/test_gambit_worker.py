@@ -1804,7 +1804,7 @@ class GambitTests(unittest.TestCase):
         self.assertEqual(state['recent_outcomes'][-1], {
             'at': state['recent_outcomes'][-1]['at'],
             'action': 'pass', 'bounty_id': 'b1', 'version': 3,
-            'research_status': 'partial', 'pages_read': 2})
+            'research_status': 'partial', 'pages_read': 2, 'reason': 'other'})
         self.assertNotIn('Private buyer data', str(state['recent_outcomes']))
 
     def _hg15_open(self, decision, extra=None):
@@ -1861,6 +1861,17 @@ class GambitTests(unittest.TestCase):
         self.assertEqual(entry['action'], 'pass')
         self.assertEqual(entry['pass_reason'], 'budget_too_low_for_effort')
         self.assertEqual(entry['research_status'], 'partial')
+
+    def test_pass_reason_reaches_funnel_instead_of_unknown(self):
+        from tools import gambit_commercial
+        state, posts = self._hg15_open({
+            'decision': 'pass', 'pass_reason': 'budget_too_low_for_effort',
+            '_research_status': 'partial', '_pages_read': 1})
+        self.assertEqual(posts, [])
+        summary = gambit_commercial.summarize(state, datetime.now(timezone.utc))
+        reasons = summary['today']['passed_by_reason'] if 'today' in summary else \
+            summary['cumulative']['passed_by_reason']
+        self.assertEqual(reasons, {'budget_too_low_for_effort': 1})
 
     def test_hg15_recovery_includes_deferred_research_passes(self):
         state = {

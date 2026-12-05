@@ -2440,7 +2440,11 @@ def handle_open(item, state):
         note(state, action, bounty_id, version=version,
              **({"research_status": decision.get("_research_status", "not_evaluated"),
                 "pages_read": decision.get("_pages_read", 0)}
-                if action in {"pass", "retry_search"} else {}))
+                if action in {"pass", "retry_search"} else {}),
+             # Enumerated pass_reason only (never the model's free-text reason),
+             # so funnel_daily can attribute passes instead of "unknown".
+             **({"reason": next_entry.get("pass_reason") or "other"}
+                if action == "pass" else {}))
 
 
 def produce(details, messages, verification_feedback="", quality_feedback="", sources=None,

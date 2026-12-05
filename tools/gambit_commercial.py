@@ -474,7 +474,7 @@ def summarize(state, now=None):
                       if name.startswith('pass') and
                       (scope == 'cumulative' or today in r.get('days', []))}
             if action.startswith('pass') and on_date(entry.get('at')):
-                passed.add(entry.get('reason') or 'unknown')
+                passed.add(entry.get('reason') or entry.get('pass_reason') or 'unknown')
             for reason in passed:
                 values['passed_by_reason'][reason] = values['passed_by_reason'].get(reason, 0) + 1
         for ident, settlement in state.get('settlements', {}).items():
