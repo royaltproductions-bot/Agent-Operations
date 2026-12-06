@@ -1088,12 +1088,24 @@
         }
       },
       "mx782ng0ck1pr7ax8ry1atfkds8kkh4s": {
+        "bid_sent": {
+          "days": [
+            "2026-12-06"
+          ],
+          "first_at": "2026-12-06T15:55:54.265371+00:00"
+        },
         "pass": {
           "days": [
             "2026-12-06"
           ],
           "first_at": "2026-12-06T15:50:02.826980+00:00",
           "reason": "budget_too_low_for_effort"
+        },
+        "research_pass_model_free_bid_recovery": {
+          "days": [
+            "2026-12-06"
+          ],
+          "first_at": "2026-12-06T15:55:54.265358+00:00"
         }
       },
       "mx788ak2jbky9e4e55vhqyk5rs8jp17p": {
@@ -2433,6 +2445,7 @@
       "mx77qzd4wamcen87dbhwyq2fj98jv5eb",
       "mx7802nm08nqrb6rhb2kdaygr18gszcr",
       "mx781v2nmz4asd8663ke7qbnvs8hc740",
+      "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
       "mx788ak2jbky9e4e55vhqyk5rs8jp17p",
       "mx78eaqqxckxmar4wmb23qpqw58k7vqs",
       "mx78kpmpqb69ajz5tqxqf6sqj58hejvr",
@@ -3182,14 +3195,8 @@
       "version": 1
     },
     "mx782ng0ck1pr7ax8ry1atfkds8kkh4s": {
-      "action": "pass",
-      "at": "2026-12-06T15:50:02.826957+00:00",
-      "declined_at": null,
-      "declined_version": null,
-      "last_declined_bid": null,
-      "pass_reason": "budget_too_low_for_effort",
-      "rebid_invitation_id": null,
-      "research_status": "deferred",
+      "action": "bid_active",
+      "at": "2026-12-06T15:55:54.265348+00:00",
       "version": 1
     },
     "mx788ak2jbky9e4e55vhqyk5rs8jp17p": {
@@ -7525,16 +7532,27 @@
       "submitted_at": "2026-12-04T22:04:09.521584+00:00"
     },
     "mx782ng0ck1pr7ax8ry1atfkds8kkh4s": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 500,
+      "bid_at": 1796572554023,
+      "bid_created_at": 1796572554023,
+      "bid_id": "p176hgch2zvyhbrsyfg20ewjk98kjpj9",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-06T15:55:54.264396+00:00",
+      "bid_updated_at": null,
       "budget_cents": 600,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-06T15:49:45.887395+00:00",
       "observed_at": "2026-12-06T15:49:45.887395+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-06T15:46:40.021000+00:00",
+      "posted_budget_cents": 600,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrFYWKntu6GceWPfKlgzdRcgLTrgdfu-9xImvjOSDNHQAfs2Us0zOXN1gbYTlkBIlF77lNXkPHslQI9hiGJQY2jwvN6XJoLDB66pIDhTcrNtaqReDr5bwhJIitQshkfWSi3zPkAZJ1Bit2Meoco6JkV5H5Oz2fuSEamZQQnLtQlDi_ERCz_gEnj0Y_Gn7LB5LKhdu922Hjt923SMEtZ367rMtGDB0qMr6JUn2lskCG06dPIoZ75_I1gR0zVnsDYoATwJkfiTTq25puPK_0cmQjupMO3Ykz0P8c3FyTFKSkfT3O7HK6KhMKE3R8OQss2MAxzAqepTVTipl37X8aLTorB0FgusNKAJK-P6EAp_74VwN_h2QD6d5wHlmgz8ZmbImQ5GjWQzviFrl_agRIzzYvJbwM_WKdX2zYbXUmO6CM13z8bvgCJc6rBTSXwQtmBqr5Adh4fU5pqlNHdeAwGer6GFjfZjctHNZxuw0B9tFExugts8eMJkGJ4EBA1YP_LRl8qoPdhY-3kBnoidiGqXI8124d-rlM63DOgAVWMtOpJf1KJqVFj-HoUpch1FEYTqoWNJP5i4SKVQVfJ0EcE9Vdq39u-rfUwggTMCumjXgJ-OhR_3_uYr-6-k7ydP7d6icfwv0nM0hXLpzU2nu1bDQ1b3nlEFUJ3vllw-NAdf3V_9ivgJJNH7WJtv3q9C1RiiPnMfFOGoDEgT28wVkXVvZJjQ--ew==",
+      "proposal_sha256": "cf0e7ae7800d9d6b067119ca58d731299d61399cd6568435ce14f276369dc110",
+      "proposal_text_redacted": "I propose to deliver Find 500 ecommerce brands worldwide with estimated annual revenue between $1M and $25M. For each brand, provide the company name, website, category, estimated annual revenue, and source link(s) supporting the revenue estimate. Present the results in one table or spreadsheet.\nTurnaround: 24h.\nAssumptions: scope and acceptance criteria as posted.\nI can prepare a preliminary sample on request.\nNew on TryBounty; introductory rate while I build my track record.",
+      "research_pass_recovered": true,
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 600,
@@ -7542,7 +7560,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1796572001148
-      }
+      },
+      "submitted_at": "2026-12-06T15:55:54.264377+00:00"
     },
     "mx788ak2jbky9e4e55vhqyk5rs8jp17p": {
       "bid_amount_cents": 2000,
@@ -10082,13 +10101,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDEsImNoZWNrcG9pbnRBdCI6MTc5NjU3MjE5MzQxN30",
-  "last_bid_reconciliation": "2026-12-06T15:36:11.851623+00:00",
-  "last_check": "2026-12-06T15:50:02.840091+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDEsImNoZWNrcG9pbnRBdCI6MTc5NjU3MjU1MzQzOX0",
+  "last_bid_reconciliation": "2026-12-06T15:56:13.659913+00:00",
+  "last_check": "2026-12-06T15:56:13.672494+00:00",
   "market_observation": {
     "fetched_at": "2026-12-06T15:54:47.138278+00:00",
+    "last_checked_at": "2026-12-06T15:55:33.024303+00:00",
     "last_open_count": 101,
-    "newest_created_at": "2026-12-06T15:46:40.021000+00:00"
+    "newest_created_at": "2026-12-06T15:46:40.021000+00:00",
+    "newest_posted_at": "2026-12-06T15:46:40.021000+00:00"
   },
   "market_observation_history": [
     {
@@ -11536,7 +11557,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-06T14:55:29.939721+00:00",
+      "checked_at": "2026-12-06T15:55:32.384528+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -11684,16 +11705,6 @@
     }
   },
   "recent_outcomes": [
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-03T15:58:10.094835+00:00",
-      "bounty_id": "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb"
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-03T16:33:29.455630+00:00",
-      "bounty_id": "mx76jjpeg790qt573r0ecnz8h98kbdqz"
-    },
     {
       "action": "pass",
       "at": "2026-12-03T22:53:41.224235+00:00",
@@ -12048,6 +12059,20 @@
       "pages_read": 0,
       "reason": "budget_too_low_for_effort",
       "research_status": "deferred",
+      "version": 1
+    },
+    {
+      "action": "research_pass_model_free_bid_recovery",
+      "at": "2026-12-06T15:55:54.265367+00:00",
+      "bounty_id": "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
+      "payout_cents": 500,
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-06T15:55:54.265377+00:00",
+      "bounty_id": "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
+      "payout_cents": 500,
       "version": 1
     }
   ],
