@@ -2048,6 +2048,27 @@ class GambitTests(unittest.TestCase):
         for other in ('old', 'partial', 'nostatus'):
             self.assertEqual(state['bounties'][other]['action'], 'pass')
 
+    def test_hg15_auto_recovery_keeps_substantive_pass_reasons(self):
+        at = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+        state = self._auto_recovery_state([
+            {'action': 'pass', 'bounty_id': 'cheap', 'research_status': 'deferred',
+             'reason': 'budget_too_low_for_effort', 'at': at},
+            {'action': 'pass', 'bounty_id': 'dup', 'research_status': 'deferred',
+             'reason': 'duplicate', 'at': at},
+            {'action': 'pass', 'bounty_id': 'generic', 'research_status': 'deferred',
+             'reason': 'other', 'at': at},
+            {'action': 'pass', 'bounty_id': 'legacy', 'research_status': 'deferred',
+             'at': at},
+        ])
+        state['bounties']['cheap']['pass_reason'] = 'budget_too_low_for_effort'
+        posts = []
+        with patch.object(gambit, 'save_state'), \
+             patch.object(gambit, 'api', side_effect=self._auto_recovery_request(posts)):
+            gambit.recover_research_passes(state, auto=True, limit=3)
+        self.assertEqual(sorted(posts), ['generic', 'legacy'])
+        self.assertEqual(state['bounties']['cheap']['action'], 'pass')
+        self.assertEqual(state['bounties']['dup']['action'], 'pass')
+
     def test_hg15_auto_recovery_respects_limit_and_failure_marker(self):
         now = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
         outcomes = [{'action': 'pass', 'bounty_id': f'b{i}',

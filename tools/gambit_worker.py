@@ -3648,6 +3648,12 @@ def recover_research_passes(state=None, *, auto=False, limit=None):
             record = (state.get("commercial") or {}).get(bounty_id) or {}
             if record.get("research_pass_recovery_failed_at"):
                 continue
+            # Only generic passes are research artifacts. A substantive model
+            # judgment (budget, duplicate, legal, capability) stands, matching
+            # the inline pass->bid rule in handle_open.
+            entry_reason = (state.get("bounties", {}).get(bounty_id) or {}).get("pass_reason")
+            if (outcome.get("reason") or entry_reason or "other") != "other":
+                continue
         elif (status or "not_evaluated") not in allowed:
             continue
         seen.add(bounty_id)
