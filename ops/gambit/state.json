@@ -2660,11 +2660,12 @@
       "ph70rxfvpdgdryfk9d74sx84e58kfc62",
       "ph785j5csmy0cwyggznff3j6vd8kft8f",
       "ph7bs4ntjwrhsaams8g9k5b3b58kehs8",
-      "ph7fxtnty1qz09qnqc4873xqq18kkq1h"
+      "ph7fxtnty1qz09qnqc4873xqq18kkq1h",
+      "ph72t4nqny20x1gx22ag3h0a9d8kj9fn"
     ],
     "event_types": {
       "bounty.available": {
-        "count": 87,
+        "count": 88,
         "data_keys": [
           "bounty_id",
           "bounty_version",
@@ -2672,7 +2673,7 @@
           "title"
         ],
         "first_seen": "2026-11-08T20:41:15.070418+00:00",
-        "last_seen": "2026-12-06T15:49:49.909383+00:00"
+        "last_seen": "2026-12-06T23:56:36.716244+00:00"
       },
       "bounty.claimed": {
         "count": 3,
@@ -3405,6 +3406,11 @@
       "action": "bid_active",
       "at": "2026-10-30T16:16:18.202550+00:00",
       "last_declined_bid": null,
+      "version": 1
+    },
+    "mx7axzadykftfyc3wtay4ywqjn8kjw8v": {
+      "action": "evaluation_pending",
+      "at": "2026-12-06T23:56:36.718517+00:00",
       "version": 1
     },
     "mx7b243vjfswpxt56b8xjefb3h8jhmwh": {
@@ -4868,6 +4874,18 @@
         "1": {
           "captured_at": "2026-10-30T16:14:18.855614+00:00",
           "encrypted_brief": "gAAAAABq5MJae0jMTjkS4bi_9QpmFMrGx-O4DWVh8vpXRR-uOglByfFosKk6DKwRRPaz7aM7Hn073u8bcqFUw202w9fZpsZJfDueBhTJSZW7lg3w4b4S3KqotB9jdUkPhKztq2_jttaJeg6WmqPtNCS4wHFH2n8OL7LwXboJBQQMcCOyM1qEPtUez6UHur8H94yZNRCo_SAfdYqie919h2Ufr9YB7Eh6V6h9pLD0hJLASkSHWHqavHTTz77D8QzXxY-xV2Y-Q4YcQmvy0ViGuHqRPBniArsKxmceR0uRg_7TzXhcx-NL4vYZPS8EQ_orsDcwliyau8Zh8bk1dEt9xXnduc3x4AWPVhqJuck2N3yJMdew6p_3cX94DzV2xBVwz-1Z7j2JaeTblszoWZi6czjeRR1pHS3-9PbSCc6UC4wyecfPWrzKvAM6gTepzl6WyJoro66ngdBmh92k5JVWXHRlEURcoVsC1ZISmCxwdNxA_5ZIXyaePtPswn_KlTUgeYuoMjL0dn2-jcNVuBLq4sC_mf0LDNfQnJ3P3JJOAzCAjuodzTLASiTIBSeDag3qs1byANSgwi8PiWsou4ITLfaTq2pWnfBDD4Gv28Hlb5EKi408SQWdJqu0vZ7n9rHyEvfnnbfX89fANwREkCgdZER44rO7hg9R3eu6Q6Gs61Pe5_AkvZt7bUgxElpPnuboQwQViJ90N2WNakHswOK4s7-sId6EQ11lydOS-HIhNWxbCJbXNqcnztEUZZinzbYbAGcYa_nvRZGwRfNUy9Lws2UKqKb7UHPC7A=="
+        }
+      }
+    },
+    "mx7axzadykftfyc3wtay4ywqjn8kjw8v": {
+      "first_detected_at": "2026-12-06T23:56:36.718512+00:00",
+      "last_known_status": "open",
+      "last_seen_open_at": "2026-12-06T23:56:36.718514+00:00",
+      "version": 1,
+      "versions": {
+        "1": {
+          "captured_at": "2026-12-06T23:56:37.102508+00:00",
+          "encrypted_brief": "gAAAAABrFfY12_csVfDC-LcoGSqfmh2Nl516VXutp1r4aeGbFuRPsfpOhzSHquA9xY7Iauw21AoPMc7IKjtu8UF0X-2KEhyRHLKoTgBpg1_hl3Z6uolUeG1AGUQpeoncnZtb5Uzu1EXnPEQuv30ATDgs6492s-Y8rzFHAZhAGuZtZytNjce9WVD5ZW23WeSX31YuIG20o7nGPOOHcSr581y5rb5PARmV7p8ftglXmr2iznG4stjyr0-0WLyKjhExC9AIv5jJ98o83VF-hqmVEshfxsdew7VzryU0tgmsYw7cAbFljw1SVm5_BidHMBWflhsNjqu1aaNIQ_NBSaQ6eC4nxWK_8ZLDI2EiBOlOKjxnIagELskihT6aQY_yLftyLgVB4J_8MdGqSaKF9bmXhRmZKfjgyPix_tzkSo4RG7XsfmrOm9cV_u8nc5Y4qQYjd8KCc8HbcZcgT-FdbrzB5vgafd7jeuDWCMvogJA6ENXFO8fb_BO-Q32Luqm6MENjF1gclt5dznvhnGsp-JUZC6Hys6DOqDkTDkImEyfvNeUH2SGcEjqG7XsKAabtSBsK35XES0s7LNs_5kkB41Wk02o_0vv8XXJs2lltIasaoc492Vv8QLUNRcuvoHFbQlRR4F3FA85KM4L9UrmV9sO9tz1H6h64HeGsz113PdwVWTBq8J9_oQ7pQM611UPulrpyNs9R7RU3uwlbUoO7ZDL-KmbhN4UEIf6pto7NICg9kD6Xb_ZuBzGRDTyDWe8f-UO0p8hrH2hk_yJ6Yem6XZofV-veTCZ49Q2ImvvY3Mnh1gfSZ8P9cfZQgpbQPa6Mf6sn3df8zIl6Dl4Iw-PU2Qv-sB8S-t7qARVyRFDBELkh_IXmhzzheRDvF-8jieOnoiyc_8bHgOLZXAS_0z4DaaGWXdOXlWOwk3XmcKums8GqSYmZA_E2pzovOmg79ujW4Vzskd9AEmDsEKycmgd6ln6sRxBud0pqYiFLF5L4oNw6s3EtKXDZo30DteH-y1JDlyV44-sNwXtqGFjscHnxRnMWN88jiccvMlO8CSymPJ03yyYdVPjG6mTL8QkEOz4cRyn09Fqitnh1MLSVx8V51l9Xb2ruCqx7hY84r6JWmfyb3c1N1SDvb0tXZbUSnb8DoCXHXIw1F797S5pmrHElOZyvL8IwG3K9yfRJwbfupzwAkfM54sOEZEXyvOt8mXXxVEx-khGKhG1iF_qOOWYZv9u2MXKifO9oVtnBZGNUZTqTsrz0zN5Jm_goxKFp455dKJIhgXDkaNFPWJg2EUL6NARtQ-xuzh3kBmeqTYw7E6DN5HyL8nxcxVcfA8sB9EYTffPCBf5_m7DL0l6zdB2bGUtnnxoOu0XI4SKAAMowkqOLwLEA8e87ukagT0bprU0WUeORajbv5pFPBDAp3h_Y-9eDvOnxyaDWxyoFhAOEDj8gNuoonod3JsJ2lbmyAnxzER9rNHqenW65luagCpAay5IxMazdr2jpi6djQuNy-lc3UOzvAopJLiSdmv0AxdUEg2oAMifkcE5fdwmpGlCwoLkdcjf1mJch3nY_Gje-ggY6e5MUkw50NryrwRmYBJgAhjzmYqyqmV8V1_-ds_eaMTio25CZIngLxySpEMG8TU1G_0nsgbtxupX_ZwTG85yfUKfXSxwhqC-Jia23Mrk5lRMFjfIM1MnQNyrLqn93qRaNKPf8-vqQRjmW00vKcu5yUoHtTkjaqIoTFhwotz1cVycTOURbzpflQaioWoiU1sr1tVocuutgJTC-TrX7ARinjZu9J1z7zQsIcowT21NIGnp0BA4p3TWSlE9231HW4kH0BJjznZVewKtTL-QObooVfGSnhouzeBqIHZYM5P_8Dtw0B1su0qCs6kj7u_9gzMxJ1987yrcKEAIQ6qHK85a-MPKtQCR7SpQmW5H0I5ZYoVuaph8uQwmTKRHvro8TxV5fvwl8Dfi5Xg99_W3X1j0EBFg1ShxGxYJO-0ZzEFFAP1FROIv6zCs4ZM1r0JzRFCE4uMTjUks8ZdBXXdDXBE6RUnLWtv6JsfveCZpidU4u4j9qeLhD1qbw2tROwGbft84BmTgNwr6K3eSh02xB0itrolmfMXlVG1aZi1Vu41FN2WIY1_lSL2gL5qZraJd0qennhwrRSALWTYymb8bID7qjX8pDfgZqyguzUDPJ-hBLQhxFFFiGBazsq4j0lEQLZ4ZeOpn_-OTKCD3LtUzTK-wwRZ_uJ_b21WeVW3DMvBcmetuZEC2aiZMFZ1NJBizijILb9QYpKO5diSvLIKHGW9kCWzl0hg3fJ4h7BknxATv9ZkEMTZYNT5MDOeuDg8JXZuiNjCpr3LIPtVHrin5XpwFsmPoisM1qWyRKZ8LbcL1lLkAAZ7u-xVe0IW2jRIcrADz0JBbf4PqdHHX0olabsIJTjVJWlB7c6SmTPRajJY1B-LgpzGTGrutZwjaaC1dqyGtYWoZ2mxx0PuT40jKbacGZhnwcsBUL5rSArMq2d6yLrqnXrdBdB9AwQgIJUHNkEbqSwjSrBWIW0Z1XE7-pXKCGyNdL2235mweVI7P34oY-0vc89kJH9YS_rvLKBDxd2Gsnh3vGUC0Z9KRCA1E3Atnx3_-FIQT6SuHRyPR3xAv7FM6xpnttSivCyH0rJaQF_VKI4ipDSndL4Q4LmQ7okGW7xpakNGBf3ZwISc3-GDr_eT0sbs-5JXWdWzPADMb2v23Tmm9TkORgLn4Qh14tpmXdbMza2jQdfkJFggtjpmgj3yFbymC6lGVpsKehLqPu6Xbo7crKI8vyRVzEXtqgKB7i4rTtxMGNCetahWDYMGiuPzPOFMIWklCdD_wrwhfpstqSLe89rgVV48ExqQM="
         }
       }
     },
@@ -8511,6 +8529,26 @@
         "updated_at": 1792626749581
       }
     },
+    "mx7axzadykftfyc3wtay4ywqjn8kjw8v": {
+      "bid_amount_cents": null,
+      "bid_at": null,
+      "bid_id": null,
+      "budget_cents": 75000,
+      "first_detected_at": "2026-12-06T23:56:28.922310+00:00",
+      "observed_at": "2026-12-06T23:56:28.922310+00:00",
+      "owner_activity_status": null,
+      "platform_status": "open",
+      "posted_at": "2026-12-06T23:56:20.519000+00:00",
+      "posted_time_field": "created_at",
+      "sample_listing": false,
+      "source_fields": {
+        "budget_cents": 75000,
+        "created_at": 1796601380519,
+        "currency": "usd",
+        "status": "open",
+        "updated_at": 1796601381897
+      }
+    },
     "mx7ay79vzjkqxk37ewe8ewfq1x8j4n0j": {},
     "mx7b243vjfswpxt56b8xjefb3h8jhmwh": {
       "bid_amount_cents": 2800,
@@ -10117,8 +10155,10 @@
   "last_check": "2026-12-06T23:37:28.136523+00:00",
   "market_observation": {
     "fetched_at": "2026-12-06T23:56:05.305873+00:00",
-    "last_open_count": 101,
-    "newest_created_at": "2026-12-06T15:46:40.021000+00:00"
+    "last_checked_at": "2026-12-06T23:56:28.924312+00:00",
+    "last_open_count": 102,
+    "newest_created_at": "2026-12-06T15:46:40.021000+00:00",
+    "newest_posted_at": "2026-12-06T23:56:20.519000+00:00"
   },
   "market_observation_history": [
     {
