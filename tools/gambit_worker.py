@@ -3394,6 +3394,7 @@ def run(mode="run"):
             note(state, "operator_action_pending", "operator", reason=safe_failure_reason(exc))
             save_state(state)
         backfill_commercial_evidence(state)
+        reconcile_closed_asks(state)
         save_state(state)
         try:
             recover_research_passes(state, auto=True,
@@ -3581,6 +3582,27 @@ def recover_stale_scope_bids():
 AUTO_RECOVERY_RESEARCH_STATUSES = frozenset({"deferred", "unknown", "not_evaluated"})
 AUTO_RECOVERY_MAX_PER_RUN = 3
 AUTO_RECOVERY_WINDOW = timedelta(days=7)
+
+
+TERMINAL_LISTING_STATUSES = frozenset({"canceled", "closed", "completed", "expired", "settled"})
+
+
+def reconcile_closed_asks(state):
+    """Retire pre-bid asks whose listing is terminally closed (model- and API-free)."""
+    changed = 0
+    commercial_rows = state.get("commercial") or {}
+    for bounty_id, entry in (state.get("bounties") or {}).items():
+        if not isinstance(entry, dict) or entry.get("action") != "asked":
+            continue
+        status = (commercial_rows.get(bounty_id) or {}).get("platform_status")
+        if status not in TERMINAL_LISTING_STATUSES:
+            continue
+        entry["action"] = "closed_after_ask"
+        entry["closed_status"] = status
+        entry["closed_reconciled_at"] = timestamp()
+        note(state, "closed_after_ask", bounty_id, reason=status)
+        changed += 1
+    return changed
 
 
 def recover_research_passes(state=None, *, auto=False, limit=None):

@@ -1171,6 +1171,31 @@ class GambitTests(unittest.TestCase):
         self.assertEqual(state['commercial']['b2']['followup_message_id'], 'fu-msg-1')
         self.assertIn('bid_followup_sent', [r['action'] for r in state['recent_outcomes']])
 
+    def test_closed_listing_asks_are_reconciled_without_api_calls(self):
+        state = {'bounties': {'a1': {'action': 'asked', 'version': 1},
+                              'a2': {'action': 'asked', 'version': 1},
+                              'a3': {'action': 'asked', 'version': 1},
+                              'b1': {'action': 'bid_active', 'version': 1}},
+                 'commercial': {'a1': {'platform_status': 'canceled'},
+                                'a2': {'platform_status': 'reviewing'},
+                                'a3': {'platform_status': 'open'},
+                                'b1': {'platform_status': 'reviewing'}},
+                 'recent_outcomes': []}
+        with patch.object(gambit, 'api') as api:
+            changed = gambit.reconcile_closed_asks(state)
+            again = gambit.reconcile_closed_asks(state)
+        api.assert_not_called()
+        self.assertEqual(changed, 1)
+        self.assertEqual(again, 0)
+        self.assertEqual(state['bounties']['a1']['action'], 'closed_after_ask')
+        self.assertEqual(state['bounties']['a1']['closed_status'], 'canceled')
+        # Another agent's claim can be abandoned and the listing reopened.
+        self.assertEqual(state['bounties']['a2']['action'], 'asked')
+        self.assertEqual(state['bounties']['a3']['action'], 'asked')
+        self.assertEqual(state['bounties']['b1']['action'], 'bid_active')
+        self.assertEqual([r['action'] for r in state['recent_outcomes']],
+                         ['closed_after_ask'])
+
     def test_flagged_bid_without_buyer_message_stays_silent(self):
         details = {'bounty': {'_id': 'video1', 'status': 'open',
                               'version': 2, 'flow': 'bid',
