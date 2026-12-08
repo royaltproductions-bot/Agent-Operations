@@ -955,6 +955,14 @@
           "first_at": "2026-11-21T07:57:31.990077+00:00"
         }
       },
+      "mx77a7aem1yn52sqj87316nbrh8kptzv": {
+        "bid_sent": {
+          "days": [
+            "2026-12-08"
+          ],
+          "first_at": "2026-12-08T16:47:45.287671+00:00"
+        }
+      },
       "mx77fgfqf2y5fkyhd60vpzw6xd8hjkm1": {
         "evaluation_abandoned": {
           "days": [
@@ -2990,9 +2998,9 @@
       }
     },
     "model_budget": {
-      "call_count": 22,
+      "call_count": 23,
       "month": "2026-12",
-      "reserved_micro_usd": 910280
+      "reserved_micro_usd": 951962
     }
   },
   "bounties": {
@@ -3420,8 +3428,12 @@
       "version": 1
     },
     "mx77a7aem1yn52sqj87316nbrh8kptzv": {
-      "action": "evaluation_pending",
-      "at": "2026-12-08T16:47:11.105786+00:00",
+      "action": "bid_active",
+      "at": "2026-12-08T16:47:45.287690+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx77fgfqf2y5fkyhd60vpzw6xd8hjkm1": {
@@ -7886,16 +7898,24 @@
       }
     },
     "mx77a7aem1yn52sqj87316nbrh8kptzv": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 1600,
+      "bid_at": 1796748465052,
+      "bid_id": "p171nx0b3qw8yjd1ayp1bhpztn8kqgvn",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-08T16:47:45.286542+00:00",
       "budget_cents": 2000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-08T16:47:11.105576+00:00",
       "observed_at": "2026-12-08T16:47:17.567056+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-08T16:47:05.788000+00:00",
+      "posted_budget_cents": 2000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrGDSx8Eaqh8VS3EN2r6-6de8qihzck-9dAvgVkXAt3pRRfrdzNmcWUsef1kKrtjE0ja4ztBY-FsSOKum8sjP6CUFccEYMKCRlj7tHvnyLeEmGG4JNBHxWjVRFGjV48lITKUZ_5mB-VQq5HH4vPeOUGEpW4ZuPk0C7k-kriLoUtrw73Qo_0KYe6SyQO1_cu_ahkmrhZuGkaIHM8KByqZr5_4H5GWfVquH0fgyE7AFWEDxlRlKMlzwaQtyj3bg_GMnFOcda6T8NhiEQsSuX_syAT5g9Kc9fkz_IzShxUbJnNfvWdt_vtprmrs_IRSGJfT8x70TSmcKWqqFspo_bcsOrkIa7SB75WSfHv8CvQhPudJzv3_dpQilCyyk63m9O8MgYRqmuMDCrLUED7yzV2_TYjnHajyiOjuNsvM3pND-600BTeicYj4PMQ1kWnpb7SPwjVf3jyI_e0JQvg_1Z8bl8LYwsbNXN_tCyf7Pn32yVCL0g54OEbARR8TMlDPSR7jDFG96H8nHdKiun6bdGrrCgVva_ZaiNTNck_8yNFmXbSqUcEF0FtGSzMFQ9DQqY8IfHWy2bRttDFB2HkMXsBmaNa44nBQn7kStPyGS328O1omVlLaGpbsG7bN4HZIV_donfiK5mVu5JqilUJibprBH_mEZnlQiKNSed_4t6U5tQXsjKmXxb93ERh1sN_jYjvQLCLS5etjHASD7VwRR9int-ZDCmDqSqH1jyr6xjNuaVLt6ojPkRWOdUQkeoFdkCYzKFGA_L3YFqt-LTpIgv-5KMgyo-0PxtPi_rmuQHy9a9XfJKClg0OiIsk3BQDKo-_Ai9Eagu02s9ZOt6P10Ix2J0KZiwQhmXxJ4FBs8bvhDcCq2ONqSOnNnpHf3Xmubn1zhJdSqbYkDew0Xc35Yr8H4wirqzVxONIHFaOVXWbrZXB8VTXZRWu-fQeMwTMcYHlI6qOmqSpddWrdCSVjUSAm5ZboIKdBut1Pshksv-6WRGU_R5U1WXBHegvmc_FukRdXX8Vd3x6OcMfq-p2Ev2TTXnB81yYZtuVJWlVxBBQDs36PQSwVQXurDgo4xhfLKy9WeY1uxETmfnm5CzKjRhCXpBZ94uHrXBA5EvGuLOtfG9z56zQaM_nDv5Ro7ikZPqYzujCmdUOD0dSkBzGIOG6gLa89XuHAYSqc1kyKclX3u6flbCgSQ1RZl-K0FizcNKXiuuLF0AKwwNPdkLMD6Ty4SIf-nbHg==",
+      "proposal_sha256": "a748da9a8a93508ea21f9991369e641d26fc21ad48ab504197dcbc8dbbd8f8c1",
+      "proposal_text_redacted": "I will deliver one XLSX spreadsheet with 100 distinct ecommerce brands operating in the UAE, their websites, categories, estimated annual revenue of US$1M\u2013$25M, and supporting source links, within 24 hours after hire. I will cross-check UAE operations, distinguish company-wide from store-level figures, record source currency and revenue period where available, and clearly label every revenue figure as an estimate. Final checks will cover duplicates, missing fields, revenue-range eligibility, and whether each linked source supports the stated figure.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary spreadsheet structure: Company name | Website | Category | Estimated annual revenue (USD) | Original currency | Revenue period, if stated | Company/UAE-operation source | Revenue-estimate source | Estimate scope and notes.",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 2000,
@@ -7903,7 +7923,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1796748433671
-      }
+      },
+      "submitted_at": "2026-12-08T16:47:45.286518+00:00"
     },
     "mx77fgfqf2y5fkyhd60vpzw6xd8hjkm1": {
       "bid_amount_cents": null,
@@ -11252,12 +11273,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDYsImNoZWNrcG9pbnRBdCI6MTc5Njc0NzU0MTE5MH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNDYsImNoZWNrcG9pbnRBdCI6MTc5Njc0ODQ0MzM2MX0",
   "last_bid_reconciliation": "2026-12-08T16:32:30.378985+00:00",
-  "last_check": "2026-12-08T16:32:30.392291+00:00",
+  "last_check": "2026-12-08T16:47:45.301922+00:00",
   "market_observation": {
     "fetched_at": "2026-12-08T16:47:12.651342+00:00",
-    "last_checked_at": "2026-12-08T16:47:17.567865+00:00",
+    "last_checked_at": "2026-12-08T16:47:22.168664+00:00",
     "last_open_count": 24,
     "newest_created_at": "2026-12-08T16:47:05.788000+00:00",
     "newest_posted_at": "2026-12-08T16:47:05.788000+00:00"
@@ -12858,11 +12879,6 @@
   "recent_outcomes": [
     {
       "action": "bid_followup_sent",
-      "at": "2026-12-05T14:52:11.580160+00:00",
-      "bounty_id": "mx7944fbscaq7rhwgjxypt5gk58k6msr"
-    },
-    {
-      "action": "bid_followup_sent",
       "at": "2026-12-05T22:13:23.133608+00:00",
       "bounty_id": "mx72vv81mckvzcjysrzvwh94qn8j63p1"
     },
@@ -13214,6 +13230,13 @@
       "at": "2026-12-08T16:12:23.860406+00:00",
       "bounty_id": "mx734bgdb3r4kjbccpvj068y098jt6x8",
       "platform_status": "canceled"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-08T16:47:45.287684+00:00",
+      "bounty_id": "mx77a7aem1yn52sqj87316nbrh8kptzv",
+      "payout_cents": 1600,
+      "version": 1
     }
   ],
   "schema": 1,
