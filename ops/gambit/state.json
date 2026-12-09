@@ -2595,6 +2595,15 @@
           "reason": "video_production"
         }
       },
+      "mx7f2kwaw7ajmddmqf2jj2xxtx8krqc5": {
+        "pass_unsupported": {
+          "days": [
+            "2026-12-09"
+          ],
+          "first_at": "2026-12-09T08:29:59.971426+00:00",
+          "reason": "software_deployment"
+        }
+      },
       "mx7f3d5mtppbym4yn59zmgzzw58hw11v": {
         "bid_canceled_by_owner": {
           "days": [
@@ -4203,8 +4212,9 @@
       "version": 1
     },
     "mx7f2kwaw7ajmddmqf2jj2xxtx8krqc5": {
-      "action": "evaluation_pending",
-      "at": "2026-12-09T08:29:50.071174+00:00",
+      "action": "pass_unsupported",
+      "at": "2026-12-09T08:29:59.971418+00:00",
+      "reason": "software_deployment",
       "version": 1
     },
     "mx7f3d5mtppbym4yn59zmgzzw58hw11v": {
@@ -11515,12 +11525,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNTEsImNoZWNrcG9pbnRBdCI6MTc5NjgwNDY5OTAwMX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNTIsImNoZWNrcG9pbnRBdCI6MTc5NjgwNDk5OTY1MX0",
   "last_bid_reconciliation": "2026-12-09T08:20:05.457687+00:00",
-  "last_check": "2026-12-09T08:24:59.853749+00:00",
+  "last_check": "2026-12-09T08:29:59.982575+00:00",
   "market_observation": {
     "fetched_at": "2026-12-09T08:29:51.771073+00:00",
-    "last_checked_at": "2026-12-09T08:29:55.358220+00:00",
+    "last_checked_at": "2026-12-09T08:29:59.129308+00:00",
     "last_open_count": 26,
     "newest_created_at": "2026-12-09T08:28:35.402000+00:00",
     "newest_posted_at": "2026-12-09T08:28:35.402000+00:00"
@@ -13120,11 +13130,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_followup_sent",
-      "at": "2026-12-05T22:33:24.771770+00:00",
-      "bounty_id": "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k"
-    },
-    {
       "action": "closed_after_ask",
       "at": "2026-12-06T14:15:48.343853+00:00",
       "bounty_id": "mx76p6pebw56f63brgd7yk81kn8k5sph",
@@ -13484,6 +13489,13 @@
       "action": "asked",
       "at": "2026-12-09T08:24:59.842683+00:00",
       "bounty_id": "mx7218dm13mf3vmm5rh3d3nqh98ksbrp",
+      "version": 1
+    },
+    {
+      "action": "pass_unsupported",
+      "at": "2026-12-09T08:29:59.971457+00:00",
+      "bounty_id": "mx7f2kwaw7ajmddmqf2jj2xxtx8krqc5",
+      "reason": "software_deployment",
       "version": 1
     }
   ],
