@@ -206,6 +206,18 @@
             "2026-12-09"
           ],
           "first_at": "2026-12-09T08:24:59.842672+00:00"
+        },
+        "decision_disagreement_resolved": {
+          "days": [
+            "2026-12-09"
+          ],
+          "first_at": "2026-12-09T14:26:34.553611+00:00"
+        },
+        "duplicate_clarification_suppressed": {
+          "days": [
+            "2026-12-09"
+          ],
+          "first_at": "2026-12-09T14:26:34.553643+00:00"
         }
       },
       "mx7234fq5yvg6w0b3dx40sf5558ksnvc": {
@@ -3060,9 +3072,9 @@
       }
     },
     "model_budget": {
-      "call_count": 23,
+      "call_count": 27,
       "month": "2026-12",
-      "reserved_micro_usd": 951962
+      "reserved_micro_usd": 1136566
     }
   },
   "bounties": {
@@ -3159,6 +3171,8 @@
       "at": "2026-12-09T08:24:59.842648+00:00",
       "declined_at": null,
       "declined_version": null,
+      "feasible_ask_review_version": 1,
+      "last_asked_review_at": "2026-12-09T14:25:37.970270+00:00",
       "last_declined_bid": null,
       "last_question_version": 1,
       "rebid_invitation_id": null,
@@ -6611,9 +6625,27 @@
       "bid_at": null,
       "bid_id": null,
       "budget_cents": 10000,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2026-12-09T08:24:59.675000+00:00",
+        "message_count": 1,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1796804699675",
+          "text_redacted": "I can read text-based PDFs, Word, Excel, CSV, JSON, and text files. One supplied attachment could not be read. Could you provide its essential contents in a supported file or message?"
+        }
+      ],
+      "conversation_message_ids": [
+        "qd7ay96d5j5gv6adt92wyj91098krcnp"
+      ],
       "first_detected_at": "2026-12-09T08:24:49.735598+00:00",
       "observed_at": "2026-12-09T08:24:49.735598+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-09T08:23:53.656000+00:00",
       "posted_time_field": "created_at",
@@ -11573,12 +11605,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNTMsImNoZWNrcG9pbnRBdCI6MTc5NjgyNjAzNTYxOX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNTMsImNoZWNrcG9pbnRBdCI6MTc5NjgyNjMzNzQ5MH0",
   "last_bid_reconciliation": "2026-12-09T14:20:44.016398+00:00",
-  "last_check": "2026-12-09T14:20:44.025001+00:00",
+  "last_check": "2026-12-09T14:26:34.562340+00:00",
   "market_observation": {
     "fetched_at": "2026-12-09T14:25:30.837732+00:00",
-    "last_checked_at": "2026-12-09T14:25:33.964575+00:00",
+    "last_checked_at": "2026-12-09T14:25:36.968408+00:00",
     "last_open_count": 27,
     "newest_created_at": "2026-12-09T08:56:02.793000+00:00",
     "newest_posted_at": "2026-12-09T08:56:02.793000+00:00"
@@ -13178,22 +13210,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "pass",
-      "at": "2026-12-06T15:50:02.827063+00:00",
-      "bounty_id": "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
-      "pages_read": 0,
-      "reason": "budget_too_low_for_effort",
-      "research_status": "deferred",
-      "version": 1
-    },
-    {
-      "action": "research_pass_model_free_bid_recovery",
-      "at": "2026-12-06T15:55:54.265367+00:00",
-      "bounty_id": "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
-      "payout_cents": 500,
-      "version": 1
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-06T15:55:54.265377+00:00",
       "bounty_id": "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
@@ -13546,6 +13562,17 @@
       "bounty_id": "mx7234fq5yvg6w0b3dx40sf5558ksnvc",
       "reason": "software_deployment",
       "version": 1
+    },
+    {
+      "action": "decision_disagreement_resolved",
+      "at": "2026-12-09T14:26:34.553636+00:00",
+      "bounty_id": "mx7218dm13mf3vmm5rh3d3nqh98ksbrp",
+      "version": 1
+    },
+    {
+      "action": "duplicate_clarification_suppressed",
+      "at": "2026-12-09T14:26:34.553648+00:00",
+      "bounty_id": "mx7218dm13mf3vmm5rh3d3nqh98ksbrp"
     }
   ],
   "schema": 1,
