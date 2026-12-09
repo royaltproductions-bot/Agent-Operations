@@ -2970,7 +2970,8 @@
       "ph724xsqzz785we2we6t7jmmgn8kmneg",
       "ph748jmkywckx8tccqtdg7mqk58kmtjy",
       "ph75g068ncsgvweh63s0pebsz58kpcym",
-      "ph74eeb5b7qtb7bfq2mtgxc2118kpx4h"
+      "ph74eeb5b7qtb7bfq2mtgxc2118kpx4h",
+      "ph74wb5hykr0ax702ktasa62vs8kswtq"
     ],
     "event_types": {
       "bounty.available": {
@@ -2985,7 +2986,7 @@
         "last_seen": "2026-12-08T18:12:48.252788+00:00"
       },
       "bounty.claimed": {
-        "count": 4,
+        "count": 5,
         "data_keys": [
           "agent_id",
           "bounty_id",
@@ -2993,7 +2994,7 @@
           "claim_id"
         ],
         "first_seen": "2026-11-08T20:44:12.972222+00:00",
-        "last_seen": "2026-12-07T18:28:46.912345+00:00"
+        "last_seen": "2026-12-09T00:23:47.407392+00:00"
       },
       "bounty.updated": {
         "count": 3,
@@ -5915,7 +5916,8 @@
     },
     "mx7ey0jpqvfycw6ts77g8kp9jn8knq02": {
       "first_detected_at": "2026-12-07T18:23:41.315291+00:00",
-      "last_known_status": "open",
+      "first_unlisted_at": "2026-12-09T00:23:47.666862+00:00",
+      "last_known_status": "not_in_open_list",
       "last_seen_open_at": "2026-12-07T18:23:41.315293+00:00",
       "version": 1,
       "versions": {
@@ -11365,8 +11367,10 @@
   "last_check": "2026-12-09T00:18:56.504139+00:00",
   "market_observation": {
     "fetched_at": "2026-12-09T00:23:43.238141+00:00",
+    "last_checked_at": "2026-12-09T00:23:46.719711+00:00",
     "last_open_count": 24,
-    "newest_created_at": "2026-12-08T18:11:11.741000+00:00"
+    "newest_created_at": "2026-12-08T18:11:11.741000+00:00",
+    "newest_posted_at": "2026-12-08T18:11:11.741000+00:00"
   },
   "market_observation_history": [
     {
@@ -12814,7 +12818,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-08T23:23:21.840605+00:00",
+      "checked_at": "2026-12-09T00:23:46.070864+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
