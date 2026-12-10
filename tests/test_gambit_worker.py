@@ -2989,6 +2989,35 @@ class ProposalBriefFallbackTests(unittest.TestCase):
         self.assertIn("not a completed sample",outline)
         self.assertIn("CSV normalization script",outline)
 
+    def test_written_preview_uses_model_excerpt_from_brief(self):
+        details = {'bounty': {'title': 'Write a product FAQ',
+                              'description': 'Ten FAQ entries for a cat-litter subscription.'}}
+        with patch.object(gambit, 'infer', return_value={
+                'excerpt': 'Q: How often does the box ship? A: Every four weeks, '
+                           'and you can pause any time from your account page.'}) as infer:
+            text = gambit.proposal_written_preview(details)
+        self.assertIn('Every four weeks', text)
+        self.assertLessEqual(len(text), 500)
+        infer.assert_called_once()
+
+    def test_written_preview_rejects_failures_and_fabricated_claims(self):
+        details = {'bounty': {'title': 'Write a product FAQ', 'description': 'FAQ.'}}
+        cases = [RuntimeError('budget'), {'excerpt': ''},
+                 {'excerpt': 'I already completed this exact FAQ for another client last week.'}]
+        for case in cases:
+            kwargs = ({'side_effect': case} if isinstance(case, Exception)
+                      else {'return_value': case})
+            with patch.object(gambit, 'infer', **kwargs):
+                self.assertEqual(gambit.proposal_written_preview(details), '')
+
+    def test_sample_fallback_prefers_written_preview_over_outline(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        start = source.index('if not plain and static_site_eligible(details)')
+        end = source.index('if sample_rows:', start)
+        block = source[start:end]
+        self.assertEqual(block.count('proposal_written_preview('), 2)
+        self.assertIn('preview_status=', block)
+
     def test_missing_evidence_no_longer_blocks_bidding(self):
         source=Path("tools/gambit_worker.py").read_text()
         start=source.index('if not plain and decision.get("_requires_web") and len(sample_rows) < 2:')
