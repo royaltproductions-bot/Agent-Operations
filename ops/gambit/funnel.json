@@ -1,25 +1,25 @@
 {
   "aging_active_bids_days": {
-    "mx70s881g6yrzntza25fwqbfss8k773t": 10.36448961241898,
-    "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb": 8.168106522141203,
-    "mx7184n4hydk0y3mckg644z8118k8cr6": 6.21389287630787,
-    "mx7218dm13mf3vmm5rh3d3nqh98ksbrp": 0.47639203140046293,
-    "mx72esxccgk6cfz08rrmd9hfwn8jwd05": 14.755493223530094,
-    "mx74mech9v12ygeyj8aajahfhd8ke8jp": 6.51779137167824,
-    "mx76jjpeg790qt573r0ecnz8h98kbdqz": 8.150809809178241,
-    "mx772c59q3c6dae8xpftm6n4tx8knz5p": 3.084483559178241,
-    "mx77a7aem1yn52sqj87316nbrh8kptzv": 2.130579971215278,
-    "mx782ng0ck1pr7ax8ry1atfkds8kkh4s": 4.16658725130787,
-    "mx78eaqqxckxmar4wmb23qpqw58k7vqs": 6.227844508252314,
-    "mx78qv7kmntqs1xrdzkdw807xn8kc0qt": 6.213882181863426,
-    "mx7944fbscaq7rhwgjxypt5gk58k6msr": 6.213903061493055,
-    "mx7ajtq5hp53v4161qwp445m8n8k3tnk": 6.2278576911226855,
-    "mx7apjtwhtgsv2vgwchs4pmtz98ke72j": 6.706011036030092,
-    "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k": 5.893558397141204,
-    "mx7egk0fexmbahczt21zbg5x458k05v9": 13.822843825381945,
-    "mx7ey0jpqvfycw6ts77g8kp9jn8knq02": 3.0636049017708333,
-    "mx7ey8twrt3qg2cpvs1f7a91t58kdz57": 7.426582945752315,
-    "mx7fd33g42mc9yk8gwajwd4gn98kd57h": 7.4192947976041665
+    "mx70s881g6yrzntza25fwqbfss8k773t": 10.364756483217594,
+    "mx713jtmfmfsq8pcz4txg3jtrh8kb0mb": 8.168373392939815,
+    "mx7184n4hydk0y3mckg644z8118k8cr6": 6.214159747106481,
+    "mx7218dm13mf3vmm5rh3d3nqh98ksbrp": 0.47665890219907403,
+    "mx72esxccgk6cfz08rrmd9hfwn8jwd05": 14.755760094328704,
+    "mx74mech9v12ygeyj8aajahfhd8ke8jp": 6.518058242476853,
+    "mx76jjpeg790qt573r0ecnz8h98kbdqz": 8.151076679976851,
+    "mx772c59q3c6dae8xpftm6n4tx8knz5p": 3.084750429976852,
+    "mx77a7aem1yn52sqj87316nbrh8kptzv": 2.130846842013889,
+    "mx782ng0ck1pr7ax8ry1atfkds8kkh4s": 4.166854122106481,
+    "mx78eaqqxckxmar4wmb23qpqw58k7vqs": 6.228111379050925,
+    "mx78qv7kmntqs1xrdzkdw807xn8kc0qt": 6.214149052662036,
+    "mx7944fbscaq7rhwgjxypt5gk58k6msr": 6.214169932291666,
+    "mx7ajtq5hp53v4161qwp445m8n8k3tnk": 6.228124561921296,
+    "mx7apjtwhtgsv2vgwchs4pmtz98ke72j": 6.706277906828705,
+    "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k": 5.893825267939815,
+    "mx7egk0fexmbahczt21zbg5x458k05v9": 13.823110696180555,
+    "mx7ey0jpqvfycw6ts77g8kp9jn8knq02": 3.063871772569444,
+    "mx7ey8twrt3qg2cpvs1f7a91t58kdz57": 7.426849816550926,
+    "mx7fd33g42mc9yk8gwajwd4gn98kd57h": 7.419561668402777
   },
   "browser": {
     "completed_job_count": {
@@ -106,6 +106,7 @@
       "authenticated_account_operation": 1,
       "budget_too_low_for_effort": 2,
       "bulk_research_without_sources": 2,
+      "capability_gap": 1,
       "outbound_messaging": 1,
       "software_deployment": 6,
       "software_project_not_supported": 2,
@@ -121,10 +122,10 @@
     "settled_cents": 0,
     "withdrawn": 0
   },
-  "generated_at": "2026-12-10T19:55:47.161513+00:00",
+  "generated_at": "2026-12-10T19:56:10.219150+00:00",
   "market_observation": {
     "fetched_at": "2026-12-10T19:55:43.479842+00:00",
-    "last_checked_at": "2026-12-10T19:55:46.333702+00:00",
+    "last_checked_at": "2026-12-10T19:55:49.585747+00:00",
     "last_open_count": 28,
     "newest_created_at": "2026-12-10T19:51:32.266000+00:00",
     "newest_posted_at": "2026-12-10T19:51:32.266000+00:00"
@@ -1575,9 +1576,9 @@
   "median_posting_to_detection_minutes": 3.819519,
   "median_posting_to_detection_minutes_24h": 3.301573425,
   "model_budget": {
-    "call_count": 32,
+    "call_count": 33,
     "month": "2026-12",
-    "reserved_micro_usd": 1360226
+    "reserved_micro_usd": 1401672
   },
   "null_fields": {
     "accepted_at": 0,
@@ -1602,7 +1603,8 @@
     "hired": 0,
     "missing_unconfirmed": 0,
     "passed_by_reason": {
-      "budget_too_low_for_effort": 1
+      "budget_too_low_for_effort": 1,
+      "capability_gap": 1
     },
     "retry_pending": 0,
     "sample_excluded": 0,
