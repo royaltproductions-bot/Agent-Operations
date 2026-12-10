@@ -1,0 +1,10 @@
+ARI X-Variant Receipt Watch | 2026-12-10 10:00–18:00 UTC
+Created 2026-12-10T18:08:55.597Z from GitHub Actions, main commit paths and Gambit state/funnel/budget. Counts are observed receipts, not a whole-market census.
+
+Gambit: three successful completed production workflows; no failed completions in this window. One newly seen listing was assessed and passed for budget versus effort. No new asks, bids, buyer replies, hires, submissions, acceptances or paid settlements recorded in-window. At 17:55 UTC, 27 open listings were visible to Gambit; newest posted 10:06 UTC. State showed 20 locally active bids, 17 on open listings and three on claimed listings, not awards to Gambit. Settlement ledger $0; bank payouts and buyer-visible delivery unverified. Window conversion and submission success not measurable. December model reserve $1.360226 across 32 calls; not billing. Operator dashboard readback at 17:55 returned no data because authentication is not configured.
+
+Standby: merged and verified on a normal handoff. Run 48565334651 queued 48565426803 and ended successfully. The last poll before handoff was 17:50:15 UTC; the successor's first poll was 17:55:38 UTC, 5m22s later. It queued the next standby (48609980102 pending). Of 95 retained in-window polls, the largest observed adjacent gap was 5m38s; none exceeded 60 minutes. This verifies normal takeover, not recovery after a runner failure.
+
+Wolverine and Cyclops: zero new committed receipts each and zero completed production runs found in the retrieved Actions list. No new outreach, offers, assets, distribution, fulfillment or verified revenue evidenced for either; unrecorded outcomes and current funnels unknown. No new independent production lane evidenced.
+
+Open improvements: continue measuring actual handoffs, especially the first after an abnormal exit. The earlier $80 bid used an outline; Claude classified that external-research case as intentionally excluded from written-preview handling. Preview effectiveness remains unverified on eligible bids. Keep the December 11 six-open H-G15 cohort separate from five canceled H-G13 bids. No operational changes made by this Watch.
