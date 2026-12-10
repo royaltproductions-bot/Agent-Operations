@@ -64,6 +64,25 @@ jobs:
           ref: main  # Load the latest persisted state after a queued predecessor finishes.
           persist-credentials: true
 
+      - name: Queue standby successor
+        # If this runner is lost mid-run, the end-of-run chain never executes
+        # and GitHub's watchdog schedule can lag for hours. A successor queued
+        # now waits in the concurrency group and starts as soon as this run
+        # ends for any reason. It restores state from gambit-state at start.
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          waiting="$(timeout 30s gh run list --workflow gambit-bounty.yml --limit 30 --json databaseId,status --jq '[.[] | select((.status == "queued" or .status == "pending" or .status == "waiting" or .status == "requested") and (.databaseId != (env.GITHUB_RUN_ID | tonumber)))] | length')"
+          if [ "$waiting" != "0" ]; then
+            echo "standby_successor: already queued"
+            exit 0
+          fi
+          timeout 30s gh workflow run gambit-bounty.yml --ref main
+          echo "standby_successor: queued" | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Restore isolated Gambit state and monthly budget
         run: |
           set -euo pipefail

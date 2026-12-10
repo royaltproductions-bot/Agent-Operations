@@ -120,6 +120,18 @@ class WatchTests(TestCase):
         self.assertNotIn('BOUNTY_AGENT_API_KEY', workflow)
         self.assertIn('after five attempts', Path('.github/workflows/gambit-bounty.yml').read_text())
 
+    def test_standby_successor_is_queued_before_the_resident_watch(self):
+        workflow = Path('.github/workflows/gambit-bounty.yml').read_text()
+        standby = workflow.index('name: Queue standby successor')
+        resident = workflow.index('name: Check marketplace, process work, and checkpoint')
+        self.assertLess(standby, resident)
+        step = workflow[standby:workflow.index('- name:', standby + 1)]
+        self.assertIn('continue-on-error: true', step)
+        self.assertIn('gh workflow run gambit-bounty.yml --ref main', step)
+        # Only a waiting run counts; the running predecessor must not block it.
+        self.assertNotIn('in_progress', step)
+        self.assertIn('env.GITHUB_RUN_ID', step)
+
     def test_probe_outputs_do_not_leak_between_cycles(self):
         seen={}
         def command(args, env, timeout=None):
