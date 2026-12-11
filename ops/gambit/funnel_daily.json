@@ -1221,12 +1221,20 @@
       "older_than_24h": 139,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 45,
+        "canceled": 46,
         "claimed": 2,
         "completed": 2
       },
       "seven_day_unique_observed_hired_claimed_completed": 4,
-      "today_transitions": [],
+      "today_transitions": [
+        {
+          "at": "2026-12-11T00:11:21.216165+00:00",
+          "bounty_id": "mx7egk0fexmbahczt21zbg5x458k05v9",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
       "tracked": 148
     }
   }
