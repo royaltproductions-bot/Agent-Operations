@@ -1,0 +1,10 @@
+ARI X-Variant Receipt Watch | 2026-12-10 18:00 UTC to 2026-12-11 02:00 UTC
+Created 2026-12-11T02:10:36.528Z from GitHub Actions, main history and Gambit branch state, funnel and budget. Observed receipts are not a full marketplace census.
+
+Gambit: two successful completed production runs, zero failed completions; separate green watchdog excluded. 96 retained polls; Gambit's visible open listing count went from 27 to 26, with newest listing unchanged at Dec. 10 10:06 UTC. One listing passed for capability, one earlier bid reconciled as canceled (actor unverified). No new bids, buyer questions, recorded buyer replies, hires, submissions, acceptances or paid settlements. 19 locally active bids at readback (16 on open and three on claimed listings); this is not awarded work. $0 in the settlement ledger; no bank payout verification. Conversion and submission success not measurable. December model reserve $1.401672 across 33 calls, not billing. Operator metrics remained unavailable at 01:16 UTC because dashboard authentication was not configured.
+
+Standby: two more normal handoffs verified against job steps and polls, with 5m29s and 5m22s between polls. Largest retained gap was 5m29s; none exceeded 60 minutes. The active worker queued another standby. Normal handoffs now repeat; recovery after an abnormal exit remains unverified.
+
+Wolverine and Cyclops: zero new committed receipts each and no completed production runs found in Actions for the window. No new external actions, offers, distribution, fulfillment or verified revenue evidenced; current funnels and unlogged outcomes unknown. No additional independent production lane evidenced.
+
+Open improvements: Dec. 11 fixed review still has six open H-G15 bids with no recorded buyer reply ($215 requested; one follow-up message ID). Keep five canceled H-G13 bids ($223 requested) separate. Prioritize confirming those outcome counts and watching the first standby handoff after an abnormal exit. Written-preview effectiveness in eligible bids remains unverified. No operational changes made by this Watch.
