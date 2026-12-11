@@ -500,11 +500,26 @@ def record_owner_activity(state, bounty_id, messages):
         row["owner_last_message_at"] = incoming[-1].get("created_at")
 
 
+THREAD_RECHECK_HOURS = 24
+
+
+def thread_recheck_due(row, now=None):
+    """Re-read an active-bid thread daily so a missed platform event cannot hide a reply."""
+    last = commercial.utc_time(row.get("conversation_evidence_backfilled_at"))
+    if not last:
+        return True
+    now = now or datetime.now(timezone.utc)
+    return now - last >= timedelta(hours=THREAD_RECHECK_HOURS)
+
+
 def backfill_commercial_evidence(state, max_threads=4):
     """Incrementally read existing active-bid threads without new buyer actions.
 
     Reuses the authenticated agent API, stores redacted excerpts, and retries
     failed reads on a later cycle. No inference calls or outbound messages.
+    Each thread is re-read once per THREAD_RECHECK_HOURS (oldest first); a
+    buyer message found this way marks the conversation unanswered, which the
+    next scan already queues for the normal reply path.
     """
     rows = state.get("commercial") or {}
     pending = [
@@ -518,16 +533,21 @@ def backfill_commercial_evidence(state, max_threads=4):
             if proposal:
                 row["proposal_text_redacted"] = commercial.redact_commercial_text(proposal, 2000)
     count = 0
-    for ident, row in pending:
+    due = sorted((item for item in pending if thread_recheck_due(item[1])),
+                 key=lambda item: str(item[1].get("conversation_evidence_backfilled_at") or ""))
+    for ident, row in due:
         if count >= max_threads:
             break
-        if row.get("conversation_evidence_backfilled_at"):
-            continue
         try:
             messages = messages_for(ident)
             if not isinstance(messages, list):
                 continue
+            before = (row.get("conversation") or {}).get("last_incoming_at")
             record_owner_activity(state, ident, messages)
+            after = (row.get("conversation") or {}).get("last_incoming_at")
+            if after and after != before:
+                state.setdefault("recent_outcomes", [])
+                note(state, "buyer_message_found_by_sweep", ident)
             row["conversation_evidence_backfilled_at"] = timestamp()
             count += 1
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError,

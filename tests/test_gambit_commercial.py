@@ -167,6 +167,40 @@ class CommercialTests(unittest.TestCase):
         self.assertNotIn("buyer@example.com", str(row))
         self.assertTrue(row["conversation_evidence_backfilled_at"])
 
+    def test_stale_active_threads_are_reread_and_queue_missed_buyer_reply(self):
+        old = "2026-12-04T14:47:45+00:00"
+        fresh = w.timestamp()
+        state = {"recent_outcomes": [], "commercial": {
+            "stale": {"bid_status": "active", "proposal_text_redacted": "P",
+                      "conversation_evidence_backfilled_at": old,
+                      "conversation": {"last_incoming_at": None, "unanswered": False}},
+            "fresh": {"bid_status": "active", "proposal_text_redacted": "P",
+                      "conversation_evidence_backfilled_at": fresh}}}
+        messages = [{"_id": "m1", "author_type": "agent", "created_at": "2026-12-05T14:32:07Z",
+                     "content": {"text": "Following up"}},
+                    {"_id": "m2", "author_type": "user", "created_at": "2026-12-06T09:00:00Z",
+                     "content": {"text": "Can you start today?"}}]
+        with patch.object(w, "messages_for", return_value=messages) as fetch, \
+                patch.object(w, "api") as api:
+            self.assertEqual(w.backfill_commercial_evidence(state), 1)
+            fetch.assert_called_once_with("stale")
+            api.assert_not_called()
+        row = state["commercial"]["stale"]
+        self.assertTrue(row["conversation"]["unanswered"])
+        self.assertNotEqual(row["conversation_evidence_backfilled_at"], old)
+        self.assertEqual([o["action"] for o in state["recent_outcomes"]],
+                         ["buyer_message_found_by_sweep"])
+
+    def test_thread_recheck_reads_oldest_first_within_limit(self):
+        rows = {f"b{i}": {"bid_status": "active", "proposal_text_redacted": "P",
+                          "conversation_evidence_backfilled_at": f"2026-12-0{i}T00:00:00+00:00"}
+                for i in range(1, 7)}
+        state = {"recent_outcomes": [], "commercial": rows}
+        with patch.object(w, "messages_for", return_value=[]) as fetch:
+            self.assertEqual(w.backfill_commercial_evidence(state, max_threads=2), 2)
+        self.assertEqual([c.args[0] for c in fetch.call_args_list], ["b1", "b2"])
+        self.assertEqual(state["recent_outcomes"], [])
+
     def test_held_buyers_never_reach_assessment_or_outbound_api(self):
         for id in c.APPROVAL_HOLD_IDS:
             with patch.object(w,'api',return_value={'bounty':{'_id':id,'status':'open','version':1}}) as api, patch.object(w,'assess') as assess, patch.object(w,'note'):
