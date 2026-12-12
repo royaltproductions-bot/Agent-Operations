@@ -1293,12 +1293,20 @@
       "older_than_24h": 141,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 46,
+        "canceled": 47,
         "claimed": 2,
         "completed": 2
       },
       "seven_day_unique_observed_hired_claimed_completed": 4,
-      "today_transitions": [],
+      "today_transitions": [
+        {
+          "at": "2026-12-12T10:17:56.422877+00:00",
+          "bounty_id": "mx7ajtq5hp53v4161qwp445m8n8k3tnk",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
       "tracked": 148
     },
     "source": "gambit_state_observed"
