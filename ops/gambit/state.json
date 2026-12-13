@@ -2981,6 +2981,7 @@
       "mx78eaqqxckxmar4wmb23qpqw58k7vqs",
       "mx78qv7kmntqs1xrdzkdw807xn8kc0qt",
       "mx7944fbscaq7rhwgjxypt5gk58k6msr",
+      "mx798w7q7rtsa45s2wbwrer5zh8m124t",
       "mx7apjtwhtgsv2vgwchs4pmtz98ke72j",
       "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
       "mx7e5g5xkeezsrq97h0t95s1m98m0qvm",
@@ -9732,14 +9733,27 @@
     "mx798w7q7rtsa45s2wbwrer5zh8m124t": {
       "bid_amount_cents": 500,
       "bid_at": 1797169298778,
+      "bid_created_at": 1797169298778,
       "bid_id": "p174gb7ayn3ag2fsgk1cvg9bm58m0wqc",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-13T13:41:39.006197+00:00",
+      "bid_updated_at": null,
       "budget_cents": 500,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": null,
+        "message_count": 0,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [],
+      "conversation_evidence_backfilled_at": "2026-12-13T14:01:11.537149+00:00",
+      "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-13T13:41:05.155610+00:00",
       "observed_at": "2026-12-13T13:41:05.155610+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-13T13:39:00.810000+00:00",
       "posted_budget_cents": 500,
@@ -12331,13 +12345,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjEsImNoZWNrcG9pbnRBdCI6MTc5NzE2OTI3MjQyMn0",
-  "last_bid_reconciliation": "2026-12-13T13:41:19.804080+00:00",
-  "last_check": "2026-12-13T13:41:39.017002+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjEsImNoZWNrcG9pbnRBdCI6MTc5NzE3MDQ3MTE2NH0",
+  "last_bid_reconciliation": "2026-12-13T14:01:19.236180+00:00",
+  "last_check": "2026-12-13T14:01:19.245576+00:00",
   "market_observation": {
     "fetched_at": "2026-12-13T14:01:06.900293+00:00",
+    "last_checked_at": "2026-12-13T14:01:10.730396+00:00",
     "last_open_count": 30,
-    "newest_created_at": "2026-12-13T13:39:00.810000+00:00"
+    "newest_created_at": "2026-12-13T13:39:00.810000+00:00",
+    "newest_posted_at": "2026-12-13T13:39:00.810000+00:00"
   },
   "market_observation_history": [
     {
