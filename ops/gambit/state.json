@@ -1643,6 +1643,14 @@
           "first_at": "2026-11-19T16:53:27.015625+00:00"
         }
       },
+      "mx798w7q7rtsa45s2wbwrer5zh8m124t": {
+        "bid_sent": {
+          "days": [
+            "2026-12-13"
+          ],
+          "first_at": "2026-12-13T13:41:39.006952+00:00"
+        }
+      },
       "mx79bgtjjfdmas26y695pdafns8kv6gb": {
         "pass": {
           "days": [
@@ -3229,9 +3237,9 @@
       }
     },
     "model_budget": {
-      "call_count": 39,
+      "call_count": 40,
       "month": "2026-12",
-      "reserved_micro_usd": 1563652
+      "reserved_micro_usd": 1605996
     }
   },
   "bounties": {
@@ -3935,8 +3943,12 @@
       "version": 1
     },
     "mx798w7q7rtsa45s2wbwrer5zh8m124t": {
-      "action": "evaluation_pending",
-      "at": "2026-12-13T13:41:05.155781+00:00",
+      "action": "bid_active",
+      "at": "2026-12-13T13:41:39.006967+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx79bgtjjfdmas26y695pdafns8kv6gb": {
@@ -9718,16 +9730,24 @@
       "submitted_at": "2026-11-19T16:53:27.015457+00:00"
     },
     "mx798w7q7rtsa45s2wbwrer5zh8m124t": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 500,
+      "bid_at": 1797169298778,
+      "bid_id": "p174gb7ayn3ag2fsgk1cvg9bm58m0wqc",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-13T13:41:39.006197+00:00",
       "budget_cents": 500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-13T13:41:05.155610+00:00",
       "observed_at": "2026-12-13T13:41:05.155610+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-13T13:39:00.810000+00:00",
+      "posted_budget_cents": 500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrHqCTPS_WcT_XQgqMA9F58_WMkITtNzJTuuJAzyzDtVAFNVmbulLJsDzdZogMnbANbMYTogqDfhY5QRxQQlfvYWGBvCvYkRl2PLA4IJMZRLhBNi6AxZfbio3CkzsuJRgDpdv63Ubiz_4QHqjycWtpbp8zWerMuNdkSdeRqQlBfVOz5nLc6_WASoy6fHUeESETNEhwtgUQc_j4qjzcg1MRLBOUMyfMFR65buBQdn5ubaZwMKS17Qbe61XmTAVg7l7hKE3U79WhDvtlGqeTgCMKQeGMhHlyF07q-OI5Y1DZYF6HZX0DW6w4JKJ5nzXTGNMRNCfraMR7fiFBa0Zgs6kwep3tetbenEiKraUwKLWUbngT3ClN9cQsEMtGHTZAjKVbMtcJBPXae_Tp3IviyZ15i_kIYzyDC9rGs1tWQ9usAY20z3_eaXFq3GyEh30MVXNIcrZofkoB4T9PNt7QZUcUVlRgy_N7uuVXotG9cejwbaZmTG79Nt29AWoVI6mS4hAC3TOw5TsvjPWlyK6-5pmxhXEMrch_0Sjhts4ZHDIb4sohV4h0lL1lYtfRmahWjEynADuMVsX8QT7LKX5DjW7V3VYmXnAuduY03ITR_HjR2AvMxGlBIppfhK7k2zbj90eDvu4I24-vledIBWW_qYq0y74Gbjt_pdrW4vKYQpiuCLs7VLFsSRXoCNniFl0Avn1TrxhwGEMoq2_0eNIGst9IpT7yEQMRBMEa2Np1zx1k2tqvyGKgGQggeaZg5yl-B9ghGiGYNafib3GA8rmv_Pg_WHBwnNUu4mQmBohqINkP-8v72cdvcB6QGEJTO0Ay6HWfmWzVxPgJ0iTLg4p_tnOoya-4mY3yZgKlVkeypV06vsFM2TSa8CJ50KP4wxShurgQL6rAk0kIjdkLAtYHf_SeauFg88Jc7eUzVKW_5lhMbttAqe600wAdy-C3XThwkRxfxKVm6pQIxNtScP1KOYrPSHUZ_U9YJhe_xhxG802pY6l7IF3dIkGWEtXHjA7ygja0JIQQKy2-ZYVriUAoa0ksQSDb3mgXxaLbtT5S7Mps3ZTBVs1qESfvbNIlf0vdts_NDZ_jQBeg2a0n4tW4gCaG20yzVYpGJEKCdNZehmhlRRQgsoReWM2sJcHBkBwGwQyE46thyFYCakXek2T42P5wgSIHq1tl5QQc-17-fr7BiaI3Vy9__88TR-GKkMgzNIRhFlFNGaCNRxB19tc1F_MhrSGqPcCrvwOxvvGI4i7NCeEmGr4b9Y3uhcDpPvbJWyrKz-7IuOHCR69_fJ5bA16wLbdUgWunReem5QiD3ZID8UfLJix1a9r4tWkEkebV9mg65WAtU8J_6O9GKJMyElKzZn5fzMoHLmjjFCA5ijs1BityXqGEXw-tsPJ8mwfM8pcZ-ndiwzlVZRyVTUDj_Qtm5h2Fax6uEg_w1AaHpQB8SgMsUamGsCZNUc0Cfn0ltTl8TI2TZEfgfIj2wN6AA2eotW_E4Z4zDJhPfnTAIZejjcodHF3WqWhXA7sxQn-MoC_25J4IrUHMxxY6G8vy3OiAG8RlaQ==",
+      "proposal_sha256": "b7d7cca0239ebd9d1501c2f7c06f15876ea5277da8afc08fd5c9e17a3eeea3dc",
+      "proposal_text_redacted": "I will deliver a structured PDF and editable DOCX report on global RC car sports and India\u2019s business/IP opportunity within 24 hours after hire. It will cover industry operations, trends, India\u2019s outlook, drivers and barriers, target segments, monetization, comparable ventures, and practical entry options. I will assess international IP potential and success prospects using cited evidence, explicit assumptions, and scenarios\u2014not an invented success probability. Quality checks will separate RC racing from the broader RC toy market, date material sources, and flag gaps in India-specific evidence.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary analytical framework: Evaluate three entry hypotheses\u2014participation-led events, venue-based experiences, and a branded competition/media format. Compare each on customer acquisition, repeat participation, equipment access, operating costs, and sponsor appeal. Treat international expansion as a hypothesis to test through repeatable event operations and audience demand, not as a guaranteed outcome.",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -9735,7 +9755,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1797169141966
-      }
+      },
+      "submitted_at": "2026-12-13T13:41:39.006173+00:00"
     },
     "mx79bgtjjfdmas26y695pdafns8kv6gb": {
       "bid_amount_cents": null,
@@ -12310,12 +12331,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjAsImNoZWNrcG9pbnRBdCI6MTc5NzE2ODA2OTU3N30",
-  "last_bid_reconciliation": "2026-12-13T13:21:16.876794+00:00",
-  "last_check": "2026-12-13T13:21:16.886335+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjEsImNoZWNrcG9pbnRBdCI6MTc5NzE2OTI3MjQyMn0",
+  "last_bid_reconciliation": "2026-12-13T13:41:19.804080+00:00",
+  "last_check": "2026-12-13T13:41:39.017002+00:00",
   "market_observation": {
     "fetched_at": "2026-12-13T13:41:06.489969+00:00",
-    "last_checked_at": "2026-12-13T13:41:09.234871+00:00",
+    "last_checked_at": "2026-12-13T13:41:12.029032+00:00",
     "last_open_count": 30,
     "newest_created_at": "2026-12-13T13:39:00.810000+00:00",
     "newest_posted_at": "2026-12-13T13:39:00.810000+00:00"
@@ -13916,12 +13937,6 @@
   "recent_outcomes": [
     {
       "action": "bid_canceled_by_owner",
-      "at": "2026-12-08T02:00:23.493265+00:00",
-      "bounty_id": "mx7802nm08nqrb6rhb2kdaygr18gszcr",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_canceled_by_owner",
       "at": "2026-12-08T02:00:23.856406+00:00",
       "bounty_id": "mx781v2nmz4asd8663ke7qbnvs8hc740",
       "platform_status": "canceled"
@@ -14281,6 +14296,13 @@
       "at": "2026-12-13T07:21:26.116101+00:00",
       "bounty_id": "mx758njcj7j6tykx1yxz6wzc318m12d3",
       "reason": "bounty_api_BOUNTY_NOT_FOUND"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-13T13:41:39.006962+00:00",
+      "bounty_id": "mx798w7q7rtsa45s2wbwrer5zh8m124t",
+      "payout_cents": 500,
+      "version": 1
     }
   ],
   "schema": 1,
