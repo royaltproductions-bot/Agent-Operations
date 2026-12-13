@@ -676,13 +676,18 @@ PREVIEW_SCHEMA = {"type": "object", "additionalProperties": False,
                   "properties": {"excerpt": {"type": "string"}}}
 
 
-def proposal_written_preview(details, messages=None):
+PREVIEW_NUM_PREDICT = 900  # reasoning tokens count toward the limit (12-13: 300 yielded no previews)
+
+
+def proposal_written_preview(details, messages=None, why=None):
     """Short preview of the actual deliverable, built only from brief facts.
 
     Used when the richer sample path (excerpt or rendered site) is unavailable,
     so the buyer still sees concrete work rather than a generic outline.
     Returns "" on any failure; callers then fall back to the brief outline.
+    When ``why`` is a dict, its "reason" key records why no preview was made.
     """
+    why = why if isinstance(why, dict) else {}
     bounty = (details or {}).get("bounty") or {}
     system = (
         "Write a short preview (at most 450 characters) of the first part of the "
@@ -696,15 +701,24 @@ def proposal_written_preview(details, messages=None):
         answer = infer(PREVIEW_SCHEMA, system, {
             "title": bounty.get("title"), "instructions": bounty.get("description"),
             "verification": bounty.get("verification")},
-            num_predict=300, num_ctx=3000, fast=True)
-    except (OSError, RuntimeError, ValueError, TimeoutError):
+            num_predict=PREVIEW_NUM_PREDICT, num_ctx=3000, fast=True)
+    except (OSError, RuntimeError, ValueError, TimeoutError) as exc:
+        why["reason"] = safe_failure_reason(exc)
         return ""
     text = " ".join(str((answer or {}).get("excerpt") or "").split())[:500]
-    if len(text) < 40 or claims_completed_work(text):
+    if not text:
+        why["reason"] = "model_returned_empty"
+        return ""
+    if len(text) < 40:
+        why["reason"] = "excerpt_too_short"
+        return ""
+    if claims_completed_work(text):
+        why["reason"] = "claims_completed_work"
         return ""
     try:
         gambit_agent_card.check_outbound_text(text)
     except ValueError:
+        why["reason"] = "card_policy"
         return ""
     return text
 
@@ -2452,11 +2466,14 @@ def handle_open(item, state):
                     note(state, "proposal_sample_fallback", bounty_id,
                          reason="proposal_preview_not_ready",
                          preview_status=str(preview.get("status") or "unknown"))
-                    written = proposal_written_preview(details, messages)
+                    why = {}
+                    written = proposal_written_preview(details, messages, why)
                     if written:
                         bid_note += "\nPreliminary written preview: " + written
                         note(state, "proposal_written_preview_sent", bounty_id)
                     else:
+                        note(state, "proposal_written_preview_unavailable", bounty_id,
+                             reason=why.get("reason") or "unknown")
                         plain = True
                         decision["_plain_fallback"] = True
                 else:
@@ -2472,11 +2489,14 @@ def handle_open(item, state):
                 if not excerpt and "_research_status" in decision:
                     note(state, "proposal_sample_fallback", bounty_id,
                          reason="proposal_excerpt_missing")
-                    written = proposal_written_preview(details, messages)
+                    why = {}
+                    written = proposal_written_preview(details, messages, why)
                     if written:
                         excerpt = written
                         note(state, "proposal_written_preview_sent", bounty_id)
                     else:
+                        note(state, "proposal_written_preview_unavailable", bounty_id,
+                             reason=why.get("reason") or "unknown")
                         plain = True
                         decision["_plain_fallback"] = True
                 if excerpt:

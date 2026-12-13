@@ -3010,6 +3010,31 @@ class ProposalBriefFallbackTests(unittest.TestCase):
             with patch.object(gambit, 'infer', **kwargs):
                 self.assertEqual(gambit.proposal_written_preview(details), '')
 
+    def test_written_preview_has_reasoning_headroom_and_reports_why(self):
+        details = {'bounty': {'title': 'Write a product FAQ', 'description': 'FAQ.'}}
+        with patch.object(gambit, 'infer', return_value={'excerpt': 'Q: Ships? A: Monthly, '
+                          'every four weeks from the order date.'}) as infer:
+            gambit.proposal_written_preview(details)
+        self.assertGreaterEqual(infer.call_args.kwargs['num_predict'], 900)
+        cases = [(RuntimeError('openai_incomplete_output'), 'openai_incomplete_output'),
+                 ({'excerpt': ''}, 'model_returned_empty'),
+                 ({'excerpt': 'Too short.'}, 'excerpt_too_short'),
+                 ({'excerpt': 'I already completed this exact FAQ for another client last week.'},
+                  'claims_completed_work')]
+        for case, expected in cases:
+            kwargs = ({'side_effect': case} if isinstance(case, Exception)
+                      else {'return_value': case})
+            why = {}
+            with patch.object(gambit, 'infer', **kwargs):
+                self.assertEqual(gambit.proposal_written_preview(details, None, why), '')
+            self.assertIn(expected, why['reason'])
+
+    def test_sample_fallback_records_why_preview_was_unavailable(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        start = source.index('if not plain and static_site_eligible(details)')
+        end = source.index('if sample_rows:', start)
+        self.assertEqual(source[start:end].count('"proposal_written_preview_unavailable"'), 2)
+
     def test_sample_fallback_prefers_written_preview_over_outline(self):
         source = Path("tools/gambit_worker.py").read_text()
         start = source.index('if not plain and static_site_eligible(details)')
