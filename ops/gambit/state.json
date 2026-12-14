@@ -1697,6 +1697,12 @@
         }
       },
       "mx798w7q7rtsa45s2wbwrer5zh8m124t": {
+        "bid_followup_sent": {
+          "days": [
+            "2026-12-14"
+          ],
+          "first_at": "2026-12-14T13:45:45.056481+00:00"
+        },
         "bid_sent": {
           "days": [
             "2026-12-13"
@@ -4028,6 +4034,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -9919,6 +9926,9 @@
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-13T13:41:05.155610+00:00",
+      "followup_message_id": "qd767eh6wkn7m2696zh5vbcq6h8m3sfs",
+      "followup_sent_at": "2026-12-14T13:45:45.056459+00:00",
+      "last_outgoing_at": "2026-12-14T13:45:45.056476+00:00",
       "market_status_checked_at": "2026-12-14T13:45:28.913679+00:00",
       "observed_at": "2026-12-13T13:41:05.155610+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
@@ -12538,12 +12548,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjIsImNoZWNrcG9pbnRBdCI6MTc5NzI1NDczNTYxNX0",
-  "last_bid_reconciliation": "2026-12-14T13:25:43.794147+00:00",
-  "last_check": "2026-12-14T13:25:43.958397+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjIsImNoZWNrcG9pbnRBdCI6MTc5NzI1NTkzNjk1OX0",
+  "last_bid_reconciliation": "2026-12-14T13:45:44.356471+00:00",
+  "last_check": "2026-12-14T13:45:45.068681+00:00",
   "market_observation": {
     "fetched_at": "2026-12-14T13:45:30.555287+00:00",
-    "last_checked_at": "2026-12-14T13:45:33.751988+00:00",
+    "last_checked_at": "2026-12-14T13:45:36.478594+00:00",
     "last_open_count": 29,
     "newest_created_at": "2026-12-14T06:25:01.396000+00:00",
     "newest_posted_at": "2026-12-14T06:25:01.396000+00:00"
@@ -14144,12 +14154,6 @@
   "recent_outcomes": [
     {
       "action": "bid_canceled_by_owner",
-      "at": "2026-12-08T02:00:30.704276+00:00",
-      "bounty_id": "mx7ctr3ev01yjxyyznhmcey2jd8hahek",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_canceled_by_owner",
       "at": "2026-12-08T02:00:31.085999+00:00",
       "bounty_id": "mx7dam93m4q8spz893n4zfsyzn8hgg6r",
       "platform_status": "canceled"
@@ -14509,6 +14513,11 @@
       "at": "2026-12-14T11:10:01.383438+00:00",
       "bounty_id": "mx70s881g6yrzntza25fwqbfss8k773t",
       "platform_status": "canceled"
+    },
+    {
+      "action": "bid_followup_sent",
+      "at": "2026-12-14T13:45:45.056491+00:00",
+      "bounty_id": "mx798w7q7rtsa45s2wbwrer5zh8m124t"
     }
   ],
   "schema": 1,
