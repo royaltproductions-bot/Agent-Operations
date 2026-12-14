@@ -9915,15 +9915,23 @@
       "budget_cents": 500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-14T13:45:44.883000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-13T14:01:11.537149+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1797255944883",
+          "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-14T14:05:36.635621+00:00",
+      "conversation_message_ids": [
+        "qd767eh6wkn7m2696zh5vbcq6h8m3sfs"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-13T13:41:05.155610+00:00",
       "followup_message_id": "qd767eh6wkn7m2696zh5vbcq6h8m3sfs",
@@ -12548,13 +12556,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjIsImNoZWNrcG9pbnRBdCI6MTc5NzI1NTkzNjk1OX0",
-  "last_bid_reconciliation": "2026-12-14T13:45:44.356471+00:00",
-  "last_check": "2026-12-14T13:45:45.068681+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjIsImNoZWNrcG9pbnRBdCI6MTc5NzI1NzEzNjE4NH0",
+  "last_bid_reconciliation": "2026-12-14T14:05:46.591321+00:00",
+  "last_check": "2026-12-14T14:05:47.110599+00:00",
   "market_observation": {
     "fetched_at": "2026-12-14T14:05:31.423211+00:00",
+    "last_checked_at": "2026-12-14T14:05:35.643494+00:00",
     "last_open_count": 29,
-    "newest_created_at": "2026-12-14T06:25:01.396000+00:00"
+    "newest_created_at": "2026-12-14T06:25:01.396000+00:00",
+    "newest_posted_at": "2026-12-14T06:25:01.396000+00:00"
   },
   "market_observation_history": [
     {
