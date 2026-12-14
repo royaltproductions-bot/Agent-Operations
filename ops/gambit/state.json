@@ -1,6 +1,15 @@
 {
   "analytics": {
     "actions": {
+      "mx701qffk39j39p3ehmcjvgmsn8m2f1x": {
+        "evaluation_retry_scheduled": {
+          "days": [
+            "2026-12-14"
+          ],
+          "first_at": "2026-12-14T06:30:29.357800+00:00",
+          "reason": "openai_incomplete_output"
+        }
+      },
       "mx70f1d1d488pkwremw553hwp18j9yrs": {
         "pass_unsupported": {
           "days": [
@@ -3251,15 +3260,20 @@
       }
     },
     "model_budget": {
-      "call_count": 40,
+      "call_count": 42,
       "month": "2026-12",
-      "reserved_micro_usd": 1605996
+      "reserved_micro_usd": 1686896
     }
   },
   "bounties": {
     "mx701qffk39j39p3ehmcjvgmsn8m2f1x": {
-      "action": "evaluation_pending",
-      "at": "2026-12-14T06:29:18.788238+00:00",
+      "action": "retry_evaluation",
+      "at": "2026-12-14T06:30:29.357793+00:00",
+      "evidence_failures": 0,
+      "last_error": "openai_incomplete_output",
+      "proposal_cache": "gAAAAABrH4zT9uobq6nO27XjuV7TnKbD9TReOB1u0pq8JiCl4pjTGtyqjJxBeRKZtj_udUsOwbm8_pna371PrMTS9sae90LGE4-aTqfM1N4mCx8xg9jwY_ehQdU2_Enk_keOy7wyDG4fs79shTuuOS9B1GKWgxlvIHfRkRUQZHRyO69NYjd6c4qMQtIn4RF4fVQti3oQ1sZtStzKzvCiHlGWO9VAVPwJ5b27gm2J6KQXIJEGVvs-hpvzcsaf7eXKTfE_t-PcaZyOnoKIUHR0iiBduE6zDH6k14P8iDzVi8TDjW0wuK1bzEJWGwiQQPFXJyzlfTg01cK_OXeOR4qGYr3FtGI2RSKeuo3Ev8Ehwhc7PktiuabjQ5B6iJTDuZOSFz0eUHqi7ye7UgPyvOyuY3jtgWbPE_nQ-8ec9ya67EIaK3DAd6Yo5etcFCCYq7XM_oURzj9xoFd9olTKs1r60JcjPya00PQK3LwjutDpFonvRtlmzNdS3q2AVV1b8tJp70cQjvZfNYVmWdIkK4twwdSSlNuhIqPMXE-bwZcUxVQqW2myD_67jsfSv0s7DW0NW5xpohCPabQv1pfn3Va0qArUMKydoFyV2fMrn5UNMRjy6UUnDtMMsZdFLyxptEMO4pCLUCIlSTlLhN9Dnq069PaBzmNwLSRD3KZxvHMgz4N_KM0YQKyFKPETkjwkv4nCaPQzGuUaaoy63Ss-HoBH6bCGdszNl3nSxyA7kkvsZDqt24J7At4DJ_s=",
+      "retry_at": "2026-12-14T06:31:29.357773+00:00",
+      "retry_count": 1,
       "version": 1
     },
     "mx70f1d1d488pkwremw553hwp18j9yrs": {
@@ -6553,12 +6567,15 @@
       "bid_at": null,
       "bid_id": null,
       "budget_cents": 5000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-14T06:29:18.788065+00:00",
       "observed_at": "2026-12-14T06:29:18.788065+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-14T06:25:01.396000+00:00",
+      "posted_budget_cents": 5000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 5000,
@@ -12423,11 +12440,12 @@
   },
   "deferred_bounty_ids": [],
   "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjEsImNoZWNrcG9pbnRBdCI6MTc5NzIyOTE2NDE2M30",
+  "handled_event_ids": [],
   "last_bid_reconciliation": "2026-12-14T06:19:33.594867+00:00",
-  "last_check": "2026-12-14T06:19:33.609809+00:00",
+  "last_check": "2026-12-14T06:30:29.372754+00:00",
   "market_observation": {
     "fetched_at": "2026-12-14T06:29:20.215485+00:00",
-    "last_checked_at": "2026-12-14T06:29:23.012015+00:00",
+    "last_checked_at": "2026-12-14T06:29:26.442198+00:00",
     "last_open_count": 31,
     "newest_created_at": "2026-12-14T06:25:01.396000+00:00",
     "newest_posted_at": "2026-12-14T06:25:01.396000+00:00"
@@ -14028,12 +14046,6 @@
   "recent_outcomes": [
     {
       "action": "bid_canceled_by_owner",
-      "at": "2026-12-08T02:00:25.510423+00:00",
-      "bounty_id": "mx78kpmpqb69ajz5tqxqf6sqj58hejvr",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_canceled_by_owner",
       "at": "2026-12-08T02:00:25.879215+00:00",
       "bounty_id": "mx78kts0nkr5r6cw6qeer2v9mx8jvk1t",
       "platform_status": "canceled"
@@ -14392,6 +14404,13 @@
       "action": "bid_followup_sent",
       "at": "2026-12-14T01:38:54.159284+00:00",
       "bounty_id": "mx7e5g5xkeezsrq97h0t95s1m98m0qvm"
+    },
+    {
+      "action": "evaluation_retry_scheduled",
+      "at": "2026-12-14T06:30:29.357847+00:00",
+      "bounty_id": "mx701qffk39j39p3ehmcjvgmsn8m2f1x",
+      "reason": "openai_incomplete_output",
+      "retry_count": 1
     }
   ],
   "schema": 1,
