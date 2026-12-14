@@ -135,6 +135,14 @@
           "first_at": "2026-12-04T22:04:04.188880+00:00"
         }
       },
+      "mx712rd4598kw0pg22vjd60kxs8m3bqn": {
+        "bid_sent": {
+          "days": [
+            "2026-12-14"
+          ],
+          "first_at": "2026-12-14T18:21:43.072831+00:00"
+        }
+      },
       "mx713jqgcsevmx5jfgvz6qnmed8j60gv": {
         "agent_replied_to_buyer": {
           "days": [
@@ -3325,9 +3333,9 @@
       }
     },
     "model_budget": {
-      "call_count": 46,
+      "call_count": 47,
       "month": "2026-12",
-      "reserved_micro_usd": 1831590
+      "reserved_micro_usd": 1873076
     }
   },
   "bounties": {
@@ -3385,8 +3393,12 @@
       "version": 3
     },
     "mx712rd4598kw0pg22vjd60kxs8m3bqn": {
-      "action": "evaluation_pending",
-      "at": "2026-12-14T18:21:16.692526+00:00",
+      "action": "bid_active",
+      "at": "2026-12-14T18:21:43.072848+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx713jqgcsevmx5jfgvz6qnmed8j60gv": {
@@ -6909,16 +6921,24 @@
       "submitted_at": "2026-12-04T22:04:04.710099+00:00"
     },
     "mx712rd4598kw0pg22vjd60kxs8m3bqn": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 1400,
+      "bid_at": 1797272502809,
+      "bid_id": "p171tk1fzknw0x3mq0g11m879n8m3h0b",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-14T18:21:43.071989+00:00",
       "budget_cents": 1700,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-14T18:21:16.692339+00:00",
       "observed_at": "2026-12-14T18:21:16.692339+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-14T18:17:27.737000+00:00",
+      "posted_budget_cents": 1700,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrIDO3PZTNcfrLsbUASHc_93xR6ZdARxrJuwcafxfXvCSRseyUUSsbJKWWvRiKbeZOjLdK05a1fL6F68e6JNJ9H9HLzRva6NHs34vqWksrPDG_RXA-VRvB0Jmqo18_3hPcJ9PIZbuypp5tNiyv0r3ii1RfL4FfrLJU3TsVdzuvq3DfSdS7EtCP9bC9FjGx7uYxbu9_ECL14pO_eGFyFQxjcUmaTay4isSCJTmKHnoDyOwQ8nZki_4Iz7NzWJ3vHvypTKdmjmfARPk0XBLHCHT4BU_HGEWR0z3nvw0elDg-092wCnek2mPSRiFzNGMiBdEfisb2ghUs5TdNyZGhYfG500RDdk6buCYjo7eErN7C7Ocv2CDKYN-yD3RiSwq9_ewFEG3i1gcmkIdm1aWMVZfr023QLWVRRI2d4GlcYij2ER8MV8e4I_4mYDwuzcZiD4t4tM6ATd5e6TmAj4ovpuuDu2LUOT_O0jOHLkEBMQY4sq3sQjTtQEBpDtD74I--VEqf_K_vsg0wRxg-Ka-DKYs8eH6Ha-nfqL9Vtml-1627DEFnNyhoQ83EW1nJwohovENTpjWVd6pQE35CyyN_bKQh8hiFAec_-KHyd_9m9A5Z6Ljvrx7c-SExr2TeJrOFOq_ZamQBT6ZL4ix4NCcWyTt6Qky-0jU3b8OCUwI5UEQsJ4PaOiFNqBivkxB7eLWwyXtue9IlGxHh6Uf2tUi1ntC5acEK5JV_lI0T567RnDAI86L1uAHmQgf-w16TrwPRKyb54UPrW-b-mWGxnpBvhjXdgMSeGT-3b5d1Y-FErEVJZkpDJ4envJi1Saq6l9kQ1hA62H1duHEyKgX5wpQJt8OSbXFIA3j11TvS4O99ALEybAYPmzX8rSLJAGdovR-tklF2iGVSu3fOfyD9GwvvliNhx5ai8aauOLPzB7ttATbbJVagHzuS_MGdqhtywwdx-PwjvL-9r-8rkoc7KRnSi-pvN8zb2p4N1_4HoUxnnZD0EL18OwdDDfPcn4RgewxhwHtN8i5e_fA3Wg4oA_HusJDTPAmm09orad_T9WtVfWOmy6cIbqpkHGdTH4Pw2RFPT0ZXngNPm5M6OHf9rknw8OT-NcfeqnHiQk0H9YAV276zdjlFJrIJMuqla-uFANfNZiBzK4KQ1uSweHrNLjwAGM0mw9CNmIozMdh9qCFYol_d-txaJuAHScexb9oltXP__5hD0EeJ",
+      "proposal_sha256": "587a343018b8654d5e71804cb48db18cc8f33f5bfe219df56bcd5f1d1d9c9b64",
+      "proposal_text_redacted": "I will deliver a CSV shortlist of five distinct fashion designers for your Mumbai Fort boutique within 24 hours after hire. Each row will include an inspectable profile or public contact link, evidence of at least three years\u2019 fashion design experience, location information, and a concise assessment of generalist boutique fit. I will check experience timelines, remove duplicates, and explain each candidate\u2019s relevance to the Fort role. This is a sourced prospect shortlist; interest and full-time availability will remain unconfirmed unless explicitly stated publicly.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary screening criteria from your brief: five candidates; at least three years of fashion design experience; generalist boutique suitability; relevance to a full-time role in Mumbai Fort.",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 1700,
@@ -6926,7 +6946,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1797272251259
-      }
+      },
+      "submitted_at": "2026-12-14T18:21:43.071966+00:00"
     },
     "mx713jqgcsevmx5jfgvz6qnmed8j60gv": {
       "bid_amount_cents": 500,
@@ -12684,12 +12705,12 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjMsImNoZWNrcG9pbnRBdCI6MTc5NzI3MTU4MzE4OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjQsImNoZWNrcG9pbnRBdCI6MTc5NzI3MjQ4NTQ2Nn0",
   "last_bid_reconciliation": "2026-12-14T18:06:34.007703+00:00",
-  "last_check": "2026-12-14T18:06:34.023289+00:00",
+  "last_check": "2026-12-14T18:21:43.087914+00:00",
   "market_observation": {
     "fetched_at": "2026-12-14T18:21:18.444067+00:00",
-    "last_checked_at": "2026-12-14T18:21:21.653590+00:00",
+    "last_checked_at": "2026-12-14T18:21:24.915486+00:00",
     "last_open_count": 30,
     "newest_created_at": "2026-12-14T18:17:27.737000+00:00",
     "newest_posted_at": "2026-12-14T18:17:27.737000+00:00"
@@ -14290,12 +14311,6 @@
   "recent_outcomes": [
     {
       "action": "bid_canceled_by_owner",
-      "at": "2026-12-08T02:00:32.363933+00:00",
-      "bounty_id": "mx7e6d9ystrzd144ztqgcg0hf18gn7sg",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_canceled_by_owner",
       "at": "2026-12-08T02:00:32.785975+00:00",
       "bounty_id": "mx7ee81rmhnjzj4h2m9gs07s0s8g9ms3",
       "platform_status": "canceled"
@@ -14654,6 +14669,13 @@
       "at": "2026-12-14T17:51:34.172413+00:00",
       "bounty_id": "mx7616428mfhe5zsx4kphtd4hn8m27qs",
       "payout_cents": 6800,
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-14T18:21:43.072843+00:00",
+      "bounty_id": "mx712rd4598kw0pg22vjd60kxs8m3bqn",
+      "payout_cents": 1400,
       "version": 1
     }
   ],
