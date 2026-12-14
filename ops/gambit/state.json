@@ -11215,15 +11215,23 @@
       "budget_cents": 1700,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-14T01:38:54.028000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-13T01:40:26.990687+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1797212334028",
+          "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-14T01:58:46.775817+00:00",
+      "conversation_message_ids": [
+        "qd72ge7pv7azht2m2g7d9yjghn8m3873"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-13T01:35:21.076397+00:00",
       "followup_message_id": "qd72ge7pv7azht2m2g7d9yjghn8m3873",
@@ -12376,13 +12384,15 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjEsImNoZWNrcG9pbnRBdCI6MTc5NzIxMjMyNTQ1Nn0",
-  "last_bid_reconciliation": "2026-12-14T01:38:53.456472+00:00",
-  "last_check": "2026-12-14T01:38:54.174089+00:00",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNjEsImNoZWNrcG9pbnRBdCI6MTc5NzIxMzUyNjM5N30",
+  "last_bid_reconciliation": "2026-12-14T01:58:54.727544+00:00",
+  "last_check": "2026-12-14T01:58:54.741785+00:00",
   "market_observation": {
     "fetched_at": "2026-12-14T01:58:41.617036+00:00",
+    "last_checked_at": "2026-12-14T01:58:45.938250+00:00",
     "last_open_count": 30,
-    "newest_created_at": "2026-12-13T13:39:00.810000+00:00"
+    "newest_created_at": "2026-12-13T13:39:00.810000+00:00",
+    "newest_posted_at": "2026-12-13T13:39:00.810000+00:00"
   },
   "market_observation_history": [
     {
@@ -13830,7 +13840,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-14T00:58:16.725739+00:00",
+      "checked_at": "2026-12-14T01:58:45.520472+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
