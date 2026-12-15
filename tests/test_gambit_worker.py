@@ -3060,7 +3060,7 @@ def test_listing_field_census_records_keys_and_payment_status_only():
         "bid": {"amount": 4000}})
     gambit.record_field_census(state, "bounty_detail", {
         "bounty": {"_id": "b2", "funding_status": "unfunded", "escrow_cents": 5000}})
-    census = state["market_observation"]["field_census"]["bounty_detail"]
+    census = state["field_census"]["bounty_detail"]
     assert {"bounty.funding_status", "bounty.payment.state", "bounty.title",
             "bid.amount", "bounty.escrow_cents"} <= set(census["keys"])
     payment = census["payment_like"]
@@ -3079,5 +3079,13 @@ def test_remember_details_feeds_the_field_census():
     with patch.object(gambit, "encrypted_brief", return_value=None):
         gambit.remember_details(state, "b1", {"bounty": {"status": "open", "version": 1,
                                                          "payment_status": "ready"}})
-    census = state["market_observation"]["field_census"]["bounty_detail"]
+    census = state["field_census"]["bounty_detail"]
     assert census["payment_like"]["bounty.payment_status"] == ["ready"]
+
+
+def test_field_census_survives_the_early_scan_market_observation():
+    from tools import gambit_early_scan
+    state = {}
+    gambit.record_field_census(state, "open_list", {"_id": "b1", "funding_status": "funded"})
+    gambit_early_scan.record_market_observation(state, [{"_id": "b1"}])
+    assert state["field_census"]["open_list"]["payment_like"]["funding_status"] == ["funded"]

@@ -630,8 +630,9 @@ def record_field_census(state, source, payload):
     for payment-like fields, so funding readiness can be measured without
     storing brief text, identifiers or buyer data.
     """
-    census = state.setdefault("market_observation", {}).setdefault(
-        "field_census", {}).setdefault(source, {"keys": [], "payment_like": {}, "samples": 0})
+    # Own top-level key: the early scan replaces market_observation each fetch.
+    census = state.setdefault("field_census", {}).setdefault(
+        source, {"keys": [], "payment_like": {}, "samples": 0})
     keys = set(census.get("keys") or [])
     payment = census.setdefault("payment_like", {})
 
