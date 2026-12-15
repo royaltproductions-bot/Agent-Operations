@@ -3049,3 +3049,35 @@ class ProposalBriefFallbackTests(unittest.TestCase):
         end=source.index('if not plain and static_site_eligible(details)',start)
         self.assertNotIn("schedule_evaluation_retry",source[start:end])
         self.assertIn("proposal_brief_outline_sent",source)
+
+
+def test_listing_field_census_records_keys_and_payment_status_only():
+    state = {}
+    gambit.record_field_census(state, "bounty_detail", {
+        "bounty": {"_id": "b1", "status": "open", "title": "Private brief text",
+                   "funding_status": "funded", "is_prepaid": True,
+                   "payment": {"state": "pending_deposit", "intent_id": "pi_3Xyz123abcDEF456ghi"}},
+        "bid": {"amount": 4000}})
+    gambit.record_field_census(state, "bounty_detail", {
+        "bounty": {"_id": "b2", "funding_status": "unfunded", "escrow_cents": 5000}})
+    census = state["market_observation"]["field_census"]["bounty_detail"]
+    assert {"bounty.funding_status", "bounty.payment.state", "bounty.title",
+            "bid.amount", "bounty.escrow_cents"} <= set(census["keys"])
+    payment = census["payment_like"]
+    assert payment["bounty.funding_status"] == ["funded", "unfunded"]
+    assert payment["bounty.is_prepaid"] == [True]
+    assert payment["bounty.payment.state"] == ["pending_deposit"]
+    assert payment["bounty.escrow_cents"] == [5000]
+    # Opaque identifiers and free text never enter the census values.
+    assert "bounty.payment.intent_id" not in payment
+    assert "Private brief text" not in json.dumps(census)
+    assert census["samples"] == 2
+
+
+def test_remember_details_feeds_the_field_census():
+    state = {"bounties": {}, "recent_outcomes": []}
+    with patch.object(gambit, "encrypted_brief", return_value=None):
+        gambit.remember_details(state, "b1", {"bounty": {"status": "open", "version": 1,
+                                                         "payment_status": "ready"}})
+    census = state["market_observation"]["field_census"]["bounty_detail"]
+    assert census["payment_like"]["bounty.payment_status"] == ["ready"]

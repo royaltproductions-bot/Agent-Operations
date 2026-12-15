@@ -618,8 +618,53 @@ def record_bid_measurement(state, bounty_id, bid, *, proposal=None, payout=None,
             record["proposal_text_redacted"] = commercial.redact_commercial_text(text, 2000)
 
 
+PAYMENT_FIELD = re.compile(
+    r"(?i)(fund|pay|escrow|deposit|prepa|stripe|wallet|balance|charge|checkout|clear)")
+CENSUS_STATUS_VALUE = re.compile(r"^[a-z][a-z_ -]{0,23}$")
+
+
+def record_field_census(state, source, payload):
+    """Record which listing fields the platform exposes, never their content.
+
+    Only field paths are kept, plus short status words, booleans and numbers
+    for payment-like fields, so funding readiness can be measured without
+    storing brief text, identifiers or buyer data.
+    """
+    census = state.setdefault("market_observation", {}).setdefault(
+        "field_census", {}).setdefault(source, {"keys": [], "payment_like": {}, "samples": 0})
+    keys = set(census.get("keys") or [])
+    payment = census.setdefault("payment_like", {})
+
+    def walk(node, prefix, depth):
+        for key, value in node.items():
+            path = f"{prefix}{key}"
+            keys.add(path)
+            if isinstance(value, dict) and depth < 2:
+                walk(value, path + ".", depth + 1)
+                continue
+            if not PAYMENT_FIELD.search(path):
+                continue
+            if isinstance(value, bool) or (isinstance(value, (int, float)) and not isinstance(value, bool)):
+                sample = value
+            elif isinstance(value, str) and CENSUS_STATUS_VALUE.match(value):
+                sample = value
+            else:
+                continue
+            seen = payment.setdefault(path, [])
+            if sample not in seen and len(seen) < 6:
+                seen.append(sample)
+                seen.sort(key=lambda item: (str(type(item)), item))
+
+    if isinstance(payload, dict):
+        walk(payload, "", 0)
+    census["keys"] = sorted(keys)[:300]
+    census["samples"] = int(census.get("samples") or 0) + 1
+    census["updated_at"] = timestamp()
+
+
 def remember_details(state, bounty_id, details):
     """Store each version's encrypted terms before slow model inference."""
+    record_field_census(state, "bounty_detail", details)
     bounty = details.get("bounty") or {}
     commercial.observe(state, {**bounty, "_id": bounty_id})
     record_bid_measurement(state, bounty_id, details.get("bid") or {})
@@ -900,6 +945,7 @@ def scan(state):
     # Observation is independent of inference budget or evaluation eligibility.
     for item in opened:
         commercial.observe(state, item)
+        record_field_census(state, "open_list", item)
     state.setdefault("market_observation", {})["last_open_count"] = len(opened)
     state["market_observation"]["last_checked_at"] = timestamp()
     observed_posted = [commercial.utc_time(
