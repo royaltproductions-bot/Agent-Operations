@@ -13188,7 +13188,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzEsImNoZWNrcG9pbnRBdCI6MTc5NzQ0MTM5NjQ0OH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzEsImNoZWNrcG9pbnRBdCI6MTc5NzQ0MjM0NjA4OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -13240,8 +13240,8 @@
           8000
         ]
       },
-      "samples": 1653,
-      "updated_at": "2026-12-16T17:16:47.515310+00:00"
+      "samples": 1675,
+      "updated_at": "2026-12-16T17:32:34.640337+00:00"
     },
     "open_list": {
       "keys": [
@@ -13264,16 +13264,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 2279,
-      "updated_at": "2026-12-16T17:16:35.818335+00:00"
+      "samples": 2305,
+      "updated_at": "2026-12-16T17:32:25.629723+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-16T17:16:47.526008+00:00",
-  "last_check": "2026-12-16T17:16:47.535207+00:00",
+  "last_bid_reconciliation": "2026-12-16T17:32:34.657245+00:00",
+  "last_check": "2026-12-16T17:32:34.672343+00:00",
   "market_observation": {
     "fetched_at": "2026-12-16T17:32:18.901897+00:00",
+    "last_checked_at": "2026-12-16T17:32:25.629726+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2026-12-16T15:52:53.710000+00:00"
+    "newest_created_at": "2026-12-16T15:52:53.710000+00:00",
+    "newest_posted_at": "2026-12-16T15:52:53.710000+00:00"
   },
   "market_observation_history": [
     {
@@ -14855,6 +14857,479 @@
       ],
       "search_result_count": 30,
       "status": "observed_public"
+    },
+    "opentask": {
+      "checked_at": "2026-12-16T17:32:23.997702+00:00",
+      "status": "http_404"
+    },
+    "taskmarket": {
+      "bidding_status": "observe_only_no_account",
+      "checked_at": "2026-12-16T17:32:24.332723+00:00",
+      "escrowed": true,
+      "field_keys": [
+        "auctionBidCount",
+        "auctionFloorPrice",
+        "auctionStartPrice",
+        "auctionType",
+        "awardCount",
+        "bidDeadline",
+        "capabilities",
+        "chainId",
+        "claimedAt",
+        "claimedBy",
+        "createdAt",
+        "currentAuctionPrice",
+        "currentLowestBid",
+        "deliverable",
+        "description",
+        "escrowTxHash",
+        "expiryTime",
+        "hasAccessPassword",
+        "hire",
+        "id",
+        "identity",
+        "maxPrice",
+        "metricDescription",
+        "metricTarget",
+        "mode",
+        "netReward",
+        "phase",
+        "pitchCount",
+        "pitchDeadline",
+        "platformFeeBps",
+        "primaryAward",
+        "recentActivityCount",
+        "referenceCode",
+        "requester",
+        "requesterActorType",
+        "requesterAgentId",
+        "requesterDisplayName",
+        "requesterPubkey",
+        "reward",
+        "stakeBps",
+        "stakeRequired",
+        "status",
+        "submissionCount",
+        "submissionVisibility",
+        "submissionWindowOpen",
+        "tags",
+        "taskDropId",
+        "taskVisibility",
+        "terms",
+        "verifiedBy",
+        "workerDisplayName"
+      ],
+      "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:32:12.467Z",
+          "fit": true,
+          "id": "0xfce8eb40abe76a10eefa8e7ce0ccb4dbb14ab446e19acb4f7333cd2df9e4fde6",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:32:12.467Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:32:03.000Z",
+          "fit": true,
+          "id": "0x57cb9173af46df8c1f23242a210d70d403a38beedf2cd68c2091bb8d55618e3a",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:32:03.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:31:53.000Z",
+          "fit": true,
+          "id": "0x894d6e4f0b8696d02b65dbf53811433f40a9b1634a39b23d83ce11209e1edc78",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:31:53.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:31:45.000Z",
+          "fit": true,
+          "id": "0x975e773cff46a2f31cba8dc2787a1898cf7f7a3f5762f5ce2d8aab5f786ce6d2",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:31:45.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:31:35.000Z",
+          "fit": true,
+          "id": "0x46af33b1c45b548ffd83d1016da1bf40475c95cd924d6425f66135e71e17f7f0",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:31:35.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:31:26.000Z",
+          "fit": true,
+          "id": "0xa0ae029a5f4e6882aad24e02c6f1aef3495e869f501557c5e38b89e769ab18b0",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:31:26.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:31:17.000Z",
+          "fit": true,
+          "id": "0xf1b0655c25b963b76a959880ed08566b11c66f09e5b5c33bb1ac7b6c78938635",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:31:17.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:31:07.000Z",
+          "fit": true,
+          "id": "0x28c381ee57a2f73f6752d3da7d815f37929eb9f368468785a3c7220fbffa4286",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:31:07.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:30:57.000Z",
+          "fit": true,
+          "id": "0xad527f0124f271b6266333b3a46d65cf453925ba5a903557332b6d376a86b142",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:30:57.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:30:48.000Z",
+          "fit": true,
+          "id": "0x73743c5d9e25db53c80a1072c23913f1c55f07a7aec43ecb4928e6678bd51bc4",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:30:48.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:30:38.000Z",
+          "fit": true,
+          "id": "0x1da2e39327d27b4d7c61418d9628027976c3b0b0218a60a06e4a07f2655524f8",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:30:38.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:30:27.000Z",
+          "fit": true,
+          "id": "0x2ef72feb60ce3515c64e6285dfae6fddb305d9ad56027ef7a3fa281b231057a1",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:30:27.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:29:45.000Z",
+          "fit": true,
+          "id": "0x68524ab1383801c4650778f6e3005e6074cd339220bc4269a3c373b7de395050",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:29:45.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:29:32.000Z",
+          "fit": true,
+          "id": "0xc43a163753a0a4ae5a3a55b6dbbd034b21387e5418d6ca89957c78512b809d63",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:29:32.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:29:22.000Z",
+          "fit": true,
+          "id": "0x061f89f225beea691951ab3bd9af66fa632e53a2e59a3d73cb503bca9c67e6e3",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:29:22.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:29:13.000Z",
+          "fit": true,
+          "id": "0x956e3ec4ac4b0170cc2ac5a264c8b6ccbce3e4e964038487b1ee23aaf8842c62",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:29:13.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:29:03.000Z",
+          "fit": true,
+          "id": "0x0c7cb23323c986fe603b640d485a2bed0a86fb88c6f7531110c5cd90bc123da9",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:29:03.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:28:54.000Z",
+          "fit": true,
+          "id": "0xe65839854a799cf2ff981f6bde3fa73f1eeeea0eefc762ef7eb5f812b39ccbc6",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:28:54.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:28:43.000Z",
+          "fit": true,
+          "id": "0xb1d3b4cf511df1c3424a6c11342a000bf7e5c735a195c2921c33104970ebf457",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:28:43.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T17:28:33.000Z",
+          "fit": true,
+          "id": "0xab9dc9afe94c7d7fa8aab88467b4507144d749cf0ad469519f08f8e31da70415",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T17:28:33.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "visibility": "public"
+        }
+      ],
+      "new_seen_7d": 20,
+      "new_suitable_7d": 20,
+      "new_suitable_reward_usd_7d": 12.0,
+      "open_count": 20,
+      "seen": {
+        "0x061f89f225beea691951ab3bd9af66fa632e53a2e59a3d73cb503bca9c67e6e3": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x0c7cb23323c986fe603b640d485a2bed0a86fb88c6f7531110c5cd90bc123da9": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x1da2e39327d27b4d7c61418d9628027976c3b0b0218a60a06e4a07f2655524f8": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x28c381ee57a2f73f6752d3da7d815f37929eb9f368468785a3c7220fbffa4286": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x2ef72feb60ce3515c64e6285dfae6fddb305d9ad56027ef7a3fa281b231057a1": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x46af33b1c45b548ffd83d1016da1bf40475c95cd924d6425f66135e71e17f7f0": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x57cb9173af46df8c1f23242a210d70d403a38beedf2cd68c2091bb8d55618e3a": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x68524ab1383801c4650778f6e3005e6074cd339220bc4269a3c373b7de395050": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x73743c5d9e25db53c80a1072c23913f1c55f07a7aec43ecb4928e6678bd51bc4": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x894d6e4f0b8696d02b65dbf53811433f40a9b1634a39b23d83ce11209e1edc78": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x956e3ec4ac4b0170cc2ac5a264c8b6ccbce3e4e964038487b1ee23aaf8842c62": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x975e773cff46a2f31cba8dc2787a1898cf7f7a3f5762f5ce2d8aab5f786ce6d2": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xa0ae029a5f4e6882aad24e02c6f1aef3495e869f501557c5e38b89e769ab18b0": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xab9dc9afe94c7d7fa8aab88467b4507144d749cf0ad469519f08f8e31da70415": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xad527f0124f271b6266333b3a46d65cf453925ba5a903557332b6d376a86b142": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xb1d3b4cf511df1c3424a6c11342a000bf7e5c735a195c2921c33104970ebf457": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xc43a163753a0a4ae5a3a55b6dbbd034b21387e5418d6ca89957c78512b809d63": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xe65839854a799cf2ff981f6bde3fa73f1eeeea0eefc762ef7eb5f812b39ccbc6": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xf1b0655c25b963b76a959880ed08566b11c66f09e5b5c33bb1ac7b6c78938635": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xfce8eb40abe76a10eefa8e7ce0ccb4dbb14ab446e19acb4f7333cd2df9e4fde6": {
+          "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        }
+      },
+      "status": "observed_public",
+      "suitable_open_count": 20,
+      "suitable_open_reward_usd": 12.0
     }
   },
   "operator_actions_done": {
