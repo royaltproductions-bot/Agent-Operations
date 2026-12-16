@@ -202,23 +202,35 @@ def infer(schema, system, context, *, num_predict=900, num_ctx=5500, fast=False,
             "GAMBIT_OPENAI_REASONING_EFFORT",
             "medium" if model == "gpt-6.1-sol" else "low"),
     }
-    # Budget is reserved before a request: timeouts may still have been billed.
-    # This deliberately overestimates rather than silently overspending.
-    reserve_monthly_budget(bound, priority=priority)
-    request = urllib.request.Request(
-        ENDPOINT, method="POST",
-        data=json.dumps(payload, ensure_ascii=False).encode(),
-        headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"},
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=90 if fast else 150) as response:
-            data = json.load(response)
-    except urllib.error.HTTPError as exc:
-        # Do NOT log the body; provider error bodies may contain user data.
-        raise RuntimeError("openai_http_" + str(exc.code)) from None
-    except (urllib.error.URLError, TimeoutError):
-        raise RuntimeError("openai_network_unavailable") from None
+    def call(payload, bound):
+        # Budget is reserved before a request: timeouts may still have been billed.
+        # This deliberately overestimates rather than silently overspending.
+        reserve_monthly_budget(bound, priority=priority)
+        request = urllib.request.Request(
+            ENDPOINT, method="POST",
+            data=json.dumps(payload, ensure_ascii=False).encode(),
+            headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=90 if fast else 150) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            # Do NOT log the body; provider error bodies may contain user data.
+            raise RuntimeError("openai_http_" + str(exc.code)) from None
+        except (urllib.error.URLError, TimeoutError):
+            raise RuntimeError("openai_network_unavailable") from None
+
+    data = call(payload, bound)
     choices = data.get("choices") or []
+    if choices and choices[0].get("finish_reason") == "length":
+        # Reasoning used up the completion room (12-16: a $17 listing was
+        # abandoned after two truncations). Retry once with double the room,
+        # only while the per-call cost ceiling still holds.
+        larger = max_completion * 2
+        retry_bound = estimate_max_cost_usd(system, context, normalized, larger, model)
+        if retry_bound <= limit:
+            data = call({**payload, "max_completion_tokens": larger}, retry_bound)
+            choices = data.get("choices") or []
     if not choices or choices[0].get("finish_reason") != "stop":
         raise RuntimeError("openai_incomplete_output")
     message = choices[0].get("message") or {}

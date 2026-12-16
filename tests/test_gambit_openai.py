@@ -291,9 +291,46 @@ class GambitOpenAITests(unittest.TestCase):
             for bad in variants:
                 with self.subTest(bad=bad), \
                      patch.object(gambit_openai.urllib.request, "urlopen",
-                                  return_value=io.BytesIO(json.dumps(bad).encode())):
+                                  side_effect=lambda *a, bad=bad, **k: io.BytesIO(
+                                      json.dumps(bad).encode())) as http:
                     with self.assertRaises(RuntimeError):
                         gambit_openai.infer(gambit.REVIEW_SCHEMA, "Return JSON", {})
+                    self.assertLessEqual(http.call_count, 2)
+
+    def test_length_truncation_retries_once_with_doubled_completion_room(self):
+        replies = iter([
+            {"choices": [{"finish_reason": "length", "message": {"content": ""}}]},
+            {"choices": [{"finish_reason": "stop", "message": {"content": '{"ok": true}'}}]},
+        ])
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "local-test-token",
+                                     "GAMBIT_OPENAI_MAX_ESTIMATED_CALL_USD": "0.08"}), \
+             patch.object(gambit_openai.urllib.request, "urlopen",
+                          side_effect=lambda *a, **k: io.BytesIO(
+                              json.dumps(next(replies)).encode())) as http:
+            answer = gambit_openai.infer(gambit.DECIDE_SCHEMA, "Assess", {"title": "t"},
+                                         num_predict=1500, fast=True)
+        self.assertEqual(answer, {"ok": True})
+        self.assertEqual(http.call_count, 2)
+        first, second = (json.loads(call.args[0].data) for call in http.call_args_list)
+        self.assertEqual(first["max_completion_tokens"], 2900)
+        self.assertEqual(second["max_completion_tokens"], 5800)
+
+    def test_length_truncation_is_not_retried_past_the_call_cost_ceiling(self):
+        reply = {"choices": [{"finish_reason": "length", "message": {"content": ""}}]}
+        first_bound = gambit_openai.estimate_max_cost_usd(
+            "Assess Respond as JSON matching the schema.", {"title": "t"},
+            gambit_openai.strict_schema(gambit.DECIDE_SCHEMA), 2900,
+            gambit_openai.choose_model(gambit.DECIDE_SCHEMA, fast=True))
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "local-test-token",
+                                     "GAMBIT_OPENAI_MAX_ESTIMATED_CALL_USD":
+                                         "%.6f" % (first_bound * 1.2)}), \
+             patch.object(gambit_openai.urllib.request, "urlopen",
+                          side_effect=lambda *a, **k: io.BytesIO(
+                              json.dumps(reply).encode())) as http:
+            with self.assertRaisesRegex(RuntimeError, "openai_incomplete_output"):
+                gambit_openai.infer(gambit.DECIDE_SCHEMA, "Assess", {"title": "t"},
+                                    num_predict=1500, fast=True)
+        self.assertEqual(http.call_count, 1)
 
     def test_transport_error_never_logs_secret_or_buyer_context(self):
         error = urllib.error.HTTPError(gambit_openai.ENDPOINT, 429,
