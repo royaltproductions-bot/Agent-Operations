@@ -4238,6 +4238,11 @@
       "platform_status": "claimed",
       "version": 1
     },
+    "mx79w9wzzhm0gh2q29zj8h65mh8m6nmw": {
+      "action": "evaluation_pending",
+      "at": "2026-12-16T15:55:48.560864+00:00",
+      "version": 2
+    },
     "mx7a4tvzg7v95yjn9mxrjd0nb98gqtdd": {
       "action": "bid_canceled_by_owner",
       "at": "2026-12-08T01:59:59.923000+00:00",
@@ -5995,6 +6000,13 @@
         }
       }
     },
+    "mx79w9wzzhm0gh2q29zj8h65mh8m6nmw": {
+      "first_detected_at": "2026-12-16T15:55:48.560859+00:00",
+      "last_known_status": "open",
+      "last_seen_open_at": "2026-12-16T15:55:48.560861+00:00",
+      "version": 2,
+      "versions": {}
+    },
     "mx7a4tvzg7v95yjn9mxrjd0nb98gqtdd": {
       "first_detected_at": "2026-10-30T16:10:18.044145+00:00",
       "first_unlisted_at": "2026-12-08T02:00:08.273237+00:00",
@@ -7074,8 +7086,8 @@
       "followup_message_id": "qd7dnv7yd2grbad65k3xt1z94d8kg5ng",
       "followup_sent_at": "2026-12-05T22:13:24.192309+00:00",
       "last_outgoing_at": "2026-12-05T22:13:24.192327+00:00",
-      "market_status_attempted_at": "2026-12-16T13:20:13.962889+00:00",
-      "market_status_checked_at": "2026-12-16T13:20:13.962889+00:00",
+      "market_status_attempted_at": "2026-12-16T15:55:48.561268+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "market_status_transitions": [
         {
           "at": "2026-12-08T02:00:02.035170+00:00",
@@ -7129,7 +7141,7 @@
       "followup_message_id": "qd7a1qhq50k51331q039csfsw58m4vtb",
       "followup_sent_at": "2026-12-15T18:37:09.372833+00:00",
       "last_outgoing_at": "2026-12-15T18:37:09.372851+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-14T18:21:16.692339+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -7293,10 +7305,19 @@
       "first_detected_at": "2026-12-02T15:53:12.760184+00:00",
       "followup_sent_at": "2026-12-03T15:58:10.094803+00:00",
       "last_outgoing_at": "2026-12-03T15:58:10.094819+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
-      "observed_at": "2026-12-02T15:53:12.760184+00:00",
+      "market_status_attempted_at": "2026-12-16T15:55:48.561268+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
+      "market_status_transitions": [
+        {
+          "at": "2026-12-16T15:55:48.561268+00:00",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
+      "observed_at": "2026-12-16T15:55:48.561268+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
-      "platform_status": "open",
+      "platform_status": "canceled",
       "posted_at": "2026-12-02T15:50:57.360000+00:00",
       "posted_budget_cents": 500,
       "posted_time_field": "created_at",
@@ -7309,8 +7330,8 @@
         "budget_cents": 500,
         "created_at": 1796226657360,
         "currency": "usd",
-        "status": "open",
-        "updated_at": 1796226658507
+        "status": "canceled",
+        "updated_at": 1797436257370
       },
       "submitted_at": "2026-12-02T15:53:43.005574+00:00"
     },
@@ -7468,7 +7489,7 @@
       "followup_message_id": "qd7fdgmtqnyj8tq950t3yckhjs8kwvtt",
       "followup_sent_at": "2026-12-11T08:38:29.071801+00:00",
       "last_outgoing_at": "2026-12-11T08:38:29.071820+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-09T08:24:49.735598+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -8161,7 +8182,7 @@
       "followup_message_id": "qd7a95dz3skpxeq73wh4ykasc98m3fz6",
       "followup_sent_at": "2026-12-14T06:39:35.147505+00:00",
       "last_outgoing_at": "2026-12-14T06:39:35.147520+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-13T06:35:52.045809+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -8451,7 +8472,7 @@
       "first_detected_at": "2026-12-04T07:29:37.733957+00:00",
       "followup_sent_at": "2026-12-05T07:50:29.242951+00:00",
       "last_outgoing_at": "2026-12-05T07:50:29.242972+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-04T07:29:37.733957+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -8751,7 +8772,7 @@
       "followup_message_id": "qd74k5tkknwmmcpx1ck01zmqa58m4nay",
       "followup_sent_at": "2026-12-15T17:57:02.878972+00:00",
       "last_outgoing_at": "2026-12-15T17:57:02.878988+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-14T17:51:14.791348+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -8890,7 +8911,7 @@
       "first_detected_at": "2026-12-02T16:18:14.737119+00:00",
       "followup_sent_at": "2026-12-03T16:33:29.455588+00:00",
       "last_outgoing_at": "2026-12-03T16:33:29.455614+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-02T16:18:14.737119+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -9193,7 +9214,7 @@
       "followup_message_id": "qd7611bsk100t0k5e8kxbsx3b18ks41s",
       "followup_sent_at": "2026-12-09T17:01:22.486131+00:00",
       "last_outgoing_at": "2026-12-09T17:01:22.486140+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-08T16:47:17.567056+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -9463,8 +9484,8 @@
         "qd7fy5dv4a93edkbc4dgfba6s98k8a93"
       ],
       "first_detected_at": "2026-12-01T16:49:32.873796+00:00",
-      "market_status_attempted_at": "2026-12-16T13:20:13.962889+00:00",
-      "market_status_checked_at": "2026-12-16T13:20:13.962889+00:00",
+      "market_status_attempted_at": "2026-12-16T15:55:48.561268+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "market_status_transitions": [
         {
           "at": "2026-12-02T16:48:16.717435+00:00",
@@ -9704,7 +9725,7 @@
       "followup_message_id": "qd7f2s9qaap2j0z0gt92qy5h098km6ft",
       "followup_sent_at": "2026-12-07T16:00:06.268670+00:00",
       "last_outgoing_at": "2026-12-07T16:00:06.268687+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-06T15:49:45.887395+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -10065,7 +10086,7 @@
       "followup_message_id": "qd73w4y6p4vp4ej5gs5z7b2as18m5zjc",
       "followup_sent_at": "2026-12-15T18:37:08.550680+00:00",
       "last_outgoing_at": "2026-12-15T18:37:08.550700+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-14T18:26:16.927242+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -10118,7 +10139,7 @@
       "first_detected_at": "2026-12-03T22:53:10.270953+00:00",
       "followup_sent_at": "2026-12-05T14:52:10.064391+00:00",
       "last_outgoing_at": "2026-12-05T14:52:10.064409+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-03T22:53:10.270953+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -10252,7 +10273,7 @@
       "bid_id": null,
       "budget_cents": 6000,
       "first_detected_at": "2026-12-07T23:59:54.710133+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-07T23:59:54.710133+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -10393,7 +10414,7 @@
       "followup_message_id": "qd767eh6wkn7m2696zh5vbcq6h8m3sfs",
       "followup_sent_at": "2026-12-14T13:45:45.056459+00:00",
       "last_outgoing_at": "2026-12-14T13:45:45.056476+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-13T13:41:05.155610+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -10529,7 +10550,7 @@
       "bid_id": null,
       "budget_cents": 2500,
       "first_detected_at": "2026-12-03T23:23:12.060076+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-03T23:23:12.060076+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -10564,6 +10585,26 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1793678248309
+      }
+    },
+    "mx79w9wzzhm0gh2q29zj8h65mh8m6nmw": {
+      "bid_amount_cents": null,
+      "bid_at": null,
+      "bid_id": null,
+      "budget_cents": 1700,
+      "first_detected_at": "2026-12-16T15:55:48.560674+00:00",
+      "observed_at": "2026-12-16T15:55:48.560674+00:00",
+      "owner_activity_status": null,
+      "platform_status": "open",
+      "posted_at": "2026-12-16T15:52:53.710000+00:00",
+      "posted_time_field": "created_at",
+      "sample_listing": false,
+      "source_fields": {
+        "budget_cents": 1700,
+        "created_at": 1797436373710,
+        "currency": "usd",
+        "status": "open",
+        "updated_at": 1797436523740
       }
     },
     "mx7a33yy2vkzbfcp6m8pbc7zg98jz972": {},
@@ -10897,7 +10938,7 @@
       "first_detected_at": "2026-12-04T02:58:43.161743+00:00",
       "followup_sent_at": "2026-12-05T03:10:03.582557+00:00",
       "last_outgoing_at": "2026-12-05T03:10:03.582572+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-04T02:58:43.161743+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -10961,7 +11002,7 @@
       "bid_id": null,
       "budget_cents": 75000,
       "first_detected_at": "2026-12-06T23:56:28.922310+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-06T23:56:28.922310+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -11758,7 +11799,7 @@
       "followup_message_id": "qd75rx1r0fdp8exg2qr7tzq0q18kgqt3",
       "followup_sent_at": "2026-12-05T22:33:24.771739+00:00",
       "last_outgoing_at": "2026-12-05T22:33:24.771756+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-04T22:08:38.555777+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -11910,7 +11951,7 @@
       "followup_message_id": "qd72ge7pv7azht2m2g7d9yjghn8m3873",
       "followup_sent_at": "2026-12-14T01:38:54.159252+00:00",
       "last_outgoing_at": "2026-12-14T01:38:54.159267+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-13T01:35:21.076397+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -11986,8 +12027,8 @@
       "first_detected_at": "2026-10-30T16:10:18.044175+00:00",
       "followup_sent_at": "2026-11-13T01:14:29.263040+00:00",
       "last_outgoing_at": "2026-11-13T01:14:29.263057+00:00",
-      "market_status_attempted_at": "2026-12-16T13:15:12.739662+00:00",
-      "market_status_checked_at": "2026-12-16T13:15:12.739662+00:00",
+      "market_status_attempted_at": "2026-12-16T15:55:48.561268+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "market_status_transitions": [
         {
           "at": "2026-12-08T02:00:32.363820+00:00",
@@ -12024,7 +12065,7 @@
       "bid_id": null,
       "budget_cents": 3500,
       "first_detected_at": "2026-12-04T06:19:13.438954+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-04T06:19:13.438954+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -12282,7 +12323,7 @@
       "bid_id": null,
       "budget_cents": 8500,
       "first_detected_at": "2026-12-04T00:48:36.418980+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-04T00:48:36.418980+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -12584,7 +12625,7 @@
       "first_detected_at": "2026-12-03T09:41:08.289578+00:00",
       "followup_sent_at": "2026-12-04T09:46:51.942033+00:00",
       "last_outgoing_at": "2026-12-04T09:46:51.942051+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-03T09:41:08.289578+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -12611,7 +12652,7 @@
       "bid_id": null,
       "budget_cents": 2500,
       "first_detected_at": "2026-12-08T18:12:42.814784+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-08T18:12:42.814784+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -12659,7 +12700,7 @@
       "followup_message_id": "qd7bmhpgnn4pjjz4bf37n823j58m01zq",
       "followup_sent_at": "2026-12-13T19:17:51.393503+00:00",
       "last_outgoing_at": "2026-12-13T19:17:51.393520+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-12T19:04:17.801353+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -12686,7 +12727,7 @@
       "bid_id": null,
       "budget_cents": 10000,
       "first_detected_at": "2026-12-09T08:29:50.070981+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-09T08:29:50.070981+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
@@ -12890,7 +12931,7 @@
       "first_detected_at": "2026-12-03T09:51:09.001362+00:00",
       "followup_sent_at": "2026-12-04T10:01:34.915697+00:00",
       "last_outgoing_at": "2026-12-04T10:01:34.915713+00:00",
-      "market_status_checked_at": "2026-12-16T15:50:47.979160+00:00",
+      "market_status_checked_at": "2026-12-16T15:55:48.561268+00:00",
       "observed_at": "2026-12-03T09:51:09.001362+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -13139,16 +13180,11 @@
   "last_bid_reconciliation": "2026-12-16T15:41:08.728302+00:00",
   "last_check": "2026-12-16T15:41:26.065173+00:00",
   "market_observation": {
-    "fetched_at": "2026-12-16T15:50:49.552566+00:00",
+    "fetched_at": "2026-12-16T15:55:50.419881+00:00",
     "last_open_count": 27,
-    "newest_created_at": "2026-12-16T15:36:10.428000+00:00"
+    "newest_created_at": "2026-12-16T15:52:53.710000+00:00"
   },
   "market_observation_history": [
-    {
-      "fetched_at": "2026-12-15T15:50:50.793409+00:00",
-      "last_open_count": 26,
-      "newest_created_at": "2026-12-14T18:24:10.122000+00:00"
-    },
     {
       "fetched_at": "2026-12-15T15:55:50.916647+00:00",
       "last_open_count": 26,
@@ -14583,6 +14619,11 @@
       "fetched_at": "2026-12-16T15:50:49.552566+00:00",
       "last_open_count": 27,
       "newest_created_at": "2026-12-16T15:36:10.428000+00:00"
+    },
+    {
+      "fetched_at": "2026-12-16T15:55:50.419881+00:00",
+      "last_open_count": 27,
+      "newest_created_at": "2026-12-16T15:52:53.710000+00:00"
     }
   ],
   "marketplaces": {
