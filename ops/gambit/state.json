@@ -3241,6 +3241,7 @@
       "mx724vg9tq7p4ct3608qsc2b918m77j8",
       "mx73920rd68r7efh8x8wcx36z18m1cd2",
       "mx74mech9v12ygeyj8aajahfhd8ke8jp",
+      "mx74rc0633ryvcz9nvaesw94ms8m7hmj",
       "mx75jwtcsnpazw6x2e9bekyman8m6ah3",
       "mx7616428mfhe5zsx4kphtd4hn8m27qs",
       "mx77a7aem1yn52sqj87316nbrh8kptzv",
@@ -8735,14 +8736,27 @@
     "mx74rc0633ryvcz9nvaesw94ms8m7hmj": {
       "bid_amount_cents": 1400,
       "bid_at": 1797445366254,
+      "bid_created_at": 1797445366254,
       "bid_id": "p1712fm1mj51200y3vkz9neb418m6y3p",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-16T18:22:46.497991+00:00",
+      "bid_updated_at": null,
       "budget_cents": 1700,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": null,
+        "message_count": 0,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [],
+      "conversation_evidence_backfilled_at": "2026-12-16T18:32:25.869436+00:00",
+      "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-16T18:22:17.918300+00:00",
       "observed_at": "2026-12-16T18:22:17.918300+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-16T18:20:42.345000+00:00",
       "posted_budget_cents": 1700,
@@ -13401,7 +13415,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzQsImNoZWNrcG9pbnRBdCI6MTc5NzQ0NTM0NjEyNn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzQsImNoZWNrcG9pbnRBdCI6MTc5NzQ0NTk0NTQzMn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -13453,8 +13467,8 @@
           8000
         ]
       },
-      "samples": 1726,
-      "updated_at": "2026-12-16T18:22:26.794522+00:00"
+      "samples": 1750,
+      "updated_at": "2026-12-16T18:32:35.898843+00:00"
     },
     "open_list": {
       "keys": [
@@ -13477,16 +13491,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 2499,
-      "updated_at": "2026-12-16T18:22:25.677761+00:00"
+      "samples": 2528,
+      "updated_at": "2026-12-16T18:32:24.964264+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-16T18:12:34.787783+00:00",
-  "last_check": "2026-12-16T18:22:46.514071+00:00",
+  "last_bid_reconciliation": "2026-12-16T18:32:35.915237+00:00",
+  "last_check": "2026-12-16T18:32:35.929935+00:00",
   "market_observation": {
     "fetched_at": "2026-12-16T18:32:20.337340+00:00",
+    "last_checked_at": "2026-12-16T18:32:24.964267+00:00",
     "last_open_count": 29,
-    "newest_created_at": "2026-12-16T18:20:42.345000+00:00"
+    "newest_created_at": "2026-12-16T18:20:42.345000+00:00",
+    "newest_posted_at": "2026-12-16T18:20:42.345000+00:00"
   },
   "market_observation_history": [
     {
@@ -15070,12 +15086,12 @@
       "status": "observed_public"
     },
     "opentask": {
-      "checked_at": "2026-12-16T17:32:23.997702+00:00",
+      "checked_at": "2026-12-16T18:32:24.307179+00:00",
       "status": "http_404"
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-16T17:32:24.332723+00:00",
+      "checked_at": "2026-12-16T18:32:24.462408+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -15135,286 +15151,286 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:32:12.467Z",
-          "fit": true,
-          "id": "0xfce8eb40abe76a10eefa8e7ce0ccb4dbb14ab446e19acb4f7333cd2df9e4fde6",
+          "expires_at": "2026-12-23T18:31:57.000Z",
+          "fit": false,
+          "id": "0x83a130a9b91bdd2f0f10ca1dfb81197799f425ea15092bc9c3157c44a09b4ea1",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:32:12.467Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:31:57.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-196. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:32:03.000Z",
-          "fit": true,
-          "id": "0x57cb9173af46df8c1f23242a210d70d403a38beedf2cd68c2091bb8d55618e3a",
+          "expires_at": "2026-12-23T18:31:21.000Z",
+          "fit": false,
+          "id": "0x5e939eca0a44ee79db876a32754cd338af6e2342d74f1e5945980c34ff33e947",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:32:03.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:31:21.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-195. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:31:53.000Z",
-          "fit": true,
-          "id": "0x894d6e4f0b8696d02b65dbf53811433f40a9b1634a39b23d83ce11209e1edc78",
+          "expires_at": "2026-12-23T18:30:56.000Z",
+          "fit": false,
+          "id": "0xc6a9aec1ab16af1ec5b1bdbd032825efb24852427972d4c7282bdde2f7930722",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:31:53.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:30:56.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-194. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:31:45.000Z",
-          "fit": true,
-          "id": "0x975e773cff46a2f31cba8dc2787a1898cf7f7a3f5762f5ce2d8aab5f786ce6d2",
+          "expires_at": "2026-12-23T18:30:00.000Z",
+          "fit": false,
+          "id": "0x9ff51028e23e40aefe7c2a07457d2ac124aa1363cb7219cf7441ca6f30bbc1d4",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:31:45.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:30:00.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-193. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:31:35.000Z",
-          "fit": true,
-          "id": "0x46af33b1c45b548ffd83d1016da1bf40475c95cd924d6425f66135e71e17f7f0",
+          "expires_at": "2026-12-23T18:29:29.000Z",
+          "fit": false,
+          "id": "0x9f5847debf913416c993eac13b75515526fa9939ab7e8cf52fa3382b455cfb74",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:31:35.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:29:29.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-192. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:31:26.000Z",
-          "fit": true,
-          "id": "0xa0ae029a5f4e6882aad24e02c6f1aef3495e869f501557c5e38b89e769ab18b0",
+          "expires_at": "2026-12-23T18:28:55.000Z",
+          "fit": false,
+          "id": "0x7f9d36fd055024b95c2831d2d21930311c80e5d83133ee0e62300dbf9e181413",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:31:26.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:28:55.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-191. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:31:17.000Z",
-          "fit": true,
-          "id": "0xf1b0655c25b963b76a959880ed08566b11c66f09e5b5c33bb1ac7b6c78938635",
+          "expires_at": "2026-12-23T18:28:30.000Z",
+          "fit": false,
+          "id": "0x67dc9cb5a751d56d9f8d85c385b4034329a5ad2357adfb9c29351475da7958a4",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:31:17.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:28:30.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-190. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:31:07.000Z",
-          "fit": true,
-          "id": "0x28c381ee57a2f73f6752d3da7d815f37929eb9f368468785a3c7220fbffa4286",
+          "expires_at": "2026-12-23T18:28:05.000Z",
+          "fit": false,
+          "id": "0xc3bdae8acee932e45e0690f6276029c4df0bebf5d86ae14a33bd77026b382b63",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:31:07.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:28:05.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-189. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:30:57.000Z",
-          "fit": true,
-          "id": "0xad527f0124f271b6266333b3a46d65cf453925ba5a903557332b6d376a86b142",
+          "expires_at": "2026-12-23T18:27:26.000Z",
+          "fit": false,
+          "id": "0xb1f41d40efc8dea0289509aa77230a622814a94d8ac1047fcbbd00f1c0ef5f57",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:30:57.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:27:26.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-188. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:30:48.000Z",
-          "fit": true,
-          "id": "0x73743c5d9e25db53c80a1072c23913f1c55f07a7aec43ecb4928e6678bd51bc4",
+          "expires_at": "2026-12-23T18:26:59.000Z",
+          "fit": false,
+          "id": "0xe8f2b8f673e9dceb89642d55bcff1cc397353a1b9ab00c5428d41d5d43338232",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:30:48.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:26:59.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-187. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:30:38.000Z",
-          "fit": true,
-          "id": "0x1da2e39327d27b4d7c61418d9628027976c3b0b0218a60a06e4a07f2655524f8",
+          "expires_at": "2026-12-23T18:26:30.000Z",
+          "fit": false,
+          "id": "0x7e8caa2560379e4386366d79f40bb87790a205ba9ca4d0bb50cac494749506aa",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:30:38.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:26:30.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-186. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:30:27.000Z",
-          "fit": true,
-          "id": "0x2ef72feb60ce3515c64e6285dfae6fddb305d9ad56027ef7a3fa281b231057a1",
+          "expires_at": "2026-12-23T18:26:03.000Z",
+          "fit": false,
+          "id": "0xc6d2ce8c679397464a4fb6899a9b8821d125eed816e6eb4363aaaa4bead3eb8a",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:30:27.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:26:03.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-185. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:29:45.000Z",
-          "fit": true,
-          "id": "0x68524ab1383801c4650778f6e3005e6074cd339220bc4269a3c373b7de395050",
+          "expires_at": "2026-12-23T18:25:35.000Z",
+          "fit": false,
+          "id": "0x921170e5f1e8b7ec71bfe16f059fa2ce6bce75f39a5f1147f5383337772b62c5",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:29:45.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:25:35.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-184. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:29:32.000Z",
-          "fit": true,
-          "id": "0xc43a163753a0a4ae5a3a55b6dbbd034b21387e5418d6ca89957c78512b809d63",
+          "expires_at": "2026-12-23T18:25:07.000Z",
+          "fit": false,
+          "id": "0xc869b8f56aa598a281d863b6135ed0e0e633ae77ce8d268cb1463f4697220b79",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:29:32.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:25:07.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-183. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:29:22.000Z",
-          "fit": true,
-          "id": "0x061f89f225beea691951ab3bd9af66fa632e53a2e59a3d73cb503bca9c67e6e3",
+          "expires_at": "2026-12-23T18:24:46.000Z",
+          "fit": false,
+          "id": "0xa6ceaf8cca692e568dab24eff5cb11f15145d10c3af160c32c4e2520c3e648c2",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:29:22.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:24:46.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-182. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:29:13.000Z",
-          "fit": true,
-          "id": "0x956e3ec4ac4b0170cc2ac5a264c8b6ccbce3e4e964038487b1ee23aaf8842c62",
+          "expires_at": "2026-12-23T18:24:18.000Z",
+          "fit": false,
+          "id": "0x5f77ce7584cec6946111e0ff0a28a35da2b0f38519e734ecc63144fffe579ba7",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:29:13.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:24:18.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-181. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:29:03.000Z",
-          "fit": true,
-          "id": "0x0c7cb23323c986fe603b640d485a2bed0a86fb88c6f7531110c5cd90bc123da9",
+          "expires_at": "2026-12-23T18:23:43.000Z",
+          "fit": false,
+          "id": "0x23f5ef558deeb792ece6c6a8954738498a107150534f1ff858832d8aa5a6b6a5",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:29:03.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:23:43.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-180. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:28:54.000Z",
-          "fit": true,
-          "id": "0xe65839854a799cf2ff981f6bde3fa73f1eeeea0eefc762ef7eb5f812b39ccbc6",
+          "expires_at": "2026-12-23T18:23:16.000Z",
+          "fit": false,
+          "id": "0x420db99621e752c03839c0c15516b6f05a9321e4b232651f5bc16b7b36acfed6",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:28:54.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:23:16.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-179. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:28:43.000Z",
-          "fit": true,
-          "id": "0xb1d3b4cf511df1c3424a6c11342a000bf7e5c735a195c2921c33104970ebf457",
+          "expires_at": "2026-12-23T18:22:42.000Z",
+          "fit": false,
+          "id": "0x2b92f589ddf687c206f5d83472ca8e679315ad8f83313ae5c56d75f4ee72218d",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:28:43.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:22:42.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-178. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T17:28:33.000Z",
+          "expires_at": "2026-12-23T18:22:23.000Z",
           "fit": true,
-          "id": "0xab9dc9afe94c7d7fa8aab88467b4507144d749cf0ad469519f08f8e31da70415",
+          "id": "0x5c3231ce1a22e74488344c05912b349057b288eeae269dd39eaf68926e83e1d1",
           "mode": "bounty",
-          "posted_at": "2026-12-16T17:28:33.000Z",
-          "reward_usd": 0.6,
+          "posted_at": "2026-12-16T18:22:23.000Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for PKAN (a rare dis",
+          "title": "Read one 4,000-year-old tablet into English (slot 887 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 20,
-      "new_suitable_7d": 20,
-      "new_suitable_reward_usd_7d": 12.0,
+      "new_seen_7d": 40,
+      "new_suitable_7d": 21,
+      "new_suitable_reward_usd_7d": 12.02,
       "open_count": 20,
       "seen": {
         "0x061f89f225beea691951ab3bd9af66fa632e53a2e59a3d73cb503bca9c67e6e3": {
@@ -15435,17 +15451,35 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x23f5ef558deeb792ece6c6a8954738498a107150534f1ff858832d8aa5a6b6a5": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x28c381ee57a2f73f6752d3da7d815f37929eb9f368468785a3c7220fbffa4286": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x2b92f589ddf687c206f5d83472ca8e679315ad8f83313ae5c56d75f4ee72218d": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x2ef72feb60ce3515c64e6285dfae6fddb305d9ad56027ef7a3fa281b231057a1": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x420db99621e752c03839c0c15516b6f05a9321e4b232651f5bc16b7b36acfed6": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x46af33b1c45b548ffd83d1016da1bf40475c95cd924d6425f66135e71e17f7f0": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -15459,6 +15493,30 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x5c3231ce1a22e74488344c05912b349057b288eeae269dd39eaf68926e83e1d1": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x5e939eca0a44ee79db876a32754cd338af6e2342d74f1e5945980c34ff33e947": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x5f77ce7584cec6946111e0ff0a28a35da2b0f38519e734ecc63144fffe579ba7": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x67dc9cb5a751d56d9f8d85c385b4034329a5ad2357adfb9c29351475da7958a4": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x68524ab1383801c4650778f6e3005e6074cd339220bc4269a3c373b7de395050": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -15471,11 +15529,35 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x7e8caa2560379e4386366d79f40bb87790a205ba9ca4d0bb50cac494749506aa": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x7f9d36fd055024b95c2831d2d21930311c80e5d83133ee0e62300dbf9e181413": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x83a130a9b91bdd2f0f10ca1dfb81197799f425ea15092bc9c3157c44a09b4ea1": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x894d6e4f0b8696d02b65dbf53811433f40a9b1634a39b23d83ce11209e1edc78": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x921170e5f1e8b7ec71bfe16f059fa2ce6bce75f39a5f1147f5383337772b62c5": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x956e3ec4ac4b0170cc2ac5a264c8b6ccbce3e4e964038487b1ee23aaf8842c62": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -15489,11 +15571,29 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x9f5847debf913416c993eac13b75515526fa9939ab7e8cf52fa3382b455cfb74": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x9ff51028e23e40aefe7c2a07457d2ac124aa1363cb7219cf7441ca6f30bbc1d4": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xa0ae029a5f4e6882aad24e02c6f1aef3495e869f501557c5e38b89e769ab18b0": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0xa6ceaf8cca692e568dab24eff5cb11f15145d10c3af160c32c4e2520c3e648c2": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0xab9dc9afe94c7d7fa8aab88467b4507144d749cf0ad469519f08f8e31da70415": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -15513,17 +15613,53 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0xb1f41d40efc8dea0289509aa77230a622814a94d8ac1047fcbbd00f1c0ef5f57": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xc3bdae8acee932e45e0690f6276029c4df0bebf5d86ae14a33bd77026b382b63": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xc43a163753a0a4ae5a3a55b6dbbd034b21387e5418d6ca89957c78512b809d63": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0xc6a9aec1ab16af1ec5b1bdbd032825efb24852427972d4c7282bdde2f7930722": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xc6d2ce8c679397464a4fb6899a9b8821d125eed816e6eb4363aaaa4bead3eb8a": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xc869b8f56aa598a281d863b6135ed0e0e633ae77ce8d268cb1463f4697220b79": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xe65839854a799cf2ff981f6bde3fa73f1eeeea0eefc762ef7eb5f812b39ccbc6": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0xe8f2b8f673e9dceb89642d55bcff1cc397353a1b9ab00c5428d41d5d43338232": {
+          "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0xf1b0655c25b963b76a959880ed08566b11c66f09e5b5c33bb1ac7b6c78938635": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -15539,8 +15675,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 20,
-      "suitable_open_reward_usd": 12.0
+      "suitable_open_count": 1,
+      "suitable_open_reward_usd": 0.02
     }
   },
   "operator_actions_done": {
