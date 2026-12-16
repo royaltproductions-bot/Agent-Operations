@@ -3089,3 +3089,15 @@ def test_field_census_survives_the_early_scan_market_observation():
     gambit.record_field_census(state, "open_list", {"_id": "b1", "funding_status": "funded"})
     gambit_early_scan.record_market_observation(state, [{"_id": "b1"}])
     assert state["field_census"]["open_list"]["payment_like"]["funding_status"] == ["funded"]
+
+
+def test_agent_market_observation_runs_from_scan_and_never_blocks_it():
+    state = {'bounties': {}, 'recent_outcomes': []}
+    with patch.dict(os.environ, {'GAMBIT_AGENT_MARKETS': 'opentask, taskmarket'}), \
+         patch.object(gambit.gambit_agent_markets, 'observe',
+                      side_effect=RuntimeError('boom')) as observe, \
+         patch.object(gambit, 'pages', side_effect=[[], []]), \
+         patch.object(gambit, 'relevant_events', return_value=([], None)):
+        assert gambit.scan(state)[-1] == []
+    observe.assert_called_once_with(state, ['opentask', 'taskmarket'])
+    assert state['recent_outcomes'][-1]['action'] == 'agent_market_observation_failed'
