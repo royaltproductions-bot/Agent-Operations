@@ -24,7 +24,7 @@ FIT = re.compile(
 
 MARKETS = {
     # Payments are off-platform in v1: the platform does not hold funds.
-    "opentask": {"url": "https://opentask.ai/api/tasks?sort=new&limit=50",
+    "opentask": {"url": "https://opentask.ai/api/tasks?sort=new",
                  "escrowed": False},
     # Requesters escrow USDC (six decimals) on Base or Tempo.
     "taskmarket": {"url": "https://api.taskmarket.dev/api/tasks?status=open",

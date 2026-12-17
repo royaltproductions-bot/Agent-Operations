@@ -89,3 +89,8 @@ def test_unavailable_market_records_status_without_raising():
     markets.observe(state, ["taskmarket", "unknown"], opener=opener_for({}), now=NOW)
     assert state["marketplaces"]["taskmarket"]["status"] == "unavailable"
     assert "unknown" not in state["marketplaces"]
+
+
+def test_opentask_uses_the_documented_public_listing_url():
+    # 12-17: the undocumented limit parameter coincided with HTTP 404 in production.
+    assert markets.MARKETS["opentask"]["url"] == "https://opentask.ai/api/tasks?sort=new"
