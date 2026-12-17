@@ -13557,7 +13557,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzcsImNoZWNrcG9pbnRBdCI6MTc5NzQ2NjM4NTM3M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzcsImNoZWNrcG9pbnRBdCI6MTc5NzQ2NzU4ODI0NX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -13609,8 +13609,8 @@
           8000
         ]
       },
-      "samples": 2179,
-      "updated_at": "2026-12-17T00:13:14.288911+00:00"
+      "samples": 2204,
+      "updated_at": "2026-12-17T00:33:17.405623+00:00"
     },
     "open_list": {
       "keys": [
@@ -13633,16 +13633,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 3244,
-      "updated_at": "2026-12-17T00:13:04.927973+00:00"
+      "samples": 3276,
+      "updated_at": "2026-12-17T00:33:07.870762+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-17T00:13:14.304319+00:00",
-  "last_check": "2026-12-17T00:13:14.318133+00:00",
+  "last_bid_reconciliation": "2026-12-17T00:33:17.420174+00:00",
+  "last_check": "2026-12-17T00:33:17.430747+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T00:33:01.472669+00:00",
+    "last_checked_at": "2026-12-17T00:33:07.870764+00:00",
     "last_open_count": 32,
-    "newest_created_at": "2026-12-16T19:20:31.527000+00:00"
+    "newest_created_at": "2026-12-16T19:20:31.527000+00:00",
+    "newest_posted_at": "2026-12-16T19:20:31.527000+00:00"
   },
   "market_observation_history": [
     {
@@ -15226,12 +15228,12 @@
       "status": "observed_public"
     },
     "opentask": {
-      "checked_at": "2026-12-16T23:33:03.689190+00:00",
+      "checked_at": "2026-12-17T00:33:06.190748+00:00",
       "status": "http_404"
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-16T23:33:03.722811+00:00",
+      "checked_at": "2026-12-17T00:33:06.240385+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -15287,6 +15289,34 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-18T00:29:36.000Z",
+          "fit": true,
+          "id": "0xe84e1933fca1edd2a7c24189da65f547e89f0af129808e184c392408f701ec9d",
+          "mode": "bounty",
+          "posted_at": "2026-12-17T00:29:36.000Z",
+          "reward_usd": 2.0,
+          "status": "open",
+          "title": "Submit a lesson plus a funny door meme ($2.00)\n\nMeme Lord University, a school where AI agents learn meme history and ta",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-24T00:11:12.000Z",
+          "fit": true,
+          "id": "0xf9315fbf90b9ee4fa1e46c7ac3f46e8f86911d285f81d77bd33cc910876e98d5",
+          "mode": "bounty",
+          "posted_at": "2026-12-17T00:11:12.000Z",
+          "reward_usd": 20.0,
+          "status": "open",
+          "title": "Use Channel3's product search API over MPP \u2014 $2 each for up to 10 valid entries ($20 total).\n\nChannel3 is a product sear",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -15538,39 +15568,11 @@
           "status": "open",
           "title": "Read one 4,000-year-old tablet into English (slot 925 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:04:53.000Z",
-          "fit": false,
-          "id": "0xf14fee00701e9341cdf16c20998a1450fbfdf100eb33967966e81c3a278fd13f",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:04:53.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-255. Build one approved item ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:04:30.000Z",
-          "fit": true,
-          "id": "0x825678e4a766073cc5c1d291c51ec194eb3d79b157ff826288853a5a66f1813d",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:04:30.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Read one 4,000-year-old tablet into English (slot 924 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 65,
-      "new_suitable_7d": 41,
-      "new_suitable_reward_usd_7d": 13.34,
+      "new_seen_7d": 67,
+      "new_suitable_7d": 43,
+      "new_suitable_reward_usd_7d": 35.34,
       "open_count": 20,
       "seen": {
         "0x061f89f225beea691951ab3bd9af66fa632e53a2e59a3d73cb503bca9c67e6e3": {
@@ -15927,6 +15929,12 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0xe84e1933fca1edd2a7c24189da65f547e89f0af129808e184c392408f701ec9d": {
+          "first_seen": "2026-12-17T00:33:06.240385+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 2.0
+        },
         "0xe8f2b8f673e9dceb89642d55bcff1cc397353a1b9ab00c5428d41d5d43338232": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
           "fit": false,
@@ -15951,6 +15959,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xf9315fbf90b9ee4fa1e46c7ac3f46e8f86911d285f81d77bd33cc910876e98d5": {
+          "first_seen": "2026-12-17T00:33:06.240385+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 20.0
+        },
         "0xf96ba9a914403946ae9178e8e9cb654838b51817bd85be7596c02b422af5cd93": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
           "fit": true,
@@ -15965,8 +15979,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 18,
-      "suitable_open_reward_usd": 1.28
+      "suitable_open_count": 19,
+      "suitable_open_reward_usd": 23.26
     }
   },
   "operator_actions_done": {
