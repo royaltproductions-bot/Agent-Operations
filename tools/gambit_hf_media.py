@@ -17,6 +17,7 @@ import urllib.request
 COMMERCIAL_LICENSES = frozenset({"apache-2.0", "mit"})
 TIMEOUT_SECONDS = 150
 LICENSE_TIMEOUT = 20
+CONNECT_TIMEOUT = 60
 DAILY_LIMIT_PER_SPACE = 8
 DAILY_LIMIT_TOTAL = 16
 BREAKER_FAILURES = 3
@@ -75,12 +76,17 @@ def _fetch_license(model):
     return str(license_name or "").lower()
 
 
-def _predict(spec, prompt):
+def _anonymous_client(space):
     from gradio_client import Client
     # Anonymous only: never forward a Hugging Face token even if one is set.
     for name in ("HF_TOKEN", "HUGGING_FACE_HUB_TOKEN", "HUGGINGFACE_TOKEN"):
         os.environ.pop(name, None)
-    client = Client(spec["space"], verbose=False)
+    return Client(space, verbose=False, analytics_enabled=False,
+                  httpx_kwargs={"timeout": CONNECT_TIMEOUT})
+
+
+def _predict(spec, prompt):
+    client = _anonymous_client(spec["space"])
     job = client.submit(api_name=spec["api_name"], **spec["args"](prompt))
     return job.result(timeout=TIMEOUT_SECONDS)
 

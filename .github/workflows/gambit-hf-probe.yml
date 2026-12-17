@@ -1,0 +1,61 @@
+name: Gambit HF Media Probe
+# HF media step 3: one anonymous call per allowlisted Space per day with a fixed
+# non-buyer prompt. Separate from the bidding worker; failures never affect it.
+on:
+  schedule:
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gambit-hf-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install probe dependencies
+        run: |
+          python3 -m pip install --disable-pip-version-check --quiet \
+            'gradio_client==2.7.2' pillow
+      - name: Restore probe history
+        run: |
+          git fetch --no-tags origin gambit-state
+          mkdir -p ops/gambit
+          git show origin/gambit-state:ops/gambit/hf_probe.json > ops/gambit/hf_probe.json \
+            || rm -f ops/gambit/hf_probe.json
+      - name: Probe allowlisted Spaces
+        env:
+          HF_TOKEN: ''
+        run: python3 -m tools.gambit_hf_probe ops/gambit/hf_probe.json hf-samples
+      - name: Save samples for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hf-samples
+          path: hf-samples/
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Persist probe history on gambit-state
+        run: |
+          set -euo pipefail
+          cp ops/gambit/hf_probe.json "$RUNNER_TEMP/hf_probe.json"
+          for attempt in 1 2 3 4; do
+            git fetch --no-tags origin gambit-state
+            rm -rf "$RUNNER_TEMP/state"
+            git worktree prune
+            git worktree add --detach "$RUNNER_TEMP/state" origin/gambit-state
+            cp "$RUNNER_TEMP/hf_probe.json" "$RUNNER_TEMP/state/ops/gambit/hf_probe.json"
+            cd "$RUNNER_TEMP/state"
+            git config user.name gambit-hf-probe
+            git config user.email ari-operations@agentmail.to
+            git add ops/gambit/hf_probe.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m 'Record Gambit HF media probe'
+            if git push origin HEAD:refs/heads/gambit-state; then exit 0; fi
+            cd "$GITHUB_WORKSPACE"
+            sleep $((attempt * 7))
+          done
+          exit 1

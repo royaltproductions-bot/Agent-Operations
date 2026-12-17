@@ -116,6 +116,7 @@ class HFMediaTests(unittest.TestCase):
             hf._predict(hf.SPACES["flux_schnell"], "p")
         self.assertIsNone(seen["token"])
         self.assertNotIn("hf_token", seen["kwargs"])
+        self.assertNotIn("token", seen["kwargs"])
         self.assertEqual(hf.TIMEOUT_SECONDS, seen["timeout"])
 
     def test_prompts_name_no_people(self):
