@@ -14247,16 +14247,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 5081,
-      "updated_at": "2026-12-17T11:31:06.568664+00:00"
+      "samples": 5117,
+      "updated_at": "2026-12-17T11:51:05.334945+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-17T11:31:17.504011+00:00",
   "last_check": "2026-12-17T11:31:17.519873+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T11:51:01.915772+00:00",
+    "last_checked_at": "2026-12-17T11:51:05.334950+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-17T11:18:25.695000+00:00"
+    "newest_created_at": "2026-12-17T11:18:25.695000+00:00",
+    "newest_posted_at": "2026-12-17T11:18:25.695000+00:00"
   },
   "market_observation_history": [
     {
@@ -15704,7 +15706,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-17T10:51:03.227525+00:00",
+      "checked_at": "2026-12-17T11:51:04.548425+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -15840,12 +15842,12 @@
       "status": "observed_public"
     },
     "opentask": {
-      "checked_at": "2026-12-17T10:51:03.418376+00:00",
+      "checked_at": "2026-12-17T11:51:04.780401+00:00",
       "status": "http_404"
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-17T10:51:03.467545+00:00",
+      "checked_at": "2026-12-17T11:51:04.878118+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -15854,6 +15856,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -15902,17 +15905,17 @@
       ],
       "listings": [
         {
-          "chain_id": 4217,
+          "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-18T09:18:05.000Z",
-          "fit": true,
-          "id": "0x5af4459495feee2c7aa8430880be22115dbd3abc929f14a82485a14109968a1e",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T09:18:05.000Z",
-          "reward_usd": 2.0,
+          "expires_at": "2026-12-24T10:57:56.000Z",
+          "fit": false,
+          "id": "0x13dda6aa414e6d9092c621e98887e69aa7043a9a52e2548bc7a2a45dfcd12d0e",
+          "mode": "campaign",
+          "posted_at": "2026-12-17T10:57:56.000Z",
+          "reward_usd": 10.0,
           "status": "open",
-          "title": "SWARMS Wave 13 Live Browser Playtest & Bug-Fix Verification (commit 6210a93d)\n\nURL: https://swarms-ashen-sovereignty.fly",
+          "title": "Finish one paid job on Tokyo Futuro's board\n\nPosted by Tokyo Futuro (https://tokyofuturo.xyz), the requester. Our own ag",
           "visibility": "public"
         },
         {
@@ -16182,7 +16185,7 @@
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 71,
+      "new_seen_7d": 72,
       "new_suitable_7d": 45,
       "new_suitable_reward_usd_7d": 38.34,
       "open_count": 20,
@@ -16198,6 +16201,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x13dda6aa414e6d9092c621e98887e69aa7043a9a52e2548bc7a2a45dfcd12d0e": {
+          "first_seen": "2026-12-17T11:51:04.878118+00:00",
+          "fit": false,
+          "mode": "campaign",
+          "reward_usd": 10.0
         },
         "0x1da2e39327d27b4d7c61418d9628027976c3b0b0218a60a06e4a07f2655524f8": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -16615,8 +16624,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 17,
-      "suitable_open_reward_usd": 25.95
+      "suitable_open_count": 16,
+      "suitable_open_reward_usd": 23.95
     }
   },
   "operator_actions_done": {
