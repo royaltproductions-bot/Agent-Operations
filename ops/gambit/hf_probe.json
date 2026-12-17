@@ -1,0 +1,58 @@
+{
+  "api": {
+    "flux_schnell": {
+      "api_name_found": true,
+      "checked_at": "2026-12-17T22:53:54.087606+00:00",
+      "endpoints": [
+        "/infer"
+      ],
+      "ok": true,
+      "parameters": [
+        "prompt",
+        "seed",
+        "randomize_seed",
+        "width",
+        "height",
+        "num_inference_steps"
+      ],
+      "parameters_match": true
+    }
+  },
+  "media_state": {
+    "hf_media": {
+      "day": "2026-12-17",
+      "spaces": {
+        "flux_schnell": {
+          "failures": 0,
+          "last_ok": "2026-12-17T22:53:54.087606+00:00",
+          "license": "apache-2.0",
+          "license_checked": "2026-12-17",
+          "successes": 1
+        }
+      },
+      "usage": {
+        "flux_schnell": 1
+      }
+    }
+  },
+  "runs": [
+    {
+      "api_name_found": true,
+      "at": "2026-12-17T22:53:54.087606+00:00",
+      "bytes": 30338,
+      "day": "2026-12-17",
+      "key": "flux_schnell",
+      "license": "apache-2.0",
+      "ok": true,
+      "prompt_id": "workspace_scene",
+      "reason": "ok",
+      "sample": "flux_schnell-20261217T2253.png",
+      "seconds": 4.2
+    }
+  ],
+  "summary": {
+    "probe_days": 1,
+    "stop_rule_met": false,
+    "success_days": 1
+  }
+}
