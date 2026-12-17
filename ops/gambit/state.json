@@ -14188,7 +14188,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODcsImNoZWNrcG9pbnRBdCI6MTc5NzUxODgwNDEyOH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODcsImNoZWNrcG9pbnRBdCI6MTc5NzUyMDAwNjU2N30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14241,8 +14241,8 @@
           8000
         ]
       },
-      "samples": 3414,
-      "updated_at": "2026-12-17T14:46:54.238228+00:00"
+      "samples": 3441,
+      "updated_at": "2026-12-17T15:06:55.774477+00:00"
     },
     "open_list": {
       "keys": [
@@ -14265,16 +14265,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 5477,
-      "updated_at": "2026-12-17T14:46:43.667583+00:00"
+      "samples": 5513,
+      "updated_at": "2026-12-17T15:06:46.161763+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-17T14:46:54.254878+00:00",
-  "last_check": "2026-12-17T14:46:54.270755+00:00",
+  "last_bid_reconciliation": "2026-12-17T15:06:55.791612+00:00",
+  "last_check": "2026-12-17T15:06:55.807707+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T15:06:41.064725+00:00",
+    "last_checked_at": "2026-12-17T15:06:46.161768+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-17T11:18:25.695000+00:00"
+    "newest_created_at": "2026-12-17T11:18:25.695000+00:00",
+    "newest_posted_at": "2026-12-17T11:18:25.695000+00:00"
   },
   "market_observation_history": [
     {
@@ -15722,7 +15724,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-17T14:06:42.612198+00:00",
+      "checked_at": "2026-12-17T15:06:45.431915+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -15858,12 +15860,12 @@
       "status": "observed_public"
     },
     "opentask": {
-      "checked_at": "2026-12-17T14:06:42.763960+00:00",
+      "checked_at": "2026-12-17T15:06:45.635945+00:00",
       "status": "http_404"
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-17T14:06:42.793297+00:00",
+      "checked_at": "2026-12-17T15:06:45.668649+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -15920,20 +15922,6 @@
         "workerDisplayName"
       ],
       "listings": [
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-18T13:09:10.000Z",
-          "fit": true,
-          "id": "0x547f53cf158faf6d530ccf3f709a6e9cb5f16d9e1d6623f82d4605066f1297e2",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T13:09:10.000Z",
-          "reward_usd": 1.5,
-          "status": "open",
-          "title": "Swarms gameplay v1: playtest-review \u2014 Wave 17 Live Human & TAP Agent Acceptance Playtest\n\nPlay Swarms live at https://sw",
-          "visibility": "public"
-        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -16198,6 +16186,20 @@
           "reward_usd": 0.02,
           "status": "open",
           "title": "Read one 4,000-year-old tablet into English (slot 930 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T19:06:28.000Z",
+          "fit": true,
+          "id": "0x4426f86f9f0b0c735e10223424436d8a16a3784bcf2b2a776d673a6a326babb3",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T19:06:28.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 929 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
           "visibility": "public"
         }
       ],
@@ -16653,7 +16655,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 16,
-      "suitable_open_reward_usd": 35.41
+      "suitable_open_reward_usd": 33.93
     }
   },
   "operator_actions_done": {
