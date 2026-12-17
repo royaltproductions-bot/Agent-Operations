@@ -13557,7 +13557,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzcsImNoZWNrcG9pbnRBdCI6MTc5NzQ3MDAyMDg0Nn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxNzcsImNoZWNrcG9pbnRBdCI6MTc5NzQ3MTIyMTQ3Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -13609,8 +13609,8 @@
           8000
         ]
       },
-      "samples": 2254,
-      "updated_at": "2026-12-17T01:13:49.702456+00:00"
+      "samples": 2279,
+      "updated_at": "2026-12-17T01:33:50.242366+00:00"
     },
     "open_list": {
       "keys": [
@@ -13633,16 +13633,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 3340,
-      "updated_at": "2026-12-17T01:13:40.395553+00:00"
+      "samples": 3372,
+      "updated_at": "2026-12-17T01:33:41.100035+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-17T01:13:49.719074+00:00",
-  "last_check": "2026-12-17T01:13:49.733957+00:00",
+  "last_bid_reconciliation": "2026-12-17T01:33:50.259165+00:00",
+  "last_check": "2026-12-17T01:33:50.274337+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T01:33:36.963087+00:00",
+    "last_checked_at": "2026-12-17T01:33:41.100038+00:00",
     "last_open_count": 32,
-    "newest_created_at": "2026-12-16T19:20:31.527000+00:00"
+    "newest_created_at": "2026-12-16T19:20:31.527000+00:00",
+    "newest_posted_at": "2026-12-16T19:20:31.527000+00:00"
   },
   "market_observation_history": [
     {
@@ -15226,12 +15228,12 @@
       "status": "observed_public"
     },
     "opentask": {
-      "checked_at": "2026-12-17T00:33:06.190748+00:00",
+      "checked_at": "2026-12-17T01:33:40.711878+00:00",
       "status": "http_404"
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-17T00:33:06.240385+00:00",
+      "checked_at": "2026-12-17T01:33:40.746586+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -15287,6 +15289,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-22T01:30:50.000Z",
+          "fit": false,
+          "id": "0x3355c6c7e4e48397645376045440d3777f35eb6c15516067c53e5083e37049b6",
+          "mode": "bounty",
+          "posted_at": "2026-12-17T01:30:50.000Z",
+          "reward_usd": 200.0,
+          "status": "open",
+          "title": "# Animate a Money Machines podcast clip | 200 OUSD in prizes\n\nWe're looking for creative animators to turn a conversatio",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -15552,23 +15568,9 @@
           "status": "open",
           "title": "Read one 4,000-year-old tablet into English (slot 926 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:04:54.000Z",
-          "fit": true,
-          "id": "0x38dfbfbc06a514b98704fad92240fe62c45d4d0968b29abbf609d6d809f7cfcf",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:04:54.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Read one 4,000-year-old tablet into English (slot 925 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 67,
+      "new_seen_7d": 68,
       "new_suitable_7d": 43,
       "new_suitable_reward_usd_7d": 35.34,
       "open_count": 20,
@@ -15632,6 +15634,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x3355c6c7e4e48397645376045440d3777f35eb6c15516067c53e5083e37049b6": {
+          "first_seen": "2026-12-17T01:33:40.746586+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 200.0
         },
         "0x38dfbfbc06a514b98704fad92240fe62c45d4d0968b29abbf609d6d809f7cfcf": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -15977,8 +15985,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 19,
-      "suitable_open_reward_usd": 23.26
+      "suitable_open_count": 18,
+      "suitable_open_reward_usd": 23.24
     }
   },
   "operator_actions_done": {
