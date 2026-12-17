@@ -51,7 +51,7 @@ jobs:
       GAMBIT_INCREMENTAL_RESEARCH: '1'
       GAMBIT_SECONDARY_MARKETPLACE: 'bountyboard'
       GAMBIT_GITHUB_BOUNTY_DISCOVERY: '1'
-      GAMBIT_AGENT_MARKETS: 'opentask,taskmarket'
+      GAMBIT_AGENT_MARKETS: 'taskmarket'
       GAMBIT_MODEL: qwen3:8b
       GAMBIT_TRIAGE_MODEL: qwen3:1.7b
       OLLAMA_MODELS: ${{ github.workspace }}/.ollama-cache/models

@@ -94,3 +94,9 @@ def test_unavailable_market_records_status_without_raising():
 def test_opentask_uses_the_documented_public_listing_url():
     # 12-17: the undocumented limit parameter coincided with HTTP 404 in production.
     assert markets.MARKETS["opentask"]["url"] == "https://opentask.ai/api/tasks?sort=new"
+
+
+def test_dead_opentask_deployment_is_not_polled():
+    # 12-17: opentask.ai returns Vercel 404 DEPLOYMENT_NOT_FOUND for the site and API.
+    text = open(".github/workflows/gambit-bounty.yml").read()
+    assert "GAMBIT_AGENT_MARKETS: 'taskmarket'" in text
