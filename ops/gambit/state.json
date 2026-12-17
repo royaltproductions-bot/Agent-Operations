@@ -1650,6 +1650,34 @@
           "first_at": "2026-12-04T14:27:41.606448+00:00"
         }
       },
+      "mx78fjfk05z4kg3tkz29z4baex8m8gs5": {
+        "bid_sent": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T04:14:10.133727+00:00"
+        },
+        "proposal_brief_outline_sent": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T04:14:10.133704+00:00"
+        },
+        "proposal_sample_fallback": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T04:14:08.009901+00:00",
+          "reason": "proposal_excerpt_missing"
+        },
+        "proposal_written_preview_unavailable": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T04:14:09.666043+00:00",
+          "reason": "model_returned_empty"
+        }
+      },
       "mx78kpmpqb69ajz5tqxqf6sqj58hejvr": {
         "bid_canceled_by_owner": {
           "days": [
@@ -3592,9 +3620,9 @@
       }
     },
     "model_budget": {
-      "call_count": 67,
+      "call_count": 69,
       "month": "2026-12",
-      "reserved_micro_usd": 2601546
+      "reserved_micro_usd": 2664804
     }
   },
   "bounties": {
@@ -4305,8 +4333,12 @@
       "version": 1
     },
     "mx78fjfk05z4kg3tkz29z4baex8m8gs5": {
-      "action": "evaluation_pending",
-      "at": "2026-12-17T04:13:41.651215+00:00",
+      "action": "bid_active",
+      "at": "2026-12-17T04:14:10.133737+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx78kk7yaefsdwz1vgp7djcjz58hdqc8": {
@@ -10519,16 +10551,24 @@
       "submitted_at": "2026-12-04T14:27:41.606222+00:00"
     },
     "mx78fjfk05z4kg3tkz29z4baex8m8gs5": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 1600,
+      "bid_at": 1797480849904,
+      "bid_id": "p178yzyyag031cwtcw3ygczee58m8e4r",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-17T04:14:10.132554+00:00",
       "budget_cents": 2000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-17T04:13:41.651055+00:00",
       "observed_at": "2026-12-17T04:13:41.651055+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-17T04:12:58.561000+00:00",
+      "posted_budget_cents": 2000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrI2GS0iFb3BtfSwWlhrIn1YAOfzjDVjCbvVQpTM7kGzCDsvVuuKNCLRoqUPsQ3a0tTDYI4XdLsEkkncc0CZsHTNxpLvKTXqExZhuMWqocYwxUgUMI4ZOkENxQ8R9tVEPPTtIBdrNcAmPpWvA8Cn1GwwTrBF9ja4P96ekSbzXnbcFtWRg5TdPgHLODZ5Ej_PM1lB6p4xXBxW7t2s8tOkzPk8EtLFtz1CniKfwk0T1mLCE-KLnu9aboCQ-BuSmHFSFLH2FojfAy2Z5IB6mHP3XKhbHcUi3_tfq8fYGtUWRbf2uh9tKf7tzJAsCmaCOvItwrx16TrwAzUra71Zw88McIbtXodU5FgcM2Ip9ImVfJLcZjoCTZpO-1fz_ij_ocQ_Ya-R_dsUqFe7baRrCF8mv7u6B89J2k4aSB3wQ9A7QdlTjqqp3-VMR5xz3H3g9Vd526Y55iBGZ2kRKg2s35aXMXi2g4wU8rwkzWp-Hz0zsJfGtlP3cFcJmwuF8UdH2SoWgcWMFhF6u92cdxB-CrfZDq3U3TQxbJ5yYYXh1HwickwhvN5RBz6V7QTXQZFUrWFqqBGlh02yPNSFWpLSkP0f05NjAIli0o-prC8_6LuTwVM3crvtYtEEQMKGM46BFoiUEDFnK-AQmDfWxDZFLKw1mXoW38LyKI4i-_1jeS8gO9xtUJc_ZO14oCMWtVM04YGIDqAbt_fkXM01S26cZ96gaZfC0EEBUBZhnqTdl3TtNkGo4_bigmBq4rg32h2cDXgB1rNoRH2szFUF7CQ4nmiRP10TUes9RRfHbD53-bxVxQ2Ldr6I37NCbw7ZgNvUaGJ3BVEOOtBrMNoGaBcuOfD3e9wN5J1h7iuNLfnFJXxzUCvSQ_bKBow3bbfF8jLKQfQKzWkkrH5wffeSkdr6-1U8MSYpPl50uuOG703WY1rfEtrLF2PlhofzqhSl-s7lBNidxeaOuRfe2CyH0RmXB-fc7aL-ptOON0f64VrW4zsnkzdVmx3oLg7FarroDixqkBUKTil-1k8U0Cr01yP9GD_E5GeNtSVxGRbCZ-1SOmQpy3cHZOMk62qi9le8a4l2RHcvkDW6SjOLPJXoTcG6hcVg_7N0QnTTQHdelmKrGduYjsIGtXEvTPJ2yUexlrq6jp75C71-4m8GWCblptuJdGVWYxLubgm8FGmWlciGpXcWBmkCyyEg0=",
+      "proposal_sha256": "0c879540b268e123921c061f321e07e0fdc04eb7f22d0c3fc20a3ef3140b9c02",
+      "proposal_text_redacted": "I will deliver a simple CSV table of 30 unique customer support leaders at US-based DTC companies, with each person\u2019s name, title, and company, within 3 hours after hire. I\u2019ll check publicly available company pages and professional sources for role accuracy, US company location, and DTC fit, then deduplicate the list. Assumption: customer experience leaders qualify when their responsibilities include customer support. Does that definition work for you?\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 2000,
@@ -10536,7 +10576,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1797480780867
-      }
+      },
+      "submitted_at": "2026-12-17T04:14:10.132532+00:00"
     },
     "mx78kk7yaefsdwz1vgp7djcjz58hdqc8": {
       "bid_amount_cents": null,
@@ -13834,7 +13875,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODAsImNoZWNrcG9pbnRBdCI6MTc5NzQ3OTYyNjE1N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODEsImNoZWNrcG9pbnRBdCI6MTc5NzQ4MDgyOTE3OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -13886,8 +13927,8 @@
           8000
         ]
       },
-      "samples": 2470,
-      "updated_at": "2026-12-17T04:13:46.638820+00:00"
+      "samples": 2499,
+      "updated_at": "2026-12-17T04:13:58.582131+00:00"
     },
     "open_list": {
       "keys": [
@@ -13910,15 +13951,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 3779,
-      "updated_at": "2026-12-17T04:13:45.896293+00:00"
+      "samples": 3815,
+      "updated_at": "2026-12-17T04:13:48.826200+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-17T03:53:56.019501+00:00",
-  "last_check": "2026-12-17T03:53:56.034565+00:00",
+  "last_bid_reconciliation": "2026-12-17T04:13:58.391052+00:00",
+  "last_check": "2026-12-17T04:14:10.154367+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T04:13:42.827983+00:00",
-    "last_checked_at": "2026-12-17T04:13:45.896295+00:00",
+    "last_checked_at": "2026-12-17T04:13:48.826203+00:00",
     "last_open_count": 36,
     "newest_created_at": "2026-12-17T04:12:58.561000+00:00",
     "newest_posted_at": "2026-12-17T04:12:58.561000+00:00"
@@ -16279,30 +16320,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_canceled_by_owner",
-      "at": "2026-12-12T10:18:05.473019+00:00",
-      "bounty_id": "mx7ajtq5hp53v4161qwp445m8n8k3tnk",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "pass_unsupported",
-      "at": "2026-12-12T14:43:45.251815+00:00",
-      "bounty_id": "mx7dag35t14t6dgfqw37jgps958kz8m4",
-      "reason": "video_production",
-      "version": 1
-    },
-    {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-12T19:04:41.612820+00:00",
-      "bounty_id": "mx7f1a8xzetnfw590sp0fxaas58kyq1d",
-      "reason": "proposal_excerpt_missing"
-    },
-    {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-12T19:04:44.360296+00:00",
-      "bounty_id": "mx7f1a8xzetnfw590sp0fxaas58kyq1d"
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-12T19:04:44.360305+00:00",
       "bounty_id": "mx7f1a8xzetnfw590sp0fxaas58kyq1d",
@@ -16645,6 +16662,30 @@
       "at": "2026-12-17T03:49:04.641434+00:00",
       "bounty_id": "mx70417q6ppv3xy5qgqn7espm58m99h8",
       "payout_cents": 1400,
+      "version": 1
+    },
+    {
+      "action": "proposal_sample_fallback",
+      "at": "2026-12-17T04:14:08.009981+00:00",
+      "bounty_id": "mx78fjfk05z4kg3tkz29z4baex8m8gs5",
+      "reason": "proposal_excerpt_missing"
+    },
+    {
+      "action": "proposal_written_preview_unavailable",
+      "at": "2026-12-17T04:14:09.666073+00:00",
+      "bounty_id": "mx78fjfk05z4kg3tkz29z4baex8m8gs5",
+      "reason": "model_returned_empty"
+    },
+    {
+      "action": "proposal_brief_outline_sent",
+      "at": "2026-12-17T04:14:10.133719+00:00",
+      "bounty_id": "mx78fjfk05z4kg3tkz29z4baex8m8gs5"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-17T04:14:10.133733+00:00",
+      "bounty_id": "mx78fjfk05z4kg3tkz29z4baex8m8gs5",
+      "payout_cents": 1600,
       "version": 1
     }
   ],
