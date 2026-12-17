@@ -1153,6 +1153,34 @@
           "first_at": "2026-11-06T05:39:08.159509+00:00"
         }
       },
+      "mx76cq96gm54xj7t9vtxr37wns8m9sv7": {
+        "bid_sent": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T16:48:11.611730+00:00"
+        },
+        "proposal_brief_outline_sent": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T16:48:11.611716+00:00"
+        },
+        "proposal_sample_fallback": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T16:48:09.165891+00:00",
+          "reason": "proposal_excerpt_missing"
+        },
+        "proposal_written_preview_unavailable": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T16:48:11.171399+00:00",
+          "reason": "model_returned_empty"
+        }
+      },
       "mx76jjpeg790qt573r0ecnz8h98kbdqz": {
         "bid_canceled_by_owner": {
           "days": [
@@ -3710,9 +3738,9 @@
       }
     },
     "model_budget": {
-      "call_count": 74,
+      "call_count": 76,
       "month": "2026-12",
-      "reserved_micro_usd": 2824150
+      "reserved_micro_usd": 2889218
     }
   },
   "bounties": {
@@ -4208,8 +4236,12 @@
       "version": 1
     },
     "mx76cq96gm54xj7t9vtxr37wns8m9sv7": {
-      "action": "evaluation_pending",
-      "at": "2026-12-17T16:47:33.051235+00:00",
+      "action": "bid_active",
+      "at": "2026-12-17T16:48:11.611736+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx76gtbb7dghan9k5p4aweqwa58hbeqc": {
@@ -9719,16 +9751,24 @@
       }
     },
     "mx76cq96gm54xj7t9vtxr37wns8m9sv7": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 500,
+      "bid_at": 1797526091405,
+      "bid_id": "p172qr3kgg93322z9fxta6jwz18m8669",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-17T16:48:11.611005+00:00",
       "budget_cents": 500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-17T16:47:33.051067+00:00",
       "observed_at": "2026-12-17T16:47:33.051067+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-17T16:46:58.353000+00:00",
+      "posted_budget_cents": 500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrJBJLPAZ7xgIH3vkFEkW6jHFKb9j6Z5yv5fRGGWStfY5DTMDGOGO35pPOXiZgsdCNZ3w2fgAfW8p2RZizGXdWoaAhpHTdRPIIx8lQmfbkBnxmASSeBTBpDAnfRddnHypkaBiFfeuvN7qA-Mq49__JZhMu93HpiQYkAGfDssMvmKzDc0bM702KXkrnEBLxzOw_cm18GeDGc6SeXhYeWzKhgrv1BhEKjCWsqwPx9YrDgZ4rq-ISoI7Xnm_fmnU8HOBuxDZC-4kvYzhCkykEMyrMUrjxQxl0AIhjeuxkxgYyhbZ_d0ikDWVKqXiaSJ8VO5ajex0co_JNYfq4_ZztLMZepaEec0yh_aTW3EdDYXm2Lgs_7rkgtxQ8qRsfSL0An-Cjqy54hFsQXHGXWTUHpXjBFEmm9vSrn5Npvzhsb6d3Zs_DSj6OAXX_nfAwsxdDa-MFzV31mVXbZR6G4dIYJFIvT5he7MvLiCa5MYwbncWP0Nw1YvaH51jJE51UyZPCEz2EWWVCzNDwm89CnfoS-4WtMFvlbTwarLtl4_qYK0Un7IdtVR6TcJMZtQXRrZIVEMZqBwdVqkJDDPp808Qx3pMXspC1yoXlYSnn3D-wGNnq9mdnVsi7rXHj2gVBJJjeKjxP_n6gWpxgLYDEHC5WY8xJMVb0O40HDo6S6RSxJdZJrvwjOsLttFIZFSlo6ZRW4QYWWLLAE7F7rQeVRv9e3UVwWSKglrQJ_nCqbOR37frMcVrcive_4Y3clMMBeS-bvGluWU_ECnGVvqlZyNYz5UJU36d2loXY4do4KuvSQ7sj0CQxpVpjziQGHbFmZ5jCGDOQHTheFfcQWcL12ag5whLf31poLJ6vy2tqyl3inSBRH0kos-cwNmnKl_LnQ3YUyR_e4nNM8yjOn6I9H7B8sgMdqAgCdTXJEOvBUVCTcAVoQYG2h7PWAMRppcwlYtoNr1MxER6lpdyX6KHl3kceHqp1GY8xfgrWJcSCRGDIYPECRyW05av7VDwbN7XqMDwnLgAm7TnPxKN3WTLb5bkPWe9g9agvZt8VN02f2OJYKQ2iuao1EqmglCE_k85NNdP50D1R0uFSmVkcMnHrzT0qV2A6ATqwPd8_5bqIX5TKRaTdWcMAIgrPhm3cSJ7dsmAZtMQMEpoRL0denoXU88bKVPhL6iP0rIPXTzRklBMbAw7eGDVATUyHtrdzZAeyx4ioFuYGuL9BE1CGTSwYs9EfVGUFbwC0P7Q1OjMYW5fdT6xgT2dsfb_h2MS-vDGN94_2eBu2DTrqk1Zcrp3oAgekqAzEjMzRsZTtnK45lPwGpgrLfK4NnFsdpb-u5qz0DOq-NmnDsXH8Esq0V1m51U0pDlvB2WAPNqF8-oHrES3lmf0ImUAIzo8oXxEknGD3g2qraUbuv-PK4YAESFEubpofXriufeHHOmVT8nXCy8ddacLJi3xN6YQ=",
+      "proposal_sha256": "acffe72d5d9ae4f5457242ac5af7fb519bb2b5e0c8218d354a46190840769773",
+      "proposal_text_redacted": "I will deliver a concise, structured text report covering India, the US, then the worldwide landscape within 48 hours after hire. It will include linked company profiles, offerings, customers served, return-risk relevance, and an assessment of merchant-specific versus cross-merchant consumer scoring. I will separate direct prediction/scoring vendors from adjacent return-cost tools, deduplicate companies, explain geographic counts and estimation limits, and check material claims against public sources. Assumption: geography follows company headquarters; worldwide totals include India and the US. Would you prefer a different geographic counting basis?\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -9736,7 +9776,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1797526021077
-      }
+      },
+      "submitted_at": "2026-12-17T16:48:11.610984+00:00"
     },
     "mx76gtbb7dghan9k5p4aweqwa58hbeqc": {
       "bid_amount_cents": null,
@@ -14236,7 +14277,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODcsImNoZWNrcG9pbnRBdCI6MTc5NzUyNDg2MDA1OH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODgsImNoZWNrcG9pbnRBdCI6MTc5NzUyNjA2MDQyNX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14289,8 +14330,8 @@
           8000
         ]
       },
-      "samples": 3551,
-      "updated_at": "2026-12-17T16:47:37.949543+00:00"
+      "samples": 3579,
+      "updated_at": "2026-12-17T16:47:49.857116+00:00"
     },
     "open_list": {
       "keys": [
@@ -14313,15 +14354,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 5766,
-      "updated_at": "2026-12-17T16:47:37.096764+00:00"
+      "samples": 5803,
+      "updated_at": "2026-12-17T16:47:40.040352+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-17T16:27:52.405813+00:00",
-  "last_check": "2026-12-17T16:27:52.416453+00:00",
+  "last_bid_reconciliation": "2026-12-17T16:47:49.582559+00:00",
+  "last_check": "2026-12-17T16:48:11.623208+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T16:47:34.372731+00:00",
-    "last_checked_at": "2026-12-17T16:47:37.096767+00:00",
+    "last_checked_at": "2026-12-17T16:47:40.040355+00:00",
     "last_open_count": 37,
     "newest_created_at": "2026-12-17T16:46:58.353000+00:00",
     "newest_posted_at": "2026-12-17T16:46:58.353000+00:00"
@@ -16719,31 +16760,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "evaluation_retry_scheduled",
-      "at": "2026-12-14T06:30:29.357847+00:00",
-      "bounty_id": "mx701qffk39j39p3ehmcjvgmsn8m2f1x",
-      "reason": "openai_incomplete_output",
-      "retry_count": 1
-    },
-    {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-14T06:34:54.208185+00:00",
-      "bounty_id": "mx701qffk39j39p3ehmcjvgmsn8m2f1x",
-      "preview_status": "need_information",
-      "reason": "proposal_preview_not_ready"
-    },
-    {
-      "action": "proposal_written_preview_unavailable",
-      "at": "2026-12-14T06:34:56.216658+00:00",
-      "bounty_id": "mx701qffk39j39p3ehmcjvgmsn8m2f1x",
-      "reason": "model_returned_empty"
-    },
-    {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-14T06:34:56.653500+00:00",
-      "bounty_id": "mx701qffk39j39p3ehmcjvgmsn8m2f1x"
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-14T06:34:56.653511+00:00",
       "bounty_id": "mx701qffk39j39p3ehmcjvgmsn8m2f1x",
@@ -17085,6 +17101,30 @@
       "action": "bid_followup_sent",
       "at": "2026-12-17T11:51:18.496220+00:00",
       "bounty_id": "mx7cz4z77prrr0pwyaacrvas0d8m6h9b"
+    },
+    {
+      "action": "proposal_sample_fallback",
+      "at": "2026-12-17T16:48:09.165944+00:00",
+      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7",
+      "reason": "proposal_excerpt_missing"
+    },
+    {
+      "action": "proposal_written_preview_unavailable",
+      "at": "2026-12-17T16:48:11.171434+00:00",
+      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7",
+      "reason": "model_returned_empty"
+    },
+    {
+      "action": "proposal_brief_outline_sent",
+      "at": "2026-12-17T16:48:11.611725+00:00",
+      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-17T16:48:11.611733+00:00",
+      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7",
+      "payout_cents": 500,
+      "version": 1
     }
   ],
   "schema": 1,
