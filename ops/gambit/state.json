@@ -322,6 +322,12 @@
         }
       },
       "mx71wvgeb1ak7sx3hxhrsz2xqn8m68as": {
+        "bid_followup_sent": {
+          "days": [
+            "2026-12-17"
+          ],
+          "first_at": "2026-12-17T19:08:05.552027+00:00"
+        },
         "bid_sent": {
           "days": [
             "2026-12-16"
@@ -3902,6 +3908,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -7864,7 +7871,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-16T18:52:27.438312+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-17T19:07:49.104005+00:00",
       "conversation_message_ids": [
         "qd7a1qhq50k51331q039csfsw58m4vtb"
       ],
@@ -8204,6 +8211,9 @@
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-16T19:02:19.973891+00:00",
+      "followup_message_id": "qd7b9xjjhs3v0d5b3py42x9g7h8m9yem",
+      "followup_sent_at": "2026-12-17T19:08:05.552002+00:00",
+      "last_outgoing_at": "2026-12-17T19:08:05.552021+00:00",
       "market_status_checked_at": "2026-12-17T19:07:38.309261+00:00",
       "observed_at": "2026-12-16T19:02:19.973891+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
@@ -11106,7 +11116,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-16T19:02:29.075485+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-17T19:07:49.515453+00:00",
       "conversation_message_ids": [
         "qd73w4y6p4vp4ej5gs5z7b2as18m5zjc"
       ],
@@ -14333,7 +14343,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODksImNoZWNrcG9pbnRBdCI6MTc5NzUzMzI2MjY0NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxODksImNoZWNrcG9pbnRBdCI6MTc5NzUzNDQ2ODQwOX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14386,8 +14396,8 @@
           8000
         ]
       },
-      "samples": 3748,
-      "updated_at": "2026-12-17T18:47:52.005296+00:00"
+      "samples": 3776,
+      "updated_at": "2026-12-17T19:08:05.008746+00:00"
     },
     "open_list": {
       "keys": [
@@ -14410,15 +14420,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 6219,
-      "updated_at": "2026-12-17T19:07:43.519909+00:00"
+      "samples": 6257,
+      "updated_at": "2026-12-17T19:07:47.515310+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-17T18:47:52.017369+00:00",
-  "last_check": "2026-12-17T18:47:52.027855+00:00",
+  "last_bid_reconciliation": "2026-12-17T19:08:04.448893+00:00",
+  "last_check": "2026-12-17T19:08:05.563402+00:00",
   "market_observation": {
     "fetched_at": "2026-12-17T19:07:39.522073+00:00",
-    "last_checked_at": "2026-12-17T19:07:43.519911+00:00",
+    "last_checked_at": "2026-12-17T19:07:47.515312+00:00",
     "last_open_count": 38,
     "newest_created_at": "2026-12-17T16:46:58.353000+00:00",
     "newest_posted_at": "2026-12-17T16:46:58.353000+00:00"
@@ -16816,12 +16826,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_canceled_by_owner",
-      "at": "2026-12-14T11:10:01.383438+00:00",
-      "bounty_id": "mx70s881g6yrzntza25fwqbfss8k773t",
-      "platform_status": "canceled"
-    },
-    {
       "action": "bid_followup_sent",
       "at": "2026-12-14T13:45:45.056491+00:00",
       "bounty_id": "mx798w7q7rtsa45s2wbwrer5zh8m124t"
@@ -17180,6 +17184,11 @@
       "action": "bid_followup_sent",
       "at": "2026-12-17T18:27:54.392891+00:00",
       "bounty_id": "mx74rc0633ryvcz9nvaesw94ms8m7hmj"
+    },
+    {
+      "action": "bid_followup_sent",
+      "at": "2026-12-17T19:08:05.552037+00:00",
+      "bounty_id": "mx71wvgeb1ak7sx3hxhrsz2xqn8m68as"
     }
   ],
   "schema": 1,
