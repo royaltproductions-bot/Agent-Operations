@@ -131,6 +131,43 @@ def prepare_video_runtime():
         raise RuntimeError("mp4_runtime_unavailable")
 
 
+def prepare_voice_runtime():
+    """Best-effort Kokoro install; any failure leaves the Flite fallback voice."""
+    import hashlib
+    import urllib.request
+    from tools import gambit_artifacts
+    try:
+        if gambit_artifacts.kokoro_capable():
+            return True
+        command([sys.executable, "-m", "pip", "install", "--disable-pip-version-check",
+                 "--quiet", gambit_artifacts.KOKORO_PACKAGE], timeout=300)
+        folder = gambit_artifacts.kokoro_dir()
+        os.makedirs(folder, exist_ok=True)
+        for name, expected in gambit_artifacts.KOKORO_FILES.items():
+            target = os.path.join(folder, name)
+            if os.path.isfile(target):
+                with open(target, "rb") as handle:
+                    if hashlib.sha256(handle.read()).hexdigest() == expected:
+                        continue
+            partial = target + ".part"
+            digest = hashlib.sha256()
+            with urllib.request.urlopen(gambit_artifacts.KOKORO_RELEASE + name,
+                                        timeout=120) as response, \
+                    open(partial, "wb") as handle:
+                while block := response.read(1 << 20):
+                    digest.update(block)
+                    handle.write(block)
+            if digest.hexdigest() != expected:
+                os.remove(partial)
+                raise ValueError("kokoro_checksum_mismatch")
+            os.replace(partial, target)
+        return gambit_artifacts.kokoro_capable()
+    except Exception as exc:
+        print(json.dumps({"voice_runtime": "flite_fallback",
+                          "reason": type(exc).__name__}), flush=True)
+        return False
+
+
 def prepare_models(production=False):
     from tools import gambit_openai
     if gambit_openai.provider() == "openai":
@@ -150,6 +187,7 @@ def cycle():
         return
     if status.get('needs_video_runtime') == 'true':
         prepare_video_runtime()
+        prepare_voice_runtime()
     if status.get('needs_model') == 'true':
         # Keep marketplace discovery free and running, but do not allow Qwen
         # to make commercial decisions once OpenAI-only mode is selected.

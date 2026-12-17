@@ -79,6 +79,7 @@ class WatchTests(TestCase):
                   'needs_video_runtime':'true'}]), \
              patch.object(watch, 'checkpoint'), \
              patch.object(watch, 'prepare_video_runtime') as video, \
+             patch.object(watch, 'prepare_voice_runtime'), \
              patch.object(watch, 'command'):
             watch.cycle()
         video.assert_called_once_with()
@@ -93,6 +94,33 @@ class WatchTests(TestCase):
         commands=[call.args[0] for call in command.call_args_list]
         self.assertIn(['sudo','apt-get','update','-qq'], commands)
         self.assertIn(['sudo','apt-get','install','-y','--no-install-recommends','ffmpeg'], commands)
+
+    def test_voice_runtime_failure_never_blocks_video(self):
+        from tools import gambit_artifacts
+        with patch.object(gambit_artifacts, 'kokoro_capable', return_value=False), \
+             patch.object(watch, 'command', side_effect=OSError('pip offline')):
+            self.assertFalse(watch.prepare_voice_runtime())
+
+    def test_voice_runtime_rejects_unpinned_model_bytes(self):
+        import io, tempfile
+        from tools import gambit_artifacts
+        with tempfile.TemporaryDirectory() as folder, \
+             patch.dict(watch.os.environ, {'GAMBIT_KOKORO_DIR': folder}), \
+             patch.object(gambit_artifacts, 'kokoro_capable', return_value=False), \
+             patch.object(watch, 'command'), \
+             patch('urllib.request.urlopen', return_value=io.BytesIO(b'tampered')):
+            self.assertFalse(watch.prepare_voice_runtime())
+            self.assertEqual([], watch.os.listdir(folder))
+
+    def test_video_cycle_prepares_voice_after_video(self):
+        with patch.object(watch, 'probe', side_effect=[
+                {'needs_run': 'true'}, {'needs_run': 'true', 'needs_video_runtime': 'true'}]), \
+             patch.object(watch, 'checkpoint'), \
+             patch.object(watch, 'prepare_video_runtime'), \
+             patch.object(watch, 'prepare_voice_runtime') as voice, \
+             patch.object(watch, 'command'):
+            watch.cycle()
+        voice.assert_called_once_with()
 
     def test_checkpoint_fetch_retries_transient_errors(self):
         with patch.object(watch, 'command', side_effect=[

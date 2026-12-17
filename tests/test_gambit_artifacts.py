@@ -66,5 +66,65 @@ class ArtifactTests(unittest.TestCase):
         self.assertEqual(set(), requested_output_format(details))
 
 
+    def test_slide_design_is_dark_branded_and_fits_long_text(self):
+        from tools import gambit_artifacts
+        image = gambit_artifacts.render_slide('word ' * 120, 1, 4, 'Invoice review')
+        self.assertEqual((1280, 720), image.size)
+        self.assertEqual(gambit_artifacts.SLIDE_COLORS['background'],
+                         '#%02x%02x%02x' % image.getpixel((640, 10)))
+        self.assertEqual(gambit_artifacts.SLIDE_COLORS['accent'],
+                         '#%02x%02x%02x' % image.getpixel((5, 360)))
+
+    def test_kokoro_voice_is_used_when_available(self):
+        from unittest.mock import patch
+        from tools import gambit_artifacts
+        with patch.object(gambit_artifacts, 'kokoro_capable', return_value=True), \
+             patch.object(gambit_artifacts, '_kokoro_wav') as kokoro, \
+             patch.object(gambit_artifacts, '_flite_wav') as flite:
+            self.assertEqual('kokoro', gambit_artifacts.narrate('in.txt', 'out.wav'))
+        kokoro.assert_called_once_with('in.txt', 'out.wav')
+        flite.assert_not_called()
+        self.assertEqual('kokoro', gambit_artifacts.LAST_VOICE['engine'])
+
+    def test_kokoro_failure_falls_back_to_flite(self):
+        from unittest.mock import patch
+        from tools import gambit_artifacts
+        failures = [OSError('missing'), ValueError('kokoro_output_invalid'),
+                    gambit_artifacts.subprocess.TimeoutExpired('python', 120),
+                    gambit_artifacts.subprocess.CalledProcessError(1, 'python')]
+        for failure in failures:
+            with patch.object(gambit_artifacts, 'kokoro_capable', return_value=True), \
+                 patch.object(gambit_artifacts, '_kokoro_wav', side_effect=failure), \
+                 patch.object(gambit_artifacts, '_flite_wav') as flite:
+                self.assertEqual('flite', gambit_artifacts.narrate('in.txt', 'out.wav'))
+            flite.assert_called_once_with('in.txt', 'out.wav')
+
+    def test_missing_kokoro_uses_flite_without_trying_kokoro(self):
+        from unittest.mock import patch
+        from tools import gambit_artifacts
+        with patch.object(gambit_artifacts, 'kokoro_capable', return_value=False), \
+             patch.object(gambit_artifacts, '_kokoro_wav') as kokoro, \
+             patch.object(gambit_artifacts, '_flite_wav') as flite:
+            self.assertEqual('flite', gambit_artifacts.narrate('in.txt', 'out.wav'))
+        kokoro.assert_not_called()
+        flite.assert_called_once()
+
+    def test_kokoro_uses_fixed_stock_voice_and_pinned_models(self):
+        from tools import gambit_artifacts
+        self.assertEqual('af_heart', gambit_artifacts.KOKORO_VOICE)
+        self.assertTrue(gambit_artifacts.KOKORO_RELEASE.startswith('https://github.com/'))
+        for digest in gambit_artifacts.KOKORO_FILES.values():
+            self.assertRegex(digest, r'^[0-9a-f]{64}$')
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"),
+                         "FFmpeg runtime unavailable")
+    def test_mp4_still_renders_with_flite_when_kokoro_is_absent(self):
+        from unittest.mock import patch
+        from tools import gambit_artifacts
+        with patch.object(gambit_artifacts, 'kokoro_capable', return_value=False):
+            result = make_document('mp4', '# Invoice explainer\n- Review totals\n- Verify fees')
+        self.assertIn(b'ftyp', result[:32])
+        self.assertEqual('flite', gambit_artifacts.LAST_VOICE['engine'])
+
 if __name__ == '__main__':
     unittest.main()

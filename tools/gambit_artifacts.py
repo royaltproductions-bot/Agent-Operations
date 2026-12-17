@@ -188,6 +188,7 @@ def video_capable():
     try:
         # FFmpeg filter-list flag layouts differ across releases. Test actual
         # local synthesis rather than infer support from display formatting.
+        # Flite stays the guaranteed fallback voice, so it gates video support.
         subprocess.run(
             ["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi",
              "-i", "flite=text=Gambit:voice=slt", "-t", "0.1", "-f", "null", "-"],
@@ -197,12 +198,163 @@ def video_capable():
         return False
 
 
+# Kokoro-82M (Apache-2.0) runs on the runner's CPU through kokoro-onnx (MIT).
+# Fixed stock voice only: no cloning, no real-person voices, no network calls
+# at synthesis time. Model files are pinned by SHA-256.
+KOKORO_PACKAGE = "kokoro-onnx==0.6.1"
+KOKORO_RELEASE = ("https://github.com/thewh1teagle/kokoro-onnx/releases/download/"
+                  "model-files-v1.0/")
+KOKORO_FILES = {
+    "kokoro-v1.0.int8.onnx":
+        "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+    "voices-v1.0.bin":
+        "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+}
+KOKORO_VOICE = "af_heart"
+KOKORO_TIMEOUT = 120
+LAST_VOICE = {"engine": None}
+_KOKORO_SCRIPT = r"""
+import sys, wave
+import numpy as np
+from kokoro_onnx import Kokoro
+folder, voice, text_path, wav_path = sys.argv[1:5]
+text = open(text_path, encoding="utf-8").read()
+engine = Kokoro(folder + "/kokoro-v1.0.int8.onnx", folder + "/voices-v1.0.bin")
+samples, rate = engine.create(text, voice=voice, speed=1.0, lang="en-us")
+pcm = (np.clip(samples, -1.0, 1.0) * 32767).astype("<i2")
+with wave.open(wav_path, "wb") as out:
+    out.setnchannels(1)
+    out.setsampwidth(2)
+    out.setframerate(int(rate))
+    out.writeframes(pcm.tobytes())
+"""
+
+
+def kokoro_dir():
+    return os.path.abspath(os.getenv("GAMBIT_KOKORO_DIR", ".kokoro-cache"))
+
+
+def kokoro_capable():
+    import importlib.util
+    try:
+        if importlib.util.find_spec("kokoro_onnx") is None:
+            return False
+    except (ImportError, ValueError):
+        return False
+    folder = kokoro_dir()
+    return all(os.path.isfile(os.path.join(folder, name))
+               and os.path.getsize(os.path.join(folder, name)) > 1_000_000
+               for name in KOKORO_FILES)
+
+
+def _kokoro_wav(text_path, wav_path):
+    import sys
+    subprocess.run([sys.executable, "-c", _KOKORO_SCRIPT, kokoro_dir(), KOKORO_VOICE,
+                    text_path, wav_path], check=True, stdout=subprocess.DEVNULL,
+                   stderr=subprocess.DEVNULL, timeout=KOKORO_TIMEOUT)
+    if not os.path.isfile(wav_path) or os.path.getsize(wav_path) < 8_000:
+        raise ValueError("kokoro_output_invalid")
+
+
+def _flite_wav(text_path, wav_path):
+    subprocess.run([
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+        "-f", "lavfi", "-i",
+        f"flite=textfile={text_path}:voice=slt",
+        "-ar", "44100", "-ac", "1", wav_path
+    ], check=True, stdout=subprocess.DEVNULL,
+       stderr=subprocess.DEVNULL, timeout=60)
+
+
+def narrate(text_path, wav_path):
+    """Kokoro first; any Kokoro failure falls back to FFmpeg's Flite voice."""
+    if kokoro_capable():
+        try:
+            _kokoro_wav(text_path, wav_path)
+            LAST_VOICE["engine"] = "kokoro"
+            return "kokoro"
+        except (OSError, subprocess.SubprocessError, ValueError):
+            pass
+    _flite_wav(text_path, wav_path)
+    LAST_VOICE["engine"] = "flite"
+    return "flite"
+
+
+SLIDE_SIZE = (1280, 720)
+SLIDE_COLORS = {"background": "#0f172a", "panel": "#1e293b", "accent": "#f59e0b",
+                "text": "#f1f5f9", "muted": "#94a3b8"}
+
+
+def _font(bold, size):
+    from PIL import ImageFont
+    name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
+    path = "/usr/share/fonts/truetype/dejavu/" + name
+    if os.path.exists(path):
+        return ImageFont.truetype(path, size)
+    try:
+        return ImageFont.load_default(size)
+    except TypeError:
+        return ImageFont.load_default()
+
+
+def _wrap_pixels(draw, text, font, width):
+    lines, current = [], ""
+    for word in text.split():
+        trial = (current + " " + word).strip()
+        if current and draw.textlength(trial, font=font) > width:
+            lines.append(current)
+            current = word
+        else:
+            current = trial
+    if current:
+        lines.append(current)
+    return lines
+
+
+def render_slide(chunk, index, total, title="Explainer"):
+    """Dark branded slide: header, auto-fitted body text, counter and progress."""
+    from PIL import Image, ImageDraw
+    width, height = SLIDE_SIZE
+    colors = SLIDE_COLORS
+    image = Image.new("RGB", SLIDE_SIZE, colors["background"])
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((0, 0, 14, height), fill=colors["accent"])
+    draw.rounded_rectangle((60, 140, width - 60, height - 90), radius=24,
+                           fill=colors["panel"])
+    header = _font(True, 30)
+    title = re.sub(r"\s+", " ", str(title or "Explainer")).strip()[:60] or "Explainer"
+    draw.text((70, 52), title.upper(), fill=colors["accent"], font=header)
+    counter = f"{index + 1} / {total}"
+    small = _font(False, 26)
+    draw.text((width - 70 - draw.textlength(counter, font=small), 56), counter,
+              fill=colors["muted"], font=small)
+    box_width, box_height = width - 2 * 110, height - 140 - 90 - 2 * 40
+    for size in (46, 42, 38, 34, 30, 26):
+        body = _font(False, size)
+        line_height = int(size * 1.4)
+        lines = _wrap_pixels(draw, chunk, body, box_width)
+        if len(lines) * line_height <= box_height:
+            break
+    lines = lines[:max(1, box_height // line_height)]
+    y = 140 + 40 + max(0, (box_height - len(lines) * line_height) // 2)
+    for line in lines:
+        draw.text((110, y), line, fill=colors["text"], font=body)
+        y += line_height
+    track = (70, height - 46, width - 70, height - 38)
+    draw.rounded_rectangle(track, radius=4, fill=colors["panel"])
+    filled = track[0] + int((track[2] - track[0]) * (index + 1) / max(1, total))
+    draw.rounded_rectangle((track[0], track[1], filled, track[3]), radius=4,
+                           fill=colors["accent"])
+    return image
+
+
 def render_mp4(text):
-    """Create a bounded captioned slideshow with FFmpeg's local Flite narration."""
-    from PIL import Image, ImageDraw, ImageFont
+    """Create a bounded captioned slideshow with local Kokoro (or Flite) narration."""
     if not video_capable():
         raise ValueError("mp4_runtime_unavailable")
-    clean = " ".join(line for _, line in _paragraph_lines(text))
+    structure = _paragraph_lines(text)
+    title = next((line for kind, line in structure if kind == "heading"), "Explainer")
+    clean = " ".join(line for _, line in structure)
     clean = re.sub(r"\s+", " ", clean).strip()[:1600]
     if len(clean) < 20:
         raise ValueError("mp4_source_invalid")
@@ -217,19 +369,9 @@ def render_mp4(text):
         chunks.append(" ".join(current))
     chunks = chunks[:4]
     with tempfile.TemporaryDirectory(prefix="gambit-video-") as folder:
-        font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-        font = ImageFont.truetype(font_path, 42) if os.path.exists(font_path) else ImageFont.load_default()
         slide_paths = []
         for idx, chunk in enumerate(chunks):
-            image = Image.new("RGB", (1280, 720), "white")
-            draw = ImageDraw.Draw(image)
-            title = f"Explainer {idx + 1}/{len(chunks)}"
-            draw.text((70, 55), title, fill="black", font=font)
-            wrapped = textwrap.wrap(chunk, width=48)
-            y = 150
-            for line in wrapped[:10]:
-                draw.text((70, y), line, fill="black", font=font)
-                y += 55
+            image = render_slide(chunk, idx, len(chunks), title)
             slide_path = f"{folder}/slide-{idx:03d}.png"
             image.save(slide_path, format="PNG")
             slide_paths.append(slide_path)
@@ -237,13 +379,7 @@ def render_mp4(text):
         with open(narration_path, "w", encoding="utf-8") as handle:
             handle.write(clean)
         wav_path = f"{folder}/narration.wav"
-        subprocess.run([
-            "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-            "-f", "lavfi", "-i",
-            f"flite=textfile={narration_path}:voice=slt",
-            "-ar", "44100", "-ac", "1", wav_path
-        ], check=True, stdout=subprocess.DEVNULL,
-           stderr=subprocess.DEVNULL, timeout=60)
+        narrate(narration_path, wav_path)
         audio_probe = subprocess.run([
             "ffprobe", "-v", "error", "-show_entries", "format=duration",
             "-of", "default=noprint_wrappers=1:nokey=1", wav_path
@@ -263,7 +399,8 @@ def render_mp4(text):
             "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
             "-f", "concat", "-safe", "0", "-i", concat_path,
             "-i", wav_path, "-c:v", "libx264", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-movflags", "+faststart", "-shortest", output_path
+            "-c:a", "aac", "-ar", "44100", "-movflags", "+faststart", "-shortest",
+            output_path
         ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
            timeout=120)
         data = open(output_path, "rb").read()

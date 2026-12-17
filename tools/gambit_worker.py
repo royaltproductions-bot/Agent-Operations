@@ -38,6 +38,7 @@ from tools import gambit_app_builder
 from tools import gambit_research_workflow
 from tools import gambit_secondary_marketplace
 from tools import gambit_agent_markets
+from tools import gambit_artifacts
 from tools import gambit_github_bounties
 from tools.gambit_early_scan import (fulfillment_cooling, account_policy_recheck_due,
                                      asked_recheck_due, ACCOUNT_POLICY_RECHECK_VERSION)
@@ -3366,6 +3367,9 @@ def handle_hired(item, state):
                 normalized_content = content
             elif format_name in {"pdf", "docx", "pptx", "mp4"}:
                 normalized_content = make_document(format_name, content)
+                if format_name == "mp4":
+                    note(state, "mp4_voice", bounty_id,
+                         engine=gambit_artifacts.LAST_VOICE.get("engine"))
             elif (format_name == "app_zip" and
                   gambit_app_builder.requested(details) and
                   app_capable() and result.get("_app_binary")):
