@@ -1627,11 +1627,19 @@
       "older_than_24h": 160,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 11,
+        "canceled": 12,
         "claimed": 1
       },
       "seven_day_unique_observed_hired_claimed_completed": 1,
-      "today_transitions": [],
+      "today_transitions": [
+        {
+          "at": "2026-12-18T02:59:52.028922+00:00",
+          "bounty_id": "mx7apjtwhtgsv2vgwchs4pmtz98ke72j",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
       "tracked": 176
     },
     "source": "gambit_state_observed"
