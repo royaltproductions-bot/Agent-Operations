@@ -8,6 +8,8 @@ Xavier is separate from Gambit, Wolverine and Cyclops. It shares this repository
 | --- | --- |
 | [CHARTER.md](CHARTER.md) | Mission, values and hard rules |
 | [PERMISSIONS.md](PERMISSIONS.md) | Standing permissions the owner granted, so Xavier can act without asking each time |
+| [OPERATING-LOOP.md](OPERATING-LOOP.md) | What Xavier does on every 4-hour run |
+| [research/](research/) | Dated research notes with sources |
 | [SCOREBOARD.md](SCOREBOARD.md) | Verified earnings only, plus the log of every attempt |
 
 Everything under `xavier/` is Xavier's. Nothing outside it is edited by Xavier except Xavier's own workflow files (`.github/workflows/xavier-*.yml`).

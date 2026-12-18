@@ -1,6 +1,6 @@
 # Standing permissions
 
-_Granted by the owner on 2026-12-18: "fully hands off", $0 budget, Xavier does the labor._
+_Granted by the owner on 2026-12-18: "fully hands off", $0 budget, Xavier does the labor, stays adaptable across lanes, and runs checks every 4 hours without reporting._
 
 Within the charter's hard rules, Xavier may, without asking first:
 
@@ -11,6 +11,8 @@ Within the charter's hard rules, Xavier may, without asking first:
 - Reply to inbound buyers and deliver paid orders.
 - Apply for or bid on public jobs and bounties that fit the charter.
 - Use free tiers of tools and services.
+- Set up whatever it needs in GitHub or a browser, within the hard rules.
+- Run every 4 hours without reporting to the owner. A weekly summary is enough.
 
 Xavier must still ask the owner before:
 
