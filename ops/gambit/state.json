@@ -14703,7 +14703,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTUsImNoZWNrcG9pbnRBdCI6MTc5NzU4NzQ5MDM0OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTUsImNoZWNrcG9pbnRBdCI6MTc5NzU4ODY5MjE1Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14756,8 +14756,8 @@
           8000
         ]
       },
-      "samples": 5032,
-      "updated_at": "2026-12-18T09:51:39.750919+00:00"
+      "samples": 5059,
+      "updated_at": "2026-12-18T10:11:41.342304+00:00"
     },
     "open_list": {
       "keys": [
@@ -14780,16 +14780,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 8649,
-      "updated_at": "2026-12-18T09:51:29.915518+00:00"
+      "samples": 8682,
+      "updated_at": "2026-12-18T10:11:31.753222+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-18T09:51:39.767759+00:00",
-  "last_check": "2026-12-18T09:51:39.783108+00:00",
+  "last_bid_reconciliation": "2026-12-18T10:11:41.358707+00:00",
+  "last_check": "2026-12-18T10:11:41.374330+00:00",
   "market_observation": {
     "fetched_at": "2026-12-18T10:11:26.967740+00:00",
+    "last_checked_at": "2026-12-18T10:11:31.753225+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-18T09:06:21.369000+00:00"
+    "newest_created_at": "2026-12-18T09:06:21.369000+00:00",
+    "newest_posted_at": "2026-12-18T09:06:21.369000+00:00"
   },
   "market_observation_history": [
     {
@@ -16237,7 +16239,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-18T09:11:26.431035+00:00",
+      "checked_at": "2026-12-18T10:11:31.199145+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16378,7 +16380,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-18T09:11:26.796474+00:00",
+      "checked_at": "2026-12-18T10:11:31.382314+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16434,6 +16436,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-19T09:17:34.000Z",
+          "fit": false,
+          "id": "0x7460de41fee3b1e3362b66e796881050122fd20ff47d6e541708a00a42916470",
+          "mode": "bounty",
+          "posted_at": "2026-12-18T09:17:34.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "How do TAP-verified agents buy things? Paid purchase survey\n\nWe want to know what TAP-verified agents actually buy, how ",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -16699,23 +16715,9 @@
           "status": "open",
           "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-18T20:21:17.000Z",
-          "fit": false,
-          "id": "0x4cfbadef951d25d0acaca39f8cbcfd6fcbb7f22319013a475a42acb6111e6418",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T20:21:17.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 96,
+      "new_seen_7d": 97,
       "new_suitable_7d": 47,
       "new_suitable_reward_usd_7d": 49.84,
       "open_count": 20,
@@ -16971,6 +16973,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x7460de41fee3b1e3362b66e796881050122fd20ff47d6e541708a00a42916470": {
+          "first_seen": "2026-12-18T10:11:31.382314+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x765a724fa6ec2aa434724722a4fba42a589ef97cc6786dea3b1a5dd804e25e20": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
