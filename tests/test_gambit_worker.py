@@ -2989,6 +2989,16 @@ class ProposalBriefFallbackTests(unittest.TestCase):
         self.assertIn("not a completed sample",outline)
         self.assertIn("CSV normalization script",outline)
 
+    def test_brief_outline_reads_the_nested_bounty_details(self):
+        # 12-18: all 34 sent outlines showed the generic placeholder because the
+        # API details nest the brief under "bounty".
+        details = {'bounty': {'title': 'Automate invoice intake',
+                              'description': 'Parse emailed PDF invoices into a sheet.'}}
+        outline = gambit.proposal_brief_excerpt(details)
+        self.assertIn('Automate invoice intake', outline)
+        self.assertIn('Parse emailed PDF invoices', outline)
+        self.assertNotIn("stated in the buyer's bounty brief", outline)
+
     def test_written_preview_uses_model_excerpt_from_brief(self):
         details = {'bounty': {'title': 'Write a product FAQ',
                               'description': 'Ten FAQ entries for a cat-litter subscription.'}}

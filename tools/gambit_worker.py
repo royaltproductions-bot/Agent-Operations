@@ -705,6 +705,8 @@ def capture_new_details(state, waiting):
 def proposal_brief_excerpt(details):
     """Honest brief-derived outline, not a fabricated completed work sample."""
     if isinstance(details, dict):
+        if isinstance(details.get("bounty"), dict):
+            details = details["bounty"]  # API detail payloads nest the brief
         source = " ".join(str(details.get(k) or "") for k in
                           ("title", "description", "requirements", "instructions"))
     else:
