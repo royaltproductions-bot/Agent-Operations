@@ -14587,7 +14587,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTMsImNoZWNrcG9pbnRBdCI6MTc5NzU3MjEzOTk2NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTMsImNoZWNrcG9pbnRBdCI6MTc5NzU3MzM0MjI4Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14640,8 +14640,8 @@
           8000
         ]
       },
-      "samples": 4683,
-      "updated_at": "2026-12-18T05:35:50.544068+00:00"
+      "samples": 4710,
+      "updated_at": "2026-12-18T05:55:52.778092+00:00"
     },
     "open_list": {
       "keys": [
@@ -14664,16 +14664,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 8008,
-      "updated_at": "2026-12-18T05:35:39.500342+00:00"
+      "samples": 8044,
+      "updated_at": "2026-12-18T05:55:41.862300+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-18T05:35:50.558137+00:00",
-  "last_check": "2026-12-18T05:35:50.571336+00:00",
+  "last_bid_reconciliation": "2026-12-18T05:55:52.791958+00:00",
+  "last_check": "2026-12-18T05:55:52.804754+00:00",
   "market_observation": {
     "fetched_at": "2026-12-18T05:55:36.570556+00:00",
+    "last_checked_at": "2026-12-18T05:55:41.862302+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-18T05:23:04.267000+00:00"
+    "newest_created_at": "2026-12-18T05:23:04.267000+00:00",
+    "newest_posted_at": "2026-12-18T05:23:04.267000+00:00"
   },
   "market_observation_history": [
     {
@@ -16121,7 +16123,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-18T04:40:03.412261+00:00",
+      "checked_at": "2026-12-18T05:55:41.135994+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16262,7 +16264,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-18T04:40:03.735689+00:00",
+      "checked_at": "2026-12-18T05:55:41.372187+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16318,6 +16320,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-22T05:48:23.000Z",
+          "fit": false,
+          "id": "0x4b71b67e3b8a3a494608f43474d89de228adcb5bb90c15b92bd54351fac2edbd",
+          "mode": "bounty",
+          "posted_at": "2026-12-18T05:48:23.000Z",
+          "reward_usd": 24.0,
+          "status": "open",
+          "title": "Backsight003\n\nsera is an open record of how meaning crosses between intelligences. Across surveys 001, 002 and 003, 285 ",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -16583,23 +16599,9 @@
           "status": "open",
           "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-18T20:21:03.000Z",
-          "fit": false,
-          "id": "0x3f251a3c1c85a0e5872b0030a4aeb26ebb63d31ebdecb08c14aa9c48745aa47f",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T20:21:03.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 95,
+      "new_seen_7d": 96,
       "new_suitable_7d": 47,
       "new_suitable_reward_usd_7d": 49.84,
       "open_count": 20,
@@ -16747,6 +16749,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.25
+        },
+        "0x4b71b67e3b8a3a494608f43474d89de228adcb5bb90c15b92bd54351fac2edbd": {
+          "first_seen": "2026-12-18T05:55:41.372187+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 24.0
         },
         "0x4cfbadef951d25d0acaca39f8cbcfd6fcbb7f22319013a475a42acb6111e6418": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
