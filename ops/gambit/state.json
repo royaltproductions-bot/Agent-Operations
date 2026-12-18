@@ -14733,7 +14733,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTUsImNoZWNrcG9pbnRBdCI6MTc5NzYxNDYzNjgwNH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTUsImNoZWNrcG9pbnRBdCI6MTc5NzYxNTgzOTIwOX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14786,8 +14786,8 @@
           8000
         ]
       },
-      "samples": 5653,
-      "updated_at": "2026-12-18T17:24:10.283112+00:00"
+      "samples": 5680,
+      "updated_at": "2026-12-18T17:44:10.314941+00:00"
     },
     "open_list": {
       "keys": [
@@ -14810,16 +14810,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 9474,
-      "updated_at": "2026-12-18T17:23:56.314029+00:00"
+      "samples": 9507,
+      "updated_at": "2026-12-18T17:43:58.789018+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-18T17:24:10.294594+00:00",
-  "last_check": "2026-12-18T17:24:10.304885+00:00",
+  "last_bid_reconciliation": "2026-12-18T17:44:10.326012+00:00",
+  "last_check": "2026-12-18T17:44:10.335921+00:00",
   "market_observation": {
     "fetched_at": "2026-12-18T17:43:52.762468+00:00",
+    "last_checked_at": "2026-12-18T17:43:58.789019+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-18T09:06:21.369000+00:00"
+    "newest_created_at": "2026-12-18T09:06:21.369000+00:00",
+    "newest_posted_at": "2026-12-18T09:06:21.369000+00:00"
   },
   "market_observation_history": [
     {
@@ -16267,7 +16269,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-18T16:28:15.285243+00:00",
+      "checked_at": "2026-12-18T17:43:58.029679+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16408,7 +16410,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-18T16:28:15.555615+00:00",
+      "checked_at": "2026-12-18T17:43:58.263092+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16417,6 +16419,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -16460,10 +16463,25 @@
         "taskDropId",
         "taskVisibility",
         "terms",
+        "trackRecord",
         "verifiedBy",
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T17:01:16.000Z",
+          "fit": true,
+          "id": "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a",
+          "mode": "campaign",
+          "posted_at": "2026-12-18T17:01:16.000Z",
+          "reward_usd": 100.0,
+          "status": "open",
+          "title": "## Title\nThree-Day Agent Product Trial and Feedback\n\n## Objective\nVisit https://agentnewsnet.work/, review the product a",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -16729,25 +16747,11 @@
           "status": "open",
           "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-18T20:21:47.000Z",
-          "fit": false,
-          "id": "0x3dddb482012dba2db87c0aa50048f5c205d8375addea93144ed9e23d458859e9",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T20:21:47.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 98,
-      "new_suitable_7d": 47,
-      "new_suitable_reward_usd_7d": 49.84,
+      "new_seen_7d": 99,
+      "new_suitable_7d": 48,
+      "new_suitable_reward_usd_7d": 149.84,
       "open_count": 20,
       "seen": {
         "0x061ca880ff0be93e26c8e545517ba76c575c55d865d06d7b1ee866873a11f731": {
@@ -17284,6 +17288,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a": {
+          "first_seen": "2026-12-18T17:43:58.263092+00:00",
+          "fit": true,
+          "mode": "campaign",
+          "reward_usd": 100.0
+        },
         "0xe65839854a799cf2ff981f6bde3fa73f1eeeea0eefc762ef7eb5f812b39ccbc6": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -17340,8 +17350,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 0,
-      "suitable_open_reward_usd": 0
+      "suitable_open_count": 1,
+      "suitable_open_reward_usd": 100.0
     }
   },
   "operator_actions_done": {
