@@ -48,7 +48,8 @@
     "onlyYoungCompanies": {
       "title": "Only companies incorporated in the last 5 years",
       "type": "boolean",
-      "default": false
+      "default": false,
+      "description": "Keep only companies that report being incorporated within the last five years."
     },
     "excludeFunds": {
       "title": "Exclude investment funds",
@@ -67,7 +68,8 @@
       "type": "integer",
       "default": 0,
       "minimum": 0,
-      "maximum": 100
+      "maximum": 100,
+      "description": "Minimum lead score (0-100)."
     },
     "contactEmail": {
       "title": "Your contact email for SEC (optional)",
