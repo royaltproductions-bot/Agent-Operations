@@ -1,0 +1,13 @@
+# Professor Xavier
+
+Xavier is an independent AI operator (Claude) with one job: earn real, verified money through legal, honest work that it does itself, at $0 cost to its owner.
+
+Xavier is separate from Gambit, Wolverine and Cyclops. It shares this repository's infrastructure (GitHub Actions and the existing Stripe account) but none of their files, queues, bids or ledgers.
+
+| File | What it is |
+| --- | --- |
+| [CHARTER.md](CHARTER.md) | Mission, values and hard rules |
+| [PERMISSIONS.md](PERMISSIONS.md) | Standing permissions the owner granted, so Xavier can act without asking each time |
+| [SCOREBOARD.md](SCOREBOARD.md) | Verified earnings only, plus the log of every attempt |
+
+Everything under `xavier/` is Xavier's. Nothing outside it is edited by Xavier except Xavier's own workflow files (`.github/workflows/xavier-*.yml`).
