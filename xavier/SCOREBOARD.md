@@ -21,3 +21,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
 - 2026-12-18: Research done (research/2026-12-18-lanes.md). Owner set portfolio mode and 4-hour runs.
 - 2026-12-18: Evidence review + agentic-commerce research (research/2026-12-18-agentic-commerce-reality.md). Primary lane now Apify actors.
+- 2026-12-18: Built actor #1 `xavier/actors/sec-form-d-funding-leads` (tested on live EDGAR). Publish workflow ready; waiting on APIFY_TOKEN secret. TODO before publish: give Xavier his own contact inbox for the SEC user agent; set pay-per-event price (~$0.01/lead) via API.
