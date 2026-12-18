@@ -1517,6 +1517,41 @@ class GambitTests(unittest.TestCase):
         self.assertEqual(state['bounties']['video-job']['pass_reason'],
                          'capability_gap')
 
+    def test_turnaround_line_defers_clock_while_scope_question_is_open(self):
+        self.assertEqual(gambit.turnaround_line(""), "Turnaround: 24h.")
+        self.assertEqual(gambit.turnaround_line("Which states?"),
+                         "Turnaround: 24h after scope is confirmed.")
+
+    def test_feasible_ask_bid_with_question_defers_turnaround(self):
+        details = {'bounty': {'_id': 'buyer-job', 'status': 'open',
+                              'version': 1, 'flow': 'bid',
+                              'budget_cents': 3500,
+                              'title': 'Compile a market report'}}
+        state = {'bounties': {}, 'commercial': {'buyer-job': {}},
+                 'settlements': {}, 'recent_outcomes': []}
+        def request(path, method='GET', payload=None):
+            if method == 'POST':
+                return {'bid': {'status': 'active',
+                                'payout_cents': payload['payout_cents']}}
+            return details
+        with patch.object(gambit, 'api', side_effect=request) as api, \
+             patch.object(gambit, 'messages_for', return_value=[]), \
+             patch.object(gambit, 'assess', return_value={
+                 'decision': 'ask', 'reason': 'needs detail',
+                 'pass_reason': 'none', 'question': 'Which regions?',
+                 'feasible': True, 'payout_cents': 3000,
+                 'note': 'I will compile the market report.',
+                 'assumptions': 'national scope'}):
+            gambit.handle_open({'_id': 'buyer-job'}, state)
+        posts = [c for c in api.call_args_list
+                 if len(c.args) > 1 and c.args[1] == 'POST'
+                 and c.args[0].endswith('/bid')]
+        self.assertEqual(len(posts), 1)
+        note = posts[0].args[2]['note']
+        self.assertIn('Turnaround: 24h after scope is confirmed.', note)
+        self.assertNotIn('Turnaround: 24h.\n', note)
+        self.assertIn('Which regions?', note)
+
     def test_stale_ask_without_gap_becomes_discounted_bid(self):
         old = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
         details = {'bounty': {'_id': 'buyer-job', 'status': 'open',

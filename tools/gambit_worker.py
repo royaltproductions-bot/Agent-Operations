@@ -1223,6 +1223,13 @@ def claims_completed_work(note):
     return False
 
 
+def turnaround_line(question=""):
+    """Promise 24h only once scope is settled; an open question defers the clock."""
+    if str(question or "").strip():
+        return "Turnaround: 24h after scope is confirmed."
+    return "Turnaround: 24h."
+
+
 def bid_note_issue(text):
     """Fail closed on unpersuasive or retrospective proposals, before POST /bid.
 
@@ -2361,7 +2368,8 @@ def handle_open(item, state):
         summary = " ".join(brief.split())[:400]
         note_text = ("I propose to deliver " +
                      (summary or "the requested deliverable") +
-                     "\nTurnaround: 24h.\nAssumptions: scope as described")
+                     "\n" + turnaround_line(open_question) +
+                     "\nAssumptions: scope as described")
         if open_question:
             note_text += "\n" + open_question
         decision = {
@@ -2424,7 +2432,7 @@ def handle_open(item, state):
                 note_text = "I propose to deliver " + (summary or "the requested deliverable")
             assumptions = str(decision.get("assumptions") or "scope as described").strip()
             question = str(decision.get("question") or "").strip()
-            decision["note"] = (note_text + "\nTurnaround: 24h." +
+            decision["note"] = (note_text + "\n" + turnaround_line(question) +
                 "\nAssumptions: " + assumptions + ("\n" + question if question else ""))
             decision["payout_cents"] = payout
             action = "bid"
