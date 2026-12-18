@@ -1,0 +1,30 @@
+name: Xavier - Apify admin
+
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "test | list | status"
+        required: true
+        default: status
+      actor:
+        description: "Actor folder name under xavier/actors"
+        required: true
+        default: sec-form-d-funding-leads
+
+permissions:
+  contents: read
+
+jobs:
+  admin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python xavier/ops/apify_admin.py "${{ inputs.command }}" "${{ inputs.actor }}"
