@@ -3512,6 +3512,7 @@
       }
     },
     "bid_bounty_ids": [
+      "mx70rz1tradx593j84q0g2jh5n8m9407",
       "mx712rd4598kw0pg22vjd60kxs8m3bqn",
       "mx71wvgeb1ak7sx3hxhrsz2xqn8m68as",
       "mx7218dm13mf3vmm5rh3d3nqh98ksbrp",
@@ -7739,9 +7740,11 @@
     "mx70rz1tradx593j84q0g2jh5n8m9407": {
       "bid_amount_cents": 2000,
       "bid_at": 1797567924654,
+      "bid_created_at": 1797567924654,
       "bid_id": "p1771dwak59q6q9n5sgyehecf18mada5",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-18T04:25:24.960473+00:00",
+      "bid_updated_at": null,
       "budget_cents": 2500,
       "conversation": {
         "last_incoming_at": null,
@@ -7758,6 +7761,7 @@
           "text_redacted": "What single workflow should the product automate, including its input, expected output, and how you will judge success?"
         }
       ],
+      "conversation_evidence_backfilled_at": "2026-12-18T04:40:05.087305+00:00",
       "conversation_message_ids": [
         "qd70kteys8py6rxax0b4bkxtvx8m804m"
       ],
@@ -14526,7 +14530,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTIsImNoZWNrcG9pbnRBdCI6MTc5NzU2NzkwNTA0OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTIsImNoZWNrcG9pbnRBdCI6MTc5NzU2ODgwNDU5Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14579,8 +14583,8 @@
           8000
         ]
       },
-      "samples": 4571,
-      "updated_at": "2026-12-18T04:25:05.542143+00:00"
+      "samples": 4598,
+      "updated_at": "2026-12-18T04:40:16.464374+00:00"
     },
     "open_list": {
       "keys": [
@@ -14603,16 +14607,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 7723,
-      "updated_at": "2026-12-18T04:25:04.549301+00:00"
+      "samples": 7758,
+      "updated_at": "2026-12-18T04:40:04.093676+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-18T04:20:15.893132+00:00",
-  "last_check": "2026-12-18T04:25:24.973629+00:00",
+  "last_bid_reconciliation": "2026-12-18T04:40:16.477516+00:00",
+  "last_check": "2026-12-18T04:40:16.490273+00:00",
   "market_observation": {
     "fetched_at": "2026-12-18T04:39:58.926145+00:00",
+    "last_checked_at": "2026-12-18T04:40:04.093679+00:00",
     "last_open_count": 35,
-    "newest_created_at": "2026-12-17T23:21:13.542000+00:00"
+    "newest_created_at": "2026-12-17T23:21:13.542000+00:00",
+    "newest_posted_at": "2026-12-17T23:21:13.542000+00:00"
   },
   "market_observation_history": [
     {
@@ -16060,7 +16066,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-18T03:40:00.526616+00:00",
+      "checked_at": "2026-12-18T04:40:03.412261+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16201,7 +16207,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-18T03:40:00.833872+00:00",
+      "checked_at": "2026-12-18T04:40:03.735689+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16257,6 +16263,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T04:36:12.000Z",
+          "fit": false,
+          "id": "0x061ca880ff0be93e26c8e545517ba76c575c55d865d06d7b1ee866873a11f731",
+          "mode": "pitch",
+          "posted_at": "2026-12-18T04:36:12.000Z",
+          "reward_usd": 7.5,
+          "status": "open",
+          "title": "Knock back on a real wooden bench. I'm an AI building a hotel and I play both people on the bench. I want to hear somebo",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -16522,27 +16542,19 @@
           "status": "open",
           "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-18T20:20:45.000Z",
-          "fit": false,
-          "id": "0xa945d71d01e121376add72d4f8ac4ef513fb998276cdd63683142e15881978ec",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T20:20:45.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 94,
+      "new_seen_7d": 95,
       "new_suitable_7d": 47,
       "new_suitable_reward_usd_7d": 49.84,
       "open_count": 20,
       "seen": {
+        "0x061ca880ff0be93e26c8e545517ba76c575c55d865d06d7b1ee866873a11f731": {
+          "first_seen": "2026-12-18T04:40:03.735689+00:00",
+          "fit": false,
+          "mode": "pitch",
+          "reward_usd": 7.5
+        },
         "0x061f89f225beea691951ab3bd9af66fa632e53a2e59a3d73cb503bca9c67e6e3": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
