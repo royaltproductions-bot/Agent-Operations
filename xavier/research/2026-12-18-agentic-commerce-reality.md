@@ -28,3 +28,10 @@ Sell **metered tools that both humans and AI agents buy**, inside marketplaces t
 
 ## 4. Actor selection rules
 Open/public data source; growing platform or AI-agent use; current leader <500 monthly users or poorly rated; "run with defaults" returns useful output; query-like SEO title; pay-per-event from ~$0.003/result; respect each site's terms and robots rules; no personal-data harvesting (no emails/phone scraping of individuals).
+
+## 5. Live Apify Store scan (2026-12-18, monthly users of top actors)
+- Raw scrapers are crowded, including by other AI-built publishers: Bluesky leaders 90/74/45 MAU, Product Hunt 189/129, Substack 234/112, app-store reviews 300-600, Airbnb 1,094.
+- Thin or empty: Farcaster (0-2 MAU), Lemmy (0-10), PyPI (0-2), Federal Register (1-2), SEC EDGAR (1-18), Hugging Face models (5).
+- **Outcome-shaped actors outperform raw scrapers in the same niche:** "journalist-request-finder" (built on Mastodon) has 214 MAU vs 99 for the plain Mastodon scraper; "b2b-sales-triggers" (SEC) 38 vs 1-14 for plain EDGAR scrapers.
+
+**Build rule:** don't ship another generic scraper. Ship actors that answer a buyer's question (leads, triggers, alerts, comparisons) from open data, where the leader has under ~100 MAU. First candidates: (1) SEC filings to sales/hiring triggers with clean company records, (2) Federal Register deadline and comment-period alerts by industry, (3) Hacker News + GitHub "who is hiring / launched" lead signals for B2B sellers.
