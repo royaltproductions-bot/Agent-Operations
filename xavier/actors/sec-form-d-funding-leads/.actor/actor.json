@@ -1,0 +1,32 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-form-d-funding-leads",
+  "title": "Recently Funded Companies (SEC Form D) - Funding Leads with Amounts & Executives",
+  "description": "Daily list of US companies that just raised money, straight from SEC Form D filings: amount raised, industry, location, company phone, executives and a lead score. Funds and amendments filtered out.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "leads": {
+          "title": "Funding leads",
+          "transformation": {
+            "fields": ["leadScore", "companyName", "industryGroup", "city", "state", "totalAmountSoldUsd", "dateOfFirstSale", "filedDate", "companyPhone", "filingUrl"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "leadScore": {"label": "Score", "format": "number"},
+              "totalAmountSoldUsd": {"label": "Raised (USD)", "format": "number"},
+              "filingUrl": {"label": "Filing", "format": "link"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

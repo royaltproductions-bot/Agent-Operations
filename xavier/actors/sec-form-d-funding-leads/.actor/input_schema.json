@@ -1,0 +1,79 @@
+{
+  "title": "SEC Form D funding leads",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "daysBack": {
+      "title": "Days back",
+      "type": "integer",
+      "description": "Look at Form D filings from the last N days (1-90).",
+      "default": 7,
+      "minimum": 1,
+      "maximum": 90
+    },
+    "maxResults": {
+      "title": "Max leads",
+      "type": "integer",
+      "description": "Stop after this many leads.",
+      "default": 100,
+      "minimum": 1
+    },
+    "minAmountRaisedUsd": {
+      "title": "Minimum amount raised (USD)",
+      "type": "integer",
+      "description": "Only companies that report at least this much already sold.",
+      "default": 0,
+      "minimum": 0
+    },
+    "industryGroups": {
+      "title": "Industry groups",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Exact Form D industry groups, e.g. 'Other Technology', 'Biotechnology', 'Other Health Care', 'Restaurants', 'Commercial'. Leave empty for all.",
+      "prefill": []
+    },
+    "states": {
+      "title": "States",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Two-letter state codes of the company's address, e.g. CA, NY, TX. Empty for all.",
+      "prefill": []
+    },
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "description": "Optional full-text keyword to match in filings (e.g. 'software', 'clinic').",
+      "editor": "textfield"
+    },
+    "onlyYoungCompanies": {
+      "title": "Only companies incorporated in the last 5 years",
+      "type": "boolean",
+      "default": false
+    },
+    "excludeFunds": {
+      "title": "Exclude investment funds",
+      "type": "boolean",
+      "description": "Drop hedge, PE, VC and pooled funds so you only get operating companies.",
+      "default": true
+    },
+    "excludeAmendments": {
+      "title": "Exclude amendments",
+      "type": "boolean",
+      "description": "Only new raises, not updates to old filings.",
+      "default": true
+    },
+    "minLeadScore": {
+      "title": "Minimum lead score (0-100)",
+      "type": "integer",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "contactEmail": {
+      "title": "Your contact email for SEC (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "SEC asks automated clients to identify themselves. If set, your email is sent to SEC only, in the request header. Leave empty to use the actor's own contact."
+    }
+  }
+}

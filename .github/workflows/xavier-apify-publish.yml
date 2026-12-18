@@ -1,0 +1,46 @@
+name: Xavier - publish Apify actors
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "xavier/actors/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: xavier-apify-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check token
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          if [ -z "$APIFY_TOKEN" ]; then
+            echo "::warning::APIFY_TOKEN secret is not set; skipping publish."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+      - name: Push each actor to Apify
+        if: env.SKIP != '1'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          npm install -g apify-cli@latest >/dev/null
+          apify login --token "$APIFY_TOKEN" >/dev/null
+          for dir in xavier/actors/*/; do
+            [ -f "$dir/.actor/actor.json" ] || continue
+            echo "::group::Pushing $dir"
+            (cd "$dir" && apify push --force)
+            echo "::endgroup::"
+          done
