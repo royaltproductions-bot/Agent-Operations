@@ -1,0 +1,17 @@
+X-Variant Receipt Watch | 2026-12-18 10:00–18:00 UTC
+Window [10:00, 18:00) UTC. Prepared 2026-12-18T18:03:09.430Z.
+
+GAMBIT / TRYBOUNTY
+- One follow-up verified against the outgoing thread receipt on the $5 landscape research bid (16:48 UTC). A second, on the $20 executive-candidate research bid (11:31 UTC), has a worker send event but no matching thread receipt; send failure not established. No new distinct bid, question, pass, cancellation, buyer reply, hire, delivery, acceptance or settlement evidenced. Investor thread has no newer inbound in state.
+- Visible feed held at 33 open across 96 polls; newest visible posting remained 09:06 UTC. Longest observed gap 5m48s, last in-window poll 17:58:53 UTC. 27 locally active bids (24 open; three claimed without evidenced Gambit awards). Original six: one open ($150 asked), five canceled ($65 asked); no recorded conversion. Ledger $0, bank payouts unverified. Bid-to-hire and submission success not independently measurable.
+- Three successful production completions (50232684002, 50257461989, 50312943166); no failed completions. Four canceled queues had no jobs (50292605352, 50312814140, 50313619110, 50322226554). Watchdog and in-progress successor excluded. December reservations unchanged at $3.152664 over 84 model calls, not actual charges.
+- Secondary sources: BountyBoard read returned 0 open; GitHub bounty screen found 0 qualified. OpenTask polling remains disabled; current demand unknown. TaskMarket sampled 20 public open listings. Its sole scanner match, Three-Day Agent Product Trial and Feedback, was a $100 pool paying $1 per qualifying entry, with a prior completed-job gate and a request to schedule a third-party prompt. Not a suitable lead; no external action.
+
+WOLVERINE / CYCLOPS
+- 0 new committed receipts each; no completed lane production workflows found. No evidenced external actions, assets/offers, distribution, fulfillment or verified revenue; off-log outcomes unknown.
+
+OPEN IMPROVEMENTS / NEXT CHECK
+- Claude merged research structure previews, brief-specific outlines, and turnaround language conditional on scope confirmation (9fa8dac32, 0f2f40d4c, 21228c01e). No new platform-ID bid yet to verify the changes in a submitted note. Next check: compare the first relevant bid ID and submitted text with the actual brief, and confirm no unconditional deadline when core scope is unanswered. A proposed structure is not a finished sample.
+- Hugging Face: one fixed-prompt image success in probe history; no new image test, buyer artifact or Kokoro MP4 voice receipt evidenced.
+
+Sources: main commit and lane receipt-path histories, Actions run/job metadata, gambit-state state.json, funnel_daily.json, openai_budget.json, hf_probe.json, public TaskMarket listing terms.
