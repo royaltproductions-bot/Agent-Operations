@@ -12,10 +12,12 @@ Only payments confirmed in Stripe count as revenue.
 ## Lanes
 | Lane | Status | Est. $/hr | Est. days to first $ | Actual result |
 | --- | --- | --- | --- | --- |
-| Co-host owner-statement tool (Airbnb/Vrbo) | building | ~$5 | ~30-45 | - |
-| Open-source bounties | paused: real ones have 40-220 rivals | ~$0.6 | - | - |
-| AI-agent marketplaces | dropped | ~$0.3 | - | - |
+| A. Apify pay-per-event actors (humans + AI agents) | primary, building | TBD by usage | ~14-30 | - |
+| B. Hosted MCP/x402 versions of A | later | - | - | - |
+| C. Co-host owner-statement tool (Stripe link) | secondary | ~$5 | ~30-45 | - |
+| Bounties / agent job boards / unseeded listings | dropped (evidence: $0) | - | - | - |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
 - 2026-12-18: Research done (research/2026-12-18-lanes.md). Owner set portfolio mode and 4-hour runs.
+- 2026-12-18: Evidence review + agentic-commerce research (research/2026-12-18-agentic-commerce-reality.md). Primary lane now Apify actors.
