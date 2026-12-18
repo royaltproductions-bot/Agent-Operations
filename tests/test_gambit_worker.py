@@ -3000,6 +3000,21 @@ class ProposalBriefFallbackTests(unittest.TestCase):
         self.assertLessEqual(len(text), 500)
         infer.assert_called_once()
 
+    def test_research_jobs_get_a_structure_preview_instead_of_nothing(self):
+        # 12-17/18: 4 of 4 bids fell back to the generic outline because research
+        # briefs made the model return an empty excerpt. The only buyer reply in a
+        # month (mx75jwtc) followed a bid showing the planned table structure.
+        details = {'bounty': {'title': 'Find 25 investors', 'description': 'Research list.'}}
+        with patch.object(gambit, 'infer', return_value={'excerpt': (
+                'Planned table columns: Investor | Focus | Fit rationale | Source link | '
+                'Pathway person | Connection evidence.')}) as infer:
+            text = gambit.proposal_written_preview(details)
+        system = infer.call_args.args[1]
+        self.assertNotIn('return an empty excerpt', system)
+        self.assertIn('structure', system)
+        self.assertIn('Never invent', system)
+        self.assertIn('Planned table columns', text)
+
     def test_written_preview_rejects_failures_and_fabricated_claims(self):
         details = {'bounty': {'title': 'Write a product FAQ', 'description': 'FAQ.'}}
         cases = [RuntimeError('budget'), {'excerpt': ''},
