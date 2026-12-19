@@ -178,6 +178,9 @@ def main():
     print(json.dumps(res, indent=1))
     os.makedirs("out", exist_ok=True); json.dump(res, open("out/backtest.json", "w"), indent=1)
     json.dump(picks, open("out/live_forecast.json", "w"), indent=1)
+    print("LIVE_SAMPLE")
+    for x in picks[:40]:
+        print(f"{x['score']}|{x['company']}|{x['industry']}|{x['city']} {x['state']}|{x['prior_raises']}|{x['last_raise_filed']}|{x['last_offering_usd']}")
 
 if __name__ == "__main__":
     main()
