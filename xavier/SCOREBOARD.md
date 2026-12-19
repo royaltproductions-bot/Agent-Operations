@@ -42,3 +42,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 16:05 UTC: LinkedIn company page blocked: owner's LinkedIn has too few connections to create a Page. Dropped LinkedIn for now; Bluesky is the promo channel.
 - 2026-12-19 16:08 UTC run: promo lane = Bluesky only (owner OK'd browser posting, no Buffer). Next runs: weekly digest post Fridays, Tool #2 time-boxed, Stripe niche list.
 - 2026-12-19 16:15 UTC: Store check via public API: actor public but NOT yet returned by Store search (username filter empty, absent from top 100 for 'form d'/'funding leads'). Niche crowded: ~10+ Form D actors, leaders only 45-67 users. Implication: Form D actor is a small lane; differentiate on lead score, shift effort to other lanes.
+- 2026-12-19 16:20 UTC: competition check (research/2026-12-19-competition-check.md). Tool #2 (USAspending) CANCELLED: 8+ clones. Added pre-build competitor gate to OPERATING-LOOP.md.
