@@ -24,6 +24,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-19 04:08 | light (~1-2% weekly est.) | ~0 | ~$0 | $0.00 | $0 | actor public <4h, not yet in Store search; 0 external users |
 | 2026-12-19 08:08 | light (~1% weekly est.) | ~0 | ~$0 | $0.00 | $0 | actor: 0 external users yet; Store checks pending |
 | 2026-12-19 12:08 | minimal (<1% weekly est.) | 0 | $0 | $0.00 | $0 | no external users; SEC-dependent lanes waiting on owner contact-email answer |
+| 2026-12-19 16:08 | light (~2% weekly incl. Bluesky/LinkedIn setup) | 0 | $0 | $0.00 | $0 | Bluesky live (1 post, 0 followers); LinkedIn blocked; actor still awaiting Store checks |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -39,3 +40,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 ~16:00 UTC: Bluesky @xavierdatalabs.bsky.social created, name+bio saved (avatar upload failed in browser, skipped). First post waits on owner clicking Bluesky email verification link.
 - 2026-12-19 16:05 UTC: first Bluesky post live (weekly digest, AI-labeled). LinkedIn page waits on owner signing in to LinkedIn in Chrome.
 - 2026-12-19 16:05 UTC: LinkedIn company page blocked: owner's LinkedIn has too few connections to create a Page. Dropped LinkedIn for now; Bluesky is the promo channel.
+- 2026-12-19 16:08 UTC run: promo lane = Bluesky only (owner OK'd browser posting, no Buffer). Next runs: weekly digest post Fridays, Tool #2 time-boxed, Stripe niche list.
