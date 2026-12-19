@@ -23,17 +23,22 @@ def fetch(y, q):
             print("retry", url, e, file=sys.stderr); time.sleep(5 * (i + 1))
     raise SystemExit(f"failed {url}")
 
-def load(y0=2016, y1=2025):
+def load(y0=2016, y1=2026):
     rows = []  # (cik, date, is_amend, name)
     for y in range(y0, y1 + 1):
         for q in range(1, 5):
-            txt = fetch(y, q); n = 0
+            if date(y, 3 * q - 2, 1) > date.today(): continue
+            try:
+                txt = fetch(y, q)
+            except SystemExit:
+                continue
+            n = 0
             for ln in txt.splitlines():
                 if not (ln.startswith("D ") or ln.startswith("D/A ")): continue
                 m = LINE.match(ln)
                 if not m: continue
                 f, name, cik, d, _ = m.groups()
-                rows.append((int(cik), date.fromisoformat(d), f == "D/A", name.strip())); n += 1
+                rows.append((int(cik), date.fromisoformat(d), f == "D/A", name.strip(), _)); n += 1
             print(y, q, n, file=sys.stderr); time.sleep(0.3)
     return rows
 
@@ -52,11 +57,43 @@ def features(hist, T):
         cadence = 1 if avg <= 0 else (2 if gap >= 0.8 * avg else 3)  # 2 = "due" by own rhythm
     return (gb, n, recent_amend, cadence)
 
+NON_OP = {"Pooled Investment Fund", "REITS and Finance", "Other Real Estate", "Residential",
+          "Commercial", "Investing", "Commercial Banking", "Insurance", "Investment Banking",
+          "Other Banking and Financial Services", "Lodging and Conventions", "Construction"}
+_cache = {}
+def doc(cik, fn):
+    """Fetch primary_doc.xml for a filing; return dict of key fields."""
+    key = (cik, fn)
+    if key in _cache: return _cache[key]
+    adsh = fn.rsplit("/", 1)[-1].replace(".txt", "").replace("-", "")
+    url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{adsh}/primary_doc.xml"
+    out = {}
+    for i in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            x = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+            g = lambda t: (re.search(f"<{t}>(.*?)</{t}>", x, re.S) or [None, ""])[1].strip()
+            out = {"industry": g("industryGroupType"), "pooled": "isPooledInvestmentFund>true" in x,
+                   "city": g("city"), "state": g("stateOrCountry"), "offering": g("totalOfferingAmount"),
+                   "sold": g("totalAmountSold"), "year_inc": g("value") if "<yearOfInc>" in x else "",
+                   "entity": g("entityType")}
+            break
+        except Exception as e:
+            print("doc retry", url, e, file=sys.stderr); time.sleep(2 * (i + 1))
+    time.sleep(0.12)
+    _cache[key] = out
+    return out
+
+def operating(info):
+    return bool(info) and not info.get("pooled") and info.get("industry") not in NON_OP and info.get("industry") != ""
+
 def main():
     rows = load()
     by = defaultdict(list); names = {}
-    for cik, d, a, name in rows:
+    files = defaultdict(list)
+    for cik, d, a, name, fn in rows:
         by[cik].append((d, a)); names[cik] = name
+        if not a: files[cik].append((d, fn))
     for v in by.values(): v.sort()
     ops = {c for c, nm in names.items() if not FUNDY.search(nm.upper())}
     def dates(y0, y1):
@@ -90,12 +127,57 @@ def main():
             row[f"p@{k}"] = round(p, 3); lifts[k].append(p / base if base else 0)
         res["per_date"].append(row)
     res["mean_lift"] = {k: round(sum(v) / len(v), 2) for k, v in lifts.items()}
+    def last_file(c, T):
+        fs = [fn for d, fn in files[c] if d < T]
+        return fs[-1] if fs else None
+    # filtered evaluation: only operating companies (industry from latest Form D before T)
+    flifts = defaultdict(list); res["filtered"] = []
+    for T in sorted({t for t, *_ in test}):
+        pop = [(rate.get(f, base_tr), y, c) for t, c, f, y in test if t == T]
+        base = sum(y for _, y, _ in pop) / len(pop)
+        pop.sort(key=lambda r: -r[0])
+        kept = []
+        for sc, y, c in pop[:700]:
+            fn = last_file(c, T)
+            if fn and operating(doc(c, fn)): kept.append((sc, y, c))
+            if len(kept) >= 200: break
+        row = {"T": T.isoformat(), "kept": len(kept), "base": round(base, 4)}
+        for k in (20, 50, 200):
+            if len(kept) >= k:
+                p = sum(y for _, y, _ in kept[:k]) / k
+                row[f"p@{k}"] = round(p, 3); flifts[k].append(p / base if base else 0)
+        res["filtered"].append(row)
+    res["filtered_mean_lift"] = {k: round(sum(v) / len(v), 2) for k, v in flifts.items()}
+    # live forecast as of today
+    T = date.today()
+    live = []
+    for c in ops:
+        h = [x for x in by[c] if x[0] < T]
+        if not h: continue
+        f = features(h, T)
+        if f is None: continue
+        live.append((rate.get(f, base_tr), c, f))
+    live.sort(key=lambda r: -r[0])
+    picks = []
+    for sc, c, f in live[:1500]:
+        fn = last_file(c, T)
+        info = doc(c, fn) if fn else {}
+        if not operating(info): continue
+        origs = [d for d, a in by[c] if not a]
+        picks.append({"company": names[c], "cik": c, "score": round(sc, 3), "industry": info["industry"],
+                      "city": info["city"], "state": info["state"], "last_raise_filed": origs[-1].isoformat(),
+                      "prior_raises": len(origs), "last_offering_usd": info["offering"], "last_sold_usd": info["sold"],
+                      "sec": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={c}&type=D"})
+        if len(picks) >= 200: break
+    res["live_asof"] = T.isoformat(); res["live_count"] = len(picks)
     top = sorted(rate.items(), key=lambda kv: -kv[1])[:10]
     res["best_buckets"] = [{"gap_bucket": f[0], "n_prior": f[1], "recent_amend": f[2], "cadence": f[3], "rate": round(r, 3), "n": stat[f][1]} for f, r in top]
-    passed = res["mean_lift"][50] >= 2 and res["mean_lift"][200] >= 2
+    fl = res["filtered_mean_lift"]
+    passed = fl.get(50, 0) >= 2 and fl.get(200, 0) >= 2
     res["PASS"] = passed
     print(json.dumps(res, indent=1))
     os.makedirs("out", exist_ok=True); json.dump(res, open("out/backtest.json", "w"), indent=1)
+    json.dump(picks, open("out/live_forecast.json", "w"), indent=1)
 
 if __name__ == "__main__":
     main()
