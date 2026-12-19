@@ -64,14 +64,6 @@ def list_(name):
         "categories": cfg["categories"],
         "seoTitle": cfg["seoTitle"],
         "seoDescription": cfg["seoDescription"],
-        "pricingInfos": [{
-            "pricingModel": "PAY_PER_EVENT",
-            "pricingPerEvent": {"actorChargeEvents": {"lead": {
-                "eventTitle": "Funding lead",
-                "eventDescription": "One recently funded company returned in the dataset.",
-                "eventPriceUsd": cfg["pricePerLeadUsd"],
-            }}},
-        }],
     }
     d = call("PUT", f"/acts/{aid}", body)["data"]
     print("isPublic:", d.get("isPublic"), "| pricing:", json.dumps(d.get("pricingInfos", [])[-1:])[:300])

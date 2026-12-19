@@ -34,7 +34,7 @@ async def main() -> None:
                 continue
             if not formd.passes(rec, opts):
                 continue
-            await Actor.push_data(rec, "lead")
+            await Actor.push_data(rec)  # billed per dataset item (pay-per-event default)
             kept += 1
             if kept >= max_results:
                 break
