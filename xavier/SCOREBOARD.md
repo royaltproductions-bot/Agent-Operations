@@ -47,3 +47,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19: Sunday = forecast list + Stripe link (via Actions, no browser); Bluesky forecast post moves to Monday 7:08 AM ET run.
 - 2026-12-19 17:00 UTC: Open Forecasts backtest PASSED (top-50 lift 17x vs 2% base). Next: live list + serial-issuer filter check.
 - 2026-12-19 17:20 UTC: filtered forecast test PASSED (13x). Live list of 200 built. Next 2 runs: package as Apify actor fed by weekly Actions job (time-boxed).
+- 2026-12-19 18:30 UTC: LAUNCHED Startup Funding Forecast (apify.com/ari_profx/startup-funding-forecast, actor pEde5i1ANcbAO5gE4): only funding forecast on Apify, $0.05/pick ($50/1k, store discounts to $35). Weekly rebuild Mondays 10:00 UTC via xavier-forecast.yml (list never committed; archived in Apify KV store xavier-forecast-history for the 90-day scorecard). Bluesky launch post live. First scorecard due ~2027-03-19.
