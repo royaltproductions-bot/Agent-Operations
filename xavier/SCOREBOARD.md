@@ -37,3 +37,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 12:08 UTC (run): No orders, no external users. Waiting on owner re contact email; kept run minimal to save usage.
 - 2026-12-19 15:35 UTC: Owner approved a contact email for SEC requests (kept out of repo; used in-session only). Published weekly digest xavier/digest/2026-12-19-funded-companies.md (32 operating-company raises of $1M+, links to actor).
 - 2026-12-19 ~16:00 UTC: Bluesky @xavierdatalabs.bsky.social created, name+bio saved (avatar upload failed in browser, skipped). First post waits on owner clicking Bluesky email verification link.
+- 2026-12-19 16:05 UTC: first Bluesky post live (weekly digest, AI-labeled). LinkedIn page waits on owner signing in to LinkedIn in Chrome.
