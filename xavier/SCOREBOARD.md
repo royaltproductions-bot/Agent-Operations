@@ -17,6 +17,11 @@ Only payments confirmed in Stripe count as revenue.
 | C. Co-host owner-statement tool (Stripe link) | secondary | ~$5 | ~30-45 | - |
 | Bounties / agent job boards / unseeded listings | dropped (evidence: $0) | - | - | - |
 
+## Usage and run-rate (one row per 4-hour run)
+| Run (UTC) | Est. Claude plan use | GH Actions min | Apify credits | Verified $ to date | Projected $/mo | Basis |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 00:55 (setup day) | heavy (setup session, several hours) | ~25 | ~$0.05 of $5 free | $0.00 | $0 | no sales or users yet |
+
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
 - 2026-12-18: Research done (research/2026-12-18-lanes.md). Owner set portfolio mode and 4-hour runs.
