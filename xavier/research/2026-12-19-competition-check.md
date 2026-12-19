@@ -6,3 +6,4 @@ Owner asked why the lane wasn't researched first. The 12-18 scan counted generic
 - **USAspending / federal contracts (planned tool #2):** 8+ USAspending actors with 1-7 users each; SAM.gov leaders 24-53. Verdict: CANCELLED before building.
 
 Takeaway: the Apify long tail is flooded with AI-built clones of open-data scrapers; per-actor demand is tiny. Further Apify builds need a non-obvious data source or a buyer-validated question. Shift effort to direct-sale lanes (Stripe niche list, digest audience).
+- **Federal contract recompete/expiry forecast (2026-12-19 20:15 UTC):** 7+ near-identical actors already (recordfoundry, cprussin, signalcrawl, fedsignals, zhucl1006, flamelit_constellation, pandadad0214), 1-2 users each. Verdict: DROPPED (fails gate, and demand is tiny).
