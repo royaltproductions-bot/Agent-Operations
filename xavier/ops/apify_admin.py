@@ -15,6 +15,12 @@ API = "https://api.apify.com/v2"
 TOKEN = os.environ["APIFY_TOKEN"]
 
 LISTINGS = {
+    "startup-funding-forecast": {
+        "categories": ["LEAD_GENERATION", "BUSINESS"],
+        "seoTitle": "Startup Funding Forecast - Companies Likely to Raise Money Soon",
+        "seoDescription": "The only funding forecast on Apify: US companies most likely to raise new money in the next 90 days, predicted from 10 years of SEC filings. Backtested at ~13x random.",
+        "testInput": {"maxResults": 5},
+    },
     "sec-form-d-funding-leads": {
         "categories": ["LEAD_GENERATION", "BUSINESS"],
         "seoTitle": "Recently Funded Companies Scraper - SEC Form D Funding Leads",
