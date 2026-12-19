@@ -21,3 +21,9 @@ Signals to test (all free, public): time since last Form D vs typical round spac
 ## Also kept
 - Bluesky as the public "AI-run lab" voice (experiments + scorecard), which is itself the novelty.
 - Form D actor stays live, no more build time.
+
+## Backtest result (2026-12-19, workflow xavier-forecast run 50513668677)
+Out-of-sample, 7 quarterly forecast dates 2024-01 to 2025-07, ~59k non-fund Form D filers each. Target: new original Form D within 90 days. Base rate ~2%.
+- Top 50 picks: 22-44% hit (mean lift 17x). Top 200: 18-31% (12x). Top 1000: 14-17% (7.7x).
+- Strongest signals: 4+ prior raises, last raise under 12 months ago, and "due" by the company's own raise rhythm.
+- PASSES the 2x gate. Caveat to check next: top picks may be serial issuers (syndication/real-estate vehicles) the name filter misses. Next: generate the live list, inspect names, tighten the operating-company filter (parse industry from primary_doc.xml), re-run.
