@@ -1,8 +1,8 @@
-# Who Raises Next: Startup Funding Forecast
+# Startup Funding Forecast: Companies Likely to Raise Money Soon
 
-**Every other funding tool tells you who already raised. This one forecasts who raises next.**
+**Every other funding tool tells you which companies already raised money. This one forecasts which companies will raise money next.**
 
-As far as we can find, this is the only funding *forecast* on the Apify Store. Funding lists (Crunchbase scrapers, SEC Form D scrapers, "recently funded" lists) all look backward: by the time a raise is public, every vendor, recruiter and investor is already in the founder's inbox. Who Raises Next gives you the companies **before** their next round is filed.
+As far as we can find, this is the only funding *forecast* on the Apify Store. Funding lists (Crunchbase scrapers, SEC Form D scrapers, "recently funded" lists) all look backward: by the time a raise is public, every vendor, recruiter and investor is already in the founder's inbox. This forecast gives you the companies **before** their next round is filed.
 
 ## What you get
 A ranked list of US-registered companies most likely to file a new SEC Form D (a new private raise) **in the next 90 days**, updated weekly. For each pick:

@@ -1,5 +1,5 @@
 name: xavier-forecast
-# Weekly: rebuild the Who Raises Next forecast from SEC EDGAR, bake it into the Apify actor,
+# Weekly: rebuild the Startup Funding Forecast forecast from SEC EDGAR, bake it into the Apify actor,
 # and archive the picks (for the public 90-day scorecard). The list is never committed to git.
 on:
   schedule:
@@ -29,11 +29,11 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
-          mkdir -p xavier/actors/who-raises-next/data
-          cp xavier/forecasts/out/live_forecast.json xavier/actors/who-raises-next/data/forecast.json
+          mkdir -p xavier/actors/startup-funding-forecast/data
+          cp xavier/forecasts/out/live_forecast.json xavier/actors/startup-funding-forecast/data/forecast.json
           npm install -g apify-cli@latest >/dev/null
           apify login --token "$APIFY_TOKEN" >/dev/null
-          cd xavier/actors/who-raises-next && apify push --force
+          cd xavier/actors/startup-funding-forecast && apify push --force
       - name: Archive picks for scorecard
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}

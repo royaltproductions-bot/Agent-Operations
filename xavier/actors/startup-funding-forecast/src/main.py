@@ -1,4 +1,4 @@
-"""Who Raises Next: forecast of US companies likely to file a new SEC Form D (raise money) soon.
+"""Startup Funding Forecast: forecast of US companies likely to file a new SEC Form D (raise money) soon.
 
 The weekly forecast is computed offline from 10 years of SEC EDGAR filing history and baked
 into this build as data/forecast.json. Each pick is one billed dataset item.

@@ -1,0 +1,36 @@
+{
+  "title": "Startup Funding Forecast input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "maxResults": {
+      "title": "Max picks",
+      "type": "integer",
+      "description": "How many forecast picks to return, best first. Each pick is billed as one result.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 200,
+      "editor": "number"
+    },
+    "industries": {
+      "title": "Industries (optional)",
+      "type": "array",
+      "description": "Only return companies whose SEC industry group contains one of these words, e.g. Biotechnology, Technology, Health Care, Energy, Manufacturing.",
+      "editor": "stringList"
+    },
+    "states": {
+      "title": "States (optional)",
+      "type": "array",
+      "description": "Two-letter US state codes, e.g. CA, NY, TX. Leave empty for all.",
+      "editor": "stringList"
+    },
+    "minProbability": {
+      "title": "Minimum 90-day raise probability",
+      "type": "number",
+      "description": "Skip picks whose historical hit rate is below this (0 to 1). The 2% base rate is what a random pick gets.",
+      "default": 0,
+      "editor": "number"
+    }
+  },
+  "required": []
+}
