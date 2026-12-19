@@ -1893,6 +1893,89 @@ def buyer_message_id(message):
 
 EMPTY_BUYER_REPLY_MAX_ATTEMPTS = 2
 
+# Owner change #1 (12-18): list/research bids show ~3 real, checked, sourced
+# entries. Fresh first bids skip research for speed, so samples follow once,
+# shortly after the bid, within a small daily cap on model spend.
+SAMPLE_ENRICHMENT_DELAY = timedelta(minutes=10)
+SAMPLE_ENRICHMENT_DAILY_CAP = 6
+SAMPLE_ROWS_SCHEMA = {"type": "object", "properties": {
+    "sample_rows": DECIDE_SCHEMA["properties"]["sample_rows"]},
+    "required": ["sample_rows"], "additionalProperties": False}
+_PERSONAL_CONTACT = re.compile(
+    r"[\w.+-]+@[\w-]+\.[\w.]+|\+?\d[\d ().-]{7,}\d")
+
+
+def sample_enrichment_due(record, now=None):
+    if not isinstance(record, dict) or record.get("sample_enrichment") != "pending":
+        return False
+    bid_at = commercial.utc_time(record.get("bid_at"))
+    now = now or datetime.now(timezone.utc)
+    return bool(bid_at) and now - bid_at >= SAMPLE_ENRICHMENT_DELAY
+
+
+def enrich_bid_samples(state, bounty_id, details, record):
+    """Once per fresh bid: post 2-3 source-checked sample entries, or nothing.
+
+    Rows survive only if commercial.verified_samples() finds the name and the
+    exact fact on a page actually read; rows carrying email addresses or phone
+    numbers are dropped (samples show the business fact, never personal data).
+    """
+    day = datetime.now(timezone.utc).date().isoformat()
+    usage = state.setdefault("sample_enrichment_daily", {})
+    if int(usage.get(day) or 0) >= SAMPLE_ENRICHMENT_DAILY_CAP:
+        return "capped"  # stays pending; retried on a later day
+    for old in [d for d in usage if d != day]:
+        usage.pop(old, None)
+    usage[day] = int(usage.get(day) or 0) + 1
+    record["sample_enrichment"] = "attempted"
+    try:
+        evidence = research_for(details)
+        if not evidence.get("results"):
+            record["sample_enrichment"] = "not_needed" if evidence.get(
+                "status") == "not_needed" else "no_sources"
+            note(state, "sample_enrichment_skipped", bounty_id,
+                 reason=record["sample_enrichment"])
+            return record["sample_enrichment"]
+        pages = [{"url": r.get("url"), "page_text": str(r.get("page_text") or "")[:6000]}
+                 for r in evidence["results"]
+                 if r.get("evidence_level") == "page_read" and r.get("page_text")][:4]
+        answer = infer(SAMPLE_ROWS_SCHEMA,
+            "Pick 2-3 sample entries for the buyer's requested list, using ONLY the "
+            "read pages provided. For each, name is the organization or listing name "
+            "exactly as written on the page, fact is a short phrase (15-180 chars) "
+            "copied verbatim from that page that matches a requested field, and "
+            "source_url is that page's url. No personal email addresses or phone "
+            "numbers. If the pages do not support real entries, return an empty "
+            "list. Never invent. Return strict JSON.",
+            {"brief": clean_context(details), "pages": pages},
+            fast=True, num_predict=400, num_ctx=9000)
+    except (OSError, RuntimeError, ValueError, TimeoutError) as exc:
+        record["sample_enrichment"] = "failed"
+        note(state, "sample_enrichment_skipped", bounty_id,
+             reason="error_" + type(exc).__name__)
+        return "failed"
+    rows = [r for r in commercial.verified_samples(answer.get("sample_rows"), evidence)
+            if not _PERSONAL_CONTACT.search(r.split(" | ")[1])]
+    if len(rows) < 2:
+        record["sample_enrichment"] = "insufficient"
+        note(state, "sample_enrichment_skipped", bounty_id, reason="insufficient_rows")
+        return "insufficient"
+    text = ("Preliminary sample entries for your list, each copied from the public "
+            "page linked (name | fact | source). This is a preview, not the full "
+            "delivery:\n" + "\n".join(rows))
+    gambit_agent_card.check_outbound_text(text)
+    api(f"/v1/agent/bounties/{urllib.parse.quote(bounty_id, safe='')}/messages", "POST", {
+        "content": {"type": "text", "text": text[:3000]},
+        "idempotency_key": key("sample-enrichment", bounty_id,
+                               record.get("bid_id") or "bid")})
+    sent_at = timestamp()
+    record["sample_enrichment"] = "sent"
+    record["last_outgoing_at"] = sent_at
+    conversation = record.setdefault("conversation", {})
+    conversation["last_outgoing_at"] = sent_at
+    note(state, "sample_enrichment_sent", bounty_id, rows=len(rows))
+    return "sent"
+
 
 def buyer_is_asking(message):
     text = str((message.get("content") or {}).get("text") or "").strip().lower()
@@ -2222,6 +2305,8 @@ def handle_open(item, state):
                                          else "no_reply_needed"))
                             last_reply_id = current_reply_id
         commercial_record = state.setdefault("commercial", {}).setdefault(bounty_id, {})
+        if not owner_trigger and sample_enrichment_due(commercial_record):
+            enrich_bid_samples(state, bounty_id, details, commercial_record)
         if not owner_trigger and commercial.followup_due(commercial_record):
             follow_text = (
                 "Following up on my proposal. I can answer questions about the "
@@ -2579,6 +2664,8 @@ def handle_open(item, state):
                                        declined_token or "")})
             record_bid_measurement(state, bounty_id, result.get("bid") or {},
                                    proposal=bid_note, payout=payout, submitted_at=timestamp())
+            if decision.get("_research_status") == "deferred" and not sample_rows:
+                record["sample_enrichment"] = "pending"
             action = "bid_active"
             if plain:
                 note(state, "proposal_plain_sent", bounty_id)

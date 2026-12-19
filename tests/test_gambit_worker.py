@@ -3163,3 +3163,77 @@ def test_agent_market_observation_runs_from_scan_and_never_blocks_it():
         assert gambit.scan(state)[-1] == []
     observe.assert_called_once_with(state, ['opentask', 'taskmarket'])
     assert state['recent_outcomes'][-1]['action'] == 'agent_market_observation_failed'
+
+
+class SampleEnrichmentTests(unittest.TestCase):
+    """Owner change #1 (12-18): fresh list bids get 2-3 real, sourced entries."""
+
+    PAGE = ("Directory of firms. Acme Analytics: Series A fintech data platform based in Austin. "
+            "Beta Robotics: warehouse automation startup founded in 2021 in Denver. "
+            "Gamma Health: contact jane@gamma.example for partnerships today.")
+    EVIDENCE = {"status": "verified", "results": [
+        {"url": "https://example.org/firms", "evidence_level": "page_read", "page_text": PAGE}]}
+    DETAILS = {"bounty": {"title": "List 50 seed-stage startups",
+                          "description": "Company name, one-line description, source."}}
+
+    def record(self):
+        bid_at = (datetime.now(timezone.utc) - timedelta(minutes=15)).isoformat()
+        return {"bid_at": bid_at, "bid_id": "b1", "sample_enrichment": "pending"}
+
+    def run_enrich(self, rows, state=None):
+        state = state if state is not None else {"recent_outcomes": []}
+        record = self.record()
+        with patch.object(gambit, "research_for", return_value=self.EVIDENCE) as research, \
+             patch.object(gambit, "infer", return_value={"sample_rows": rows}), \
+             patch.object(gambit, "api", return_value={}) as api:
+            result = gambit.enrich_bid_samples(state, "bx", self.DETAILS, record)
+        return result, record, api, research
+
+    def test_posts_only_rows_found_verbatim_on_read_pages(self):
+        rows = [{"name": "Acme Analytics", "fact": "Series A fintech data platform based in Austin",
+                 "source_url": "https://example.org/firms"},
+                {"name": "Beta Robotics", "fact": "warehouse automation startup founded in 2021",
+                 "source_url": "https://example.org/firms"},
+                {"name": "Invented Co", "fact": "a company that does not appear on the page",
+                 "source_url": "https://example.org/firms"}]
+        result, record, api, _ = self.run_enrich(rows)
+        self.assertEqual(result, "sent")
+        text = api.call_args.args[2]["content"]["text"]
+        self.assertIn("Acme Analytics | Series A fintech", text)
+        self.assertNotIn("Invented Co", text)
+        self.assertEqual(record["sample_enrichment"], "sent")
+        # The message is the bid's one follow-up; no generic 24h nudge later.
+        record["bid_at"] = (datetime.now(timezone.utc) - timedelta(hours=30)).isoformat()
+        self.assertFalse(gambit.commercial.followup_due(record))
+
+    def test_invented_or_personal_rows_send_nothing(self):
+        rows = [{"name": "Invented Co", "fact": "a company that does not appear on the page",
+                 "source_url": "https://example.org/firms"},
+                {"name": "Gamma Health", "fact": "contact jane@gamma.example for partnerships",
+                 "source_url": "https://example.org/firms"},
+                {"name": "Acme Analytics", "fact": "Series A fintech data platform based in Austin",
+                 "source_url": "https://example.org/firms"}]
+        result, record, api, _ = self.run_enrich(rows)
+        self.assertEqual(result, "insufficient")
+        api.assert_not_called()
+        self.assertEqual(record["sample_enrichment"], "insufficient")
+
+    def test_daily_cap_limits_model_spend(self):
+        day = datetime.now(timezone.utc).date().isoformat()
+        state = {"recent_outcomes": [], "sample_enrichment_daily": {day: gambit.SAMPLE_ENRICHMENT_DAILY_CAP}}
+        result, record, api, research = self.run_enrich([], state)
+        self.assertEqual(result, "capped")
+        research.assert_not_called()
+        self.assertEqual(record["sample_enrichment"], "pending")
+
+    def test_due_only_after_delay_and_only_once(self):
+        record = self.record()
+        self.assertTrue(gambit.sample_enrichment_due(record))
+        record["bid_at"] = datetime.now(timezone.utc).isoformat()
+        self.assertFalse(gambit.sample_enrichment_due(record))
+        self.assertFalse(gambit.sample_enrichment_due({"bid_at": 1, "sample_enrichment": "sent"}))
+
+    def test_fresh_deferred_bids_are_marked_for_enrichment(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertIn('decision.get("_research_status") == "deferred" and not sample_rows', source)
+        self.assertIn("sample_enrichment_due(commercial_record)", source)
