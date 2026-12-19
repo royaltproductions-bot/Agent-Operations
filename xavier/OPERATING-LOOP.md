@@ -18,3 +18,6 @@ Each run, in order. Keep a run short when nothing changed.
 Weekly (Fridays): a short summary to the owner of verified revenue, lanes added or dropped, and anything that needs them.
 
 Hard rules in CHARTER.md always win: no spending, no fabrication, no changes to other agents, no owner personal info.
+
+## Usage budget
+Baseline from the owner's usage screen (2026-12-18, 8:57 PM): setup day used 33% of the weekly Claude limit (resets Monday 12 PM). Routine runs must stay light: target about 2% of the weekly limit per run (roughly 18 runs until a Monday reset), and skip heavy builds when weekly use is past 80%.
