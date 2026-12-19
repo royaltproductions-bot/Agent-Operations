@@ -1486,7 +1486,7 @@ class GambitTests(unittest.TestCase):
         self.assertEqual(len(posts), 1)
         self.assertEqual(posts[0].args[2]['payout_cents'], 4000)
         self.assertIn('Assumptions:', posts[0].args[2]['note'])
-        self.assertIn('introductory rate', posts[0].args[2]['note'])
+        self.assertNotIn('introductory rate', posts[0].args[2]['note'])
         self.assertEqual(outcomes[0]['action'], 'bid_active')
         self.assertTrue(state['commercial']['research-job']['research_pass_recovered'])
 
@@ -1582,7 +1582,7 @@ class GambitTests(unittest.TestCase):
         self.assertEqual(len(posts), 1)
         self.assertEqual(posts[0].args[2]['payout_cents'], 2800)
         self.assertIn('Assumptions:', posts[0].args[2]['note'])
-        self.assertIn('introductory rate', posts[0].args[2]['note'])
+        self.assertNotIn('introductory rate', posts[0].args[2]['note'])
 
     def _failed_stale_review(self, extra_details=None, last_error='proposal_samples_missing',
                              hours=72):
@@ -3016,23 +3016,25 @@ class ClaudeNov13CompletionTests(unittest.TestCase):
 
 
 class ProposalBriefFallbackTests(unittest.TestCase):
-    def test_brief_outline_is_truthful_and_long_enough(self):
-        details={"title":"Build CSV normalization script",
-                 "description":"Normalize buyer-provided CSV files, validate column headers and provide tests."}
-        outline=gambit.proposal_brief_excerpt(details)
-        self.assertGreaterEqual(len(outline),80)
-        self.assertIn("not a completed sample",outline)
-        self.assertIn("CSV normalization script",outline)
+    def test_scope_commitment_names_job_without_pasting_brief(self):
+        current = {"title": "Build CSV normalization script",
+                   "description": "Normalize buyer-provided CSV files, validate column headers and provide tests."}
+        line = gambit.scope_commitment(current)
+        self.assertIn("CSV normalization script", line)
+        self.assertNotIn("Normalize buyer-provided", line)
+        self.assertIsNone(gambit.bid_note_issue(line))
 
-    def test_brief_outline_reads_the_nested_bounty_details(self):
-        # 12-18: all 34 sent outlines showed the generic placeholder because the
-        # API details nest the brief under "bounty".
-        details = {'bounty': {'title': 'Automate invoice intake',
-                              'description': 'Parse emailed PDF invoices into a sheet.'}}
-        outline = gambit.proposal_brief_excerpt(details)
-        self.assertIn('Automate invoice intake', outline)
-        self.assertIn('Parse emailed PDF invoices', outline)
-        self.assertNotIn("stated in the buyer's bounty brief", outline)
+    def test_scope_commitment_trims_long_titles_on_word_boundary(self):
+        line = gambit.scope_commitment({"title": "word " * 40})
+        self.assertIn('word"', line)
+        self.assertNotIn('wor"', line)
+        self.assertIsNone(gambit.bid_note_issue(gambit.scope_commitment({})))
+
+    def test_bid_text_drops_intro_line_outline_and_pasted_brief(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertNotIn("introductory rate while I build", source)
+        self.assertNotIn("Proposed deliverable outline", source)
+        self.assertNotIn('"I propose to deliver " +', source)
 
     def test_written_preview_uses_model_excerpt_from_brief(self):
         details = {'bounty': {'title': 'Write a product FAQ',
@@ -3108,7 +3110,7 @@ class ProposalBriefFallbackTests(unittest.TestCase):
         start=source.index('if not plain and decision.get("_requires_web") and len(sample_rows) < 2:')
         end=source.index('if not plain and static_site_eligible(details)',start)
         self.assertNotIn("schedule_evaluation_retry",source[start:end])
-        self.assertIn("proposal_brief_outline_sent",source)
+        self.assertIn("proposal_plain_sent",source)
 
 
 def test_listing_field_census_records_keys_and_payment_status_only():

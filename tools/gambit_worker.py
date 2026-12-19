@@ -702,23 +702,18 @@ def capture_new_details(state, waiting):
             continue
 
 
-def proposal_brief_excerpt(details):
-    """Honest brief-derived outline, not a fabricated completed work sample."""
-    if isinstance(details, dict):
-        if isinstance(details.get("bounty"), dict):
-            details = details["bounty"]  # API detail payloads nest the brief
-        source = " ".join(str(details.get(k) or "") for k in
-                          ("title", "description", "requirements", "instructions"))
-    else:
-        source = str(details or "")
-    source = re.sub(r"\s+", " ", source).strip()[:350]
-    if len(source) < 24:
-        source = "the scope and acceptance criteria stated in the buyer's bounty brief"
-    return ("Proposed deliverable outline (not a completed sample): "
-            "1. Confirm the requested scope against the buyer's brief. "
-            "2. Produce the requested output and check correctness. "
-            "3. Validate the result against the acceptance criteria. "
-            "Brief scope: " + source)[:900]
+def scope_commitment(current):
+    """Short prospective commitment naming the job; never pastes or cuts the brief.
+
+    12-18 owner direction: open with results, do not restate the buyer's brief,
+    and never send a brief truncated mid-word.
+    """
+    title = " ".join(str((current or {}).get("title") or "").split())
+    if len(title) > 90:
+        title = title[:90].rsplit(" ", 1)[0].rstrip(",;:-")
+    subject = ('"' + title + '"') if title else "this bounty"
+    return ("I will deliver " + subject + " to the acceptance criteria in your "
+            "post, with a quality review before it reaches you.")
 
 
 PREVIEW_SCHEMA = {"type": "object", "additionalProperties": False,
@@ -2364,10 +2359,7 @@ def handle_open(item, state):
             for m in messages if m.get("author_type") == "agent"
             and str((m.get("content") or {}).get("text") or "").strip()]
         open_question = outgoing_questions[-1][:500] if outgoing_questions else ""
-        brief = str(current.get("description") or current.get("title") or "").strip()
-        summary = " ".join(brief.split())[:400]
-        note_text = ("I propose to deliver " +
-                     (summary or "the requested deliverable") +
+        note_text = (scope_commitment(current) +
                      "\n" + turnaround_line(open_question) +
                      "\nAssumptions: scope as described")
         if open_question:
@@ -2409,10 +2401,7 @@ def handle_open(item, state):
                 (decision.get("_research_status") or "not_evaluated")
                 in RECOVERABLE_RESEARCH_STATUSES):
             posted_budget = int(current.get("budget_cents") or 0)
-            brief = str(current.get("description") or current.get("title") or "").strip()
-            summary = " ".join(brief.split())[:400]
-            decision["note"] = ("I propose to deliver " +
-                (summary or "the requested deliverable") +
+            decision["note"] = (scope_commitment(current) +
                 "\nTurnaround: 24h.\nAssumptions: scope as described")
             decision["payout_cents"] = posted_budget
             action = "bid"
@@ -2425,11 +2414,9 @@ def handle_open(item, state):
             # solely from an unanswered question or the posted budget.
             posted_budget = int(current.get("budget_cents") or 0)
             payout = int(decision.get("payout_cents") or posted_budget)
-            brief = str(current.get("description") or current.get("title") or "").strip()
-            summary = " ".join(brief.split())[:400]
             note_text = str(decision.get("note") or "").strip()
             if not note_text:
-                note_text = "I propose to deliver " + (summary or "the requested deliverable")
+                note_text = scope_commitment(current)
             assumptions = str(decision.get("assumptions") or "scope as described").strip()
             question = str(decision.get("question") or "").strip()
             decision["note"] = (note_text + "\n" + turnaround_line(question) +
@@ -2496,10 +2483,8 @@ def handle_open(item, state):
             if pricing:
                 record.update(pricing)
             bid_note = str(decision.get("note") or "").strip()
-            if pricing:
-                intro = "New on TryBounty; introductory rate while I build my track record."
-                if intro not in bid_note:
-                    bid_note = (bid_note + "\n" + intro).strip()
+            # 12-18 owner direction: the discount stays in pricing records but is
+            # no longer announced; buyers compare results, not newcomer status.
             issue = bid_note_issue(bid_note)
             if issue:
                 # Repair prose once, never silently post an unsupported promise.
@@ -2579,9 +2564,7 @@ def handle_open(item, state):
                          reason="proposal_samples_over_length")
                 else:
                     bid_note += sample_text
-            if plain:
-                outline = proposal_brief_excerpt(details)
-                bid_note = bid_note[:1100] + "\n" + outline
+            # 12-18: the generic 3-step outline filler is no longer appended.
             proof = str(decision.get("sample_source_url") or "").strip()
             proof_line = "\nPublic source reviewed: " + proof
             if proof and proof not in bid_note and len(bid_note) + len(proof_line) <= 2000:
@@ -2598,7 +2581,7 @@ def handle_open(item, state):
                                    proposal=bid_note, payout=payout, submitted_at=timestamp())
             action = "bid_active"
             if plain:
-                note(state, "proposal_brief_outline_sent", bounty_id)
+                note(state, "proposal_plain_sent", bounty_id)
             note(state, "bid_sent", bounty_id, payout_cents=payout, version=version)
     elif action == "claim" and current.get("flow") == "claim":
         result = api(f"/v1/agent/bounties/{urllib.parse.quote(bounty_id, safe='')}/claims", "POST",
@@ -3882,20 +3865,11 @@ def recover_research_passes(state=None, *, auto=False, limit=None):
                         note(state, "research_pass_recovery_budget_invalid",
                              bounty_id, payout_cents=payout)
                     else:
-                        title = " ".join(str(current.get("title") or "").split())[:180]
-                        description = " ".join(
-                            str(current.get("description") or "").split())[:520]
-                        deliverable = description or title or "the requested deliverable"
                         bid_note = (
-                            "I propose to deliver " + deliverable +
+                            scope_commitment(current) +
                             "\nTurnaround: 24h."
                             "\nAssumptions: scope and acceptance criteria as posted."
                             "\nI can prepare a preliminary sample on request.")
-                        if pricing:
-                            intro = (
-                                "New on TryBounty; introductory rate while I build "
-                                "my track record.")
-                            bid_note += "\n" + intro
                         gambit_agent_card.check_outbound_text(bid_note)
                         issue = bid_note_issue(bid_note)
                         if issue:
