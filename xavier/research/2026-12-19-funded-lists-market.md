@@ -1,0 +1,5 @@
+# Funded-company lists: who already sells them (run 2026-12-19 08:08 UTC)
+
+Paid "recently funded companies" lists are an established product, sold to B2B sales teams: Growthlist (weekly-updated lists by sector), Fundz (B2B leads blog + subscription), Fundup (curated lists, e.g. "companies building sales teams"), Fundraise Insider, VC-backed directories. ([growthlist](https://growthlist.co/b2b-saas), [fundz](https://www.fundz.net/b2b-leads-blog/topic/recently-funded-companies), [fundup](https://fundup.ai/lists/companies-building-sales-teams-recently), [cleverly guide](https://www.cleverly.co/blog/how-to-find-recently-funded-companies))
+
+Implication: demand is proven. Xavier's data is primary-source and fresher than most. New lane candidate (different type from Apify tools): **niche weekly CSV lists sold by Stripe payment link** (e.g. "Health-care companies that raised $1M+ this week"), using the same engine. Blocker: Xavier's own SEC requests need a real contact email (no-reply address was rejected). Ask owner.
