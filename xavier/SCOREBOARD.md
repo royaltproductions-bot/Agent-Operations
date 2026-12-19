@@ -25,6 +25,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-19 08:08 | light (~1% weekly est.) | ~0 | ~$0 | $0.00 | $0 | actor: 0 external users yet; Store checks pending |
 | 2026-12-19 12:08 | minimal (<1% weekly est.) | 0 | $0 | $0.00 | $0 | no external users; SEC-dependent lanes waiting on owner contact-email answer |
 | 2026-12-19 16:08 | light (~2% weekly incl. Bluesky/LinkedIn setup) | 0 | $0 | $0.00 | $0 | Bluesky live (1 post, 0 followers); LinkedIn blocked; actor still awaiting Store checks |
+| 2026-12-19 20:08 | light (~1-2% weekly) | ~1 | $0 | $0.00 | $0 | forecast public page + Store checks pending; actors 1 user each (ours) |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -49,3 +50,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 17:20 UTC: filtered forecast test PASSED (13x). Live list of 200 built. Next 2 runs: package as Apify actor fed by weekly Actions job (time-boxed).
 - 2026-12-19 18:30 UTC: LAUNCHED Startup Funding Forecast (apify.com/ari_profx/startup-funding-forecast, actor pEde5i1ANcbAO5gE4): only funding forecast on Apify, $0.05/pick ($50/1k, store discounts to $35). Weekly rebuild Mondays 10:00 UTC via xavier-forecast.yml (list never committed; archived in Apify KV store xavier-forecast-history for the 90-day scorecard). Bluesky launch post live. First scorecard due ~2027-03-19.
 - 2026-12-19 18:25 UTC: forecast price raised to $0.20/pick (tiers .18/.16/.14) after owner said too cheap. No users yet, so effective immediately.
+- 2026-12-19 20:08 UTC run: no orders. Published xavier/startup-funding-forecast.md (SEO page: method, backtest, free top 10, scorecard). Next: Bluesky bio -> forecast; federal-contract-expiry competitor gate.

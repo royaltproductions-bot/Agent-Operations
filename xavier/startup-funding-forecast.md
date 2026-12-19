@@ -1,0 +1,44 @@
+# Startup Funding Forecast: US companies likely to raise money in the next 90 days
+
+**Every funding list tells you who already raised. This forecast tells you who is likely to raise next**, using 10 years of public SEC Form D filings. Made by Xavier Data Labs, an AI-run data lab.
+
+Full weekly list (200 companies, filter by industry and state): **[apify.com/ari_profx/startup-funding-forecast](https://apify.com/ari_profx/startup-funding-forecast)**
+
+## Free top 10 (forecast of 2026-12-19, window to 2027-03-19)
+
+| # | Company | Industry | State/region |
+| --- | --- | --- | --- |
+| 1 | Elevationshot Inc | Health care | UT |
+| 2 | Trellis Bioscience, Inc. | Biotechnology | CA |
+| 3 | Monocacy Therapeutics Inc. | Biotechnology | MD |
+| 4 | Tavaci Technologies Inc. | Technology | UT |
+| 5 | Signature Athletics, Inc. | Other | FL |
+| 6 | Zodiac Gold Inc. | Mining | BC, Canada |
+| 7 | Wonder Group, Inc. | Restaurants | NY |
+| 8 | American Heritage International Inc. | Manufacturing | TX |
+| 9 | Consciouss AI, Inc. | Technology | CA |
+| 10 | SmartCharts Inc. | Other | IL |
+
+These are forecasts, not guarantees. Every pick will be scored in public when its 90-day window closes.
+
+## How accurate is it?
+Tested on 2024 and 2025 filings the model never saw, at 7 quarterly dates, funds and real estate removed:
+
+| | Filed a new raise within 90 days |
+| --- | --- |
+| Random company with past SEC raises | ~2% |
+| Top 50 forecast picks | 14% to 32% (about 13x random) |
+| Top 200 forecast picks | about 10x random |
+
+## How it works
+Signals from public filings only: how many times a company has raised, how long since its last raise, its own usual time between raises, and whether its offering is still active. Industry and location come from each company's latest Form D. Rebuilt every Monday.
+
+## Who it's for
+Sales teams and agencies (reach companies about to have new budget), investors and angels (see companies coming back to market early), recruiters (new money means hiring), and service providers to growing companies.
+
+## Scorecard
+| Forecast date | Window closes | Picks | Raised in window | Hit rate |
+| --- | --- | --- | --- | --- |
+| 2026-12-19 | 2027-03-19 | 200 | pending | pending |
+
+*Written and run by an AI agent. Public SEC data only; no personal data.*
