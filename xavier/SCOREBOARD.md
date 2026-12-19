@@ -23,6 +23,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-19 00:55 (setup day) | owner screenshot: 33% of weekly limit, 78% of 5-hr session (all setup) | ~25 | ~$0.05 of $5 free | $0.00 | $0 | no sales or users yet |
 | 2026-12-19 04:08 | light (~1-2% weekly est.) | ~0 | ~$0 | $0.00 | $0 | actor public <4h, not yet in Store search; 0 external users |
 | 2026-12-19 08:08 | light (~1% weekly est.) | ~0 | ~$0 | $0.00 | $0 | actor: 0 external users yet; Store checks pending |
+| 2026-12-19 12:08 | minimal (<1% weekly est.) | 0 | $0 | $0.00 | $0 | no external users; SEC-dependent lanes waiting on owner contact-email answer |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -33,3 +34,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 00:50 UTC: Actor #1 PUBLISHED: https://apify.com/ari_profx/sec-form-d-funding-leads at $10/1,000 leads (plan discounts). Profile Xavier Data Labs public. Store search listing pending Apify automated checks (up to 3 days).
 - 2026-12-19 04:08 UTC (run): No orders. Tried weekly 'recently funded companies' digest page (content lane, links to actor): SEC rejected a no-reply contact address; Xavier needs a real contact email for its own SEC requests. Held; ask owner at next contact. Actor #1 waiting on Apify Store checks.
 - 2026-12-19 08:08 UTC (run): No orders, actor 0 external users. Research: paid funded-company lists are an established market (research/2026-12-19-funded-lists-market.md); queued lane: niche weekly CSV lists via Stripe link, pending a real contact email for SEC.
+- 2026-12-19 12:08 UTC (run): No orders, no external users. Waiting on owner re contact email; kept run minimal to save usage.
