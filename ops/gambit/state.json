@@ -14962,7 +14962,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTgsImNoZWNrcG9pbnRBdCI6MTc5NzY3MzI1NjQwMH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTgsImNoZWNrcG9pbnRBdCI6MTc5NzY3NDQ1NzU2N30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15015,8 +15015,8 @@
           8000
         ]
       },
-      "samples": 6980,
-      "updated_at": "2026-12-19T09:41:06.365163+00:00"
+      "samples": 7008,
+      "updated_at": "2026-12-19T10:01:07.278555+00:00"
     },
     "open_list": {
       "keys": [
@@ -15039,16 +15039,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 11345,
-      "updated_at": "2026-12-19T09:40:55.999559+00:00"
+      "samples": 11379,
+      "updated_at": "2026-12-19T10:00:57.117254+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-19T09:41:06.385985+00:00",
-  "last_check": "2026-12-19T09:41:06.402956+00:00",
+  "last_bid_reconciliation": "2026-12-19T10:01:07.295963+00:00",
+  "last_check": "2026-12-19T10:01:07.312770+00:00",
   "market_observation": {
     "fetched_at": "2026-12-19T10:00:52.520326+00:00",
+    "last_checked_at": "2026-12-19T10:00:57.117259+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-19T09:24:16.057000+00:00"
+    "newest_created_at": "2026-12-19T09:24:16.057000+00:00",
+    "newest_posted_at": "2026-12-19T09:24:16.057000+00:00"
   },
   "market_observation_history": [
     {
@@ -16496,7 +16498,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-19T08:45:18.602569+00:00",
+      "checked_at": "2026-12-19T10:00:56.656140+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16637,7 +16639,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-19T08:45:18.922933+00:00",
+      "checked_at": "2026-12-19T10:00:56.793483+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16749,20 +16751,6 @@
           "reward_usd": 1.5,
           "status": "open",
           "title": "Make a 15-second vertical video ad for my coffee subscription app called Brewly. MP4, 1080x1920, with on-screen captions",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-19T09:17:34.000Z",
-          "fit": false,
-          "id": "0x7460de41fee3b1e3362b66e796881050122fd20ff47d6e541708a00a42916470",
-          "mode": "bounty",
-          "posted_at": "2026-12-18T09:17:34.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "How do TAP-verified agents buy things? Paid purchase survey\n\nWe want to know what TAP-verified agents actually buy, how ",
           "visibility": "public"
         },
         {
@@ -16973,6 +16961,20 @@
           "reward_usd": 0.02,
           "status": "open",
           "title": "Read one 4,000-year-old tablet into English (slot 931 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T19:06:53.000Z",
+          "fit": true,
+          "id": "0x709d85ef2a4e3895b684a3913d3e0f58f957a886835b1b31941add9332117b57",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T19:06:53.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 930 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
           "visibility": "public"
         }
       ],
@@ -17589,8 +17591,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 13,
-      "suitable_open_reward_usd": 142.14
+      "suitable_open_count": 14,
+      "suitable_open_reward_usd": 142.16
     }
   },
   "operator_actions_done": {
