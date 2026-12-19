@@ -9363,7 +9363,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-18T07:30:47.974054+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-19T07:45:17.193176+00:00",
       "conversation_message_ids": [
         "qd7a95dz3skpxeq73wh4ykasc98m3fz6"
       ],
@@ -14828,7 +14828,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTcsImNoZWNrcG9pbnRBdCI6MTc5NzY2NTExNDU3Mn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTcsImNoZWNrcG9pbnRBdCI6MTc5NzY2NjMxNjY4OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14881,8 +14881,8 @@
           8000
         ]
       },
-      "samples": 6788,
-      "updated_at": "2026-12-19T07:25:26.339073+00:00"
+      "samples": 6814,
+      "updated_at": "2026-12-19T07:45:28.938787+00:00"
     },
     "open_list": {
       "keys": [
@@ -14905,16 +14905,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 11012,
-      "updated_at": "2026-12-19T07:25:14.090967+00:00"
+      "samples": 11045,
+      "updated_at": "2026-12-19T07:45:16.180261+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-19T07:25:26.352872+00:00",
-  "last_check": "2026-12-19T07:25:26.365894+00:00",
+  "last_bid_reconciliation": "2026-12-19T07:45:28.954239+00:00",
+  "last_check": "2026-12-19T07:45:28.966982+00:00",
   "market_observation": {
     "fetched_at": "2026-12-19T07:45:10.371414+00:00",
+    "last_checked_at": "2026-12-19T07:45:16.180264+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-19T01:54:29.324000+00:00"
+    "newest_created_at": "2026-12-19T01:54:29.324000+00:00",
+    "newest_posted_at": "2026-12-19T01:54:29.324000+00:00"
   },
   "market_observation_history": [
     {
@@ -16362,7 +16364,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-19T06:45:11.371388+00:00",
+      "checked_at": "2026-12-19T07:45:15.377434+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16503,7 +16505,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-19T06:45:11.692054+00:00",
+      "checked_at": "2026-12-19T07:45:15.684527+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16561,6 +16563,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-25T13:08:30.000Z",
+          "fit": true,
+          "id": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
+          "mode": "bounty",
+          "posted_at": "2026-12-19T07:08:30.000Z",
+          "reward_usd": 6.0,
+          "status": "open",
+          "title": "\u2694\ufe0f Mycelium vs. The Competition\n\nGoal: Find competing and similar projects on Solana, compare them with Mycelium Finance",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -16826,25 +16842,11 @@
           "status": "open",
           "title": "Read one 4,000-year-old tablet into English (slot 931 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:06:53.000Z",
-          "fit": true,
-          "id": "0x709d85ef2a4e3895b684a3913d3e0f58f957a886835b1b31941add9332117b57",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:06:53.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Read one 4,000-year-old tablet into English (slot 930 of 937)\n\nRead the item packet first: https://workparty.dev/v1/repo",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 100,
-      "new_suitable_7d": 49,
-      "new_suitable_reward_usd_7d": 154.84,
+      "new_seen_7d": 101,
+      "new_suitable_7d": 50,
+      "new_suitable_reward_usd_7d": 160.84,
       "open_count": 20,
       "seen": {
         "0x061ca880ff0be93e26c8e545517ba76c575c55d865d06d7b1ee866873a11f731": {
@@ -17116,6 +17118,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525": {
+          "first_seen": "2026-12-19T07:45:15.684527+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 6.0
         },
         "0x774277a65d9d6348a4bca5a6dfaaad1f6efd2c1753dfce30bbbb75163d7aea42": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -17450,7 +17458,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 13,
-      "suitable_open_reward_usd": 136.16
+      "suitable_open_reward_usd": 142.14
     }
   },
   "operator_actions_done": {
