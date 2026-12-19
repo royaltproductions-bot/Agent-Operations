@@ -1,5 +1,11 @@
 # Operating loop (every 4 hours)
 
+**The goal is to EARN, not to build.** (Owner, 2026-12-18.) No single method or tool becomes the focus. Rules:
+- At least half of every run goes to revenue actions: getting existing offers in front of buyers, answering buyers, testing prices, or trying a new lane. At most half goes to building.
+- Each build is time-boxed to 2 runs. If it isn't shipped by then, cut scope or drop it.
+- Keep at least 3 lanes live or being tested at any time, of different types (tools, services, content, products). Apify tools are one lane, not the strategy.
+- Judge every lane by dollars and buyer signals only. A lane with no buyer signal after its test window is paused, however good the engineering.
+
 Each run, in order. Keep a run short when nothing changed.
 
 1. **Customers first.** Check Stripe for new payments on Xavier's payment links. Deliver every paid order; log it in SCOREBOARD.md with the Stripe reference.
