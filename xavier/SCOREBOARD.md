@@ -46,3 +46,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 16:30 UTC: owner direction 'innovate, not duplicate'. New lead bet: Open Forecasts (public, scored predictions of who raises next). Next run: backtest gate. research/2026-12-19-innovate-not-duplicate.md
 - 2026-12-19: Sunday = forecast list + Stripe link (via Actions, no browser); Bluesky forecast post moves to Monday 7:08 AM ET run.
 - 2026-12-19 17:00 UTC: Open Forecasts backtest PASSED (top-50 lift 17x vs 2% base). Next: live list + serial-issuer filter check.
+- 2026-12-19 17:20 UTC: filtered forecast test PASSED (13x). Live list of 200 built. Next 2 runs: package as Apify actor fed by weekly Actions job (time-boxed).

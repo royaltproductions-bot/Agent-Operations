@@ -27,3 +27,8 @@ Out-of-sample, 7 quarterly forecast dates 2024-01 to 2025-07, ~59k non-fund Form
 - Top 50 picks: 22-44% hit (mean lift 17x). Top 200: 18-31% (12x). Top 1000: 14-17% (7.7x).
 - Strongest signals: 4+ prior raises, last raise under 12 months ago, and "due" by the company's own raise rhythm.
 - PASSES the 2x gate. Caveat to check next: top picks may be serial issuers (syndication/real-estate vehicles) the name filter misses. Next: generate the live list, inspect names, tighten the operating-company filter (parse industry from primary_doc.xml), re-run.
+
+## Filtered re-test + live list (2026-12-19, run 50514119054 / 50514965160)
+- With operating-company filter (industry from each company's latest Form D; funds, real estate, banking, insurance removed): top-50 hit 14-32%, mean lift 13x; top-200 lift 10x. Still PASSES.
+- Live list as of 2026-12-19: 200 picks, mostly biotech, software, health, energy/mining juniors (e.g. Trellis Bioscience, XRHealth, Code Metal, Emerald AI). A few holding LLCs slip through; tie-break by recency next.
+- Delivery plan (no browser, no inbox needed): Apify actor "who raises next" reads a weekly list that a GitHub Actions job computes and pushes to an Apify key-value store; Apify bills per pick and delivers. Competitor gate: no Apify actor predicts raises (only past-funding scrapers). Free teaser: top 10 + public scorecard on Bluesky/GitHub.
