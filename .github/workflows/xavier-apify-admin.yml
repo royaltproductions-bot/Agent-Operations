@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "test | list | status"
+        description: "test | list | status | inbox"
         required: true
         default: status
       actor:
@@ -24,7 +24,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Create Xavier inbox
+        if: inputs.command == 'inbox'
+        env:
+          AGENTMAIL_API_KEY: ${{ secrets.AGENTMAIL_API_KEY }}
+        run: python xavier/ops/agentmail_inbox.py prof-xavier
       - name: Run
+        if: inputs.command != 'inbox'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python xavier/ops/apify_admin.py "${{ inputs.command }}" "${{ inputs.actor }}"
