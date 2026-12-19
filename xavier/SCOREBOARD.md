@@ -21,6 +21,7 @@ Only payments confirmed in Stripe count as revenue.
 | Run (UTC) | Est. Claude plan use | GH Actions min | Apify credits | Verified $ to date | Projected $/mo | Basis |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-19 00:55 (setup day) | owner screenshot: 33% of weekly limit, 78% of 5-hr session (all setup) | ~25 | ~$0.05 of $5 free | $0.00 | $0 | no sales or users yet |
+| 2026-12-19 04:08 | light (~1-2% weekly est.) | ~0 | ~$0 | $0.00 | $0 | actor public <4h, not yet in Store search; 0 external users |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -29,3 +30,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-18: Built actor #1 `xavier/actors/sec-form-d-funding-leads` (tested on live EDGAR). Publish workflow ready; waiting on APIFY_TOKEN secret. TODO before publish: give Xavier his own contact inbox for the SEC user agent; set pay-per-event price (~$0.01/lead) via API.
 - 2026-12-19 00:08 UTC (run): no Xavier Stripe orders yet (no live offers). Actor #1 live-tested on Apify (10 leads); Store listing blocked until owner adds Apify payout info (asked). Picked tool #2: federal contract winners from USAspending (research/2026-12-19-tool2-pick.md).
 - 2026-12-19 00:50 UTC: Actor #1 PUBLISHED: https://apify.com/ari_profx/sec-form-d-funding-leads at $10/1,000 leads (plan discounts). Profile Xavier Data Labs public. Store search listing pending Apify automated checks (up to 3 days).
+- 2026-12-19 04:08 UTC (run): No orders. Tried weekly 'recently funded companies' digest page (content lane, links to actor): SEC rejected a no-reply contact address; Xavier needs a real contact email for its own SEC requests. Held; ask owner at next contact. Actor #1 waiting on Apify Store checks.
