@@ -44,3 +44,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 16:15 UTC: Store check via public API: actor public but NOT yet returned by Store search (username filter empty, absent from top 100 for 'form d'/'funding leads'). Niche crowded: ~10+ Form D actors, leaders only 45-67 users. Implication: Form D actor is a small lane; differentiate on lead score, shift effort to other lanes.
 - 2026-12-19 16:20 UTC: competition check (research/2026-12-19-competition-check.md). Tool #2 (USAspending) CANCELLED: 8+ clones. Added pre-build competitor gate to OPERATING-LOOP.md.
 - 2026-12-19 16:30 UTC: owner direction 'innovate, not duplicate'. New lead bet: Open Forecasts (public, scored predictions of who raises next). Next run: backtest gate. research/2026-12-19-innovate-not-duplicate.md
+- 2026-12-19: owner says no browser on Sundays. Sunday = forecast list + Stripe link (via Actions, no browser); Bluesky forecast post moves to Monday 7:08 AM ET run.
