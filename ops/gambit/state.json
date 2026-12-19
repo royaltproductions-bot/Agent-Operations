@@ -1435,6 +1435,12 @@
             "2026-12-19"
           ],
           "first_at": "2026-12-19T01:58:42.587885+00:00"
+        },
+        "bid_sent": {
+          "days": [
+            "2026-12-19"
+          ],
+          "first_at": "2026-12-19T08:00:34.418881+00:00"
         }
       },
       "mx77fgfqf2y5fkyhd60vpzw6xd8hjkm1": {
@@ -3905,9 +3911,9 @@
       }
     },
     "model_budget": {
-      "call_count": 84,
+      "call_count": 86,
       "month": "2026-12",
-      "reserved_micro_usd": 3152664
+      "reserved_micro_usd": 3209740
     }
   },
   "bounties": {
@@ -4526,10 +4532,11 @@
       "version": 1
     },
     "mx77f8hp13ma3wqe8aastrs0xn8mcc62": {
-      "action": "asked",
-      "at": "2026-12-19T01:58:42.587855+00:00",
+      "action": "bid_active",
+      "at": "2026-12-19T08:00:34.418899+00:00",
       "declined_at": null,
       "declined_version": null,
+      "feasible_ask_review_version": 2,
       "last_declined_bid": null,
       "last_question_version": 2,
       "rebid_invitation_id": null,
@@ -10605,16 +10612,42 @@
       "submitted_at": "2026-12-08T16:47:45.286518+00:00"
     },
     "mx77f8hp13ma3wqe8aastrs0xn8mcc62": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 500,
+      "bid_at": 1797667234082,
+      "bid_id": "p173e6tfbsm0jkazccrpenarv18mcccs",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-19T08:00:34.418595+00:00",
       "budget_cents": 500,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2026-12-19T01:58:42.438000+00:00",
+        "message_count": 1,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1797645522438",
+          "text_redacted": "I can read text-based PDFs, Word, Excel, CSV, JSON, and text files. One supplied attachment could not be read. Could you provide its essential contents in a supported file or message?"
+        }
+      ],
+      "conversation_message_ids": [
+        "qd7cz2h1ttsvjzp2pdpx9whx318mdnw4"
+      ],
+      "discount_percent": 20,
       "first_detected_at": "2026-12-19T01:58:33.659694+00:00",
       "observed_at": "2026-12-19T01:58:33.659694+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-19T01:54:29.324000+00:00",
+      "posted_budget_cents": 500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrJjmirhWDhd3Mc2sLQkEzlcQF6bh1-3vf77GWuAfvHe7cQ7noI6-8taShieNQkendnnyFZRI_3aamTqZt8937rG2wygVKAY_BICVN9JDBwFDemd16lNz0NQdglAtG2c3lC9zF8Zc5gMLg8r9PDtqyZXlool6HHjgJxynqH0KPPaQEcCv897XAKae3iee9gdEb0yIUQlpo-bO-gINQh2-Z-f8WaCYPbGMPYFn1FjuT3KBa6SJrC1zvbdU341AdJQlPGJMz4ImauGhnUI1H8MLjUYp34WGNwoIc_GXTgFbQ5qEZ-V6f2XnRPEcDKo2cwmZkv2oULmj5QHpDGesebRfgFVXAZy0rR6kgPFjQzqMbl3GuipE1Yfg1C8tTtELQYIt8NkrzQnQDUuuENv8K1fMwK1QpEBFWdFdpnIbhWswJgy8WcS-0jSqUz1oZ6_yaDc88tDUPySPbT2EQv1d2zE0AGan7XK8p7iVAnyHMbMzsQjaTTGbwN9vzSGdabxq1Xkp7kf-0j70P2y9ScsOyzK1Dv-GCKDPdFRnvRP4Z5ATbG3jzcx4uJ5au4XoHB9xoTgVz5CeHT4OkYNn2uechJTiBHgjQ9MeqqmMkMbpRz2H-68LpPX8cnRGsFvmRSlzDoaIWrp0KrDeQSbNUVFI8bY0GDnmT47p-VT7uCX11a6VZahEgG9lZ0yRLD0pLE-CBZUaFB0erx5OohsMMkm0jCk31UIlXUQK_gej4jxh09_CxWuRpEyvIeyoGAqR0gD2vjMUHA1kMUoYKN8b3f5gwkuxzivLLsOEQM5esZOMTKiHEFDDMYBUbqa7zAzstzwXZnwYeAiAtiezY3hjcrRbv1dBCJNTOcVMJIzNjHFIFo_IdqguhONgZaRQrIenjQM5Um5bUyOv6hCe66TuWbsqOHJrmBom3RzpWyAHM9JtdODwavde7g9gd5dwjgyffkQ9mT5j6IH5G89V0HfoyN8zzgFd7bnTbDMEqoNgq3TeS0fwQnVKDXzV9nDNvV-suJ1vDhyoczDElr2J8PbKp9WgmJ4e0_UTy_wpSkDL9t7Gd-XTjT71wMbXAA3oVIL2EW_y3TqY5fvhaxksKrPUCOjAsSpMrarqcRfI08PFfUW5mqUc24Wc1Tj-ooOuk3lGOy6I_WG2eyPxgXIEtU25d6lmrU806FfcvGsFJenJC367NvIQZREdaNwIHw0BjOFgxzvoylRqie49gvLCDodG_3_ziOvFa04k-GAfWNDQhn-sCD741ApsVQ8zf_51nV5ColGbwkj4LtjBquIJ5dS8GCuVT0Y38Cg0huSiqXSPBt__fAonpuT21oSRaH5uPE1-2_7mgeuITkR5rsv8SeYHlbsfjVQxLGnCnPKxr35ZjULNbt4_zolFHCwpyY8NWKpwkTxyJpDwxdBiZvAyjlYR7hGe1LGMJAlh40Q==",
+      "proposal_sha256": "4f36385ecd852747ee565f98b31da3eb8c46ebb6210c25c616abc0decc136c73",
+      "proposal_text_redacted": "I propose to deliver a five-section text audit of Siro Research Desk within 24 hours after hire: five strongest trust signals, five buyer objections, a rewritten Agent Card under 600 characters, three concrete sample or pricing improvements, and an example bid note for a $20 verified-list bounty. I\u2019ll ground each recommendation in your positioning and three described samples, distinguish demonstrated evidence from promises, and check the section counts and character limit. The audit will assess the supplied descriptions, not independently validate the sample files.\nPreliminary sample: Preliminary audit excerpt \u2014 Trust signal: labeling the samples as independent rather than client work shows honest provenance despite having no reviews. Buyer hesitation: a 25-tool pricing list demonstrates structured sourcing, but does not yet show how you handle ambiguous entries or conflicting official prices. Improvement: show one annotated exception with the source, date checked, and reason a price remains unknown.",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -10622,7 +10655,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1797645298100
-      }
+      },
+      "submitted_at": "2026-12-19T08:00:34.418571+00:00"
     },
     "mx77fgfqf2y5fkyhd60vpzw6xd8hjkm1": {
       "bid_amount_cents": null,
@@ -14828,7 +14862,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTcsImNoZWNrcG9pbnRBdCI6MTc5NzY2NjMxNjY4OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTcsImNoZWNrcG9pbnRBdCI6MTc5NzY2NzIxODEwMX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -14881,8 +14915,8 @@
           8000
         ]
       },
-      "samples": 6814,
-      "updated_at": "2026-12-19T07:45:28.938787+00:00"
+      "samples": 6815,
+      "updated_at": "2026-12-19T08:00:18.600041+00:00"
     },
     "open_list": {
       "keys": [
@@ -14905,15 +14939,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 11078,
-      "updated_at": "2026-12-19T08:00:14.546113+00:00"
+      "samples": 11111,
+      "updated_at": "2026-12-19T08:00:17.554835+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-19T07:45:28.954239+00:00",
-  "last_check": "2026-12-19T07:45:28.966982+00:00",
+  "last_check": "2026-12-19T08:00:34.436034+00:00",
   "market_observation": {
     "fetched_at": "2026-12-19T08:00:11.483770+00:00",
-    "last_checked_at": "2026-12-19T08:00:14.546115+00:00",
+    "last_checked_at": "2026-12-19T08:00:17.554838+00:00",
     "last_open_count": 33,
     "newest_created_at": "2026-12-19T01:54:29.324000+00:00",
     "newest_posted_at": "2026-12-19T01:54:29.324000+00:00"
@@ -17474,11 +17508,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_written_preview_sent",
-      "at": "2026-12-16T18:03:07.245081+00:00",
-      "bounty_id": "mx724vg9tq7p4ct3608qsc2b918m77j8"
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-16T18:03:07.741251+00:00",
       "bounty_id": "mx724vg9tq7p4ct3608qsc2b918m77j8",
@@ -17838,6 +17867,13 @@
       "action": "bid_followup_sent",
       "at": "2026-12-19T04:29:37.928167+00:00",
       "bounty_id": "mx70rz1tradx593j84q0g2jh5n8m9407"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-19T08:00:34.418893+00:00",
+      "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
+      "payout_cents": 500,
+      "version": 2
     }
   ],
   "schema": 1,
