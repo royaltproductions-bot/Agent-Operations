@@ -33,6 +33,7 @@ Built for **B2B sales teams, agencies, recruiters, fractional CFOs, lawyers and 
 ## Inputs
 | Field | Default | What it does |
 | --- | --- | --- |
+| Your contact email | required | SEC requires automated requests to name a contact; sent only to SEC |
 | Days back | 7 | Filing window, 1-90 days |
 | Max leads | 100 | Stop after this many |
 | Minimum amount raised | 0 | e.g. 1000000 for $1M+ raises |

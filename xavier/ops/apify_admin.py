@@ -20,7 +20,7 @@ LISTINGS = {
         "seoTitle": "Recently Funded Companies Scraper - SEC Form D Funding Leads",
         "seoDescription": "Find US companies that just raised money from SEC Form D filings: amount raised, industry, location, executives and a lead score. Funds filtered out.",
         "pricePerLeadUsd": 0.01,
-        "testInput": {"daysBack": 3, "maxResults": 10},
+        "testInput": {"daysBack": 3, "maxResults": 10, "contactEmail": "test-run@example.com"},
     },
 }
 

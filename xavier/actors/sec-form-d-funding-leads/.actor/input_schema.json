@@ -3,6 +3,13 @@
   "type": "object",
   "schemaVersion": 1,
   "properties": {
+    "contactEmail": {
+      "title": "Your contact email (required by SEC)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "SEC's fair-access policy requires automated requests to name a contact. Your email is sent only to SEC, in the request header, and is not stored or shared.",
+      "prefill": ""
+    },
     "daysBack": {
       "title": "Days back",
       "type": "integer",
@@ -70,12 +77,9 @@
       "minimum": 0,
       "maximum": 100,
       "description": "Minimum lead score (0-100)."
-    },
-    "contactEmail": {
-      "title": "Your contact email for SEC (optional)",
-      "type": "string",
-      "editor": "textfield",
-      "description": "SEC asks automated clients to identify themselves. If set, your email is sent to SEC only, in the request header. Leave empty to use the actor's own contact."
     }
-  }
+  },
+  "required": [
+    "contactEmail"
+  ]
 }

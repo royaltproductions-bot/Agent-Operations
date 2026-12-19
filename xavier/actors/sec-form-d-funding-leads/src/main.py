@@ -6,9 +6,6 @@ from apify import Actor
 
 from . import formd
 
-# Publisher contact sent to SEC; replaced with Xavier's own inbox before publishing.
-DEFAULT_CONTACT = "xavier-formd@agentmail.to"
-
 
 async def main() -> None:
     async with Actor:
@@ -18,7 +15,10 @@ async def main() -> None:
         end = dt.date.today()
         start = end - dt.timedelta(days=days)
         # SEC fair-access policy requires a User-Agent with a contact email.
-        contact = (opts.get("contactEmail") or DEFAULT_CONTACT).strip()
+        contact = (opts.get("contactEmail") or "").strip()
+        if "@" not in contact:
+            await Actor.fail(status_message="Please enter your contact email. SEC requires automated requests to identify who is asking.")
+            return
         client = formd.SecClient(f"FormDFundingLeads {contact}")
         keyword = (opts.get("keyword") or "").strip()
 
