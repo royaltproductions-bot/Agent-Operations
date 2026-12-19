@@ -164,11 +164,23 @@ def main():
         info = doc(c, fn) if fn else {}
         if not operating(info): continue
         origs = [d for d, a in by[c] if not a]
-        picks.append({"company": names[c], "cik": c, "score": round(sc, 3), "industry": info["industry"],
-                      "city": info["city"], "state": info["state"], "last_raise_filed": origs[-1].isoformat(),
-                      "prior_raises": len(origs), "last_offering_usd": info["offering"], "last_sold_usd": info["sold"],
-                      "sec": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={c}&type=D"})
-        if len(picks) >= 200: break
+        gap = round((T - origs[-1]).days / 30.4, 1)
+        avg = round((origs[-1] - origs[0]).days / 30.4 / (len(origs) - 1), 1) if len(origs) > 1 else None
+        why = f"{len(origs)} prior SEC raises; last one {gap} months ago"
+        if avg: why += f"; usually raises every {avg} months"
+        if f[2]: why += "; offering amended in the last year (still active)"
+        picks.append({"company": names[c], "cik": c, "raiseProbability90d": round(sc, 3),
+                      "industry": info["industry"], "city": info["city"], "state": info["state"],
+                      "priorRaises": len(origs), "lastRaiseFiled": origs[-1].isoformat(),
+                      "monthsSinceLastRaise": gap, "typicalMonthsBetweenRaises": avg, "why": why,
+                      "lastOfferingUsd": info["offering"], "lastSoldUsd": info["sold"],
+                      "secFilings": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={c}&type=D"})
+        if len(picks) >= 260: break
+    # tie-break: same probability -> more recent last raise first; drop obvious holding/asset vehicles
+    picks = [p for p in picks if not re.search(r"\b(ASSETS|HOLDINGS,? LLC|CONSOLIDATED)\b", p["company"].upper())]
+    picks.sort(key=lambda p: (-p["raiseProbability90d"], p["monthsSinceLastRaise"]))
+    picks = picks[:200]
+    for i, p in enumerate(picks, 1): p["rank"] = i
     res["live_asof"] = T.isoformat(); res["live_count"] = len(picks)
     top = sorted(rate.items(), key=lambda kv: -kv[1])[:10]
     res["best_buckets"] = [{"gap_bucket": f[0], "n_prior": f[1], "recent_amend": f[2], "cadence": f[3], "rate": round(r, 3), "n": stat[f][1]} for f, r in top]
@@ -177,10 +189,10 @@ def main():
     res["PASS"] = passed
     print(json.dumps(res, indent=1))
     os.makedirs("out", exist_ok=True); json.dump(res, open("out/backtest.json", "w"), indent=1)
-    json.dump(picks, open("out/live_forecast.json", "w"), indent=1)
+    json.dump({"asOf": T.isoformat(), "picks": picks}, open("out/live_forecast.json", "w"), indent=1)
     print("LIVE_SAMPLE")
-    for x in picks[:40]:
-        print(f"{x['score']}|{x['company']}|{x['industry']}|{x['city']} {x['state']}|{x['prior_raises']}|{x['last_raise_filed']}|{x['last_offering_usd']}")
+    for x in picks[:10]:
+        print(f"{x['rank']}|{x['raiseProbability90d']}|{x['company']}|{x['industry']}|{x['state']}|{x['why']}")
 
 if __name__ == "__main__":
     main()

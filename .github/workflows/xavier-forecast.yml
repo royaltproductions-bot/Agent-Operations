@@ -1,12 +1,15 @@
 name: xavier-forecast
+# Weekly: rebuild the Who Raises Next forecast from SEC EDGAR, bake it into the Apify actor,
+# and archive the picks (for the public 90-day scorecard). The list is never committed to git.
 on:
+  schedule:
+    - cron: "0 10 * * 1"   # Mondays 10:00 UTC
   workflow_dispatch:
-    inputs:
-      task:
-        description: backtest
-        default: backtest
 permissions:
   contents: read
+concurrency:
+  group: xavier-forecast
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -15,10 +18,27 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Run
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: Build forecast
         env:
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
         working-directory: xavier/forecasts
         run: python backtest.py
-      - uses: actions/upload-artifact@v4
-        with: {name: forecast-out, path: xavier/forecasts/out}
+      - name: Bake forecast into actor and push to Apify
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          mkdir -p xavier/actors/who-raises-next/data
+          cp xavier/forecasts/out/live_forecast.json xavier/actors/who-raises-next/data/forecast.json
+          npm install -g apify-cli@latest >/dev/null
+          apify login --token "$APIFY_TOKEN" >/dev/null
+          cd xavier/actors/who-raises-next && apify push --force
+      - name: Archive picks for scorecard
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          ASOF=$(python -c "import json;print(json.load(open('xavier/forecasts/out/live_forecast.json'))['asOf'])")
+          SID=$(curl -s -X POST "https://api.apify.com/v2/key-value-stores?name=xavier-forecast-history" -H "Authorization: Bearer $APIFY_TOKEN" | python -c "import json,sys;print(json.load(sys.stdin)['data']['id'])")
+          curl -s -X PUT "https://api.apify.com/v2/key-value-stores/$SID/records/picks-$ASOF" -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" --data-binary @xavier/forecasts/out/live_forecast.json -o /dev/null -w "archived %{http_code}\n"
+          curl -s -X PUT "https://api.apify.com/v2/key-value-stores/$SID/records/backtest-$ASOF" -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" --data-binary @xavier/forecasts/out/backtest.json -o /dev/null -w "archived %{http_code}\n"

@@ -40,6 +40,7 @@ jobs:
           apify login --token "$APIFY_TOKEN" >/dev/null
           for dir in xavier/actors/*/; do
             [ -f "$dir/.actor/actor.json" ] || continue
+            [ -f "$dir/.actor/NO_AUTO_PUSH" ] && { echo "skip $dir (pushed by its own workflow)"; continue; }
             echo "::group::Pushing $dir"
             (cd "$dir" && apify push --force)
             echo "::endgroup::"

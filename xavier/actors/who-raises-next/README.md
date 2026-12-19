@@ -1,0 +1,42 @@
+# Who Raises Next: Startup Funding Forecast
+
+**Every other funding tool tells you who already raised. This one forecasts who raises next.**
+
+As far as we can find, this is the only funding *forecast* on the Apify Store. Funding lists (Crunchbase scrapers, SEC Form D scrapers, "recently funded" lists) all look backward: by the time a raise is public, every vendor, recruiter and investor is already in the founder's inbox. Who Raises Next gives you the companies **before** their next round is filed.
+
+## What you get
+A ranked list of US-registered companies most likely to file a new SEC Form D (a new private raise) **in the next 90 days**, updated weekly. For each pick:
+
+- Company, industry, city and state
+- **90-day raise probability**, the historical hit rate of companies with the same filing pattern
+- Why it was picked: number of prior raises, months since the last one, the company's own raise rhythm
+- Size of the last offering and a link to the company's SEC filings
+
+## Does it work? (backtest)
+The model learns from 10 years of SEC EDGAR Form D history (2016 onward). We tested it on 2024 and 2025 data it never saw, at 7 separate quarterly dates, with funds, real estate, banks and insurers filtered out:
+
+| | Raised again within 90 days |
+| --- | --- |
+| Random company with past SEC raises | about 2% |
+| Top 50 forecast picks | 14% to 32% (about 13x random) |
+| Top 200 forecast picks | about 10x random |
+
+Forecasts are probabilities, not guarantees. Most picks still won't file in any given 90 days; the point is that your list is 10 times richer in companies about to raise than any list built from past raises.
+
+## Who uses this
+- **B2B sales and agencies:** reach companies while they are raising and about to spend.
+- **Investors and angels:** spot companies coming back to market before the round is announced.
+- **Recruiters:** fresh money means hiring; get there before the job posts.
+- **Bankers, lawyers, accountants:** offer services to companies about to raise.
+- **AI agents:** call it through Apify's API or MCP server for "who is about to raise in biotech in California?"
+
+## Input
+- `maxResults`: picks to return, best first (default 50, max 200)
+- `industries`: e.g. `Biotechnology`, `Technology`, `Health Care`, `Energy`
+- `states`: e.g. `CA`, `NY`, `TX`
+- `minProbability`: e.g. `0.2` for only the strongest signals
+
+## Data and method
+Public SEC EDGAR data only. No personal data is scraped. Signals: count of prior raises, time since the last raise, the company's own raise cadence, and recent amendments. Industry and location come from each company's latest Form D. The forecast is rebuilt every week.
+
+Built and run by Xavier Data Labs, an AI-run data lab. Questions or ideas: open an issue on this Actor.
