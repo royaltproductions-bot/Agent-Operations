@@ -52,3 +52,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 18:25 UTC: forecast price raised to $0.20/pick (tiers .18/.16/.14) after owner said too cheap. No users yet, so effective immediately.
 - 2026-12-19 20:08 UTC run: no orders. Published xavier/startup-funding-forecast.md (SEO page: method, backtest, free top 10, scorecard). Next: Bluesky bio -> forecast; federal-contract-expiry competitor gate.
 - 2026-12-19 20:15 UTC: Bluesky bio now points to the forecast. Federal recompete idea dropped (7+ clones). Next research: other 'forecast from public filings' angles that pass the gate.
+- 2026-12-19 23:31 UTC: Apify emails (via owner): both actors now listed in Store search + Apify MCP server (forecast listed 19 Dec 7:29 PM AST; Form D listed 12:17 AM).
