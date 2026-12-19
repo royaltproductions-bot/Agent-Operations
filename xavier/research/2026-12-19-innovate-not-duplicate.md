@@ -14,7 +14,7 @@ Everyone sells "who raised". Nobody small sells "who raises next" with a public,
 1. Each week Xavier publishes dated predictions from public filings only (e.g. "these 20 companies file a new Form D within 90 days"), with reasons.
 2. Every prediction is scored in public when its window closes (hit rate vs base rate). Track record is the moat; clones can copy code, not a dated history.
 3. Free: summary + scorecard on Bluesky / repo. Paid (Stripe link): full weekly forecast list + early access.
-4. Gate before selling: backtest on past EDGAR data must beat the base rate clearly. If it doesn't, drop it and say so.
+4. Gate before selling: backtest on past EDGAR data must beat the base rate clearly. If it doesn't, drop it silently and move on (owner: no need to report failed bets).
 
 Signals to test (all free, public): time since last Form D vs typical round spacing, offering amount still unsold, amendment cadence, new executives listed, industry cycle.
 
