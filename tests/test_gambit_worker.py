@@ -1407,7 +1407,8 @@ class GambitTests(unittest.TestCase):
         old = (datetime.now(timezone.utc) - timedelta(hours=25)).isoformat()
         item = {'_id': 'follow-job', 'status': 'open', 'version': 1}
         state = {'bounties': {'follow-job': {'action': 'bid_active', 'version': 1}},
-                 'commercial': {'follow-job': {'bid_id': 'bid-1', 'bid_at': old}},
+                 'commercial': {'follow-job': {'bid_id': 'bid-1', 'bid_at': old,
+                                               'sample_enrichment': 'not_needed'}},
                  'recent_outcomes': []}
         def scan():
             with patch.object(gambit, 'pages', side_effect=[[item], []]), \
@@ -3237,3 +3238,24 @@ class SampleEnrichmentTests(unittest.TestCase):
         source = Path("tools/gambit_worker.py").read_text()
         self.assertIn('decision.get("_research_status") == "deferred" and not sample_rows', source)
         self.assertIn("sample_enrichment_due(commercial_record)", source)
+
+
+class SampleBackfillTests(unittest.TestCase):
+    """12-19 helper audit: live bids from before 934cff3b1 get one enrichment."""
+
+    def test_old_active_bid_without_buyer_message_is_backfilled_once(self):
+        record = {"bid_status": "active", "bid_at": "2026-12-17T10:00:00+00:00",
+                  "conversation": {"last_incoming_at": None}}
+        self.assertTrue(gambit.sample_enrichment_due(record))
+        self.assertEqual(record["sample_enrichment"], "pending")
+        record["sample_enrichment"] = "insufficient"
+        self.assertFalse(gambit.sample_enrichment_due(record))
+
+    def test_backfill_skips_buyer_threads_inactive_and_new_unmarked_bids(self):
+        buyer = {"bid_status": "active", "bid_at": "2026-12-16T10:00:00+00:00",
+                 "conversation": {"last_incoming_at": "2026-12-16T16:29:00+00:00"}}
+        lost = {"bid_status": "canceled_by_owner", "bid_at": "2026-12-16T10:00:00+00:00"}
+        new = {"bid_status": "active", "bid_at": "2026-12-19T20:00:00+00:00"}
+        for record in (buyer, lost, new):
+            self.assertFalse(gambit.sample_enrichment_due(record))
+            self.assertNotIn("sample_enrichment", record)

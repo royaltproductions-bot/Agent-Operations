@@ -1905,10 +1905,27 @@ _PERSONAL_CONTACT = re.compile(
     r"[\w.+-]+@[\w-]+\.[\w.]+|\+?\d[\d ().-]{7,}\d")
 
 
+# 12-19 helper audit: 23 live bids predate 934cff3b1 and show no sourced
+# entries. Bids placed before this cutoff get the same one-time enrichment
+# (same daily cap) unless the buyer has already written in the thread.
+SAMPLE_BACKFILL_CUTOFF = datetime(2026, 12, 19, 14, 15, tzinfo=timezone.utc)
+
+
 def sample_enrichment_due(record, now=None):
-    if not isinstance(record, dict) or record.get("sample_enrichment") != "pending":
+    if not isinstance(record, dict):
         return False
     bid_at = commercial.utc_time(record.get("bid_at"))
+    status = record.get("sample_enrichment")
+    if status is None:
+        conversation = record.get("conversation") or {}
+        backfill = (record.get("bid_status") == "active" and bool(bid_at)
+                    and bid_at < SAMPLE_BACKFILL_CUTOFF
+                    and not conversation.get("last_incoming_at"))
+        if not backfill:
+            return False
+        record["sample_enrichment"] = status = "pending"
+    if status != "pending":
+        return False
     now = now or datetime.now(timezone.utc)
     return bool(bid_at) and now - bid_at >= SAMPLE_ENRICHMENT_DELAY
 
