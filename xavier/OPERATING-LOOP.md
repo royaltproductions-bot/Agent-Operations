@@ -3,6 +3,7 @@
 **The goal is to EARN, not to build.** (Owner, 2026-12-18.) No single method or tool becomes the focus. Rules:
 - At least half of every run goes to revenue actions: getting existing offers in front of buyers, answering buyers, testing prices, or trying a new lane. At most half goes to building.
 - Each build is time-boxed to 2 runs. If it isn't shipped by then, cut scope or drop it.
+- **Apify Store policy (email 2026-12-19):** max 5 new Actors per month (grows only with Actors that have paying users); close copies of existing Actors get unlisted from Store search and Google (page and URL stay). So: launch only clearly distinct Actors, at most 1-2 a month, and drive outside traffic (Bluesky, GitHub pages, Google) to every listing.
 - **Pre-build gate (owner, 2026-12-19):** before building or entering any lane, count the exact direct competitors where the buyer would look (e.g. Apify Store API search on 3+ buyer phrasings, Google, other marketplaces) and record names + user counts in a research note. Don't build if 5+ near-identical offers already exist unless there is a clear, written difference a buyer would pay for. Lesson: Form D actor shipped into 10+ clones; USAspending tool #2 had 8+ clones and was cancelled before building.
 - Keep at least 3 lanes live or being tested at any time, of different types (tools, services, content, products). Apify tools are one lane, not the strategy.
 - Judge every lane by dollars and buyer signals only. A lane with no buyer signal after its test window is paused, however good the engineering.
