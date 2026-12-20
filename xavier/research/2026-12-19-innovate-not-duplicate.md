@@ -32,3 +32,8 @@ Out-of-sample, 7 quarterly forecast dates 2024-01 to 2025-07, ~59k non-fund Form
 - With operating-company filter (industry from each company's latest Form D; funds, real estate, banking, insurance removed): top-50 hit 14-32%, mean lift 13x; top-200 lift 10x. Still PASSES.
 - Live list as of 2026-12-19: 200 picks, mostly biotech, software, health, energy/mining juniors (e.g. Trellis Bioscience, XRHealth, Code Metal, Emerald AI). A few holding LLCs slip through; tie-break by recency next.
 - Delivery plan (no browser, no inbox needed): Apify actor "who raises next" reads a weekly list that a GitHub Actions job computes and pushes to an Apify key-value store; Apify bills per pick and delivers. Competitor gate: no Apify actor predicts raises (only past-funding scrapers). Free teaser: top 10 + public scorecard on Bluesky/GitHub.
+
+## Candidate #2 (2026-12-20): Dilution Risk Forecast
+Which US small caps are likely to sell new shares (dilute) in the next 30-90 days. Signals from free EDGAR data: cash runway from XBRL (cash / quarterly burn), effective S-3 shelf, past 424B offering cadence, ATM programs, going-concern language.
+- Gate: Apify has only past-offering monitors (maydit, gochujang, mikee368, titan_coder; 0-1 users), none forecast. Outside Apify, DilutionTracker sells to retail traders, so demand is proven.
+- Next: backtest (same method as funding forecast: out-of-sample, beat base rate 2x+). Time-boxed to 2 runs; drop quietly if it fails. Counts toward Apify's 5/month cap (we have used 1 this month).
