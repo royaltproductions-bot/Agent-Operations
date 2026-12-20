@@ -37,3 +37,8 @@ Out-of-sample, 7 quarterly forecast dates 2024-01 to 2025-07, ~59k non-fund Form
 Which US small caps are likely to sell new shares (dilute) in the next 30-90 days. Signals from free EDGAR data: cash runway from XBRL (cash / quarterly burn), effective S-3 shelf, past 424B offering cadence, ATM programs, going-concern language.
 - Gate: Apify has only past-offering monitors (maydit, gochujang, mikee368, titan_coder; 0-1 users), none forecast. Outside Apify, DilutionTracker sells to retail traders, so demand is proven.
 - Next: backtest (same method as funding forecast: out-of-sample, beat base rate 2x+). Time-boxed to 2 runs; drop quietly if it fails. Counts toward Apify's 5/month cap (we have used 1 this month).
+
+### Dilution backtest result (2026-12-20, run 50648285971)
+Out-of-sample 2024-01..2025-07, ~7,000-7,500 reporting issuers per date. Target: new 424B5 within 90 days. Base ~5.5%.
+Top 50: 32-56% hit (lift 7.7x); top 200: 34-44% (6.9x). PASSES gate. Strongest: 6+ takedowns in 2 yrs, last within 3 months.
+Caveat before launch: 424B5 also covers debt and big seasoned issuers (banks, REITs, S-3ASR filers). Run 2: restrict to small caps (no S-3ASR, exclude banks/REITs/funds by SIC), check names, then decide launch (uses 1 of 5 Apify slots this month).

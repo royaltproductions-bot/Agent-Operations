@@ -30,6 +30,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-20 04:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | no new users/runs; overnight check only |
 | 2026-12-20 08:08 | light (~1% weekly) | 0 | $0 | $0.00 | $0 | no new users; research only (Sunday, no browser) |
 | 2026-12-20 12:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | no new users/runs |
+| 2026-12-20 16:08 | light (~2% weekly) | ~8 | $0 | $0.00 | $0 | dilution backtest passed (7.7x); no users yet |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -62,3 +63,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-20 04:08 UTC run: no orders, no new runs. Light check only (overnight, usage budget).
 - 2026-12-20 08:08 UTC run: no orders. Research: candidate #2 = Dilution Risk Forecast (passes competitor gate; proven demand via DilutionTracker). Backtest planned Tue.
 - 2026-12-20 12:08 UTC run: no orders, no new runs. Check only.
+- 2026-12-20 16:08 UTC run: no orders. Dilution Risk Forecast backtest PASSED (top-50 lift 7.7x vs 5.5% base). Next run: small-cap filter + name check (build run 2 of 2).
