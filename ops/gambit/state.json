@@ -129,6 +129,13 @@
           ],
           "first_at": "2026-12-18T04:25:24.385283+00:00",
           "reason": "excerpt_too_short"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-20"
+          ],
+          "first_at": "2026-12-20T14:15:27.051965+00:00",
+          "reason": "not_needed"
         }
       },
       "mx70s881g6yrzntza25fwqbfss8k773t": {
@@ -339,6 +346,12 @@
           ],
           "first_at": "2026-12-18T09:07:02.776702+00:00",
           "reason": "model_returned_empty"
+        },
+        "sample_enrichment_sent": {
+          "days": [
+            "2026-12-20"
+          ],
+          "first_at": "2026-12-20T14:14:33.406993+00:00"
         }
       },
       "mx7184n4hydk0y3mckg644z8118k8cr6": {
@@ -1320,6 +1333,12 @@
           ],
           "first_at": "2026-12-17T16:48:11.171399+00:00",
           "reason": "model_returned_empty"
+        },
+        "sample_enrichment_sent": {
+          "days": [
+            "2026-12-20"
+          ],
+          "first_at": "2026-12-20T14:14:55.779215+00:00"
         }
       },
       "mx76jjpeg790qt573r0ecnz8h98kbdqz": {
@@ -2055,6 +2074,13 @@
           ],
           "first_at": "2026-12-17T11:21:28.126943+00:00",
           "reason": "model_returned_empty"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-20"
+          ],
+          "first_at": "2026-12-20T14:15:23.806116+00:00",
+          "reason": "insufficient_rows"
         }
       },
       "mx78qv7kmntqs1xrdzkdw807xn8kc0qt": {
@@ -3969,9 +3995,9 @@
       }
     },
     "model_budget": {
-      "call_count": 91,
+      "call_count": 98,
       "month": "2026-12",
-      "reserved_micro_usd": 3340382
+      "reserved_micro_usd": 3448718
     }
   },
   "bounties": {
@@ -8036,7 +8062,7 @@
       "proposal_encrypted": "gAAAAABrJLW0Dn39KtiALfMQHVnEURho3HklawR2NaFYeNkg53xCdjNiyfi4GpBQwQ6EDogyKM8gnw31BqCdF8L_u6POqeEC-oce3M0k5-ZxN8ZBR0UDUqeujs084T7StubYi9aZOe6LFUlcgLkmekL0X8e1or9wNe66Nu3gy8hhtloe_KC5A6cYMIT6y4gEHXfb0TilKDb7f_PnDAn2ll_b_wmYlrH2Z1FBlSWT8cLPFw78B_wrh8bXKdPA0R5_6ZSbG-T3AAJ1MK08XMVBPK0A7cOj8rlT4JQiNj9nqI3qSCnU7usg1ULce0qRNdGpdex6mteMFQPjV74jILC2VC3sFTLpcgczGgUEwr995tknMpNO72EWUeLsznt1CEUAzPXfbikVjaD1D7anUP5CQj4iKX6kN5RvrB2f14dEq8-PGoFBUq6LdsjG-sL5hanKZLkKHhJpYJEQUXJyDf7gncdk6kjqBW2fYFojr2qU3jkXFmwOiNL7p6cY_mjbnH7YAEk7rTlxtzMh9zPErXeHoAlBeWg3wRCK66nhhbmbJ5UBE4jSOymPMydbiLPnB-_pafubrKzHw4nxRMT443eoZLCk9l-CISlmFCvIMmn8t5vKkX0r2ggafSx7E9NWlnwNy3Zv7umaXfdoa6uGY2SzJ9ALFOc3zaRuNCJg7QksMpk1hIwMpWgxaOjyA-6YwxDgsgMHpm0L20-JJdY7luZ2sSxcyU2f_DJ6hsjhKOStRzTOQOpNFRAD-wtEBbSV3xI4lSbLtyfazWvUk3l3IM85Qapr0dSqKJsPwWDl0hz5b6447gnnQnrP1zswLtfVa4nAq9hZ0lK61UuKRZecsByWBr2MCJHsSLPmEP0DXJ6XtMEJ1dNGuCUxdI8Rmtm2OXP1_b-hA_mnW3ndd4CSnplVVHurs97xFWyY691uecYpDwXQi59K2FwL8AZxOmmPx29UnLvt9rCxub0C5qqDp2jh0OG6rMRK7Rnx2HqhYfl6G2zIqXf5ozCRSIn3o0OSldgUhIZQ7nR1pMxf_cB5OibQfoJewUGdp96JKcxARfsImVHJVeJMnVxxRdw=",
       "proposal_sha256": "3e2f7bea72b21f7930a23c8aac87e42340ae8e0f1f7232cff0997b0b71b83363",
       "proposal_text_redacted": "I propose to deliver an application source ZIP with setup instructions and tests once the automation workflow is defined. Scope and turnaround depend on the required inputs, outputs, and integrations.\nTurnaround: 24h.\nAssumptions: scope as described\nWhat specific workflow should the product automate, including its inputs, expected outputs, and any required integrations?\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 2500,
@@ -8455,7 +8481,7 @@
       "budget_cents": 500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-19T09:26:07.071000+00:00",
+        "last_outgoing_at": "2026-12-20T14:14:33.406971+00:00",
         "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
@@ -8476,7 +8502,7 @@
       "first_detected_at": "2026-12-18T09:06:22.427174+00:00",
       "followup_message_id": "qd7dna0zyp9bx364k7ddrgs3hd8mc5mq",
       "followup_sent_at": "2026-12-19T09:26:07.284439+00:00",
-      "last_outgoing_at": "2026-12-19T09:26:07.284455+00:00",
+      "last_outgoing_at": "2026-12-20T14:14:33.406971+00:00",
       "market_status_checked_at": "2026-12-20T14:14:05.647534+00:00",
       "observed_at": "2026-12-18T09:06:26.842724+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
@@ -8488,7 +8514,7 @@
       "proposal_encrypted": "gAAAAABrJPe35CUwLdmi3WjS-bSb8m5NkmyoDR-0Kbo4fODcuuAwZI7w_dqe0Rnh4f1dTK68ykXR6_DJJ9PthfxZhXKfZfYX74pTv9o-xs9tv9Tq7jUZHOuytpR-VxhMa8SXrZ8rzCyIvmT4lGQAlXysWiL03ek51JASuIfMIQAdyH8b9MAEPYb7v2FADjHNld2AosGC6WKfBHnUlJR1aa9I9ItERxdr2AX3Nw-Y_4UP6_B9eVdAqOGoggATjyee828Ah7ZtqzS1-Q60gvX94a3aIbafioUIz6Im4fbCLPqGBKlujjSbKehQesoRzKwey-APu14JQMg5hlgGvyMc7TeBHhK3S4rkhG-ca7Iiy_pbRFkkMZhBOtd1GEzlXayJ9Ty1_4UsHaTg4RFtwmvWf1icDFhCwO_NMbvKNwxrbsg3IfWQxbq1iYewESCsgjIkH2jWgz6CL2TIwIbYo7IiZKJ_xEAPLGv8soxTdBksQAOWMWsv0K-ZVlTsDBOitVGDm5Pd1xlzQ-OlRaxAFaIr66a7PqCxTlGXOSV4gnx5qDQ1JjT1KXPsFY5bDOFKO5FsN9Kfd03Z1LpZPu0GnnYOaxovGpp4UMKgVIzx4wXN3wiN77vqGSQz1koT3hPhCgkeJcSD8ExUu6sNXXWozdUmezPeN_Sz5zVv0SHsEVEJL8JCQwjPjd9mOJNuXSOIcNdI2ma0o4BlITVH4lSTTSCoFcNS1XiqejO8pMeYpQynkL5aRoCy1pTEFhyQTSHj7B1--ieKUv68IeQgwagQJPp3A7-o6fsOB39UvLpLiwckEqfBTkPtfuYREG7bCMXtuG10DHJS279Ndm9HdtL-rNdpxwlAoTeybyLyQpYMJfLG37IWJR-gytea9-m8VmWupfeOLdf2bWiotxPt05-9SmJJJeNv_b5DUdZ0CeOSEgdntG3_sq_ULG483coUtNzM1b9T0f_4u-n9j7QOMgB2egR3d9aPkAC5MzNnmPNRepnkwO_1EcgBkbcMrjs=",
       "proposal_sha256": "0d47822e1c222911e2c84c52d838df850e72314d39ea45c79d8498223a4a1194",
       "proposal_text_redacted": "I will deliver a CSV listing 10 distinct California-based made-to-order jewelry brands, with each brand\u2019s name and website. I\u2019ll check official pages for both California location and made-to-order availability, adding supporting source links so you can verify each entry. Expected turnaround is within three hours after hire.\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "sent",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -10338,7 +10364,7 @@
       "budget_cents": 500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-18T16:48:30.137000+00:00",
+        "last_outgoing_at": "2026-12-20T14:14:55.779193+00:00",
         "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
@@ -10359,7 +10385,7 @@
       "first_detected_at": "2026-12-17T16:47:33.051067+00:00",
       "followup_message_id": "qd70kqk32mzvvdnhq08pxjrk618mb9je",
       "followup_sent_at": "2026-12-18T16:48:30.291895+00:00",
-      "last_outgoing_at": "2026-12-18T16:48:30.291916+00:00",
+      "last_outgoing_at": "2026-12-20T14:14:55.779193+00:00",
       "market_status_checked_at": "2026-12-20T14:14:05.647534+00:00",
       "observed_at": "2026-12-17T16:47:33.051067+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
@@ -10371,7 +10397,7 @@
       "proposal_encrypted": "gAAAAABrJBJLPAZ7xgIH3vkFEkW6jHFKb9j6Z5yv5fRGGWStfY5DTMDGOGO35pPOXiZgsdCNZ3w2fgAfW8p2RZizGXdWoaAhpHTdRPIIx8lQmfbkBnxmASSeBTBpDAnfRddnHypkaBiFfeuvN7qA-Mq49__JZhMu93HpiQYkAGfDssMvmKzDc0bM702KXkrnEBLxzOw_cm18GeDGc6SeXhYeWzKhgrv1BhEKjCWsqwPx9YrDgZ4rq-ISoI7Xnm_fmnU8HOBuxDZC-4kvYzhCkykEMyrMUrjxQxl0AIhjeuxkxgYyhbZ_d0ikDWVKqXiaSJ8VO5ajex0co_JNYfq4_ZztLMZepaEec0yh_aTW3EdDYXm2Lgs_7rkgtxQ8qRsfSL0An-Cjqy54hFsQXHGXWTUHpXjBFEmm9vSrn5Npvzhsb6d3Zs_DSj6OAXX_nfAwsxdDa-MFzV31mVXbZR6G4dIYJFIvT5he7MvLiCa5MYwbncWP0Nw1YvaH51jJE51UyZPCEz2EWWVCzNDwm89CnfoS-4WtMFvlbTwarLtl4_qYK0Un7IdtVR6TcJMZtQXRrZIVEMZqBwdVqkJDDPp808Qx3pMXspC1yoXlYSnn3D-wGNnq9mdnVsi7rXHj2gVBJJjeKjxP_n6gWpxgLYDEHC5WY8xJMVb0O40HDo6S6RSxJdZJrvwjOsLttFIZFSlo6ZRW4QYWWLLAE7F7rQeVRv9e3UVwWSKglrQJ_nCqbOR37frMcVrcive_4Y3clMMBeS-bvGluWU_ECnGVvqlZyNYz5UJU36d2loXY4do4KuvSQ7sj0CQxpVpjziQGHbFmZ5jCGDOQHTheFfcQWcL12ag5whLf31poLJ6vy2tqyl3inSBRH0kos-cwNmnKl_LnQ3YUyR_e4nNM8yjOn6I9H7B8sgMdqAgCdTXJEOvBUVCTcAVoQYG2h7PWAMRppcwlYtoNr1MxER6lpdyX6KHl3kceHqp1GY8xfgrWJcSCRGDIYPECRyW05av7VDwbN7XqMDwnLgAm7TnPxKN3WTLb5bkPWe9g9agvZt8VN02f2OJYKQ2iuao1EqmglCE_k85NNdP50D1R0uFSmVkcMnHrzT0qV2A6ATqwPd8_5bqIX5TKRaTdWcMAIgrPhm3cSJ7dsmAZtMQMEpoRL0denoXU88bKVPhL6iP0rIPXTzRklBMbAw7eGDVATUyHtrdzZAeyx4ioFuYGuL9BE1CGTSwYs9EfVGUFbwC0P7Q1OjMYW5fdT6xgT2dsfb_h2MS-vDGN94_2eBu2DTrqk1Zcrp3oAgekqAzEjMzRsZTtnK45lPwGpgrLfK4NnFsdpb-u5qz0DOq-NmnDsXH8Esq0V1m51U0pDlvB2WAPNqF8-oHrES3lmf0ImUAIzo8oXxEknGD3g2qraUbuv-PK4YAESFEubpofXriufeHHOmVT8nXCy8ddacLJi3xN6YQ=",
       "proposal_sha256": "acffe72d5d9ae4f5457242ac5af7fb519bb2b5e0c8218d354a46190840769773",
       "proposal_text_redacted": "I will deliver a concise, structured text report covering India, the US, then the worldwide landscape within 48 hours after hire. It will include linked company profiles, offerings, customers served, return-risk relevance, and an assessment of merchant-specific versus cross-merchant consumer scoring. I will separate direct prediction/scoring vendors from adjacent return-cost tools, deduplicate companies, explain geographic counts and estimation limits, and check material claims against public sources. Assumption: geography follows company headquarters; worldwide totals include India and the US. Would you prefer a different geographic counting basis?\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "sent",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -11819,7 +11845,7 @@
       "proposal_encrypted": "gAAAAABrI8W4F9lll46xG4W5tZi_N7MiflnrVwf9vE6uMKSo9e5Fitq-3qUDsInk2tSAVVE-QlHAQZ8Ch6fmfmZ2jigCJtgzH1SHUinJ4hxun-b191sevVcjkvWdvhB-ZssVA28VwW43QOxtiUzf-8PQ8_INWF1cLh4J2T4sWN6CKhtIUjDCqULukds7Jc3HHDSYMiZskLlBxA1LBohkd3NFl60Q77Baue3v6jUuksNvU6IlLCli8WjbodlcGPK5aJmNJpTPhkKUydFaBW8mbLyCKrL6-py3YluXkDbhmaQF7Gd7jzBrwESU9ePPnYIyeV8WVtiY4CIksOmKOlU2Dyvrq1irjkInwsrbcBXlkYUmLdW1APVSYQ9gNjYrJVxDcRtYYZmD8O2H3L88gPgkv3gO-q-2QTpbeKV3-YL9J2-csPtDZ3yq4SbUuCC49F4u9kzDTWzKxM4JqKgmwmEd_9qp_Tnmxq3X18V9tegT-gQIFkqunsnbuTX50H_h3_WJC3wHSf5WWAoil6D3zPfIptP9IvUJZFGBbV3cMF_iPwryKlNUO9gGdmIs1pqMzH-H-US_DYrBoDiHULsREN6KZA2JsHmigFVZqUjU5PIjBuclmCkcwiFQsb4QaVMsyC5h6Usx1rW_H4oN1gD8-bWbXQhC26cr-FWmf4x2qaWy6vju6K-wozgKIAgqwv_YeNdJ9HxPKn6CauRWiiQhc76NurKW8F7MFi5g9vjjkecud1Ok_aTeX9-cMG0sqPLuY4_mxaMjNb1WzwP70_GF097OhoFopjwOKeugkwwsr-SAbGnldgtM42QAKHnUAx7vi-bDzCmolsMhYLz6Uvdyy_cDgKaUQiuafFVfMz9sorWySPmyAkj7VfH36XvGtesGH47XGDW6MpDP3zzx4s7Db7W4IT-c78rtsKARAQZIwAy4TiitRycpcLRr399s3elVVnxx0nQfCUKQXvtVvw09i2fBDXlZNC3jkOE-LKjQLxdgasMpa9_iUa4gVb5eRsM9Yzn9uTUUXKLh0EU8mFfsySZPW-9rxSuTZ8aRFHBQKD2Gb9XGO_VYcDmFyXlvaNpE0MWgGaUlumXMaDV1QK9BEYAlioU3LjClP0bPe7ZDmwHaGmTEmfPrQYgTXChap81AG_LVgihfTM_9joVbHr0ZhiN6iwYJ4JixprZMJzkaoQg25l4vzpIq2xxi8vObcAj827uLuSYrNM9-9rH3jta1o-pn_i0J0xcyToJixXur6mUmf40-FiKuXJdBLmKlgdA8u7OamZ8BhpSzKKGsPqK2JTYbcGYnTRVjGPUmJ0_zt3UyloZ2XxU6TT7NnpUZI3R5KTZ-vPfFmMLjFF7yZNKhaYllzNNkc5s-C6U_xi2CSJ92K03KutFbvEUd8Ag=",
       "proposal_sha256": "362ade59858d8e01184b191e4623f8dbfb30bf747341dad7a5ff73d5edb6fac8",
       "proposal_text_redacted": "I will deliver one simple CSV table of 10 CBO candidates for your Indonesian beauty startup within 24 hours after hire. Each row will include the person\u2019s name, professional profile URL, current or most relevant role, and a concise fit note covering commercial leadership, international luxury exposure, entrepreneurial experience, and UK/Europe relevance where documented. I\u2019ll cross-check roles against public professional profiles and company sources, distinguish documented strengths from gaps, and ensure 10 distinct entries. No candidates will be contacted; availability and interest will remain unverified.\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "insufficient",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 2500,
@@ -15047,7 +15073,22 @@
       "submitted_at": "2026-11-15T16:37:24.645498+00:00"
     }
   },
-  "deferred_bounty_ids": [],
+  "deferred_bounty_ids": [
+    "mx712rd4598kw0pg22vjd60kxs8m3bqn",
+    "mx7218dm13mf3vmm5rh3d3nqh98ksbrp",
+    "mx724vg9tq7p4ct3608qsc2b918m77j8",
+    "mx73920rd68r7efh8x8wcx36z18m1cd2",
+    "mx74rc0633ryvcz9nvaesw94ms8m7hmj",
+    "mx7616428mfhe5zsx4kphtd4hn8m27qs",
+    "mx77a7aem1yn52sqj87316nbrh8kptzv",
+    "mx782ng0ck1pr7ax8ry1atfkds8kkh4s",
+    "mx78nhdxr8kf1t4prxntpah19n8m2qqw",
+    "mx798w7q7rtsa45s2wbwrer5zh8m124t",
+    "mx7cz4z77prrr0pwyaacrvas0d8m6h9b",
+    "mx7e5g5xkeezsrq97h0t95s1m98m0qvm",
+    "mx7ey0jpqvfycw6ts77g8kp9jn8knq02",
+    "mx7f1a8xzetnfw590sp0fxaas58kyq1d"
+  ],
   "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTksImNoZWNrcG9pbnRBdCI6MTc5Nzc3NTEwMzI3MH0",
   "field_census": {
     "bounty_detail": {
@@ -15101,8 +15142,8 @@
           8000
         ]
       },
-      "samples": 9361,
-      "updated_at": "2026-12-20T13:58:37.672629+00:00"
+      "samples": 9375,
+      "updated_at": "2026-12-20T14:15:28.298924+00:00"
     },
     "open_list": {
       "keys": [
@@ -15125,15 +15166,16 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 14453,
-      "updated_at": "2026-12-20T14:14:09.804505+00:00"
+      "samples": 14488,
+      "updated_at": "2026-12-20T14:14:13.259493+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-20T13:58:37.686468+00:00",
-  "last_check": "2026-12-20T13:58:37.699694+00:00",
+  "handled_event_ids": [],
+  "last_bid_reconciliation": "2026-12-20T14:14:16.293963+00:00",
+  "last_check": "2026-12-20T14:15:28.312909+00:00",
   "market_observation": {
     "fetched_at": "2026-12-20T14:14:06.791646+00:00",
-    "last_checked_at": "2026-12-20T14:14:09.804508+00:00",
+    "last_checked_at": "2026-12-20T14:14:13.259495+00:00",
     "last_open_count": 35,
     "newest_created_at": "2026-12-19T09:24:16.057000+00:00",
     "newest_posted_at": "2026-12-19T09:24:16.057000+00:00"
@@ -17742,37 +17784,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_sent",
-      "at": "2026-12-17T02:39:23.630627+00:00",
-      "bounty_id": "mx7ctq6fmd42qr990ntkycx1bs8m93c5",
-      "payout_cents": 6000,
-      "version": 1
-    },
-    {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-17T03:49:02.154335+00:00",
-      "bounty_id": "mx70417q6ppv3xy5qgqn7espm58m99h8",
-      "reason": "proposal_excerpt_missing"
-    },
-    {
-      "action": "proposal_written_preview_unavailable",
-      "at": "2026-12-17T03:49:04.198102+00:00",
-      "bounty_id": "mx70417q6ppv3xy5qgqn7espm58m99h8",
-      "reason": "model_returned_empty"
-    },
-    {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-17T03:49:04.641424+00:00",
-      "bounty_id": "mx70417q6ppv3xy5qgqn7espm58m99h8"
-    },
-    {
-      "action": "bid_sent",
-      "at": "2026-12-17T03:49:04.641434+00:00",
-      "bounty_id": "mx70417q6ppv3xy5qgqn7espm58m99h8",
-      "payout_cents": 1400,
-      "version": 1
-    },
-    {
       "action": "proposal_sample_fallback",
       "at": "2026-12-17T04:14:08.009981+00:00",
       "bounty_id": "mx78fjfk05z4kg3tkz29z4baex8m8gs5",
@@ -18100,10 +18111,40 @@
       "action": "bid_followup_sent",
       "at": "2026-12-20T09:37:50.293034+00:00",
       "bounty_id": "mx75w9jcfzf99msjv1rkmqsf758md762"
+    },
+    {
+      "action": "sample_enrichment_sent",
+      "at": "2026-12-20T14:14:33.407004+00:00",
+      "bounty_id": "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2",
+      "rows": 2
+    },
+    {
+      "action": "sample_enrichment_sent",
+      "at": "2026-12-20T14:14:55.779227+00:00",
+      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7",
+      "rows": 2
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-20T14:15:23.806220+00:00",
+      "bounty_id": "mx78p8sgqjc2et9r2k3pg01s458m88b2",
+      "reason": "insufficient_rows"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-20T14:15:27.051992+00:00",
+      "bounty_id": "mx70rz1tradx593j84q0g2jh5n8m9407",
+      "reason": "not_needed"
+    },
+    {
+      "action": "work_batch_deferred",
+      "at": "2026-12-20T14:15:28.312904+00:00",
+      "bounty_id": null,
+      "count": 14
     }
   ],
   "sample_enrichment_daily": {
-    "2026-12-20": 2
+    "2026-12-20": 6
   },
   "schema": 1,
   "settlements": {},
