@@ -27,6 +27,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-19 16:08 | light (~2% weekly incl. Bluesky/LinkedIn setup) | 0 | $0 | $0.00 | $0 | Bluesky live (1 post, 0 followers); LinkedIn blocked; actor still awaiting Store checks |
 | 2026-12-19 20:08 | light (~1-2% weekly) | ~1 | $0 | $0.00 | $0 | forecast public page + Store checks pending; actors 1 user each (ours) |
 | 2026-12-20 00:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | 0 external users; public Store API not yet returning our actors despite Apify 'listed' emails (index lag?) |
+| 2026-12-20 04:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | no new users/runs; overnight check only |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -56,3 +57,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-19 23:31 UTC: Apify emails (via owner): both actors now listed in Store search + Apify MCP server (forecast listed 19 Dec 7:29 PM AST; Form D listed 12:17 AM).
 - 2026-12-20 00:08 UTC run: no orders. Research: Apify quality score = reliability, popularity (users/saves/repeat use), reviews, ease of use, PPE pricing + tier discounts, limited permissions, dev history, congruency (docs.apify.com/actors/publishing/quality-score). Ours already cover the controllable ones; lever now = first real users. Recheck Store API listing next run.
 - 2026-12-20 02:00 UTC: Apify cleanup email: 5 new Actors/month cap; copies get unlisted. Assessment: Startup Funding Forecast is distinct (safe). SEC Form D Funding Leads sits among 10+ near-copies and may be unlisted; its direct link keeps working; it's sunk cost, no more effort. Rule added to OPERATING-LOOP.md.
+- 2026-12-20 04:08 UTC run: no orders, no new runs. Light check only (overnight, usage budget).
