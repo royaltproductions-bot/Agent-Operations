@@ -42,3 +42,7 @@ Which US small caps are likely to sell new shares (dilute) in the next 30-90 day
 Out-of-sample 2024-01..2025-07, ~7,000-7,500 reporting issuers per date. Target: new 424B5 within 90 days. Base ~5.5%.
 Top 50: 32-56% hit (lift 7.7x); top 200: 34-44% (6.9x). PASSES gate. Strongest: 6+ takedowns in 2 yrs, last within 3 months.
 Caveat before launch: 424B5 also covers debt and big seasoned issuers (banks, REITs, S-3ASR filers). Run 2: restrict to small caps (no S-3ASR, exclude banks/REITs/funds by SIC), check names, then decide launch (uses 1 of 5 Apify slots this month).
+### Dilution run 2 (2026-12-20 20:08, runs 50673873096 / 50674592549)
+Small-cap filter (no S-3ASR filers; SIC 6000-6799 finance/REIT out; utilities now out too): top-50 lift 9.4x, top-200 7.0x vs ~4% base. PASSES.
+Live top picks (2026-12-20) are classic serial diluters: Matternet, AEye, Nuburu, Dragonfly Energy, Jaguar Health, Ocean Power Tech, Annovis, MAIA, Surf Air, etc.
+Decision: LAUNCH as Apify actor "Stock Dilution Forecast" (distinct: only past-offering monitors exist). Uses 1 of 5 monthly slots. Disclaimer: data, not investment advice. Build Mon/Tue (same pipeline pattern as funding forecast).

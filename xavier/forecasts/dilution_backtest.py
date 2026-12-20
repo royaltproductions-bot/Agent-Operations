@@ -68,7 +68,7 @@ def sic(c):
 
 def smallcap_ok(c):
     s = sic(c)[0]
-    return s and not (6000 <= s <= 6799)  # drop banks, insurers, REITs, funds
+    return s and not (6000 <= s <= 6799) and not (4900 <= s <= 4999)  # drop finance, REITs, funds, utilities
 
 def main():
     ev, names = load()
