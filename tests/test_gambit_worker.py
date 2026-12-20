@@ -3237,7 +3237,7 @@ class SampleEnrichmentTests(unittest.TestCase):
     def test_fresh_deferred_bids_are_marked_for_enrichment(self):
         source = Path("tools/gambit_worker.py").read_text()
         self.assertIn('decision.get("_research_status") == "deferred" and not sample_rows', source)
-        self.assertIn("sample_enrichment_due(commercial_record)", source)
+        self.assertIn("sample_enrichment_due(commercial_record, state=state)", source)
 
 
 class SampleBackfillTests(unittest.TestCase):
@@ -3259,3 +3259,32 @@ class SampleBackfillTests(unittest.TestCase):
         for record in (buyer, lost, new):
             self.assertFalse(gambit.sample_enrichment_due(record))
             self.assertNotIn("sample_enrichment", record)
+
+
+class SampleEnrichmentScanTests(unittest.TestCase):
+    """12-20: enrichment must not wait for the 24h follow-up to requeue a bid."""
+
+    def scan(self, state, item):
+        with patch.object(gambit, 'pages', side_effect=[[item], []]), \
+             patch.object(gambit, 'relevant_events', return_value=([], None)):
+            return gambit.scan(state)[4]
+
+    def test_scan_requeues_bid_with_due_enrichment_before_followup(self):
+        bid_at = (datetime.now(timezone.utc) - timedelta(minutes=20)).isoformat()
+        item = {'_id': 'list-job', 'status': 'open', 'version': 1}
+        state = {'bounties': {'list-job': {'action': 'bid_active', 'version': 1}},
+                 'commercial': {'list-job': {'bid_id': 'b', 'bid_at': bid_at,
+                                             'sample_enrichment': 'pending'}},
+                 'recent_outcomes': []}
+        self.assertEqual([x['_id'] for x in self.scan(state, item)], ['list-job'])
+
+    def test_scan_skips_enrichment_requeue_once_daily_cap_is_used(self):
+        bid_at = (datetime.now(timezone.utc) - timedelta(minutes=20)).isoformat()
+        day = datetime.now(timezone.utc).date().isoformat()
+        item = {'_id': 'list-job', 'status': 'open', 'version': 1}
+        state = {'bounties': {'list-job': {'action': 'bid_active', 'version': 1}},
+                 'commercial': {'list-job': {'bid_id': 'b', 'bid_at': bid_at,
+                                             'sample_enrichment': 'pending'}},
+                 'sample_enrichment_daily': {day: gambit.SAMPLE_ENRICHMENT_DAILY_CAP},
+                 'recent_outcomes': []}
+        self.assertEqual(self.scan(state, item), [])

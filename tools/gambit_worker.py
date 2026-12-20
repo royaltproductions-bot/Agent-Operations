@@ -1014,6 +1014,10 @@ def scan(state):
                or (state["bounties"].get(str(item.get("_id")), {}).get("action")
                    in {"bid_sent", "bid_active"} and commercial.followup_due(
                        state.get("commercial", {}).get(str(item.get("_id")), {})))
+               or (state["bounties"].get(str(item.get("_id")), {}).get("action")
+                   in {"bid_sent", "bid_active"} and sample_enrichment_due(
+                       state.get("commercial", {}).get(str(item.get("_id")), {}),
+                       state=state))
                or retry_due(state["bounties"].get(str(item.get("_id")), {}))
                or (state["bounties"].get(str(item.get("_id")), {}).get("action") == "budget_wait"
                    and commercial.is_fresh(item, state, hours=2))
@@ -1911,8 +1915,16 @@ _PERSONAL_CONTACT = re.compile(
 SAMPLE_BACKFILL_CUTOFF = datetime(2026, 12, 19, 14, 15, tzinfo=timezone.utc)
 
 
-def sample_enrichment_due(record, now=None):
+def sample_enrichment_capped(state, now=None):
+    day = (now or datetime.now(timezone.utc)).date().isoformat()
+    usage = (state or {}).get("sample_enrichment_daily") or {}
+    return int(usage.get(day) or 0) >= SAMPLE_ENRICHMENT_DAILY_CAP
+
+
+def sample_enrichment_due(record, now=None, state=None):
     if not isinstance(record, dict):
+        return False
+    if state is not None and sample_enrichment_capped(state, now):
         return False
     bid_at = commercial.utc_time(record.get("bid_at"))
     status = record.get("sample_enrichment")
@@ -2322,7 +2334,7 @@ def handle_open(item, state):
                                          else "no_reply_needed"))
                             last_reply_id = current_reply_id
         commercial_record = state.setdefault("commercial", {}).setdefault(bounty_id, {})
-        if not owner_trigger and sample_enrichment_due(commercial_record):
+        if not owner_trigger and sample_enrichment_due(commercial_record, state=state):
             enrich_bid_samples(state, bounty_id, details, commercial_record)
         if not owner_trigger and commercial.followup_due(commercial_record):
             follow_text = (
