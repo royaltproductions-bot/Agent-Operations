@@ -14973,7 +14973,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTksImNoZWNrcG9pbnRBdCI6MTc5Nzc0Mzc2NDcxM30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoxOTksImNoZWNrcG9pbnRBdCI6MTc5Nzc0NDk2NjI5M30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15026,8 +15026,8 @@
           8000
         ]
       },
-      "samples": 8633,
-      "updated_at": "2026-12-20T05:16:16.440280+00:00"
+      "samples": 8661,
+      "updated_at": "2026-12-20T05:36:17.962785+00:00"
     },
     "open_list": {
       "keys": [
@@ -15050,16 +15050,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 13438,
-      "updated_at": "2026-12-20T05:16:04.224210+00:00"
+      "samples": 13473,
+      "updated_at": "2026-12-20T05:36:05.772383+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-20T05:16:16.451236+00:00",
-  "last_check": "2026-12-20T05:16:16.461795+00:00",
+  "last_bid_reconciliation": "2026-12-20T05:36:17.974800+00:00",
+  "last_check": "2026-12-20T05:36:17.985595+00:00",
   "market_observation": {
     "fetched_at": "2026-12-20T05:36:00.437938+00:00",
+    "last_checked_at": "2026-12-20T05:36:05.772385+00:00",
     "last_open_count": 35,
-    "newest_created_at": "2026-12-19T09:24:16.057000+00:00"
+    "newest_created_at": "2026-12-19T09:24:16.057000+00:00",
+    "newest_posted_at": "2026-12-19T09:24:16.057000+00:00"
   },
   "market_observation_history": [
     {
@@ -16507,7 +16509,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-20T04:36:01.521992+00:00",
+      "checked_at": "2026-12-20T05:36:05.026112+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16648,7 +16650,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-20T04:36:01.828203+00:00",
+      "checked_at": "2026-12-20T05:36:05.290888+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16706,6 +16708,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T04:49:28.000Z",
+          "fit": true,
+          "id": "0xa9c129a255c0cb9ee5164283efad54758e53a38837e84303993b21a340c28bd6",
+          "mode": "bounty",
+          "posted_at": "2026-12-20T04:49:28.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "Research brief: AI agent tools worth trying in December 2026\n\nWrite a short, useful research brief (600-900 words, in En",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -16971,25 +16987,11 @@
           "status": "open",
           "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-248. Build one approved item ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T18:59:11.000Z",
-          "fit": false,
-          "id": "0xd802948a04f2e9d14354e288f32a89024bfa47b3a3b1cbc46c9d8322cca29753",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T18:59:11.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-247. Build one approved item ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 108,
-      "new_suitable_7d": 52,
-      "new_suitable_reward_usd_7d": 162.84,
+      "new_seen_7d": 109,
+      "new_suitable_7d": 53,
+      "new_suitable_reward_usd_7d": 163.84,
       "open_count": 20,
       "seen": {
         "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a": {
@@ -17436,6 +17438,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xa9c129a255c0cb9ee5164283efad54758e53a38837e84303993b21a340c28bd6": {
+          "first_seen": "2026-12-20T05:36:05.290888+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
+        },
         "0xaa8cff096c3798961f7b6e718b07b700e0d2f6ba32ece5c06706ae8f814e735a": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
           "fit": false,
@@ -17642,8 +17650,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 7,
-      "suitable_open_reward_usd": 143.0
+      "suitable_open_count": 8,
+      "suitable_open_reward_usd": 144.0
     }
   },
   "operator_actions_done": {
