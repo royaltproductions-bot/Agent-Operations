@@ -22,10 +22,11 @@ def fetch(y, q):
             print("retry", url, e, file=sys.stderr); time.sleep(5 * (i + 1))
     return ""
 
-def load(y0=2018, y1=2025):
+def load(y0=2018, y1=2026):
     ev = defaultdict(list); names = {}
     for y in range(y0, y1 + 1):
         for q in range(1, 5):
+            if date(y, 3 * q - 2, 1) > date.today(): continue
             n = 0
             for ln in fetch(y, q).splitlines():
                 f = ln.split(" ", 1)[0]
