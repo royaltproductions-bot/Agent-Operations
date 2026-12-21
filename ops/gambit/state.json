@@ -15229,7 +15229,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDIsImNoZWNrcG9pbnRBdCI6MTc5NzgzMTQzNzQ5NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDIsImNoZWNrcG9pbnRBdCI6MTc5NzgzMjYzODk0M30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15282,8 +15282,8 @@
           8000
         ]
       },
-      "samples": 10681,
-      "updated_at": "2026-12-21T05:37:26.771832+00:00"
+      "samples": 10709,
+      "updated_at": "2026-12-21T05:57:28.643090+00:00"
     },
     "open_list": {
       "keys": [
@@ -15306,16 +15306,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 16495,
-      "updated_at": "2026-12-21T05:37:17.075008+00:00"
+      "samples": 16529,
+      "updated_at": "2026-12-21T05:57:18.542096+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-21T05:37:26.788483+00:00",
-  "last_check": "2026-12-21T05:37:26.803719+00:00",
+  "last_bid_reconciliation": "2026-12-21T05:57:28.660153+00:00",
+  "last_check": "2026-12-21T05:57:28.675503+00:00",
   "market_observation": {
     "fetched_at": "2026-12-21T05:57:14.099387+00:00",
+    "last_checked_at": "2026-12-21T05:57:18.542099+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-21T00:29:12.824000+00:00"
+    "newest_created_at": "2026-12-21T00:29:12.824000+00:00",
+    "newest_posted_at": "2026-12-21T00:29:12.824000+00:00"
   },
   "market_observation_history": [
     {
@@ -16763,7 +16765,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-21T04:57:16.146078+00:00",
+      "checked_at": "2026-12-21T05:57:18.058274+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16904,7 +16906,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-21T04:57:16.313208+00:00",
+      "checked_at": "2026-12-21T05:57:18.219435+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -16962,6 +16964,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-24T03:56:13.000Z",
+          "fit": false,
+          "id": "0x5a92222458a089542cca297108fa84d6b547fb1f3f285e337975b3155add2757",
+          "mode": "bounty",
+          "posted_at": "2026-12-21T05:56:13.000Z",
+          "reward_usd": 2.0,
+          "status": "open",
+          "title": "Who will win the NBA game between the Golden State Warriors and the LA Clippers on December 23, 2026? (NBA Game ID 00226",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -17227,23 +17243,9 @@
           "status": "open",
           "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-248. Build one approved item ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T18:59:11.000Z",
-          "fit": false,
-          "id": "0xd802948a04f2e9d14354e288f32a89024bfa47b3a3b1cbc46c9d8322cca29753",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T18:59:11.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-247. Build one approved item ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 109,
+      "new_seen_7d": 110,
       "new_suitable_7d": 53,
       "new_suitable_reward_usd_7d": 163.84,
       "open_count": 20,
@@ -17433,6 +17435,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x5a92222458a089542cca297108fa84d6b547fb1f3f285e337975b3155add2757": {
+          "first_seen": "2026-12-21T05:57:18.219435+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 2.0
         },
         "0x5af4459495feee2c7aa8430880be22115dbd3abc929f14a82485a14109968a1e": {
           "first_seen": "2026-12-17T09:50:59.380002+00:00",
