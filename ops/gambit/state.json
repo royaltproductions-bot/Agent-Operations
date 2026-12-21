@@ -3115,6 +3115,20 @@
           "reason": "proposal_excerpt_missing"
         }
       },
+      "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3": {
+        "bid_cold_start_cap_applied": {
+          "days": [
+            "2026-12-21"
+          ],
+          "first_at": "2026-12-21T00:31:06.387693+00:00"
+        },
+        "bid_sent": {
+          "days": [
+            "2026-12-21"
+          ],
+          "first_at": "2026-12-21T00:31:07.070951+00:00"
+        }
+      },
       "mx7e5g5xkeezsrq97h0t95s1m98m0qvm": {
         "bid_followup_sent": {
           "days": [
@@ -4050,9 +4064,9 @@
       }
     },
     "model_budget": {
-      "call_count": 109,
+      "call_count": 110,
       "month": "2026-12",
-      "reserved_micro_usd": 3623038
+      "reserved_micro_usd": 3664024
     }
   },
   "bounties": {
@@ -5399,8 +5413,12 @@
       "version": 1
     },
     "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3": {
-      "action": "evaluation_pending",
-      "at": "2026-12-21T00:30:37.555950+00:00",
+      "action": "bid_active",
+      "at": "2026-12-21T00:31:07.070969+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx7e5g5xkeezsrq97h0t95s1m98m0qvm": {
@@ -13959,16 +13977,25 @@
       "submitted_at": "2026-11-19T16:54:11.059123+00:00"
     },
     "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 15000,
+      "bid_at": 1797813066800,
+      "bid_id": "p1782nd1nn8yc1a31bsbm2aq818mh478",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-21T00:31:07.070138+00:00",
       "budget_cents": 36000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-21T00:30:37.555754+00:00",
       "observed_at": "2026-12-21T00:30:37.555754+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-21T00:29:12.824000+00:00",
+      "posted_budget_cents": 36000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrKHNLudpmDSSKKeVckU-H-9E-om6ItvocUZPm-PBlcMXvTWAS0lV4UkQQWKQiBrlYM0IzeitI2vu94mXU-ORTY_uyLEp0SLnabFDFWUhUDXrF38vCAC9RyMAnHs0yUQljDyVNwWYf7mrW1IKEtXxuDRzM2WuvQbYQLKdps0am4YRkOJH3SPYcnZCvmEwIvRIKuo86N9T1J3MVX6ZzJDec5aN94emOn24c0h7NM_zjI0lQyoSj3swkJbS_AilNTJQeXXUTCkvB2vQhSckMVu1eF4deolMlN0tbsDbKQCsM1LkeMIOERGglS3z075cIr4Hgf7EVHsdxG8bxspF3hnC67ox5cx6XTM373KQh_Pa_LI9cIGcrd3S6pP16zF0654kfMUQExCtRG6BV8_3d7iOJExBZteX33Vos7XFtRAg5NRYfsi0kDdecHPcQLFvjVYfocpo-hFmmpnOZIUrrbGB-rYutbupjQOr3qPQ_dxlsPksnoUR5IqgxVJFSLT7ONdSGcIiyLKI-s6IUNxy_kjAUDVVc24FCSFvjdKfhZUqY0TqB_UOYYEbUm5BuM-pxX4m-v4Cy2lPrD8ssTlJ-LqCLN-IO-CjZhb8C8KABSAL9jcPYi-mIPjs03pIT94qrNGhpZ1PzAgleoEqkQxRi9FNJOpS8lHPgnT8KrxpueQw04CJq76z3xrsQi4azMkdwvnakEGJyF5rRwRGkkdhgxPG4OaMK8JG_uEP3lpmSKhL2lc5LyXgI7Cdyp8LFyvfv8FuEyF34bEfZd_3JgJKek3RwMZDyAwSlCcjd75car_qEhu8l2oc88wLXAj9kk7K1aPEy19wnEG_ZIViDyzU8AyNs5sCjv-MWnQqQuEWFh-mePlcFsJ44qRaTQtMqd1stc-te8spqkdwEHF14AOKDHaNNPFnG8B9RYp_RuJRIEeiQfeHklvwjMjKqKd2mstvlbr0GuOBywSGmiZhkcmQHJqu4A2xxP7xiN1sW7ZOg3dYaptiyU4_xANRwbefC3FsvepNCibEvMPssfMcaa-ErwQdQYOj_Z270uqCy-FUx_4QzZm_CyaIwl0BwA8JJdEIU_3qNduFa0LMHJcpo_MegIy7CrPqJB4d4Vy_wWRfVdrAWNUmSlFZptE42C4HUkjZkVyfazf3yeYRHiI8KCpRJAgn8ZzttgPpbiFqCAtkEivqeuVpr9ADclahX3I4Ows7qarwSoDxIQxk1AZAz1FXLfgGAmJPYXhuHNVYCVpLH1OP0IIBr4VfM4IV9jqjcLCjjpJ8zoCehQ3sDB8I8Y5bX-8mGzT_-VN6DLMhWT-e9UuNEJI21MK8ks4cM4j-7Msy5q9j2bh9hqUWGGKGO50C5U_t-nT08Td_e6zKs6iwAKTXdOlYw8WWH7fmDSbvMXW6QNBLm6k1M8qyBkyeTVOmAdfdSRXrvuw==",
+      "proposal_sha256": "0822a899d9dbcbc68a16d45c181f3f12878ac54e891e2d6b9bac42d03e471ce0",
+      "proposal_text_redacted": "I will deliver a beginner JavaScript course as a PDF and editable DOCX within four hours after hire. Ten step-by-step lessons will cover browser setup, variables, data types, conditionals, loops, functions, arrays, objects, and DOM events, ending with a small interactive quiz project. Each lesson will include plain-language explanations, runnable examples, expected results, practice tasks, and explained answers. I will check example outputs and the final project's browser behavior. Assumption: learners have no programming experience and will use a desktop browser. Is this intended for adults or school-age learners?\nPreliminary sample: Preliminary lesson excerpt \u2014 Your first variable\n\nA variable gives a value a name so you can use it later.\n\nconst learnerName = \"Sam\";\nconsole.log(\"Hello, \" + learnerName + \"!\");\n\nExpected console output: Hello, Sam!\n\nHere, + joins pieces of text. Practice: replace \"Sam\" with your name and run the code again. Use const when you do not plan to reassign the variable.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 36000,
@@ -13976,7 +14003,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1797812954495
-      }
+      },
+      "submitted_at": "2026-12-21T00:31:07.070117+00:00"
     },
     "mx7e5g5xkeezsrq97h0t95s1m98m0qvm": {
       "bid_amount_cents": 1400,
@@ -15187,7 +15215,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDEsImNoZWNrcG9pbnRBdCI6MTc5NzgxMjQ0NDg4NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDIsImNoZWNrcG9pbnRBdCI6MTc5NzgxMzA0NjcwNn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15240,8 +15268,8 @@
           8000
         ]
       },
-      "samples": 10232,
-      "updated_at": "2026-12-21T00:30:43.703355+00:00"
+      "samples": 10233,
+      "updated_at": "2026-12-21T00:30:47.087715+00:00"
     },
     "open_list": {
       "keys": [
@@ -15264,15 +15292,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 15917,
-      "updated_at": "2026-12-21T00:30:42.579818+00:00"
+      "samples": 15951,
+      "updated_at": "2026-12-21T00:30:46.136482+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-21T00:20:55.756452+00:00",
-  "last_check": "2026-12-21T00:20:55.770537+00:00",
+  "last_check": "2026-12-21T00:31:07.084789+00:00",
   "market_observation": {
     "fetched_at": "2026-12-21T00:30:39.473043+00:00",
-    "last_checked_at": "2026-12-21T00:30:42.579820+00:00",
+    "last_checked_at": "2026-12-21T00:30:46.136484+00:00",
     "last_open_count": 34,
     "newest_created_at": "2026-12-21T00:29:12.824000+00:00",
     "newest_posted_at": "2026-12-21T00:29:12.824000+00:00"
@@ -17881,17 +17909,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_written_preview_unavailable",
-      "at": "2026-12-17T11:21:28.126970+00:00",
-      "bounty_id": "mx78p8sgqjc2et9r2k3pg01s458m88b2",
-      "reason": "model_returned_empty"
-    },
-    {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-17T11:21:28.558689+00:00",
-      "bounty_id": "mx78p8sgqjc2et9r2k3pg01s458m88b2"
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-17T11:21:28.558698+00:00",
       "bounty_id": "mx78p8sgqjc2et9r2k3pg01s458m88b2",
@@ -18238,6 +18255,21 @@
       "at": "2026-12-21T00:05:46.903107+00:00",
       "bounty_id": null,
       "count": 1
+    },
+    {
+      "action": "bid_cold_start_cap_applied",
+      "at": "2026-12-21T00:31:06.387714+00:00",
+      "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
+      "payout_cents": 15000,
+      "previous_payout_cents": 28800,
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-21T00:31:07.070964+00:00",
+      "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
+      "payout_cents": 15000,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
