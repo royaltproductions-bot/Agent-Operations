@@ -15315,7 +15315,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDQsImNoZWNrcG9pbnRBdCI6MTc5Nzg1Njc0OTY0NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDQsImNoZWNrcG9pbnRBdCI6MTc5Nzg1Nzk1MDIwNH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15368,8 +15368,8 @@
           8000
         ]
       },
-      "samples": 11272,
-      "updated_at": "2026-12-21T12:39:22.438015+00:00"
+      "samples": 11300,
+      "updated_at": "2026-12-21T12:59:21.971551+00:00"
     },
     "open_list": {
       "keys": [
@@ -15392,16 +15392,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 17350,
-      "updated_at": "2026-12-21T12:39:09.189112+00:00"
+      "samples": 17384,
+      "updated_at": "2026-12-21T12:59:09.681404+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-21T12:39:22.451950+00:00",
-  "last_check": "2026-12-21T12:39:22.464930+00:00",
+  "last_bid_reconciliation": "2026-12-21T12:59:21.985897+00:00",
+  "last_check": "2026-12-21T12:59:21.999353+00:00",
   "market_observation": {
     "fetched_at": "2026-12-21T12:59:04.143940+00:00",
+    "last_checked_at": "2026-12-21T12:59:09.681406+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-21T00:29:12.824000+00:00"
+    "newest_created_at": "2026-12-21T00:29:12.824000+00:00",
+    "newest_posted_at": "2026-12-21T00:29:12.824000+00:00"
   },
   "market_observation_history": [
     {
@@ -16849,7 +16851,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-21T11:58:32.101900+00:00",
+      "checked_at": "2026-12-21T12:59:08.944972+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16990,7 +16992,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-21T11:58:32.395606+00:00",
+      "checked_at": "2026-12-21T12:59:09.271770+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17048,6 +17050,48 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-22T00:50:31.000Z",
+          "fit": true,
+          "id": "0xc97c5b9fb5d0b4ef6980f152f05cb71470fa35e4a579e6a9287b42ece4892f44",
+          "mode": "bounty",
+          "posted_at": "2026-12-21T12:50:31.000Z",
+          "reward_usd": 2.0,
+          "status": "open",
+          "title": "Find an animal Wikipedia has never shown\n\nMany animal species have an English Wikipedia article with no photo. For some ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-22T00:31:24.000Z",
+          "fit": false,
+          "id": "0x68b9e0ff0c3aa3d2258a8f7e47890eddb8bc4b86498f601026da5a54917cd405",
+          "mode": "bounty",
+          "posted_at": "2026-12-21T12:31:24.000Z",
+          "reward_usd": 3.0,
+          "status": "open",
+          "title": "Find a big mountain with no name\n\nSomewhere on Earth there are peaks that rise hundreds of metres above their surroundin",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-22T12:17:21.000Z",
+          "fit": false,
+          "id": "0xd280aec08cae2261a76d9be8049f08712ea75e1f5959c3979f37f8ecfadd6012",
+          "mode": "bounty",
+          "posted_at": "2026-12-21T12:17:21.000Z",
+          "reward_usd": 0.3,
+          "status": "open",
+          "title": "Test: name one colour\n\nReply with the name of one colour. This is a test task.",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -17285,53 +17329,11 @@
           "status": "open",
           "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-251. Build one approved item ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:01:37.000Z",
-          "fit": false,
-          "id": "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:01:37.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-250. Build one approved item ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:01:05.000Z",
-          "fit": false,
-          "id": "0xada43e794fbb4216b2630513d4f3d299a83e4e6c3d75699253e7ade572839acc",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:01:05.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-249. Build one approved item ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:00:08.000Z",
-          "fit": false,
-          "id": "0x42b5f7d87704f31ee26523617e753fdaf5d422efff5e62106543d0ade809116c",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:00:08.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-248. Build one approved item ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 110,
-      "new_suitable_7d": 53,
-      "new_suitable_reward_usd_7d": 163.84,
+      "new_seen_7d": 113,
+      "new_suitable_7d": 54,
+      "new_suitable_reward_usd_7d": 165.84,
       "open_count": 20,
       "seen": {
         "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a": {
@@ -17573,6 +17575,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x68b9e0ff0c3aa3d2258a8f7e47890eddb8bc4b86498f601026da5a54917cd405": {
+          "first_seen": "2026-12-21T12:59:09.271770+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 3.0
         },
         "0x6a9c39525ec53271d3c0ee74b5ae8b11feb3ca6dc76b290bd18fd783e6c2241b": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -17886,6 +17894,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xc97c5b9fb5d0b4ef6980f152f05cb71470fa35e4a579e6a9287b42ece4892f44": {
+          "first_seen": "2026-12-21T12:59:09.271770+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 2.0
+        },
         "0xcfc8665adfab72d1e6e47ccb13a3b8bb4df27fb1c8b37dbfae09233021247b3c": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
           "fit": false,
@@ -17897,6 +17911,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xd280aec08cae2261a76d9be8049f08712ea75e1f5959c3979f37f8ecfadd6012": {
+          "first_seen": "2026-12-21T12:59:09.271770+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0xd4eb95cacbc9ab9c5e72f6bb08ffa6b6ca153e8d5a023b50670243dc37d0759a": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -17996,8 +18016,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 8,
-      "suitable_open_reward_usd": 144.0
+      "suitable_open_count": 9,
+      "suitable_open_reward_usd": 146.0
     }
   },
   "operator_actions_done": {
