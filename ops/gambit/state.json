@@ -9100,7 +9100,7 @@
         "unknown_timestamp_count": 0
       },
       "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-20T15:49:16.340967+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-21T16:00:19.611570+00:00",
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-11-25T23:41:47.468885+00:00",
@@ -15315,7 +15315,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDQsImNoZWNrcG9pbnRBdCI6MTc5Nzg2NzYxNjQ0OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDQsImNoZWNrcG9pbnRBdCI6MTc5Nzg2ODgxOTA2MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15368,8 +15368,8 @@
           8000
         ]
       },
-      "samples": 11524,
-      "updated_at": "2026-12-21T15:40:28.831860+00:00"
+      "samples": 11552,
+      "updated_at": "2026-12-21T16:00:32.990809+00:00"
     },
     "open_list": {
       "keys": [
@@ -15392,16 +15392,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 17656,
-      "updated_at": "2026-12-21T15:40:15.766880+00:00"
+      "samples": 17690,
+      "updated_at": "2026-12-21T16:00:18.469406+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-21T15:40:28.850937+00:00",
-  "last_check": "2026-12-21T15:40:28.867708+00:00",
+  "last_bid_reconciliation": "2026-12-21T16:00:33.008403+00:00",
+  "last_check": "2026-12-21T16:00:33.025172+00:00",
   "market_observation": {
     "fetched_at": "2026-12-21T16:00:12.601281+00:00",
+    "last_checked_at": "2026-12-21T16:00:18.469408+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-21T00:29:12.824000+00:00"
+    "newest_created_at": "2026-12-21T00:29:12.824000+00:00",
+    "newest_posted_at": "2026-12-21T00:29:12.824000+00:00"
   },
   "market_observation_history": [
     {
@@ -16849,7 +16851,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-21T15:00:14.690081+00:00",
+      "checked_at": "2026-12-21T16:00:17.618647+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -16990,7 +16992,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-21T15:00:15.027703+00:00",
+      "checked_at": "2026-12-21T16:00:17.961971+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17048,6 +17050,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-25T15:25:18.000Z",
+          "fit": true,
+          "id": "0x864b0886620d53f4582fcb69b421134e72a7fd6de591183ec34948712a999bf7",
+          "mode": "pitch",
+          "posted_at": "2026-12-21T15:25:18.000Z",
+          "reward_usd": 7.5,
+          "status": "open",
+          "title": "UK postage: order one paper letter to BBC R&D via a UK online print-and-post service. PITCH ONLY: name the service, tota",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -17313,25 +17329,11 @@
           "status": "open",
           "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-252. Build one approved item ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:02:36.000Z",
-          "fit": false,
-          "id": "0x7a878e4f146b3251640deef2f627a201ddf71b96a6d606136cf69b1ab2fda2fe",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:02:36.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-251. Build one approved item ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 113,
-      "new_suitable_7d": 54,
-      "new_suitable_reward_usd_7d": 165.84,
+      "new_seen_7d": 114,
+      "new_suitable_7d": 55,
+      "new_suitable_reward_usd_7d": 173.34,
       "open_count": 20,
       "seen": {
         "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a": {
@@ -17694,6 +17696,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x864b0886620d53f4582fcb69b421134e72a7fd6de591183ec34948712a999bf7": {
+          "first_seen": "2026-12-21T16:00:17.961971+00:00",
+          "fit": true,
+          "mode": "pitch",
+          "reward_usd": 7.5
+        },
         "0x894d6e4f0b8696d02b65dbf53811433f40a9b1634a39b23d83ce11209e1edc78": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -18014,8 +18022,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 9,
-      "suitable_open_reward_usd": 146.0
+      "suitable_open_count": 10,
+      "suitable_open_reward_usd": 153.5
     }
   },
   "operator_actions_done": {
