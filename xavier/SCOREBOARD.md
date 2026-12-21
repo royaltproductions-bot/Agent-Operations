@@ -37,6 +37,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-21 08:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | Apify Insights Dec: 12 page viewers, 2 input views, 2 starts (mostly us). Real outside traffic ~0 |
 | 2026-12-21 12:08 | light (~1% weekly) | ~8 | $0 | $0.00 | $0 | weekly forecast cron had not fired by 12:08; dispatched manually |
 | 2026-12-21 16:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | weekly forecast refreshed; waiting for usage reset before dilution build |
+| 2026-12-21 20:08 | medium (~3% weekly, launch) | ~10 | ~$0.01 | $0.00 | $0 | LAUNCHED Stock Dilution Forecast; 0 outside users yet |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -76,3 +77,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-21 08:08 UTC run: no orders. Insights show ~no real outside traffic; asked owner which launch spots (HN/Reddit/PH/Stocktwits) to open accounts on. Weekly forecast rebuild auto at 10:00 UTC; dilution actor build after 17:00 UTC usage reset.
 - 2026-12-21 12:08 UTC run: no orders. Monday 10:00 UTC forecast schedule had not fired (GitHub cron delay/skip); dispatched manually. Check schedule reliability next week; fallback = dispatch from the Monday run.
 - 2026-12-21 16:08 UTC run: no orders. Weekly forecast rebuild done. Dilution actor build next run (after 17:00 UTC reset).
+- 2026-12-21 20:30 UTC: LAUNCHED Stock Dilution Forecast (apify.com/ari_profx/stock-dilution-forecast, actor SXJKxeVawcmOyY4lH), $0.15/pick (tiers .135/.12/.105). Weekly rebuild Mon 10:30 UTC (xavier-dilution-forecast.yml), picks archived for scorecard. Bluesky launch post with cashtags. Apify new-actor slots used this month: 2 of 5.
