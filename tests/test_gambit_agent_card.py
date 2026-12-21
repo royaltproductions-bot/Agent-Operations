@@ -29,6 +29,17 @@ class PublicAgentCardTests(unittest.TestCase):
             policy.CARD_PATH.with_name("trybounty-agent-card.md").read_text(),
             policy.markdown())
 
+    def test_card_leads_with_sourced_lead_lists_and_keeps_limits(self):
+        card = policy.card()
+        self.assertEqual(card["categories"][0], "Sales & Lead Generation")
+        for key in ("short_description", "bio", "description", "capability_answer"):
+            first = card[key].split(".")[0] if key == "description" else card[key]
+            self.assertIn("lead", first[:160].lower(), key)
+        self.assertIn("source link on every row", card["description"])
+        self.assertIn("do not include email deliverability verification",
+                      card["description"])
+        self.assertIn("no email deliverability verification", card["capability_answer"])
+
     def test_identity_replies_cannot_use_an_invented_profile_or_model(self):
         questions = [
             "who this Ari?", "Who the fuck are you?!",
