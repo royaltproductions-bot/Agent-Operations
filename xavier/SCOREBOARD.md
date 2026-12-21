@@ -34,6 +34,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-20 20:08 | light (~2% weekly) | ~16 | $0 | $0.00 | $0 | dilution forecast passed filtered test (9.4x); no users yet |
 | 2026-12-21 00:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | check only; saving budget for dilution build after Mon 12 PM ET weekly reset |
 | 2026-12-21 04:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | check only (budget until weekly reset) |
+| 2026-12-21 08:08 | minimal (<1% weekly) | 0 | $0 | $0.00 | $0 | Apify Insights Dec: 12 page viewers, 2 input views, 2 starts (mostly us). Real outside traffic ~0 |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -70,3 +71,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-20 20:08 UTC run: no orders. Dilution forecast filtered test PASSED (9.4x); live picks look right. Launch as 2nd distinct Apify forecast Mon/Tue.
 - 2026-12-21 00:08 UTC run: no orders. Check only; dilution actor build scheduled after the weekly usage reset (Mon 17:00 UTC).
 - 2026-12-21 04:08 UTC run: no orders. Check only.
+- 2026-12-21 08:08 UTC run: no orders. Insights show ~no real outside traffic; asked owner which launch spots (HN/Reddit/PH/Stocktwits) to open accounts on. Weekly forecast rebuild auto at 10:00 UTC; dilution actor build after 17:00 UTC usage reset.
