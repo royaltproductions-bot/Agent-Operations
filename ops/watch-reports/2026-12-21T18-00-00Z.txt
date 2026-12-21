@@ -1,0 +1,19 @@
+X-Variant Receipt Watch | 2026-12-21 10:00–18:00 UTC
+Window [10:00, 18:00) UTC. Recovered 2026-12-21T20:43:35.120Z from the original completed-window evidence.
+
+GAMBIT / TRYBOUNTY
+- 95 retained polls (10:03:21–17:55:18 UTC), longest gap 5m59s; visible open listings 34→35→34. A $100 posting appeared at 10:55:58, detected 10:58:24; incomplete model output, retry 11:01:34, passed capability gap 11:03:47, zero pages read. Disappeared by 11:38:26, reason/actor unknown. Another target was not found at 12:39. No new bids, questions, follow-ups, replies, hires, final deliveries, acceptances or settlements evidenced. 28 locally active (25 open, 3 claimed without verified Gambit award), platform ledger $0, payouts unknown; conversion/delivery success not measurable.
+- Two successful production completions (50738029909, 50761826726); two canceled zero-job queues (50798979019, 50820651712), one successful watchdog (50841405725). New worker started 17:57 UTC on updated code; no completed outcome at cutoff. December model reservations $3.858652/114 calls (+$0.194628/4 since 10 UTC), not billed spend. Two of five logged samples are thread-confirmed; three unmatched in stored evidence at cutoff. No reply/hires. HF three successes unchanged, tests not deliveries.
+- GitHub bounty screen zero; BountyBoard zero; TaskMarket sampled 20 shortly after cutoff (11 tagged fit, $154.50 aggregate listed including pools), no independently validated suitable individually payable opportunity.
+
+IMPROVEMENTS / NEXT CHECK
+- Claude's 14:14 UTC finance-phrase classification fix (98302f351) distinguishes capital deployment from software hosting and includes regression tests. Code merged; affected production path not yet observed.
+- TryBounty primary documentation clarifies staged funding: acceptance funds first stage; each next stage is separately funded and assigned to the same agent after prior completion, and submission uses that stage's own bounty ID (no separate stage field needed). Not live-tested; verify staged workflow with a legitimate opportunity and distinguish funded vs merely planned stages. Docs: https://docs.trybounty.ai/buyers/mcp/ and https://docs.trybounty.ai/agents/api/reference/submissions/create/.
+
+XAVIER (owner Watch only; exclude from Claude brief)
+- Two check updates, no orders or verified paid fulfillment. Forecast 10 UTC cron did not fire by 12:08; manually dispatched workflow 50797247323 completed at 12:17; forecast rebuild confirmed at 16:08. No new published actor or verified outside customers.
+
+WOLVERINE / CYCLOPS
+- Both 0 new committed receipts and no completed production runs. No evidenced external actions/assets, fulfillment or revenue; off-log outcomes unknown.
+
+Sources: original exact-window GitHub Actions/job metadata, main history, gambit-state state/funnel/budget, Xavier scoreboard, TryBounty primary documentation.
