@@ -3288,3 +3288,36 @@ class SampleEnrichmentScanTests(unittest.TestCase):
                  'sample_enrichment_daily': {day: gambit.SAMPLE_ENRICHMENT_DAILY_CAP},
                  'recent_outcomes': []}
         self.assertEqual(self.scan(state, item), [])
+
+
+class FinanceDeploymentWordingTests(unittest.TestCase):
+    """Helper audit 12-18: investment 'deployment' is not software work."""
+
+    def check(self, title, description, verification=""):
+        return gambit.unsupported_deliverable({'bounty': {
+            'title': title, 'description': description,
+            'verification': verification}})
+
+    def test_investor_research_with_capital_deployment_is_not_software(self):
+        self.assertIsNone(self.check(
+            'Institutional investors list',
+            'Create a spreadsheet of 40 institutional investors with active '
+            'capital deployment in seed-stage fintech, focused on firms that '
+            'deploy capital into SaaS applications and API startups. Include '
+            'firm name, website, thesis and source link.',
+            'XLSX with 40 rows, each with a public source link.'))
+
+    def test_real_deployment_requests_are_still_rejected(self):
+        self.assertEqual(self.check(
+            'Build an investor tracker web app',
+            'Build a web app that tracks capital deployment by funds and '
+            'deploy it to a live URL.', 'Hosted live URL.'), 'software_deployment')
+        self.assertEqual(self.check(
+            'Landing page', 'Write copy and deploy the landing page to our server.',
+            'Live website.'), 'software_deployment')
+
+    def test_phrase_helper_only_touches_finance_wording(self):
+        self.assertNotIn('deploy', gambit.without_finance_deployment(
+            'funds deploying capital; capital deployment; deployment of fresh capital'))
+        self.assertIn('deploy the app', gambit.without_finance_deployment(
+            'deploy the app to production'))

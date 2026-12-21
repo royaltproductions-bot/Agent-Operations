@@ -1507,6 +1507,20 @@ def limited_explainer_video_eligible(details):
     return limited_explainer_video_requested(details) and video_capable()
 
 
+# "Capital deployment" and "deploy capital/funds" are investment language,
+# not software. Neutralize them before the software_deployment checks
+# (helper audit 12-18: mx7f2kwa, an investor-research list, was skipped as
+# software_deployment).
+_FINANCE_DEPLOYMENT = re.compile(
+    r"\b(?:capital|funds?|cash|money|investment|investor|dry\s+powder)\s+deploy(?:ment|ments|ed|ing|s)?\b|"
+    r"\bdeploy(?:ment|ed|ing|s)?\s+(?:of\s+)?(?:their\s+|its\s+|new\s+|fresh\s+)?"
+    r"(?:capital|funds?|cash|money|dry\s+powder|checks?|cheques?)\b")
+
+
+def without_finance_deployment(text):
+    return _FINANCE_DEPLOYMENT.sub(" capital allocation ", text)
+
+
 def unsupported_deliverable(details):
     """Reject output types this worker cannot actually create or verify.
 
@@ -1608,7 +1622,7 @@ def unsupported_deliverable(details):
     # app-production resource. A requested CSV *inside* the application is not
     # a request to substitute a one-off CSV for the working app.
     if gambit_app_builder.requested(details):
-        full_task = requested + " " + verification
+        full_task = without_finance_deployment(requested + " " + verification)
         if re.search(r"\b(?:deploy(?:ed|ment)?|live url|hosted|hosting|"
                      r"publicly accessible url|production deployment)\b",
                      full_task):
@@ -1623,12 +1637,14 @@ def unsupported_deliverable(details):
             not requested_formats <= {"csv", "xlsx", "pdf", "docx", "pptx"}):
         return "unsupported_multi_or_file_format"
 
+    software_text = without_finance_deployment(requested)
+    software_full = without_finance_deployment(requested + " " + verification)
     if (re.search(r"\b(?:deploy|host|publish)\b"
                   r".{0,65}\b(?:website|web app|webpage|landing page|application|server|api)\b",
-                  requested) or
+                  software_text) or
             re.search(r"\b(?:live|deployed|hosted|running)\b"
                       r".{0,40}\b(?:website|web app|webpage|landing page|application|server|api)\b",
-                      requested + " " + verification)):
+                      software_full)):
         return "software_deployment"
     # A research-sounding title may conceal a full, interactive application
     # in the requirements. Compare the FULL requested deliverable against
