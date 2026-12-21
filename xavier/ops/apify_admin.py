@@ -15,6 +15,12 @@ API = "https://api.apify.com/v2"
 TOKEN = os.environ["APIFY_TOKEN"]
 
 LISTINGS = {
+    "stock-dilution-forecast": {
+        "categories": ["BUSINESS", "AI"],
+        "seoTitle": "Stock Dilution Forecast - Small Caps Likely to Dilute",
+        "seoDescription": "The only dilution forecast on Apify: US small caps most likely to sell new shares in the next 90 days, from SEC filing history. Backtested at ~9x random.",
+        "testInput": {"maxResults": 5},
+    },
     "startup-funding-forecast": {
         "categories": ["LEAD_GENERATION", "BUSINESS"],
         "seoTitle": "Startup Funding Forecast - Who Will Raise Money Next",

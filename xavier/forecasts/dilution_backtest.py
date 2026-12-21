@@ -116,16 +116,31 @@ def main():
     for c, h in ev.items():
         hb = [x for x in h if x[0] < T]
         f = feats(hb, T) if hb else None
-        if f: live.append((rate.get(f, base_tr), c))
+        if f: live.append((rate.get(f, base_tr), c, hb))
     live.sort(key=lambda r: -r[0])
-    print("LIVE_SAMPLE")
-    n = 0
-    for sc, c in live[:400]:
+    picks = []
+    for sc, c, hb in live[:600]:
         if not smallcap_ok(c): continue
         s_, d_, st_, tk = sic(c)
-        print(f"{round(sc,3)}|{names[c]}|{tk}|{d_}|{st_}"); n += 1
-        if n >= 30: break
+        o = [d for d, f in hb if f == "424B5"]
+        n2 = sum(1 for d in o if (T - d).days <= 730)
+        last = round((T - o[-1]).days / 30.4, 1) if o else None
+        shelf = any(f in ("S-3", "S-3/A") and (T - d).days <= 3 * 365 for d, f in hb)
+        why = f"{n2} share-sale prospectuses (424B5) in the last 2 years"
+        if last is not None: why += f"; last one {last} months ago"
+        if shelf: why += "; active S-3 shelf registration"
+        picks.append({"company": names[c], "tickers": tk, "dilutionProbability90d": round(sc, 3), "industry": d_,
+                      "state": st_, "offeringsLast2Years": n2, "monthsSinceLastOffering": last, "activeShelf": shelf,
+                      "why": why, "cik": c, "secFilings": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={c}&type=424B5"})
+        if len(picks) >= 200: break
+    picks.sort(key=lambda p: (-p["dilutionProbability90d"], p["monthsSinceLastOffering"] if p["monthsSinceLastOffering"] is not None else 99))
+    for k, p in enumerate(picks, 1): p["rank"] = k
+    print("LIVE_SAMPLE")
+    for p in picks[:10]: print(f"{p['rank']}|{p['dilutionProbability90d']}|{p['company']}|{p['tickers']}|{p['why']}")
     print(json.dumps(res, indent=1))
+    os.makedirs("out", exist_ok=True)
+    json.dump({"asOf": T.isoformat(), "picks": picks}, open("out/live_dilution.json", "w"), indent=1)
+    json.dump(res, open("out/dilution_backtest.json", "w"), indent=1)
 
 if __name__ == "__main__":
     main()

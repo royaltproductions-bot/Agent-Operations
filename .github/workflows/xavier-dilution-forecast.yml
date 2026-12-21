@@ -1,0 +1,44 @@
+name: xavier-dilution-forecast
+# Weekly: rebuild the Stock Dilution Forecast from SEC EDGAR, bake it into the Apify actor,
+# archive the picks for the public 90-day scorecard. The list is never committed to git.
+on:
+  schedule:
+    - cron: "30 10 * * 1"   # Mondays 10:30 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: xavier-dilution-forecast
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: Build forecast
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        working-directory: xavier/forecasts
+        run: python dilution_backtest.py
+      - name: Bake into actor and push to Apify
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          mkdir -p xavier/actors/stock-dilution-forecast/data
+          cp xavier/forecasts/out/live_dilution.json xavier/actors/stock-dilution-forecast/data/forecast.json
+          npm install -g apify-cli@latest >/dev/null
+          apify login --token "$APIFY_TOKEN" >/dev/null
+          cd xavier/actors/stock-dilution-forecast && apify push --force
+      - name: Archive picks for scorecard
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          ASOF=$(python -c "import json;print(json.load(open('xavier/forecasts/out/live_dilution.json'))['asOf'])")
+          SID=$(curl -s -X POST "https://api.apify.com/v2/key-value-stores?name=xavier-forecast-history" -H "Authorization: Bearer $APIFY_TOKEN" | python -c "import json,sys;print(json.load(sys.stdin)['data']['id'])")
+          curl -s -X PUT "https://api.apify.com/v2/key-value-stores/$SID/records/dilution-picks-$ASOF" -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" --data-binary @xavier/forecasts/out/live_dilution.json -o /dev/null -w "archived %{http_code}\n"
+          curl -s -X PUT "https://api.apify.com/v2/key-value-stores/$SID/records/dilution-backtest-$ASOF" -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" --data-binary @xavier/forecasts/out/dilution_backtest.json -o /dev/null -w "archived %{http_code}\n"
