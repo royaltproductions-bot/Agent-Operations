@@ -1823,10 +1823,18 @@
       "older_than_24h": 173,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 10
+        "canceled": 11
       },
       "seven_day_unique_observed_hired_claimed_completed": 0,
-      "today_transitions": [],
+      "today_transitions": [
+        {
+          "at": "2026-12-22T16:51:41.819341+00:00",
+          "bounty_id": "mx77a7aem1yn52sqj87316nbrh8kptzv",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
       "tracked": 187
     },
     "source": "gambit_state_observed"
