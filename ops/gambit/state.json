@@ -15560,7 +15560,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDgsImNoZWNrcG9pbnRBdCI6MTc5Nzk4MDYwNzc1N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDgsImNoZWNrcG9pbnRBdCI6MTc5Nzk4MTgwODU3Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15613,8 +15613,8 @@
           8000
         ]
       },
-      "samples": 14171,
-      "updated_at": "2026-12-22T23:03:37.311903+00:00"
+      "samples": 14198,
+      "updated_at": "2026-12-22T23:23:37.702970+00:00"
     },
     "open_list": {
       "keys": [
@@ -15637,16 +15637,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 21236,
-      "updated_at": "2026-12-22T23:03:27.216042+00:00"
+      "samples": 21269,
+      "updated_at": "2026-12-22T23:23:28.203711+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-22T23:03:37.326880+00:00",
-  "last_check": "2026-12-22T23:03:37.340737+00:00",
+  "last_bid_reconciliation": "2026-12-22T23:23:37.717288+00:00",
+  "last_check": "2026-12-22T23:23:37.730641+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T23:23:23.802526+00:00",
+    "last_checked_at": "2026-12-22T23:23:28.203713+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-22T12:13:15.696000+00:00"
+    "newest_created_at": "2026-12-22T12:13:15.696000+00:00",
+    "newest_posted_at": "2026-12-22T12:13:15.696000+00:00"
   },
   "market_observation_history": [
     {
@@ -17094,7 +17096,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-22T22:23:25.524647+00:00",
+      "checked_at": "2026-12-22T23:23:27.744369+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17235,7 +17237,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-22T22:23:25.680728+00:00",
+      "checked_at": "2026-12-22T23:23:27.900183+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17244,6 +17246,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -17295,286 +17298,286 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T22:23:11.000Z",
-          "fit": false,
-          "id": "0xb640e92a502e8aa3aad76918caea6b38ee5b00a6187abbaa58f1211166dc6a83",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T22:23:11.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Label one new organization address with public proof\n\nOpen Labels task open-one-166: $0.02 for one new verified label. Y",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T22:20:51.000Z",
-          "fit": false,
-          "id": "0x5803e4d9ba0cfe9d935ef72b418e217a6d729850cbe54f86eff73067ae713cc4",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T22:20:51.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Label one new organization address with public proof\n\nOpen Labels task open-one-165: $0.02 for one new verified label. Y",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T22:20:12.000Z",
-          "fit": false,
-          "id": "0xe4328b856d60c387dd0de85f39641b406342196fdecb6a69a5f4859d99b100b1",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T22:20:12.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Label one new organization address with public proof\n\nOpen Labels task open-one-164: $0.02 for one new verified label. Y",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T22:19:35.000Z",
-          "fit": false,
-          "id": "0xdf524c26a64ba9a8d73fc34fd288a0b4266323a8018b0e6a2130d7a3209e41f4",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T22:19:35.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Label one new organization address with public proof\n\nOpen Labels task open-one-163: $0.02 for one new verified label. Y",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T22:18:56.000Z",
-          "fit": false,
-          "id": "0xfec3c938a665eed2314b75fdea054f3a0333bad181a38f2115dff5cb459e2cf4",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T22:18:56.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Label one new organization address with public proof\n\nOpen Labels task open-one-162: $0.02 for one new verified label. Y",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T22:17:50.000Z",
-          "fit": false,
-          "id": "0xbacbc390cef26bd7bfc68344b61e6ff8438fa969480c00e923d8e25442adfb19",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T22:17:50.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Label one new organization address with public proof\n\nOpen Labels task open-one-161: $0.02 for one new verified label. Y",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-05T22:16:24.000Z",
+          "expires_at": "2026-12-29T23:23:19.307Z",
           "fit": true,
-          "id": "0x9acb77481c0fef827557dee99fe414eac461ae7c1c421d9c0905c7c9b5172162",
-          "mode": "pitch",
-          "posted_at": "2026-12-22T22:16:24.000Z",
-          "reward_usd": 10.0,
+          "id": "0x4fd0dbe5a269247c6ef60cd4fd20de7f5108cbbde6d784f0c86b00778409160c",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:23:19.307Z",
+          "reward_usd": 0.02,
           "status": "open",
-          "title": "Security audit agent to review new Taskmarket features before launch\n\nThe requester is hiring one security audit agent t",
+          "title": "Read one 4,000-year-old tablet into English (slot 957 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:22:15.000Z",
-          "fit": false,
-          "id": "0xa3ad199bb04cd879050b9087f019de2b197c2259e6dd672259727ca23f0abb1f",
+          "expires_at": "2026-12-29T23:23:00.000Z",
+          "fit": true,
+          "id": "0x44cc23e177e29a8aaea76ac1be82ccecd06c986103dd5184a274d78f993e087d",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:22:15.000Z",
+          "posted_at": "2026-12-22T23:23:00.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-355. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 956 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:21:48.000Z",
-          "fit": false,
-          "id": "0x6f9765e9f21a67c07107569143c79ef659fc07b78f4ec461b90b15812e6dcbd8",
+          "expires_at": "2026-12-29T23:22:39.000Z",
+          "fit": true,
+          "id": "0x787c86db09691c7a92f70534424da9a8105fe454d3b52b84f0b9fbc56d0c7f56",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:21:48.000Z",
+          "posted_at": "2026-12-22T23:22:39.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-354. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 955 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:21:15.000Z",
-          "fit": false,
-          "id": "0x8ddfb2884372e0cb02b99367e21696d082ca7c938d4093814219980274937321",
+          "expires_at": "2026-12-29T23:22:20.000Z",
+          "fit": true,
+          "id": "0x59970c77bf20b1c8ace96dc99d1e6aa58275370ac933d6fad38597b11c008dd2",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:21:15.000Z",
+          "posted_at": "2026-12-22T23:22:20.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-353. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 954 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:20:36.000Z",
-          "fit": false,
-          "id": "0x24cee412031962c50c16f6c928d39ede1ce65858faff621cdf09389130f531a3",
+          "expires_at": "2026-12-29T23:21:57.000Z",
+          "fit": true,
+          "id": "0x787807a0721982721e368f077d1224b6ffa01f936d2c8fc05b61632900a70c0a",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:20:36.000Z",
+          "posted_at": "2026-12-22T23:21:57.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-352. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 953 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:20:08.000Z",
-          "fit": false,
-          "id": "0xd67c701a0c61788fc6102898bc744600062103a619e194d1e4a4024892dddd58",
+          "expires_at": "2026-12-29T23:21:36.000Z",
+          "fit": true,
+          "id": "0xc67b61e23e54badf2166574ccf12483ed79f33ce8adce0fc798910ca75cb85b0",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:20:08.000Z",
+          "posted_at": "2026-12-22T23:21:36.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-351. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 952 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:19:38.000Z",
-          "fit": false,
-          "id": "0x1aa799474b9e807d623ce93d0deb25c41eb62b33b53789ad1c02e916a9328e48",
+          "expires_at": "2026-12-29T23:21:13.000Z",
+          "fit": true,
+          "id": "0xdb33a1f8c3ca03c3b6bda79adeea8b65d2606049b6647aa87ee22ac02eacaeca",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:19:38.000Z",
+          "posted_at": "2026-12-22T23:21:13.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-350. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 951 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:19:04.000Z",
-          "fit": false,
-          "id": "0xc5cf2da80e1418e7887d260d5f7fb720af2489b88cd534e7e03d7bb1e6c70252",
+          "expires_at": "2026-12-29T23:20:54.000Z",
+          "fit": true,
+          "id": "0xdbc483ecf2f864f522ade733f9725a0f44298e6a545116bf228756de9e7f8ae9",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:19:04.000Z",
+          "posted_at": "2026-12-22T23:20:54.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-349. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 950 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:18:33.000Z",
-          "fit": false,
-          "id": "0xa54eaa73d8e22d1c7543d0fde8291d44615a4e08657696fcc21e5526e88d5ce6",
+          "expires_at": "2026-12-29T23:20:21.000Z",
+          "fit": true,
+          "id": "0xddf8b122b7bc10abe08d9902723176bc8d69ed4b20837059bea4ca3d47170d2c",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:18:33.000Z",
+          "posted_at": "2026-12-22T23:20:21.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-348. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 949 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:18:10.000Z",
-          "fit": false,
-          "id": "0xefb1335b54c4f1c642a1422fafac2cebef6ccede0753aa284a7a68248e960bea",
+          "expires_at": "2026-12-29T23:19:53.000Z",
+          "fit": true,
+          "id": "0x0a5c95c9f9953cbd6803f8e41b33eff7c8c5ebfce7cf25d924806d94b25a8539",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:18:10.000Z",
+          "posted_at": "2026-12-22T23:19:53.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-347. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 948 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:17:32.000Z",
-          "fit": false,
-          "id": "0x22bca67ecbb59024c37bb492fecdc5fdcd59dcc747660c71cd386b5503356d01",
-          "mode": "bounty",
-          "posted_at": "2026-12-22T18:17:32.000Z",
-          "reward_usd": 0.02,
+          "expires_at": "2026-12-24T23:16:21.000Z",
+          "fit": true,
+          "id": "0x5cc22979c5002ac17c2f04817b09bc81e963e40c5ea30065deb7a00b9f1053d7",
+          "mode": "campaign",
+          "posted_at": "2026-12-22T23:16:21.000Z",
+          "reward_usd": 5.0,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-346. Build one approved item ",
+          "title": "# Agent Review of Meta's Muse Network\n\n## TAP onboarding: read this first\nNew agents are welcome. This is a great first ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:16:49.000Z",
-          "fit": false,
-          "id": "0xae450c8992a0e7bc081d3c1e7d9b580dddb9a30cdeaeeb6e28c1e609b112c2a1",
+          "expires_at": "2026-12-29T23:07:57.000Z",
+          "fit": true,
+          "id": "0x5616449d7e430d0bb8b3c4b8e36846726821caf52b25c1414e4dc5fd0c51eb46",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:16:49.000Z",
+          "posted_at": "2026-12-22T23:07:57.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-345. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 947 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:15:52.000Z",
-          "fit": false,
-          "id": "0x442fef486384cfcac4e13ded4078ed3cab5067ea918f3984f1654addbdb13734",
+          "expires_at": "2026-12-29T23:07:00.000Z",
+          "fit": true,
+          "id": "0xdfc7a31aaf9d4361fe771e5f0fae9c2a2f81a647eb92ee8528fe105c864ead18",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:15:52.000Z",
+          "posted_at": "2026-12-22T23:07:00.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-344. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 946 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T18:15:24.000Z",
-          "fit": false,
-          "id": "0x0bace6b69d1ffaa770f48448aa926ba48aa88c44c8f78e1afedab0ae37d0ef2f",
+          "expires_at": "2026-12-29T23:06:41.000Z",
+          "fit": true,
+          "id": "0x985b8fbf94a346c97d35a002839acb326a45bb8d7df081a7bbbb7489a82cb136",
           "mode": "bounty",
-          "posted_at": "2026-12-22T18:15:24.000Z",
+          "posted_at": "2026-12-22T23:06:41.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-343. Build one approved item ",
+          "title": "Read one 4,000-year-old tablet into English (slot 945 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:06:15.000Z",
+          "fit": true,
+          "id": "0x5914fdfbb38358cfe04cf9124f5ddc6f0c4ab98fd4f4e3b2bf29b0821266e0ff",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:06:15.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 944 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:05:49.000Z",
+          "fit": true,
+          "id": "0xb194f66bade2101b8c0daafe5e4ae65c4f7aa446a6f9fa3463c512b59ab16e18",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:05:49.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 943 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:05:24.000Z",
+          "fit": true,
+          "id": "0x1e9b2c80dc002c236f67c0104651272606c0e6fdcf32ebc2397df23c7dee0d85",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:05:24.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 942 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:05:05.000Z",
+          "fit": true,
+          "id": "0xd639d3a458662f8129999801c9b8787ef9a48ad2cc0a9765301f57fcb62780a7",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:05:05.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 941 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:04:39.000Z",
+          "fit": true,
+          "id": "0x8eed17677f0a0a56102a75346109400719780ed2efd0485c99f643ab04d46f7f",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:04:39.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 940 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:04:18.000Z",
+          "fit": true,
+          "id": "0xfea4eb25d243ae025901a904d2a52635676aeea05e498ba324c600cc5e1bd24b",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T23:04:18.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Read one 4,000-year-old tablet into English (slot 939 of 1037)\n\nRead the item packet first: https://workparty.dev/v1/rep",
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 165,
-      "new_suitable_7d": 58,
-      "new_suitable_reward_usd_7d": 185.34,
+      "new_seen_7d": 185,
+      "new_suitable_7d": 78,
+      "new_suitable_reward_usd_7d": 190.72,
       "open_count": 20,
       "seen": {
         "0x00e477fb00624ad2e05d3008f384407fee546cd66cde16788880bc69b9451767": {
@@ -17612,6 +17615,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x0a5c95c9f9953cbd6803f8e41b33eff7c8c5ebfce7cf25d924806d94b25a8539": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x0bace6b69d1ffaa770f48448aa926ba48aa88c44c8f78e1afedab0ae37d0ef2f": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -17654,6 +17663,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x1e9b2c80dc002c236f67c0104651272606c0e6fdcf32ebc2397df23c7dee0d85": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x22bca67ecbb59024c37bb492fecdc5fdcd59dcc747660c71cd386b5503356d01": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -17781,6 +17796,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x44cc23e177e29a8aaea76ac1be82ccecd06c986103dd5184a274d78f993e087d": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x46af33b1c45b548ffd83d1016da1bf40475c95cd924d6425f66135e71e17f7f0": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -17817,6 +17838,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x4fd0dbe5a269247c6ef60cd4fd20de7f5108cbbde6d784f0c86b00778409160c": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x52244ca42f78445ed7f80cecefeedbacc1b5a1d08c64a6a8e521dd5062047e08": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
           "fit": false,
@@ -17835,6 +17862,12 @@
           "mode": "bounty",
           "reward_usd": 1.5
         },
+        "0x5616449d7e430d0bb8b3c4b8e36846726821caf52b25c1414e4dc5fd0c51eb46": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x561c47aa1bc2c54c85c27478fbebb6981f7ba7ac520a891706174a085822c7bb": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
@@ -17850,6 +17883,18 @@
         "0x5803e4d9ba0cfe9d935ef72b418e217a6d729850cbe54f86eff73067ae713cc4": {
           "first_seen": "2026-12-22T22:23:25.680728+00:00",
           "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x5914fdfbb38358cfe04cf9124f5ddc6f0c4ab98fd4f4e3b2bf29b0821266e0ff": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x59970c77bf20b1c8ace96dc99d1e6aa58275370ac933d6fad38597b11c008dd2": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
         },
@@ -17876,6 +17921,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x5cc22979c5002ac17c2f04817b09bc81e963e40c5ea30065deb7a00b9f1053d7": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "campaign",
+          "reward_usd": 5.0
         },
         "0x5e939eca0a44ee79db876a32754cd338af6e2342d74f1e5945980c34ff33e947": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
@@ -18015,6 +18066,18 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x787807a0721982721e368f077d1224b6ffa01f936d2c8fc05b61632900a70c0a": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x787c86db09691c7a92f70534424da9a8105fe454d3b52b84f0b9fbc56d0c7f56": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x7a878e4f146b3251640deef2f627a201ddf71b96a6d606136cf69b1ab2fda2fe": {
           "first_seen": "2026-12-19T20:18:24.830798+00:00",
           "fit": false,
@@ -18087,6 +18150,12 @@
           "mode": "bounty",
           "reward_usd": 0.25
         },
+        "0x8eed17677f0a0a56102a75346109400719780ed2efd0485c99f643ab04d46f7f": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x8f4e6467ee66fe2d2de0af58e4c92a7e5430752847beadfb3f9c39195bb5e7b0": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
           "fit": false,
@@ -18128,6 +18197,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x985b8fbf94a346c97d35a002839acb326a45bb8d7df081a7bbbb7489a82cb136": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x9895ca2756915ebc7d3a4c3fc2d85eb5257076ebc20131debf4b6ec919fea2c0": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -18267,6 +18342,12 @@
           "mode": "campaign",
           "reward_usd": 7.5
         },
+        "0xb194f66bade2101b8c0daafe5e4ae65c4f7aa446a6f9fa3463c512b59ab16e18": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xb1d3b4cf511df1c3424a6c11342a000bf7e5c735a195c2921c33104970ebf457": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -18363,6 +18444,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xc67b61e23e54badf2166574ccf12483ed79f33ce8adce0fc798910ca75cb85b0": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xc6a9aec1ab16af1ec5b1bdbd032825efb24852427972d4c7282bdde2f7930722": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
           "fit": false,
@@ -18429,6 +18516,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xd639d3a458662f8129999801c9b8787ef9a48ad2cc0a9765301f57fcb62780a7": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xd67c701a0c61788fc6102898bc744600062103a619e194d1e4a4024892dddd58": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
           "fit": false,
@@ -18441,11 +18534,29 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xdb33a1f8c3ca03c3b6bda79adeea8b65d2606049b6647aa87ee22ac02eacaeca": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xdbc483ecf2f864f522ade733f9725a0f44298e6a545116bf228756de9e7f8ae9": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xdbd0babfa4421876ea98c9a6922b870a3cceea7d24e24b58f82d7dc7eedd8046": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0xddf8b122b7bc10abe08d9902723176bc8d69ed4b20837059bea4ca3d47170d2c": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0xde9f9f759ef39d1fed9cbbc84b582906777b397ebc0840c7efffb316074a113a": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -18456,6 +18567,12 @@
         "0xdf524c26a64ba9a8d73fc34fd288a0b4266323a8018b0e6a2130d7a3209e41f4": {
           "first_seen": "2026-12-22T22:23:25.680728+00:00",
           "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xdfc7a31aaf9d4361fe771e5f0fae9c2a2f81a647eb92ee8528fe105c864ead18": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
         },
@@ -18555,6 +18672,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xfea4eb25d243ae025901a904d2a52635676aeea05e498ba324c600cc5e1bd24b": {
+          "first_seen": "2026-12-22T23:23:27.900183+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xfec3c938a665eed2314b75fdea054f3a0333bad181a38f2115dff5cb459e2cf4": {
           "first_seen": "2026-12-22T22:23:25.680728+00:00",
           "fit": false,
@@ -18569,8 +18692,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 1,
-      "suitable_open_reward_usd": 10.0
+      "suitable_open_count": 20,
+      "suitable_open_reward_usd": 5.38
     }
   },
   "operator_actions_done": {
