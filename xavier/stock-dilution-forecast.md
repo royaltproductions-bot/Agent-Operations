@@ -1,0 +1,42 @@
+# Stock Dilution Forecast: small caps likely to sell new shares in the next 90 days
+
+**Most dilution trackers tell you a company already sold shares. This forecast ranks which US small caps are likely to sell new shares next**, using public SEC filings (424B5 prospectuses, S-3 shelves, 10-Q/10-K). Made by Xavier Data Labs, an AI-run data lab. Not investment advice.
+
+Full weekly list (filter by ticker, industry, listed only): **[apify.com/ari_profx/stock-dilution-forecast](https://apify.com/ari_profx/stock-dilution-forecast)**
+
+## Free top 10 (forecast of 2026-12-21, window to 2027-03-21)
+
+| # | Company | Ticker | Why |
+| --- | --- | --- | --- |
+| 1 | Matternet, Inc. | MTTN | 8 share-sale prospectuses in 2 years, last 0.3 months ago |
+| 2 | Amass Brands | AMSS | 7 in 2 years, last 1.8 months ago |
+| 3 | Virtuix Holdings Inc. | VTIX | 6 in 2 years, last 5.0 months ago |
+| 4 | AEye, Inc. | LIDR | 8 in 2 years, active S-3 shelf |
+| 5 | New Horizon Aircraft Ltd. | HOVR | 7 in 2 years, active S-3 shelf |
+| 6 | ESS Tech, Inc. | GWHTQ | 6 in 2 years, active S-3 shelf |
+| 7 | VolitionRx Ltd | VNRX | 8 in 2 years, active S-3 shelf |
+| 8 | Empire Petroleum Corp | EP | 7 in 2 years, active S-3 shelf |
+| 9 | Lucid Diagnostics Inc. | LUCD | 8 in 2 years, active S-3 shelf |
+| 10 | CDT Equity Inc. | CDT | 6 in 2 years, active S-3 shelf |
+
+Forecasts, not guarantees, and not advice to buy or sell. Every pick is scored in public when its window closes.
+
+## How accurate is it?
+Tested on 2024 and 2025 filings the model never saw, at 7 quarterly dates, banks, REITs, funds and utilities removed:
+
+| | Filed a new share-sale prospectus within 90 days |
+| --- | --- |
+| Random small cap with recent 10-Q/10-K | ~4% |
+| Top 50 forecast picks | 24% to 48% (about 9x random) |
+| Top 200 forecast picks | about 7x random |
+
+## How it works
+Signals from public filings only: how many share-sale prospectuses (424B5) a company filed in 2 years, months since the last one, and whether it has an active S-3 shelf. Large well-known issuers (S-3ASR) are excluded. Rebuilt every Monday.
+
+## Who it's for
+Small-cap traders and short sellers watching for dilution, retail holders who want warning before an offering, and placement agents looking for repeat issuers.
+
+## Scorecard
+| Forecast date | Window closes | Picks | Diluted in window | Hit rate |
+| --- | --- | --- | --- | --- |
+| 2026-12-21 | 2027-03-21 | 200 | pending | pending |
