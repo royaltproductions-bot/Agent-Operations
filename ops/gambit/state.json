@@ -816,6 +816,15 @@
           "first_at": "2026-12-04T22:04:02.438782+00:00"
         }
       },
+      "mx72xc36sj94vhbhpsmkemvw0n8mkqj0": {
+        "pass_unsupported": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T12:15:11.353374+00:00",
+          "reason": "software_deployment"
+        }
+      },
       "mx72yefktmvhapahq80ktyrnp58m7t0m": {
         "pass_unsupported": {
           "days": [
@@ -4484,8 +4493,9 @@
       "version": 1
     },
     "mx72xc36sj94vhbhpsmkemvw0n8mkqj0": {
-      "action": "evaluation_pending",
-      "at": "2026-12-22T12:15:02.157652+00:00",
+      "action": "pass_unsupported",
+      "at": "2026-12-22T12:15:11.353366+00:00",
+      "reason": "software_deployment",
       "version": 1
     },
     "mx72yefktmvhapahq80ktyrnp58m7t0m": {
@@ -15529,7 +15539,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDYsImNoZWNrcG9pbnRBdCI6MTc5Nzk0MDgwNzg0MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDcsImNoZWNrcG9pbnRBdCI6MTc5Nzk0MTcxMDk1NH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15582,8 +15592,8 @@
           8000
         ]
       },
-      "samples": 13237,
-      "updated_at": "2026-12-22T12:15:08.044419+00:00"
+      "samples": 13238,
+      "updated_at": "2026-12-22T12:15:11.349054+00:00"
     },
     "open_list": {
       "keys": [
@@ -15606,15 +15616,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 19979,
-      "updated_at": "2026-12-22T12:15:07.060828+00:00"
+      "samples": 20014,
+      "updated_at": "2026-12-22T12:15:10.459446+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-22T12:00:19.819260+00:00",
-  "last_check": "2026-12-22T12:00:19.832282+00:00",
+  "last_check": "2026-12-22T12:15:11.367167+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T12:15:03.767640+00:00",
-    "last_checked_at": "2026-12-22T12:15:07.060830+00:00",
+    "last_checked_at": "2026-12-22T12:15:10.459448+00:00",
     "last_open_count": 35,
     "newest_created_at": "2026-12-22T12:13:15.696000+00:00",
     "newest_posted_at": "2026-12-22T12:13:15.696000+00:00"
@@ -18271,11 +18281,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_followup_sent",
-      "at": "2026-12-18T02:50:14.098480+00:00",
-      "bounty_id": "mx7ctq6fmd42qr990ntkycx1bs8m93c5"
-    },
-    {
       "action": "bid_canceled_by_owner",
       "at": "2026-12-18T03:00:02.253184+00:00",
       "bounty_id": "mx7apjtwhtgsv2vgwchs4pmtz98ke72j",
@@ -18640,6 +18645,13 @@
       "pages_read": 0,
       "reason": "capability_gap",
       "research_status": "deferred",
+      "version": 1
+    },
+    {
+      "action": "pass_unsupported",
+      "at": "2026-12-22T12:15:11.353403+00:00",
+      "bounty_id": "mx72xc36sj94vhbhpsmkemvw0n8mkqj0",
+      "reason": "software_deployment",
       "version": 1
     }
   ],
