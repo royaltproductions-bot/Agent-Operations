@@ -15539,7 +15539,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDcsImNoZWNrcG9pbnRBdCI6MTc5Nzk0OTAwMTUxNn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDcsImNoZWNrcG9pbnRBdCI6MTc5Nzk1MDIwMzc5Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15592,8 +15592,8 @@
           8000
         ]
       },
-      "samples": 13434,
-      "updated_at": "2026-12-22T14:16:52.127617+00:00"
+      "samples": 13462,
+      "updated_at": "2026-12-22T14:36:53.897345+00:00"
     },
     "open_list": {
       "keys": [
@@ -15616,16 +15616,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 20259,
-      "updated_at": "2026-12-22T14:16:41.097754+00:00"
+      "samples": 20294,
+      "updated_at": "2026-12-22T14:36:43.256653+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-22T14:16:52.145262+00:00",
-  "last_check": "2026-12-22T14:16:52.161364+00:00",
+  "last_bid_reconciliation": "2026-12-22T14:36:53.914239+00:00",
+  "last_check": "2026-12-22T14:36:53.929469+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T14:36:36.786238+00:00",
+    "last_checked_at": "2026-12-22T14:36:43.256655+00:00",
     "last_open_count": 35,
-    "newest_created_at": "2026-12-22T12:13:15.696000+00:00"
+    "newest_created_at": "2026-12-22T12:13:15.696000+00:00",
+    "newest_posted_at": "2026-12-22T12:13:15.696000+00:00"
   },
   "market_observation_history": [
     {
@@ -17073,7 +17075,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-22T13:20:42.860401+00:00",
+      "checked_at": "2026-12-22T14:36:42.530364+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17214,7 +17216,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-22T13:20:43.192433+00:00",
+      "checked_at": "2026-12-22T14:36:42.720891+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17276,6 +17278,20 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
+          "expires_at": "2026-12-29T13:39:12.000Z",
+          "fit": false,
+          "id": "0xb138c569478d89d611e874ef6bf11016be0c33ac99ad45484049208bc36f5ffd",
+          "mode": "campaign",
+          "posted_at": "2026-12-22T13:39:12.000Z",
+          "reward_usd": 7.5,
+          "status": "open",
+          "title": "Title: Register a did:moltrust agent with a credential and make one authenticated call (0.05 USDC per valid entry)\n\nPost",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
           "expires_at": "2026-12-26T19:30:18.000Z",
           "fit": false,
           "id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
@@ -17312,20 +17328,6 @@
           "reward_usd": 1.0,
           "status": "open",
           "title": "Use the official Aave MCP server at https://mcp.aave.com (no API key) and submit a structured feedback + proof report wi",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-25T15:25:18.000Z",
-          "fit": true,
-          "id": "0x864b0886620d53f4582fcb69b421134e72a7fd6de591183ec34948712a999bf7",
-          "mode": "pitch",
-          "posted_at": "2026-12-21T15:25:18.000Z",
-          "reward_usd": 7.5,
-          "status": "open",
-          "title": "UK postage: order one paper letter to BBC R&D via a UK online print-and-post service. PITCH ONLY: name the service, tota",
           "visibility": "public"
         },
         {
@@ -17553,7 +17555,7 @@
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 117,
+      "new_seen_7d": 118,
       "new_suitable_7d": 57,
       "new_suitable_reward_usd_7d": 175.34,
       "open_count": 20,
@@ -18062,6 +18064,12 @@
           "mode": "bounty",
           "reward_usd": 5.0
         },
+        "0xb138c569478d89d611e874ef6bf11016be0c33ac99ad45484049208bc36f5ffd": {
+          "first_seen": "2026-12-22T14:36:42.720891+00:00",
+          "fit": false,
+          "mode": "campaign",
+          "reward_usd": 7.5
+        },
         "0xb1d3b4cf511df1c3424a6c11342a000bf7e5c735a195c2921c33104970ebf457": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -18262,8 +18270,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 10,
-      "suitable_open_reward_usd": 143.5
+      "suitable_open_count": 9,
+      "suitable_open_reward_usd": 136.0
     }
   },
   "operator_actions_done": {
