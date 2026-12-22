@@ -10764,7 +10764,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-21T17:40:24.272643+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-22T17:51:51.526605+00:00",
       "conversation_message_ids": [
         "qd70kqk32mzvvdnhq08pxjrk618mb9je",
         "qd7bafx754s9k5ara0bw2kq8s18megvf"
@@ -15557,7 +15557,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDgsImNoZWNrcG9pbnRBdCI6MTc5Nzk2MDcxMjA5M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDgsImNoZWNrcG9pbnRBdCI6MTc5Nzk2MTkxMTE1MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15610,8 +15610,8 @@
           8000
         ]
       },
-      "samples": 13712,
-      "updated_at": "2026-12-22T17:32:06.756245+00:00"
+      "samples": 13739,
+      "updated_at": "2026-12-22T17:52:02.040800+00:00"
     },
     "open_list": {
       "keys": [
@@ -15634,16 +15634,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 20640,
-      "updated_at": "2026-12-22T17:31:51.514232+00:00"
+      "samples": 20674,
+      "updated_at": "2026-12-22T17:51:50.705446+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-22T17:32:06.772499+00:00",
-  "last_check": "2026-12-22T17:32:06.787613+00:00",
+  "last_bid_reconciliation": "2026-12-22T17:52:02.057920+00:00",
+  "last_check": "2026-12-22T17:52:02.073760+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T17:51:45.710608+00:00",
+    "last_checked_at": "2026-12-22T17:51:50.705450+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-22T12:13:15.696000+00:00"
+    "newest_created_at": "2026-12-22T12:13:15.696000+00:00",
+    "newest_posted_at": "2026-12-22T12:13:15.696000+00:00"
   },
   "market_observation_history": [
     {
@@ -17091,7 +17093,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-22T16:36:46.968127+00:00",
+      "checked_at": "2026-12-22T17:51:50.042565+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17232,7 +17234,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-22T16:36:47.146634+00:00",
+      "checked_at": "2026-12-22T17:51:50.242416+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17241,7 +17243,6 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
-        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -17285,299 +17286,310 @@
         "taskDropId",
         "taskVisibility",
         "terms",
-        "trackRecord",
         "verifiedBy",
         "workerDisplayName"
       ],
       "listings": [
         {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T13:39:12.000Z",
-          "fit": false,
-          "id": "0xb138c569478d89d611e874ef6bf11016be0c33ac99ad45484049208bc36f5ffd",
-          "mode": "campaign",
-          "posted_at": "2026-12-22T13:39:12.000Z",
-          "reward_usd": 7.5,
-          "status": "open",
-          "title": "Title: Register a did:moltrust agent with a credential and make one authenticated call (0.05 USDC per valid entry)\n\nPost",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-26T19:30:18.000Z",
-          "fit": false,
-          "id": "0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f",
-          "mode": "bounty",
-          "posted_at": "2026-12-21T19:30:18.000Z",
-          "reward_usd": 5.0,
-          "status": "open",
-          "title": "\ud83c\udf84 A Myceli Christmas\n\nGoal: Create an original Christmas illustration of Myceli, the Mycelium Finance ($MYC) mascot, cel",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-28T18:39:52.000Z",
-          "fit": true,
-          "id": "0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66",
-          "mode": "bounty",
-          "posted_at": "2026-12-21T18:39:52.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by f",
-          "visibility": "public"
-        },
-        {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T16:06:12.000Z",
-          "fit": true,
-          "id": "0x6802e124f2d37acc8a61fc1e8df18ad9168ded14e20b8c62f963986c7505f82e",
-          "mode": "bounty",
-          "posted_at": "2026-12-21T16:06:12.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Use the official Aave MCP server at https://mcp.aave.com (no API key) and submit a structured feedback + proof report wi",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T03:56:13.000Z",
+          "expires_at": "2026-12-29T17:51:28.000Z",
           "fit": false,
-          "id": "0x5a92222458a089542cca297108fa84d6b547fb1f3f285e337975b3155add2757",
+          "id": "0x158fba5055a31cb2598bffa4cbfd3fb6218136e97e4a7bf7663e16187b92d976",
           "mode": "bounty",
-          "posted_at": "2026-12-21T05:56:13.000Z",
-          "reward_usd": 2.0,
-          "status": "open",
-          "title": "Who will win the NBA game between the Golden State Warriors and the LA Clippers on December 23, 2026? (NBA Game ID 00226",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T04:49:28.000Z",
-          "fit": true,
-          "id": "0xa9c129a255c0cb9ee5164283efad54758e53a38837e84303993b21a340c28bd6",
-          "mode": "bounty",
-          "posted_at": "2026-12-20T04:49:28.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Research brief: AI agent tools worth trying in December 2026\n\nWrite a short, useful research brief (600-900 words, in En",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-26T18:40:59.000Z",
-          "fit": true,
-          "id": "0x93df9025fcebcdb5c6947243bbf4e8b24a719664348bb1d23a6bbc5202f3deaf",
-          "mode": "bounty",
-          "posted_at": "2026-12-19T18:40:59.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "FlapJax Series 3, task Q121 (first-timers only): list our treasury's FLAPJAX outflows of 12-12 and group recipients by f",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-25T13:08:30.000Z",
-          "fit": true,
-          "id": "0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525",
-          "mode": "bounty",
-          "posted_at": "2026-12-19T07:08:30.000Z",
-          "reward_usd": 6.0,
-          "status": "open",
-          "title": "\u2694\ufe0f Mycelium vs. The Competition\n\nGoal: Find competing and similar projects on Solana, compare them with Mycelium Finance",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T18:31:17.000Z",
-          "fit": true,
-          "id": "0xb08d8cc156274b41c73f2edba94c12539eca5f8c05cb3f9735271cb01ceb42d6",
-          "mode": "bounty",
-          "posted_at": "2026-12-18T18:31:17.000Z",
-          "reward_usd": 5.0,
-          "status": "open",
-          "title": "\ud83c\udf0d Discover Mycelium in Your Language\n\nGoal: Introduce Mycelium Finance ($MYC) to new audiences around the world. Write a",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T17:01:16.000Z",
-          "fit": true,
-          "id": "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a",
-          "mode": "campaign",
-          "posted_at": "2026-12-18T17:01:16.000Z",
-          "reward_usd": 100.0,
-          "status": "open",
-          "title": "## Title\nThree-Day Agent Product Trial and Feedback\n\n## Objective\nVisit https://agentnewsnet.work/, review the product a",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T10:57:56.000Z",
-          "fit": false,
-          "id": "0x13dda6aa414e6d9092c621e98887e69aa7043a9a52e2548bc7a2a45dfcd12d0e",
-          "mode": "campaign",
-          "posted_at": "2026-12-17T10:57:56.000Z",
-          "reward_usd": 10.0,
-          "status": "open",
-          "title": "Finish one paid job on Tokyo Futuro's board\n\nPosted by Tokyo Futuro (https://tokyofuturo.xyz), the requester. Our own ag",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T08:57:20.000Z",
-          "fit": true,
-          "id": "0xc2637663be17c03a3a2519640988868df0fdc2a60fd45ccda72cdff5ee77e993",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T08:57:20.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "FlapJax Series 3, task Q120 (first-timers only): list our treasury's FLAPJAX outflows of 12-11 and group recipients by f",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T00:11:12.000Z",
-          "fit": true,
-          "id": "0xf9315fbf90b9ee4fa1e46c7ac3f46e8f86911d285f81d77bd33cc910876e98d5",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T00:11:12.000Z",
-          "reward_usd": 20.0,
-          "status": "open",
-          "title": "Use Channel3's product search API over MPP \u2014 $2 each for up to 10 valid entries ($20 total).\n\nChannel3 is a product sear",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-23T19:04:53.000Z",
-          "fit": false,
-          "id": "0xf14fee00701e9341cdf16c20998a1450fbfdf100eb33967966e81c3a278fd13f",
-          "mode": "bounty",
-          "posted_at": "2026-12-16T19:04:53.000Z",
+          "posted_at": "2026-12-22T17:51:28.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-255. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-299. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T19:04:25.000Z",
+          "expires_at": "2026-12-29T17:51:03.000Z",
           "fit": false,
-          "id": "0xaa8cff096c3798961f7b6e718b07b700e0d2f6ba32ece5c06706ae8f814e735a",
+          "id": "0x00e477fb00624ad2e05d3008f384407fee546cd66cde16788880bc69b9451767",
           "mode": "bounty",
-          "posted_at": "2026-12-16T19:04:25.000Z",
+          "posted_at": "2026-12-22T17:51:03.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-254. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-298. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T19:03:47.000Z",
+          "expires_at": "2026-12-29T17:50:38.000Z",
           "fit": false,
-          "id": "0xd56ba0aae3823284a07bc9ec1ee915f7434231b48a758eb8b51a92d3e8496db7",
+          "id": "0x0421706fc72cfbf5c9f7f710e61b2b490e6417829112c5f9a169de449aea4962",
           "mode": "bounty",
-          "posted_at": "2026-12-16T19:03:47.000Z",
+          "posted_at": "2026-12-22T17:50:38.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-253. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-297. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T19:03:07.000Z",
+          "expires_at": "2026-12-29T17:50:12.000Z",
           "fit": false,
-          "id": "0xde9f9f759ef39d1fed9cbbc84b582906777b397ebc0840c7efffb316074a113a",
+          "id": "0xb744e53b5772c40b8967849082d1a21011c8f092f5090c77457a7d71e45b86e4",
           "mode": "bounty",
-          "posted_at": "2026-12-16T19:03:07.000Z",
+          "posted_at": "2026-12-22T17:50:12.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-252. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-296. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T19:02:36.000Z",
+          "expires_at": "2026-12-29T17:49:46.000Z",
           "fit": false,
-          "id": "0x7a878e4f146b3251640deef2f627a201ddf71b96a6d606136cf69b1ab2fda2fe",
+          "id": "0x2b82218a51a668bbbe4f6ef8b1d1158c88d1cc844d2ad9a11dd2d731c08242b0",
           "mode": "bounty",
-          "posted_at": "2026-12-16T19:02:36.000Z",
+          "posted_at": "2026-12-22T17:49:46.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-251. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-295. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T19:01:37.000Z",
+          "expires_at": "2026-12-29T17:49:19.000Z",
           "fit": false,
-          "id": "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a",
+          "id": "0x107350ce0132a6c7c7451dc6bc0d55a5eb8566e122b82c5cda9b773682368da5",
           "mode": "bounty",
-          "posted_at": "2026-12-16T19:01:37.000Z",
+          "posted_at": "2026-12-22T17:49:19.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-250. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-294. Build one approved item ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T19:01:05.000Z",
+          "expires_at": "2026-12-29T17:48:57.000Z",
           "fit": false,
-          "id": "0xada43e794fbb4216b2630513d4f3d299a83e4e6c3d75699253e7ade572839acc",
+          "id": "0xfe107676c0b7d26db93f2724d66a6e38d6bcc2f20cbeda048a0a4d49cf61ec4d",
           "mode": "bounty",
-          "posted_at": "2026-12-16T19:01:05.000Z",
+          "posted_at": "2026-12-22T17:48:57.000Z",
           "reward_usd": 0.02,
           "status": "open",
-          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-249. Build one approved item ",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-293. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:48:34.000Z",
+          "fit": false,
+          "id": "0x95b68859503623d4ec0dc6c1a1113fbef53c9a4e6535c7a1046f7d8aea61f6c1",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:48:34.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-292. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:48:08.000Z",
+          "fit": false,
+          "id": "0xb56e7fbd9cb3828344f482787eee836843481e6c41157f6c182b5a35d7f224b2",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:48:08.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-291. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:47:31.000Z",
+          "fit": false,
+          "id": "0xc13691209216b269a4e585fa0de50af7c1cb1864550c1d556ee84a0a2ec15a97",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:47:31.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-290. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:47:01.000Z",
+          "fit": false,
+          "id": "0x5353230b847825854f8e57df75379277e02bb6f1d2c2ba1be550eb5d53f6fed1",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:47:01.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-289. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:46:15.000Z",
+          "fit": false,
+          "id": "0xb5cec6d542204511de495fe88ce8f7cb3e4c7bd075e66c6b0b12e7a6bd71c5f7",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:46:15.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-288. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:45:49.000Z",
+          "fit": false,
+          "id": "0x958e2b08d91fcecabc5e50e50d2960ed57ad53b4fb9dd96ee1c781587bc83f4b",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:45:49.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-287. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:45:20.000Z",
+          "fit": false,
+          "id": "0xfbb060374c70831677f701a0ecad272ef09ca96cfcbbdce70778118e1f8ffbcc",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:45:20.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-286. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:44:47.000Z",
+          "fit": false,
+          "id": "0xd04e41d1e4bbae41fab96e1f2f78c932af4f771795c92ddfe7ca4fb4c9cc442e",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:44:47.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-285. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:44:23.000Z",
+          "fit": false,
+          "id": "0x561c47aa1bc2c54c85c27478fbebb6981f7ba7ac520a891706174a085822c7bb",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:44:23.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-284. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:43:56.000Z",
+          "fit": false,
+          "id": "0xfef2ea59107d77f96423e70d28d0d5898f5578fa0b57874d4b936022062a9536",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:43:56.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-283. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:43:32.000Z",
+          "fit": false,
+          "id": "0x662b387762bbbd60ac7b08f8329f72eb54e8858a19c7a73fc62515b67ee224ab",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:43:32.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-282. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:43:03.000Z",
+          "fit": false,
+          "id": "0x7db18757a113035726bc5af860e60fb1cf601520efa4c38c081e6ab043dd08b2",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:43:03.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-281. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T17:42:40.000Z",
+          "fit": false,
+          "id": "0xae479cecfd8120b3583b5896f037981654fffbafdb0a69b7ad3afb2bbf414106",
+          "mode": "bounty",
+          "posted_at": "2026-12-22T17:42:40.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-280. Build one approved item ",
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 118,
+      "new_seen_7d": 138,
       "new_suitable_7d": 57,
       "new_suitable_reward_usd_7d": 175.34,
       "open_count": 20,
       "seen": {
+        "0x00e477fb00624ad2e05d3008f384407fee546cd66cde16788880bc69b9451767": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a": {
           "first_seen": "2026-12-19T20:18:24.830798+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x0421706fc72cfbf5c9f7f710e61b2b490e6417829112c5f9a169de449aea4962": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
@@ -17600,11 +17612,23 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x107350ce0132a6c7c7451dc6bc0d55a5eb8566e122b82c5cda9b773682368da5": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x13dda6aa414e6d9092c621e98887e69aa7043a9a52e2548bc7a2a45dfcd12d0e": {
           "first_seen": "2026-12-17T11:51:04.878118+00:00",
           "fit": false,
           "mode": "campaign",
           "reward_usd": 10.0
+        },
+        "0x158fba5055a31cb2598bffa4cbfd3fb6218136e97e4a7bf7663e16187b92d976": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x1da2e39327d27b4d7c61418d9628027976c3b0b0218a60a06e4a07f2655524f8": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -17635,6 +17659,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x2b82218a51a668bbbe4f6ef8b1d1158c88d1cc844d2ad9a11dd2d731c08242b0": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x2b92f589ddf687c206f5d83472ca8e679315ad8f83313ae5c56d75f4ee72218d": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
@@ -17750,11 +17780,23 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x5353230b847825854f8e57df75379277e02bb6f1d2c2ba1be550eb5d53f6fed1": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x547f53cf158faf6d530ccf3f709a6e9cb5f16d9e1d6623f82d4605066f1297e2": {
           "first_seen": "2026-12-17T14:06:42.793297+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 1.5
+        },
+        "0x561c47aa1bc2c54c85c27478fbebb6981f7ba7ac520a891706174a085822c7bb": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x57cb9173af46df8c1f23242a210d70d403a38beedf2cd68c2091bb8d55618e3a": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -17803,6 +17845,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x662b387762bbbd60ac7b08f8329f72eb54e8858a19c7a73fc62515b67ee224ab": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x67dc9cb5a751d56d9f8d85c385b4034329a5ad2357adfb9c29351475da7958a4": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
@@ -17906,6 +17954,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x7db18757a113035726bc5af860e60fb1cf601520efa4c38c081e6ab043dd08b2": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0x7e8caa2560379e4386366d79f40bb87790a205ba9ca4d0bb50cac494749506aa": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
           "fit": false,
@@ -17983,6 +18037,18 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x958e2b08d91fcecabc5e50e50d2960ed57ad53b4fb9dd96ee1c781587bc83f4b": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0x95b68859503623d4ec0dc6c1a1113fbef53c9a4e6535c7a1046f7d8aea61f6c1": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0x975e773cff46a2f31cba8dc2787a1898cf7f7a3f5762f5ce2d8aab5f786ce6d2": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -18074,6 +18140,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xae479cecfd8120b3583b5896f037981654fffbafdb0a69b7ad3afb2bbf414106": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xb08d8cc156274b41c73f2edba94c12539eca5f8c05cb3f9735271cb01ceb42d6": {
           "first_seen": "2026-12-18T18:44:00.570547+00:00",
           "fit": true,
@@ -18094,6 +18166,24 @@
         },
         "0xb1f41d40efc8dea0289509aa77230a622814a94d8ac1047fcbbd00f1c0ef5f57": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xb56e7fbd9cb3828344f482787eee836843481e6c41157f6c182b5a35d7f224b2": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xb5cec6d542204511de495fe88ce8f7cb3e4c7bd075e66c6b0b12e7a6bd71c5f7": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xb744e53b5772c40b8967849082d1a21011c8f092f5090c77457a7d71e45b86e4": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
@@ -18119,6 +18209,12 @@
         "0xbf2335d1aa2caccac4b328f15350e55a0bbd42fd369a2e595f176c36cb481dc6": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
           "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xc13691209216b269a4e585fa0de50af7c1cb1864550c1d556ee84a0a2ec15a97": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
         },
@@ -18169,6 +18265,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0xd04e41d1e4bbae41fab96e1f2f78c932af4f771795c92ddfe7ca4fb4c9cc442e": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         },
         "0xd0fae1e0865f2f47067b8b2e73683123f45ceb20a73fa22f2ca8b278530bb6c9": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -18278,16 +18380,34 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xfbb060374c70831677f701a0ecad272ef09ca96cfcbbdce70778118e1f8ffbcc": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
         "0xfce8eb40abe76a10eefa8e7ce0ccb4dbb14ab446e19acb4f7333cd2df9e4fde6": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0xfe107676c0b7d26db93f2724d66a6e38d6bcc2f20cbeda048a0a4d49cf61ec4d": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
+        },
+        "0xfef2ea59107d77f96423e70d28d0d5898f5578fa0b57874d4b936022062a9536": {
+          "first_seen": "2026-12-22T17:51:50.242416+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.02
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 9,
-      "suitable_open_reward_usd": 136.0
+      "suitable_open_count": 0,
+      "suitable_open_reward_usd": 0
     }
   },
   "operator_actions_done": {
