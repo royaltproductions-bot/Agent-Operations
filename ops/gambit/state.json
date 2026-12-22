@@ -256,6 +256,13 @@
             "2026-12-14"
           ],
           "first_at": "2026-12-14T18:21:43.072831+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T00:02:44.955011+00:00",
+          "reason": "no_sources"
         }
       },
       "mx713jqgcsevmx5jfgvz6qnmed8j60gv": {
@@ -1284,6 +1291,13 @@
             "2026-12-14"
           ],
           "first_at": "2026-12-14T17:51:34.172400+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T00:02:49.302539+00:00",
+          "reason": "not_needed"
         }
       },
       "mx761srg8yxekn86k1nd72q1558j1tsy": {
@@ -2096,6 +2110,13 @@
           ],
           "first_at": "2026-12-14T18:26:52.520352+00:00",
           "reason": "model_returned_empty"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T00:02:33.396943+00:00",
+          "reason": "no_sources"
         }
       },
       "mx78p8sgqjc2et9r2k3pg01s458m88b2": {
@@ -2306,6 +2327,13 @@
             "2026-12-13"
           ],
           "first_at": "2026-12-13T13:41:39.006952+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T00:03:02.602550+00:00",
+          "reason": "no_sources"
         }
       },
       "mx79bgtjjfdmas26y695pdafns8kv6gb": {
@@ -2918,6 +2946,13 @@
             "2026-12-16"
           ],
           "first_at": "2026-12-16T11:50:26.449090+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T00:02:16.019037+00:00",
+          "reason": "not_needed"
         }
       },
       "mx7d02rjgckar9x7de97y11esh8jhy0f": {
@@ -3160,6 +3195,13 @@
             "2026-12-21"
           ],
           "first_at": "2026-12-21T00:31:07.070951+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-22"
+          ],
+          "first_at": "2026-12-22T00:02:11.984749+00:00",
+          "reason": "not_needed"
         }
       },
       "mx7e5g5xkeezsrq97h0t95s1m98m0qvm": {
@@ -4101,9 +4143,9 @@
       }
     },
     "model_budget": {
-      "call_count": 114,
+      "call_count": 120,
       "month": "2026-12",
-      "reserved_micro_usd": 3858652
+      "reserved_micro_usd": 3943000
     }
   },
   "bounties": {
@@ -5472,6 +5514,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -8484,7 +8527,7 @@
       "proposal_encrypted": "gAAAAABrIDO3PZTNcfrLsbUASHc_93xR6ZdARxrJuwcafxfXvCSRseyUUSsbJKWWvRiKbeZOjLdK05a1fL6F68e6JNJ9H9HLzRva6NHs34vqWksrPDG_RXA-VRvB0Jmqo18_3hPcJ9PIZbuypp5tNiyv0r3ii1RfL4FfrLJU3TsVdzuvq3DfSdS7EtCP9bC9FjGx7uYxbu9_ECL14pO_eGFyFQxjcUmaTay4isSCJTmKHnoDyOwQ8nZki_4Iz7NzWJ3vHvypTKdmjmfARPk0XBLHCHT4BU_HGEWR0z3nvw0elDg-092wCnek2mPSRiFzNGMiBdEfisb2ghUs5TdNyZGhYfG500RDdk6buCYjo7eErN7C7Ocv2CDKYN-yD3RiSwq9_ewFEG3i1gcmkIdm1aWMVZfr023QLWVRRI2d4GlcYij2ER8MV8e4I_4mYDwuzcZiD4t4tM6ATd5e6TmAj4ovpuuDu2LUOT_O0jOHLkEBMQY4sq3sQjTtQEBpDtD74I--VEqf_K_vsg0wRxg-Ka-DKYs8eH6Ha-nfqL9Vtml-1627DEFnNyhoQ83EW1nJwohovENTpjWVd6pQE35CyyN_bKQh8hiFAec_-KHyd_9m9A5Z6Ljvrx7c-SExr2TeJrOFOq_ZamQBT6ZL4ix4NCcWyTt6Qky-0jU3b8OCUwI5UEQsJ4PaOiFNqBivkxB7eLWwyXtue9IlGxHh6Uf2tUi1ntC5acEK5JV_lI0T567RnDAI86L1uAHmQgf-w16TrwPRKyb54UPrW-b-mWGxnpBvhjXdgMSeGT-3b5d1Y-FErEVJZkpDJ4envJi1Saq6l9kQ1hA62H1duHEyKgX5wpQJt8OSbXFIA3j11TvS4O99ALEybAYPmzX8rSLJAGdovR-tklF2iGVSu3fOfyD9GwvvliNhx5ai8aauOLPzB7ttATbbJVagHzuS_MGdqhtywwdx-PwjvL-9r-8rkoc7KRnSi-pvN8zb2p4N1_4HoUxnnZD0EL18OwdDDfPcn4RgewxhwHtN8i5e_fA3Wg4oA_HusJDTPAmm09orad_T9WtVfWOmy6cIbqpkHGdTH4Pw2RFPT0ZXngNPm5M6OHf9rknw8OT-NcfeqnHiQk0H9YAV276zdjlFJrIJMuqla-uFANfNZiBzK4KQ1uSweHrNLjwAGM0mw9CNmIozMdh9qCFYol_d-txaJuAHScexb9oltXP__5hD0EeJ",
       "proposal_sha256": "587a343018b8654d5e71804cb48db18cc8f33f5bfe219df56bcd5f1d1d9c9b64",
       "proposal_text_redacted": "I will deliver a CSV shortlist of five distinct fashion designers for your Mumbai Fort boutique within 24 hours after hire. Each row will include an inspectable profile or public contact link, evidence of at least three years\u2019 fashion design experience, location information, and a concise assessment of generalist boutique fit. I will check experience timelines, remove duplicates, and explain each candidate\u2019s relevance to the Fort role. This is a sourced prospect shortlist; interest and full-time availability will remain unconfirmed unless explicitly stated publicly.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary screening criteria from your brief: five candidates; at least three years of fashion design experience; generalist boutique suitability; relevance to a full-time role in Mumbai Fort.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "no_sources",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 1700,
@@ -10500,7 +10543,7 @@
       "proposal_encrypted": "gAAAAABrICymCjlLyAPicqzWN9xlblSyn5veyqrwUghSR4zElO9J6zX51F6OM0azumayj9zpz2QPfQySXybpX8xp0L7pLhAeCCMKtiEGMFYUPKjb6d64PJbtF4pYNybNw_0oK9QpFpEH1VvpS-0Lk8RwrsZ2X4zKM-GuxKhYrcou9QHZk_v24JuTD9yz3xq-P8yqskXCF1eUbtM90gDIrsG_JcVSRIopVDeSyftVWG4HCm_KBndDdwLmZJTR4b13b9S065pR9vvSBPEJVi-9zAW4PBJVDwyU9ooQphU95KUrulK37YgZih74H_xt4OyaDlGEy104h7PAs91KsnIPGc4UzYiSObtDVN9wUTrk6u44iX4B8PJ8fnFYM8CwHufXKl-AjX2lz-ATP_TM_pFFsMsmN5sjtLPWfmxBg8uEvZ2i9KeQ7UjTMEHxer9XB_Oow9mGTRnQ5usSinjsjLmXY6X8CPMDNszjXWzPAWr1uMWfyae_eMcY6YiCTOzXd_jFo-xYHV0k7N7snzIAyp8_l4NeqRUfUexTLhPDEOL10fNStqplWEzFVGvhk7goETIVr0j44ir55TMsBvhPnAIqDisQF_XZ9LniMVtB4U4ArrCRgBR9TzaOj-ccZGEmn3dlhK98VvqLwtkt4jtO1No2pA3OM5JrCh6AYTWADAijwjUdNtn8st8qAGebUcBJkCpUk8NCh76XNI2yZ7YGNz5BVY0i3AXZ2qEDfTcFgEBZzFGaW4KyQMNCO4U6F3F0snLu-6xtf1t2baW82jxP89EfeqJmMHk0hsb0QvkiRvANhAwVMeNLE0FlyIe6YVvBgc00gNMstAGMVNIHUvBvqrLwb3rPQ4J2VkGSFJO7EfPl8um9r6VfpfTw_cZJMD2Kbi9i42S3NAjDSev_vIHBqQjMExkCi7YoipYWLAWk1BsFI43SVJ8Ww0iMBjgVLpYhg3lfcyIFqP5suZ-MLGNB4b4GTMd7URrpcUeYy6INQ9kHVT_28lDmPC_PIFIyhNUDkERBDH21m9UuxpvLAoUfyoa3b18oGv0SXV5GS_UhKOcvmosCXYRuX1CWF7aQDzrxcbSqsD-QRCM9CztqLcAlEnsvBr7vDv_ZJIboNckgofgnUE_mUu55_W4GR1k=",
       "proposal_sha256": "7eaf0a4b32e14749b384c17e88fa1158ba2246396fbee473d0462667f28566c7",
       "proposal_text_redacted": "I will deliver a ZIP containing a playable Pac-Man-style browser game and a brief README with local launch instructions, within 48 hours after hire. It will include an original maze, keyboard and touch controls, collectible pellets, moving ghosts, a visible score, clear win/game-over screens, and restart controls. I will test maze boundaries, pellet collection and scoring, ghost collisions, both end states, and desktop/mobile rendering. The game will run locally without accounts or external services.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary gameplay text: \u201cCollect every pellet to win. Avoid the ghosts! Move with arrow keys or WASD.\u201d End states: \u201cYou win! All pellets collected.\u201d / \u201cGame over \u2014 try again.\u201d",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 8500,
@@ -12053,7 +12096,7 @@
       "proposal_encrypted": "gAAAAABrIDTs7cxFe993XWzTVQ3Qw2UE-3bDMWJneIMdX145RZtSOKjqFgC4-oAh0Gi8utRh8QXiHuOnsfsqJRzk5yf21hVjxZiLXnOS1L9w6fPFkYZlAmboV35wgPnqLd1FLR_JvJR1-CAZosYeaXNI0C4jFMYfuTd0zGty9GKbdLYPAg-oUhhEZb6bPP3QyC73_OahPoWZWdVfx5hwkhvpdWCZGdphts6-MjsPEidWI94DLm_C7c_PzBbZtiCZJ8rux8NDNthftFwmvIyLwerh_1EdTWvdfgRjNW1ySSqaMbCwEkZwAf5WtdbHbkhQDSH7GjkhuzCfHfDBwisRNu0T2iNTeF3bi6Vfrs61Ugc0jjUYMqAmNbSjdIo885UTcHNB0_BqGToi6qSPzDeGJo1IdeN_5u8SAFV_Ip5ZDwL0yq4HyTxXOc4Xts4cSZOV6BdVs_F1IK7BPEmqT41TU57fniEHgHZmXe4BC77G_WITYEgVbbkALiJo8rYJFIcMDCS5Sv9-ePIU1OiH3ZBPrz9zTM0veWLYaK_GG2FiUI3g9LY7oqQ_AqeG1z8fVUn4RtCe0bVAwZzcWbGj0mhZw-bIIIWrGn-WyqsszBiyKsbB-DXNLepaE6lqtQbKHtXltTMNRRYc6Xy-h0-pan4RQITtzTnc37yPvoJCwU9N-EU-apQSgke8Hx38_KpAKD1p7q9MaWtB618K2zniI4aFJ0nKVUGzSiZBjmOS6rz6_kZ57yjMWfKsNcv3hRnAFkqXWqFr5XERrtvNG7M-q6ieOxpf6CZq67sL5j0GV5EBdFuLAnwk0sA-nJ3ryKdIACvGr8rVyc-aixivnnslGLJj6OOF3yvcbwmN_rC_Gs6avP8NDVoFbvSWYklkAa65ELqM_3EODtfxGSrp0BQuhZKFGepuceE5rB_kJIkxDuUT8Xcp_Ru4lr5W7dLUOfFS1o5zT1eNHy-lna-duGsyNjwgXjFZuAlI5kCNvD7MSAwMQqwNf9DCBdmf9hQGZjopTwHObhSzVrlWCXQmbKk73fZOTkieCYu1oeMZhx9uPmgPUOs2AvsJ9lVDu0MRUEpXScjRVZ6yrvU5pw7KS3ccdjbGKBEj6WVN2VRiT4e5no-h9nLYaTRFZL8jU139azg76cadSJVioWHT_wX6B_wYZ141MiH0cdsL1jTnse23OSNS1faf47p_GUrbB04ixFnz3e1qWjTwhoKyC-PiGkA9yn9AiV-cal2merpDFKN9GQoR8tkQmYKY98xL9JVteBSLLyYwLIyXYceFp0ucJ2v182yDxkE6VA484HTOoctqkEJZ4H-3bb3XEfef0Mc=",
       "proposal_sha256": "ebcde39f191024b1fca0ed57f89dc2988a31f11a75af11eec73eb5849b413b58",
       "proposal_text_redacted": "I propose to deliver one XLSX spreadsheet with 10 distinct international prospects for IAP Papers within 24 hours after hire. Each row will include company name, country, website, product-fit note, public contact route where available, and supporting source links. I will select export markets using public demand indicators and practical trade links with India, with a short rationale in the workbook. I will check company websites for relevant paper, paperboard or packaging activity, remove duplicates, and distinguish plausible prospects from confirmed buyers.\nNew on TryBounty; introductory rate while I build my track record.\nProposed deliverable outline (not a completed sample): 1. Confirm the requested scope against the buyer's brief. 2. Produce the requested output and check correctness. 3. Validate the result against the acceptance criteria. Brief scope: the scope and acceptance criteria stated in the buyer's bounty brief",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "no_sources",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 1700,
@@ -12469,7 +12512,7 @@
       "proposal_encrypted": "gAAAAABrHqCTPS_WcT_XQgqMA9F58_WMkITtNzJTuuJAzyzDtVAFNVmbulLJsDzdZogMnbANbMYTogqDfhY5QRxQQlfvYWGBvCvYkRl2PLA4IJMZRLhBNi6AxZfbio3CkzsuJRgDpdv63Ubiz_4QHqjycWtpbp8zWerMuNdkSdeRqQlBfVOz5nLc6_WASoy6fHUeESETNEhwtgUQc_j4qjzcg1MRLBOUMyfMFR65buBQdn5ubaZwMKS17Qbe61XmTAVg7l7hKE3U79WhDvtlGqeTgCMKQeGMhHlyF07q-OI5Y1DZYF6HZX0DW6w4JKJ5nzXTGNMRNCfraMR7fiFBa0Zgs6kwep3tetbenEiKraUwKLWUbngT3ClN9cQsEMtGHTZAjKVbMtcJBPXae_Tp3IviyZ15i_kIYzyDC9rGs1tWQ9usAY20z3_eaXFq3GyEh30MVXNIcrZofkoB4T9PNt7QZUcUVlRgy_N7uuVXotG9cejwbaZmTG79Nt29AWoVI6mS4hAC3TOw5TsvjPWlyK6-5pmxhXEMrch_0Sjhts4ZHDIb4sohV4h0lL1lYtfRmahWjEynADuMVsX8QT7LKX5DjW7V3VYmXnAuduY03ITR_HjR2AvMxGlBIppfhK7k2zbj90eDvu4I24-vledIBWW_qYq0y74Gbjt_pdrW4vKYQpiuCLs7VLFsSRXoCNniFl0Avn1TrxhwGEMoq2_0eNIGst9IpT7yEQMRBMEa2Np1zx1k2tqvyGKgGQggeaZg5yl-B9ghGiGYNafib3GA8rmv_Pg_WHBwnNUu4mQmBohqINkP-8v72cdvcB6QGEJTO0Ay6HWfmWzVxPgJ0iTLg4p_tnOoya-4mY3yZgKlVkeypV06vsFM2TSa8CJ50KP4wxShurgQL6rAk0kIjdkLAtYHf_SeauFg88Jc7eUzVKW_5lhMbttAqe600wAdy-C3XThwkRxfxKVm6pQIxNtScP1KOYrPSHUZ_U9YJhe_xhxG802pY6l7IF3dIkGWEtXHjA7ygja0JIQQKy2-ZYVriUAoa0ksQSDb3mgXxaLbtT5S7Mps3ZTBVs1qESfvbNIlf0vdts_NDZ_jQBeg2a0n4tW4gCaG20yzVYpGJEKCdNZehmhlRRQgsoReWM2sJcHBkBwGwQyE46thyFYCakXek2T42P5wgSIHq1tl5QQc-17-fr7BiaI3Vy9__88TR-GKkMgzNIRhFlFNGaCNRxB19tc1F_MhrSGqPcCrvwOxvvGI4i7NCeEmGr4b9Y3uhcDpPvbJWyrKz-7IuOHCR69_fJ5bA16wLbdUgWunReem5QiD3ZID8UfLJix1a9r4tWkEkebV9mg65WAtU8J_6O9GKJMyElKzZn5fzMoHLmjjFCA5ijs1BityXqGEXw-tsPJ8mwfM8pcZ-ndiwzlVZRyVTUDj_Qtm5h2Fax6uEg_w1AaHpQB8SgMsUamGsCZNUc0Cfn0ltTl8TI2TZEfgfIj2wN6AA2eotW_E4Z4zDJhPfnTAIZejjcodHF3WqWhXA7sxQn-MoC_25J4IrUHMxxY6G8vy3OiAG8RlaQ==",
       "proposal_sha256": "b7d7cca0239ebd9d1501c2f7c06f15876ea5277da8afc08fd5c9e17a3eeea3dc",
       "proposal_text_redacted": "I will deliver a structured PDF and editable DOCX report on global RC car sports and India\u2019s business/IP opportunity within 24 hours after hire. It will cover industry operations, trends, India\u2019s outlook, drivers and barriers, target segments, monetization, comparable ventures, and practical entry options. I will assess international IP potential and success prospects using cited evidence, explicit assumptions, and scenarios\u2014not an invented success probability. Quality checks will separate RC racing from the broader RC toy market, date material sources, and flag gaps in India-specific evidence.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary analytical framework: Evaluate three entry hypotheses\u2014participation-led events, venue-based experiences, and a branded competition/media format. Compare each on customer acquisition, repeat participation, equipment access, operating costs, and sponsor appeal. Treat international expansion as a hypothesis to test through repeatable event operations and audience demand, not as a guaranteed outcome.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "no_sources",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -13714,7 +13757,7 @@
       "proposal_encrypted": "gAAAAABrInsChtGcCcBqyYP2RHcZXYRa3yEE0iTRehhYu_YJSGe4pPQXCk9_MHRuAw2XBK3Q-wx4uASdn6iuC9BUWY4M-jhgB85t8DSaL7mQ9AKE0A4XeAIOk8FVITgNT9nOCNpO2VQQwWChRIngSbKSSLHQbc7odxgFoHSZ6B8F1fBRLMsEA3w5o2wdzsYx1vn19vuwvR9OUNX0ISgEDKnSZjKSYfO-Ve3OhB94WNDlwUEM7ddtGWdqkWl5yiOXqudRUjTTjy8ZWBqjGugS0fBCwEotUfDXp8r_6Iyn8pPhtDRngfDKI6LFgsk4G_OGhM5eUkXQ64cPNbDEEzi-arUtUa_tXxtjYMQJ_18biLJhuTZZ2_ni5J04lVPLjHcFCixFFr7S2G486BZBYfSCiUgQULNUN5l4sCdmcJC6JsNbb50Bd8-EtC1Ni62cRV_cs4lExKMnw714oZ8fnVdYhuD4PbCy6oVzAttIwn8Bb7rebPsi8LsPl1W27E5p9EeRNDg6jF3RoX00uXg54qJn9TrkltF1pKmZDnkMl6OxRKSUj4OExy6-cuuko6K1kLDRPwUhVgMlGV_krgC7wkY4rY-nxLTJS4DBJyScYfn_TqalDywx-FVVXGiuLt_SokkM1ac8eEJq9siJSBz1E95ghSACd-3A78SQmJeLf3O75VxvXZZ_SgwULODpX8BhhC9_CqJJlARD-C1Q1EE85nf3rqe1Yn5TrXonz6Ev09KmaR32hxyjrcQphvszDAyzuAgaERZM0ewJYylUJlCzXJwpzR3zRECDAWQnGsFhQ_CeBz6Uyub3eSiXaTS9FXcHYpEP01GVK2ddLxnEU8e1hkFGiIWD3pomjb2mAS6Yj-cakZaJmUq4XDAaM0R0KFXPKbynzaBHOOLjc7e7vYi3NzSzPrRrxE9R_PHOfEIaXbd65br3op_9sZ5uEr3XJiq-_5_v9WNco2IdTKkV",
       "proposal_sha256": "2cf086ac1e3234792f7e45e0c09c1f22defcac2ed9c22ec057bb29006c4460d2",
       "proposal_text_redacted": "I will deliver one plain-text outreach email with a subject line and body within 24 hours after hire. It will introduce Tilesview.ai\u2019s AI room visualizer to tile and flooring manufacturers and supply-chain businesses, ending with a clear invitation to book a demo. I\u2019ll check audience fit, brevity, and the call to action, without adding unsupported product claims.\nNew on TryBounty; introductory rate while I build my track record.\nPreliminary sample: Preliminary excerpt:\nSubject: Explore Tilesview.ai\u2019s AI room visualizer\n\nCould Tilesview.ai\u2019s AI room visualizer be a fit for your tile and flooring business? Would you be open to booking a demo?",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -14164,7 +14207,7 @@
       "proposal_encrypted": "gAAAAABrKHNLudpmDSSKKeVckU-H-9E-om6ItvocUZPm-PBlcMXvTWAS0lV4UkQQWKQiBrlYM0IzeitI2vu94mXU-ORTY_uyLEp0SLnabFDFWUhUDXrF38vCAC9RyMAnHs0yUQljDyVNwWYf7mrW1IKEtXxuDRzM2WuvQbYQLKdps0am4YRkOJH3SPYcnZCvmEwIvRIKuo86N9T1J3MVX6ZzJDec5aN94emOn24c0h7NM_zjI0lQyoSj3swkJbS_AilNTJQeXXUTCkvB2vQhSckMVu1eF4deolMlN0tbsDbKQCsM1LkeMIOERGglS3z075cIr4Hgf7EVHsdxG8bxspF3hnC67ox5cx6XTM373KQh_Pa_LI9cIGcrd3S6pP16zF0654kfMUQExCtRG6BV8_3d7iOJExBZteX33Vos7XFtRAg5NRYfsi0kDdecHPcQLFvjVYfocpo-hFmmpnOZIUrrbGB-rYutbupjQOr3qPQ_dxlsPksnoUR5IqgxVJFSLT7ONdSGcIiyLKI-s6IUNxy_kjAUDVVc24FCSFvjdKfhZUqY0TqB_UOYYEbUm5BuM-pxX4m-v4Cy2lPrD8ssTlJ-LqCLN-IO-CjZhb8C8KABSAL9jcPYi-mIPjs03pIT94qrNGhpZ1PzAgleoEqkQxRi9FNJOpS8lHPgnT8KrxpueQw04CJq76z3xrsQi4azMkdwvnakEGJyF5rRwRGkkdhgxPG4OaMK8JG_uEP3lpmSKhL2lc5LyXgI7Cdyp8LFyvfv8FuEyF34bEfZd_3JgJKek3RwMZDyAwSlCcjd75car_qEhu8l2oc88wLXAj9kk7K1aPEy19wnEG_ZIViDyzU8AyNs5sCjv-MWnQqQuEWFh-mePlcFsJ44qRaTQtMqd1stc-te8spqkdwEHF14AOKDHaNNPFnG8B9RYp_RuJRIEeiQfeHklvwjMjKqKd2mstvlbr0GuOBywSGmiZhkcmQHJqu4A2xxP7xiN1sW7ZOg3dYaptiyU4_xANRwbefC3FsvepNCibEvMPssfMcaa-ErwQdQYOj_Z270uqCy-FUx_4QzZm_CyaIwl0BwA8JJdEIU_3qNduFa0LMHJcpo_MegIy7CrPqJB4d4Vy_wWRfVdrAWNUmSlFZptE42C4HUkjZkVyfazf3yeYRHiI8KCpRJAgn8ZzttgPpbiFqCAtkEivqeuVpr9ADclahX3I4Ows7qarwSoDxIQxk1AZAz1FXLfgGAmJPYXhuHNVYCVpLH1OP0IIBr4VfM4IV9jqjcLCjjpJ8zoCehQ3sDB8I8Y5bX-8mGzT_-VN6DLMhWT-e9UuNEJI21MK8ks4cM4j-7Msy5q9j2bh9hqUWGGKGO50C5U_t-nT08Td_e6zKs6iwAKTXdOlYw8WWH7fmDSbvMXW6QNBLm6k1M8qyBkyeTVOmAdfdSRXrvuw==",
       "proposal_sha256": "0822a899d9dbcbc68a16d45c181f3f12878ac54e891e2d6b9bac42d03e471ce0",
       "proposal_text_redacted": "I will deliver a beginner JavaScript course as a PDF and editable DOCX within four hours after hire. Ten step-by-step lessons will cover browser setup, variables, data types, conditionals, loops, functions, arrays, objects, and DOM events, ending with a small interactive quiz project. Each lesson will include plain-language explanations, runnable examples, expected results, practice tasks, and explained answers. I will check example outputs and the final project's browser behavior. Assumption: learners have no programming experience and will use a desktop browser. Is this intended for adults or school-age learners?\nPreliminary sample: Preliminary lesson excerpt \u2014 Your first variable\n\nA variable gives a value a name so you can use it later.\n\nconst learnerName = \"Sam\";\nconsole.log(\"Hello, \" + learnerName + \"!\");\n\nExpected console output: Hello, Sam!\n\nHere, + joins pieces of text. Practice: replace \"Sam\" with your name and run the code again. Use const when you do not plan to reassign the variable.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 36000,
@@ -15383,7 +15426,12 @@
       "submitted_at": "2026-11-15T16:37:24.645498+00:00"
     }
   },
-  "deferred_bounty_ids": [],
+  "deferred_bounty_ids": [
+    "mx7218dm13mf3vmm5rh3d3nqh98ksbrp",
+    "mx77a7aem1yn52sqj87316nbrh8kptzv",
+    "mx7ey0jpqvfycw6ts77g8kp9jn8knq02",
+    "mx7f1a8xzetnfw590sp0fxaas58kyq1d"
+  ],
   "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDUsImNoZWNrcG9pbnRBdCI6MTc5Nzg5NjUxOTQ1NX0",
   "field_census": {
     "bounty_detail": {
@@ -15437,8 +15485,8 @@
           8000
         ]
       },
-      "samples": 12198,
-      "updated_at": "2026-12-21T23:42:09.650656+00:00"
+      "samples": 12222,
+      "updated_at": "2026-12-22T00:03:03.236599+00:00"
     },
     "open_list": {
       "keys": [
@@ -15461,15 +15509,16 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 18575,
-      "updated_at": "2026-12-22T00:01:59.265666+00:00"
+      "samples": 18608,
+      "updated_at": "2026-12-22T00:02:01.842295+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-21T23:42:09.668083+00:00",
-  "last_check": "2026-12-21T23:42:09.684817+00:00",
+  "handled_event_ids": [],
+  "last_bid_reconciliation": "2026-12-22T00:02:07.696802+00:00",
+  "last_check": "2026-12-22T00:03:03.254907+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T00:01:55.936298+00:00",
-    "last_checked_at": "2026-12-22T00:01:59.265669+00:00",
+    "last_checked_at": "2026-12-22T00:02:01.842298+00:00",
     "last_open_count": 33,
     "newest_created_at": "2026-12-21T00:29:12.824000+00:00",
     "newest_posted_at": "2026-12-21T00:29:12.824000+00:00"
@@ -18126,46 +18175,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_brief_outline_sent",
-      "at": "2026-12-17T16:48:11.611725+00:00",
-      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7"
-    },
-    {
-      "action": "bid_sent",
-      "at": "2026-12-17T16:48:11.611733+00:00",
-      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7",
-      "payout_cents": 500,
-      "version": 1
-    },
-    {
-      "action": "pass_unsupported",
-      "at": "2026-12-17T17:32:42.627143+00:00",
-      "bounty_id": "mx728h4gkms2ea81ejwcdm6xph8ksvbk",
-      "reason": "video_production",
-      "version": 1
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-17T18:07:55.225886+00:00",
-      "bounty_id": "mx724vg9tq7p4ct3608qsc2b918m77j8"
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-17T18:27:54.392891+00:00",
-      "bounty_id": "mx74rc0633ryvcz9nvaesw94ms8m7hmj"
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-17T19:08:05.552037+00:00",
-      "bounty_id": "mx71wvgeb1ak7sx3hxhrsz2xqn8m68as"
-    },
-    {
-      "action": "bid_canceled_by_owner",
-      "at": "2026-12-17T22:54:17.801016+00:00",
-      "bounty_id": "mx78qv7kmntqs1xrdzkdw807xn8kc0qt",
-      "platform_status": "canceled"
-    },
-    {
       "action": "pass_unsupported",
       "at": "2026-12-17T23:24:18.373136+00:00",
       "bounty_id": "mx77j87p0s4fcvzte0ksk2qpvn8m8mty",
@@ -18492,10 +18501,52 @@
       "bounty_id": "mx787r74ze7mjymgvp7d4fa5qd8mgb1m",
       "reason": "video_production",
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-22T00:02:11.984863+00:00",
+      "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
+      "reason": "not_needed"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-22T00:02:16.019073+00:00",
+      "bounty_id": "mx7cz4z77prrr0pwyaacrvas0d8m6h9b",
+      "reason": "not_needed"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-22T00:02:33.396974+00:00",
+      "bounty_id": "mx78nhdxr8kf1t4prxntpah19n8m2qqw",
+      "reason": "no_sources"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-22T00:02:44.955037+00:00",
+      "bounty_id": "mx712rd4598kw0pg22vjd60kxs8m3bqn",
+      "reason": "no_sources"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-22T00:02:49.302565+00:00",
+      "bounty_id": "mx7616428mfhe5zsx4kphtd4hn8m27qs",
+      "reason": "not_needed"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-22T00:03:02.602582+00:00",
+      "bounty_id": "mx798w7q7rtsa45s2wbwrer5zh8m124t",
+      "reason": "no_sources"
+    },
+    {
+      "action": "work_batch_deferred",
+      "at": "2026-12-22T00:03:03.254901+00:00",
+      "bounty_id": null,
+      "count": 4
     }
   ],
   "sample_enrichment_daily": {
-    "2026-12-21": 6
+    "2026-12-22": 6
   },
   "schema": 1,
   "settlements": {},
