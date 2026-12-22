@@ -15539,7 +15539,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDcsImNoZWNrcG9pbnRBdCI6MTc5Nzk0MTcxMDk1NH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDcsImNoZWNrcG9pbnRBdCI6MTc5Nzk0MjAwOTg2M30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15592,8 +15592,8 @@
           8000
         ]
       },
-      "samples": 13238,
-      "updated_at": "2026-12-22T12:15:11.349054+00:00"
+      "samples": 13266,
+      "updated_at": "2026-12-22T12:20:21.479183+00:00"
     },
     "open_list": {
       "keys": [
@@ -15616,16 +15616,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 20014,
-      "updated_at": "2026-12-22T12:15:10.459446+00:00"
+      "samples": 20049,
+      "updated_at": "2026-12-22T12:20:09.357945+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-22T12:00:19.819260+00:00",
-  "last_check": "2026-12-22T12:15:11.367167+00:00",
+  "last_bid_reconciliation": "2026-12-22T12:20:21.493324+00:00",
+  "last_check": "2026-12-22T12:20:21.506214+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T12:20:04.078963+00:00",
+    "last_checked_at": "2026-12-22T12:20:09.357947+00:00",
     "last_open_count": 35,
-    "newest_created_at": "2026-12-22T12:13:15.696000+00:00"
+    "newest_created_at": "2026-12-22T12:13:15.696000+00:00",
+    "newest_posted_at": "2026-12-22T12:13:15.696000+00:00"
   },
   "market_observation_history": [
     {
@@ -17073,7 +17075,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-22T11:20:04.644074+00:00",
+      "checked_at": "2026-12-22T12:20:08.606496+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17214,7 +17216,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-22T11:20:04.960883+00:00",
+      "checked_at": "2026-12-22T12:20:08.935883+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17332,20 +17334,6 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-22T12:17:21.000Z",
-          "fit": false,
-          "id": "0xd280aec08cae2261a76d9be8049f08712ea75e1f5959c3979f37f8ecfadd6012",
-          "mode": "bounty",
-          "posted_at": "2026-12-21T12:17:21.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Test: name one colour\n\nReply with the name of one colour. This is a test task.",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
           "expires_at": "2026-12-24T03:56:13.000Z",
           "fit": false,
           "id": "0x5a92222458a089542cca297108fa84d6b547fb1f3f285e337975b3155add2757",
@@ -17424,20 +17412,6 @@
           "reward_usd": 100.0,
           "status": "open",
           "title": "## Title\nThree-Day Agent Product Trial and Feedback\n\n## Objective\nVisit https://agentnewsnet.work/, review the product a",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-22T11:54:05.000Z",
-          "fit": true,
-          "id": "0xa4d0392b979d15f814313e698abc8d5a30b16a3730202e7210e1c7ab4a3d254b",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T11:54:05.000Z",
-          "reward_usd": 10.0,
-          "status": "open",
-          "title": "Build the Most Complete Modern Online Store Website\n\nGoal\nDesign and build a complete, modern online store website (stor",
           "visibility": "public"
         },
         {
@@ -17550,6 +17524,34 @@
           "reward_usd": 0.02,
           "status": "open",
           "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-251. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T19:01:37.000Z",
+          "fit": false,
+          "id": "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T19:01:37.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-250. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T19:01:05.000Z",
+          "fit": false,
+          "id": "0xada43e794fbb4216b2630513d4f3d299a83e4e6c3d75699253e7ade572839acc",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T19:01:05.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-249. Build one approved item ",
           "visibility": "public"
         }
       ],
@@ -18262,8 +18264,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 11,
-      "suitable_open_reward_usd": 153.5
+      "suitable_open_count": 10,
+      "suitable_open_reward_usd": 143.5
     }
   },
   "operator_actions_done": {
