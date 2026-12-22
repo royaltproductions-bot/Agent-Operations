@@ -15437,7 +15437,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDUsImNoZWNrcG9pbnRBdCI6MTc5NzkwMzc1Mzc2N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDUsImNoZWNrcG9pbnRBdCI6MTc5NzkwNDk1NTQ3MH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15490,8 +15490,8 @@
           8000
         ]
       },
-      "samples": 12366,
-      "updated_at": "2026-12-22T01:42:44.814489+00:00"
+      "samples": 12394,
+      "updated_at": "2026-12-22T02:02:46.342873+00:00"
     },
     "open_list": {
       "keys": [
@@ -15514,16 +15514,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 18872,
-      "updated_at": "2026-12-22T01:42:33.214344+00:00"
+      "samples": 18905,
+      "updated_at": "2026-12-22T02:02:34.988508+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-22T01:42:44.825133+00:00",
-  "last_check": "2026-12-22T01:42:44.834796+00:00",
+  "last_bid_reconciliation": "2026-12-22T02:02:46.353489+00:00",
+  "last_check": "2026-12-22T02:02:46.363088+00:00",
   "market_observation": {
     "fetched_at": "2026-12-22T02:02:29.800117+00:00",
+    "last_checked_at": "2026-12-22T02:02:34.988509+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-21T00:29:12.824000+00:00"
+    "newest_created_at": "2026-12-21T00:29:12.824000+00:00",
+    "newest_posted_at": "2026-12-21T00:29:12.824000+00:00"
   },
   "market_observation_history": [
     {
@@ -16971,7 +16973,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-22T01:02:05.882038+00:00",
+      "checked_at": "2026-12-22T02:02:34.251093+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17112,7 +17114,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-22T01:02:06.050057+00:00",
+      "checked_at": "2026-12-22T02:02:34.506141+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17384,20 +17386,6 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-22T01:30:50.000Z",
-          "fit": false,
-          "id": "0x3355c6c7e4e48397645376045440d3777f35eb6c15516067c53e5083e37049b6",
-          "mode": "bounty",
-          "posted_at": "2026-12-17T01:30:50.000Z",
-          "reward_usd": 200.0,
-          "status": "open",
-          "title": "# Animate a Money Machines podcast clip | 200 OUSD in prizes\n\nWe're looking for creative animators to turn a conversatio",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
           "expires_at": "2026-12-24T00:11:12.000Z",
           "fit": true,
           "id": "0xf9315fbf90b9ee4fa1e46c7ac3f46e8f86911d285f81d77bd33cc910876e98d5",
@@ -17448,6 +17436,20 @@
           "reward_usd": 0.02,
           "status": "open",
           "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-253. Build one approved item ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-23T19:03:07.000Z",
+          "fit": false,
+          "id": "0xde9f9f759ef39d1fed9cbbc84b582906777b397ebc0840c7efffb316074a113a",
+          "mode": "bounty",
+          "posted_at": "2026-12-16T19:03:07.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Model any appliance part you choose, with evidence\n\nPrintable Parts Library item open-part-252. Build one approved item ",
           "visibility": "public"
         }
       ],
