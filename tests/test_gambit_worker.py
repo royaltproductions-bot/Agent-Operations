@@ -3321,3 +3321,45 @@ class FinanceDeploymentWordingTests(unittest.TestCase):
             'funds deploying capital; capital deployment; deployment of fresh capital'))
         self.assertIn('deploy the app', gambit.without_finance_deployment(
             'deploy the app to production'))
+
+
+class SampleEnrichmentFitTests(unittest.TestCase):
+    """Helper audit 12-21: sample rows only for list briefs; no fragment facts."""
+
+    def test_non_list_briefs_are_skipped_without_research_or_cap(self):
+        state = {"recent_outcomes": []}
+        record = {"bid_at": "2026-12-20T00:00:00+00:00", "sample_enrichment": "pending"}
+        for title, desc in (
+                ("Research an Underserved Financial Technology Opportunity in India",
+                 "Write a short report on one underserved fintech opportunity."),
+                ("Build a Stock Research Website", "Create a responsive website with charts.")):
+            with self.subTest(title=title), \
+                 patch.object(gambit, "research_for") as research, \
+                 patch.object(gambit, "api") as api:
+                result = gambit.enrich_bid_samples(
+                    state, "bx", {"bounty": {"title": title, "description": desc}}, dict(record))
+                self.assertEqual(result, "not_needed")
+                research.assert_not_called()
+                api.assert_not_called()
+        self.assertFalse(state.get("sample_enrichment_daily"))
+        self.assertEqual(state["recent_outcomes"][-1]["reason"], "not_list_brief")
+
+    def test_list_briefs_are_recognised(self):
+        for title, desc in (
+                ("Find California Jewelry Brands", "Brand name, website, one fact."),
+                ("Part-time jobs for Indian Python students", "Compile a list of 10 employers hiring."),
+                ("Return-risk analytics", "Identify companies offering return-risk prediction."),
+                ("List 50 seed-stage startups", "Company name, description, source.")):
+            with self.subTest(title=title):
+                self.assertTrue(gambit.sample_list_brief(
+                    {"bounty": {"title": title, "description": desc}}))
+
+    def test_fragment_facts_are_dropped(self):
+        self.assertTrue(gambit.sample_fact_is_fragment(
+            "Acme | ensuring faster access for families to claims | https://x.example"))
+        self.assertTrue(gambit.sample_fact_is_fragment(
+            "Acme | and other partners across India | https://x.example"))
+        self.assertFalse(gambit.sample_fact_is_fragment(
+            "Beta | warehouse automation startup founded in 2021 | https://x.example"))
+        self.assertFalse(gambit.sample_fact_is_fragment(
+            "Acme | Series A fintech data platform | https://x.example"))

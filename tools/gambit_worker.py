@@ -1958,6 +1958,43 @@ def sample_enrichment_due(record, now=None, state=None):
     return bool(bid_at) and now - bid_at >= SAMPLE_ENRICHMENT_DELAY
 
 
+_LIST_ENTITIES = (r"(?:companies|businesses|brands|firms|startups|agencies|suppliers|vendors|"
+                  r"manufacturers|distributors|retailers|stores|shops|restaurants|clinics|"
+                  r"practices|investors|funds|vcs|leads|prospects|contacts|candidates|"
+                  r"employers|jobs|openings|creators|influencers|podcasts|events|"
+                  r"organizations|organisations|nonprofits|schools|universities|"
+                  r"tools|apps|platforms|competitors|listings|directories|advisors|"
+                  r"consultants|partners|customers|buyers|sellers|publications|outlets)")
+_FRAGMENT_START = re.compile(
+    r"^(?:[a-z]+ing|and|or|but|which|who|whom|whose|that|while|whereas|with|to|of|"
+    r"for|by|as|because|so|than|then|also)\b")
+
+
+def sample_list_brief(details):
+    """Sample entries only fit briefs that ask for a list of entities.
+
+    Helper audit 12-21: on a market-opportunity essay and a website build the
+    "sample entries" were news articles and API vendors, which read as
+    off-target. Those briefs keep the plain bid with no sample follow-up.
+    """
+    if requested_list_size(details):
+        return True
+    bounty = details.get("bounty") or {}
+    text = " ".join(str(bounty.get(k) or "") for k in ("title", "description")).lower()
+    return bool(re.search(
+        r"\b(?:list|directory|database|spreadsheet|roster|shortlist)\s+of\s+"
+        r"(?:[\w&/-]+\s+){0,4}" + _LIST_ENTITIES + r"\b", text) or re.search(
+        r"\b(?:find|identify|compile|source|list|research|collect|gather|build)\s+"
+        r"(?:a\s+|an\s+|the\s+)?(?:\d{1,4}\s+)?(?:[\w&/-]+\s+){0,4}" + _LIST_ENTITIES +
+        r"\b", text))
+
+
+def sample_fact_is_fragment(row):
+    """A fact cut from mid-sentence ("ensuring faster access...") reads badly."""
+    parts = str(row).split(" | ")
+    return len(parts) > 1 and bool(_FRAGMENT_START.match(parts[1].strip()))
+
+
 def enrich_bid_samples(state, bounty_id, details, record):
     """Once per fresh bid: post 2-3 source-checked sample entries, or nothing.
 
@@ -1965,6 +2002,10 @@ def enrich_bid_samples(state, bounty_id, details, record):
     exact fact on a page actually read; rows carrying email addresses or phone
     numbers are dropped (samples show the business fact, never personal data).
     """
+    if not sample_list_brief(details):
+        record["sample_enrichment"] = "not_needed"
+        note(state, "sample_enrichment_skipped", bounty_id, reason="not_list_brief")
+        return "not_needed"
     day = datetime.now(timezone.utc).date().isoformat()
     usage = state.setdefault("sample_enrichment_daily", {})
     if int(usage.get(day) or 0) >= SAMPLE_ENRICHMENT_DAILY_CAP:
@@ -2000,7 +2041,8 @@ def enrich_bid_samples(state, bounty_id, details, record):
              reason="error_" + type(exc).__name__)
         return "failed"
     rows = [r for r in commercial.verified_samples(answer.get("sample_rows"), evidence)
-            if not _PERSONAL_CONTACT.search(r.split(" | ")[1])]
+            if not _PERSONAL_CONTACT.search(r.split(" | ")[1])
+            and not sample_fact_is_fragment(r)]
     if len(rows) < 2:
         record["sample_enrichment"] = "insufficient"
         note(state, "sample_enrichment_skipped", bounty_id, reason="insufficient_rows")
