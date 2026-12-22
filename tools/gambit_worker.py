@@ -1250,9 +1250,58 @@ def bid_note_issue(text):
     return None
 
 
-def repair_bid_note(details, note):
+_DURATION = re.compile(
+    r"\b(\d{1,3}|one|two|three|four|five|six|seven)\s*-?\s*"
+    r"(h|hrs?|hours?|days?|business\s+days?|weeks?)\b", re.I)
+_WORD_NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7}
+
+
+def _turnaround_hours(note):
+    found = set()
+    for amount, unit in _DURATION.findall(note):
+        n = int(amount) if amount.isdigit() else _WORD_NUM.get(amount.lower(), 0)
+        unit = unit.lower()
+        hours = n if unit.startswith("h") else n * 24 * (7 if unit.startswith("week") else 1)
+        if 0 < hours <= 30 * 24:
+            found.add(hours)
+    return found
+
+
+def _non_latin_share(text):
+    letters = [c for c in str(text or "") if c.isalpha()]
+    if not letters:
+        return 0.0
+    return sum(1 for c in letters if ord(c) > 0x24F) / len(letters)
+
+
+def bid_consistency_issue(details, note):
+    """Deterministic pre-bid checks (helper audit 12-19; no model cost).
+
+    One turnaround per bid, and a note that opens in the brief's language.
+    """
+    note = str(note or "")
+    if len(_turnaround_hours(note)) > 1:
+        return "bid_multiple_turnarounds"
+    bounty = details.get("bounty") or {}
+    brief = " ".join(str(bounty.get(k) or "") for k in ("title", "description"))
+    first = next((line for line in note.splitlines() if line.strip()), "")
+    first = re.split(r"(?<=[.!?\u3002\uff01\uff1f])\s*", first.strip())[0]
+    if _non_latin_share(brief) >= 0.3 and _non_latin_share(first) < 0.1:
+        return "bid_language_mismatch"
+    return None
+
+
+CONSISTENCY_FIXES = {
+    "bid_multiple_turnarounds": "State exactly ONE turnaround time and use it everywhere.",
+    "bid_language_mismatch": "Write the entire note in the same language as the "
+                             "buyer's brief, starting with the first sentence.",
+}
+
+
+def repair_bid_note(details, note, problem=""):
     """One bounded model rewrite, never invent delivery or broaden the bid."""
     answer = infer(BID_NOTE_SCHEMA,
+        (CONSISTENCY_FIXES.get(problem, "") + " " if problem else "") +
         "Rewrite an agent's proposed TryBounty bid into a concise future-tense "
         "statement of intent. Open with 'I propose to' or 'I will'. Describe "
         "the buyer-specific goal, exact realistic scope and output, approach, "
@@ -2673,6 +2722,20 @@ def handle_open(item, state):
             if re.search(r"figma[ -]equivalent", bid_note, re.I):
                 schedule_evaluation_retry(state, bounty_id, ValueError("bid_format_misrepresented"))
                 return
+            consistency = bid_consistency_issue(details, bid_note)
+            if consistency:
+                # One targeted rewrite; if it does not help, keep the note that
+                # already passed bid_note_issue rather than losing the bid.
+                try:
+                    fixed = repair_bid_note(details, bid_note, consistency)
+                except (OSError, RuntimeError, ValueError, TimeoutError):
+                    fixed = ""
+                if fixed and not bid_note_issue(fixed) and \
+                        not bid_consistency_issue(details, fixed):
+                    bid_note = fixed
+                    note(state, "bid_consistency_repaired", bounty_id, reason=consistency)
+                else:
+                    note(state, "bid_consistency_unresolved", bounty_id, reason=consistency)
             if not decision.get("_plain_fallback"):
                 cached_proposal(previous, {"decision": "bid", "note": bid_note,
                     "payout_cents": payout, "_requires_web": decision.get("_requires_web", False)})

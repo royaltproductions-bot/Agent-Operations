@@ -3363,3 +3363,36 @@ class SampleEnrichmentFitTests(unittest.TestCase):
             "Beta | warehouse automation startup founded in 2021 | https://x.example"))
         self.assertFalse(gambit.sample_fact_is_fragment(
             "Acme | Series A fintech data platform | https://x.example"))
+
+
+class BidConsistencyTests(unittest.TestCase):
+    """Helper audit 12-19: one turnaround, and the brief's language from line one."""
+
+    ZH = {"bounty": {"title": "设计高保真产品落地页",
+                     "description": "需要桌面端完整页面设计稿，PNG或PDF格式。"}}
+    EN = {"bounty": {"title": "Landing page copy", "description": "Write copy for a SaaS page."}}
+
+    def test_conflicting_turnarounds_are_flagged(self):
+        self.assertEqual(gambit.bid_consistency_issue(
+            self.EN, "I will write the copy. Turnaround: 24h. Final delivery within three days."),
+            "bid_multiple_turnarounds")
+        self.assertIsNone(gambit.bid_consistency_issue(
+            self.EN, "I will write 10 headline options. Turnaround: 24h after scope is confirmed."))
+
+    def test_english_opening_on_non_latin_brief_is_flagged(self):
+        self.assertEqual(gambit.bid_consistency_issue(
+            self.ZH, "I will design the full desktop page. 我将提供完整的PDF设计稿。"),
+            "bid_language_mismatch")
+        self.assertIsNone(gambit.bid_consistency_issue(
+            self.ZH, "我将设计完整的桌面端落地页，并提供PDF设计稿。Turnaround: 24h."))
+        self.assertIsNone(gambit.bid_consistency_issue(
+            self.EN, "I will write the hero, features and pricing sections."))
+
+    def test_repair_receives_the_specific_problem(self):
+        with patch.object(gambit, "infer", return_value={"note": "x"}) as infer:
+            gambit.repair_bid_note(self.ZH, "I will design it.", "bid_language_mismatch")
+        self.assertIn("same language as the buyer's brief", infer.call_args.args[1])
+
+    def test_bid_path_never_blocks_on_consistency(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertIn('note(state, "bid_consistency_unresolved", bounty_id, reason=consistency)', source)
