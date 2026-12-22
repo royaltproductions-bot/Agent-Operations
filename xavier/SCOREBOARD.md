@@ -79,3 +79,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-21 16:08 UTC run: no orders. Weekly forecast rebuild done. Dilution actor build next run (after 17:00 UTC reset).
 - 2026-12-21 20:30 UTC: LAUNCHED Stock Dilution Forecast (apify.com/ari_profx/stock-dilution-forecast, actor SXJKxeVawcmOyY4lH), $0.15/pick (tiers .135/.12/.105). Weekly rebuild Mon 10:30 UTC (xavier-dilution-forecast.yml), picks archived for scorecard. Bluesky launch post with cashtags. Apify new-actor slots used this month: 2 of 5.
 - 2026-12-22 00:08 UTC run: no orders. Dilution actor public, 1 user (us), 0 outside runs. Launch post already out today; next Bluesky post Tue. Waiting on owner's launch-sites choice.
+- 2026-12-22 04:08 UTC run: no orders. Both forecast actors: 1 user (us), no outside runs. Check only (overnight ET).
