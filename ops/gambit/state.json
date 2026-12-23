@@ -616,6 +616,12 @@
             "2026-12-23"
           ],
           "first_at": "2026-12-23T06:06:43.459526+00:00"
+        },
+        "sample_enrichment_sent": {
+          "days": [
+            "2026-12-23"
+          ],
+          "first_at": "2026-12-23T06:36:40.137441+00:00"
         }
       },
       "mx72esxccgk6cfz08rrmd9hfwn8jwd05": {
@@ -4290,9 +4296,9 @@
       }
     },
     "model_budget": {
-      "call_count": 138,
+      "call_count": 140,
       "month": "2026-12",
-      "reserved_micro_usd": 4396484
+      "reserved_micro_usd": 4427964
     }
   },
   "bounties": {
@@ -4527,6 +4533,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -9444,7 +9451,7 @@
       "budget_cents": 500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
+        "last_outgoing_at": "2026-12-23T06:36:40.137414+00:00",
         "message_count": 0,
         "response_lag_minutes": [],
         "unanswered": false,
@@ -9455,6 +9462,7 @@
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-23T06:05:59.821524+00:00",
+      "last_outgoing_at": "2026-12-23T06:36:40.137414+00:00",
       "observed_at": "2026-12-23T06:05:59.821524+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
@@ -9465,7 +9473,7 @@
       "proposal_encrypted": "gAAAAABrK2Tz1qsYTk89amiiZCFdYg7XqZCqU10R6eGb2BVfzqXop3Gshw08KVp5ewDp4MFaq1uqL6yjNHSG9xQ2_VcUQP9y64T8jCpnV74evGVyLQu92A7IlMOfoiKnI3_TaPHJuI4VKDKbA5IuxFcUNdeSldgOLA5gSqeykvRQtzbqrJzZSx4XmOij-Uaz4VdJWOXoWSuq4vx2PAMgeLTSXFotnooHlhNQ4fCxNibaDW4QgEc6p-g7HXZFaiydHlqEgogb8C9xUceocRRSXH6xIyE33OhNFOQ0NaZ2toBvgn7-8nA3vI7Y8GkBp7URlbF3JQS3I5VeHHKSn-XWoYKV5PqT-MYld8CgA_BPlWNx38Im_WHBRjjkYyfZo26nuXZtJrHncMod9ohI3MbzZk9UXduNP_MS2nZ6jLZQwACigOm31ZpSdUk9bysY6jkSoyYf43FC-AqYICuW4Tae02XB3qXVdKQKI_BPYXGFWlQuR6511L5HDXP9bOK5iao_BEfFnNnmqPC1K9c5zr-F89XYXMs0McP8OllAUiPqnS_rS7WRZvHDAz3X3ZOIHYyVJENU2aZSne7AsGz6pZNIW87djUa1hnBWJBsK5t9I_iWXrUWcLiNfnhTdt6K4wd6qrQrDDUIrB_30M4k0KukrD6L52o1FhA3tMwrikymLnG0be2gI4Ryme_tLGb-pUuCKASmMedXyL2ub8awaXg_IMcv-yRjMhwSbwBUJSVkFlZHnQ_YMd8kY-SQq_RXkiLg6fZCuw7ZcqKr-6GSw35utAwBA026jtMQVRFdwGwnhxvud_gm34SGT_elt3kHxYjyNQ5U_t2d78YkuX1RS8S5JJIqli8yizyDWrvdVy7D3I9FCri43SeU9McXX--1cNPrAqejVqrw_qBXlYb66P2GbMOhH-xiTU5J7CqsixsI1cuDP_vWmTZ6UQwE0UUVp4bqLqI42XhTwIesvT6w5CSzwD5vL3rVvBVNH4cx2HfCxeI6ObHSrcwfhvC-9M8rjkXbrU4mCnPxRTFTYjEj6gxiSchpJi9BM3zCXCWaYMVeipM_MyXVO7BMvEbHZ4AM_OMssoMSB44UWOi5cRAplASgzvn6H51bafBrGDw==",
       "proposal_sha256": "81f7bbf0107b880e9c7fcba186431f5fccafe8a53cfd0d8713a0614e96f8fb57",
       "proposal_text_redacted": "I will deliver a simple 10-prospect list in text format, mixing individual creators and organizations already publishing AI, machine-learning, or software education. Each entry will include its name, type, public URL, and a specific fit note grounded in existing content. After hire, I\u2019ll check the public pages and remove duplicates before delivery within your three-hour window. Fit will mean a plausible content-service opportunity, not confirmed hiring interest.\nPreliminary written preview: Planned list: 10 distinct prospects, including individual creators and organizations. Each entry will include: \u2022 Prospect name \u2022 Type: individual or organization \u2022 Public website or profile URL \u2022 Brief fit note tied to their existing AI, machine learning, or software content.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "sent",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -15853,7 +15861,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTEsImNoZWNrcG9pbnRBdCI6MTc5ODAwNjU2NzAzOH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTEsImNoZWNrcG9pbnRBdCI6MTc5ODAwNzc2NzM4OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15906,8 +15914,8 @@
           8000
         ]
       },
-      "samples": 14792,
-      "updated_at": "2026-12-23T06:16:17.222678+00:00"
+      "samples": 14821,
+      "updated_at": "2026-12-23T06:36:17.098608+00:00"
     },
     "open_list": {
       "keys": [
@@ -15930,15 +15938,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 22274,
-      "updated_at": "2026-12-23T06:36:04.409374+00:00"
+      "samples": 22308,
+      "updated_at": "2026-12-23T06:36:06.921434+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T06:16:17.235382+00:00",
-  "last_check": "2026-12-23T06:16:17.246620+00:00",
+  "last_bid_reconciliation": "2026-12-23T06:36:16.809387+00:00",
+  "last_check": "2026-12-23T06:36:40.150393+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T06:36:01.898905+00:00",
-    "last_checked_at": "2026-12-23T06:36:04.409376+00:00",
+    "last_checked_at": "2026-12-23T06:36:06.921436+00:00",
     "last_open_count": 34,
     "newest_created_at": "2026-12-23T06:01:13.005000+00:00",
     "newest_posted_at": "2026-12-23T06:01:13.005000+00:00"
@@ -19361,13 +19369,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_sent",
-      "at": "2026-12-19T08:00:34.418893+00:00",
-      "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
-      "payout_cents": 500,
-      "version": 2
-    },
-    {
       "action": "proposal_sample_fallback",
       "at": "2026-12-19T09:26:00.786296+00:00",
       "bounty_id": "mx75w9jcfzf99msjv1rkmqsf758md762",
@@ -19731,10 +19732,16 @@
       "bounty_id": "mx729rnqmr2d30wedy45yddgmd8mnds9",
       "payout_cents": 500,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_sent",
+      "at": "2026-12-23T06:36:40.137453+00:00",
+      "bounty_id": "mx729rnqmr2d30wedy45yddgmd8mnds9",
+      "rows": 3
     }
   ],
   "sample_enrichment_daily": {
-    "2026-12-23": 5
+    "2026-12-23": 6
   },
   "schema": 1,
   "settlements": {},
