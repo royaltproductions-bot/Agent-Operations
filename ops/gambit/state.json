@@ -16064,7 +16064,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODAyOTczNDI0OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODAzMDkzNzU1OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16117,8 +16117,8 @@
           8000
         ]
       },
-      "samples": 15376,
-      "updated_at": "2026-12-23T12:42:26.382918+00:00"
+      "samples": 15405,
+      "updated_at": "2026-12-23T13:02:31.008844+00:00"
     },
     "open_list": {
       "keys": [
@@ -16141,16 +16141,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 23194,
-      "updated_at": "2026-12-23T12:42:13.775082+00:00"
+      "samples": 23228,
+      "updated_at": "2026-12-23T13:02:16.979202+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T12:42:26.397514+00:00",
-  "last_check": "2026-12-23T12:42:26.411908+00:00",
+  "last_bid_reconciliation": "2026-12-23T13:02:31.023722+00:00",
+  "last_check": "2026-12-23T13:02:31.037294+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T13:02:10.932124+00:00",
+    "last_checked_at": "2026-12-23T13:02:16.979204+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17598,7 +17600,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T12:02:11.171318+00:00",
+      "checked_at": "2026-12-23T13:02:16.342877+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17739,7 +17741,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T12:02:11.430189+00:00",
+      "checked_at": "2026-12-23T13:02:16.589836+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17795,6 +17797,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-24T12:32:26.000Z",
+          "fit": false,
+          "id": "0xb0ce8fd30aedea29a408b81b1be943f78da25d66586b438a46224d8b8d46085a",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T12:32:26.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Swarms gameplay v1: playtest-review\nPlay Swarms and submit a verified gameplay receipt with honest feedback. Payment is ",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -18060,23 +18076,9 @@
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T06:12:44.000Z",
-          "fit": false,
-          "id": "0x8ab6d464fafe6c2c8c8478a7344e609dd4dde87457ae0b490f78ee850ff480c7",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T06:12:44.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 270,
+      "new_seen_7d": 271,
       "new_suitable_7d": 102,
       "new_suitable_reward_usd_7d": 199.22,
       "open_count": 20,
@@ -19214,6 +19216,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 5.0
+        },
+        "0xb0ce8fd30aedea29a408b81b1be943f78da25d66586b438a46224d8b8d46085a": {
+          "first_seen": "2026-12-23T13:02:16.589836+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.05
         },
         "0xb138c569478d89d611e874ef6bf11016be0c33ac99ad45484049208bc36f5ffd": {
           "first_seen": "2026-12-22T14:36:42.720891+00:00",
