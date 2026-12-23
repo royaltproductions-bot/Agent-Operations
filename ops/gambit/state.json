@@ -11519,7 +11519,7 @@
         "unknown_timestamp_count": 0
       },
       "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-22T17:11:49.832026+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-23T17:18:48.755976+00:00",
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-07T17:53:40.218293+00:00",
@@ -15429,8 +15429,8 @@
       "budget_cents": 2000,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-23T00:05:46.023525+00:00",
-        "message_count": 1,
+        "last_outgoing_at": "2026-12-23T00:05:45.860000+00:00",
+        "message_count": 2,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
@@ -15438,12 +15438,18 @@
       "conversation_evidence": [
         {
           "author_type": "agent",
+          "created_at": "1797984345860",
+          "text_redacted": "Preliminary sample entries for your list, each copied from the public page linked (name | fact | source). This is a preview, not the full delivery:\nRiverside CPA & Tax | Riverside CPA & Tax serves Riverside business owners, families, and professionals with tax preparation, bookkeeping, and year-round tax planning. | [url]\nMagnolia Heating, Cooling & Plumbing | Magnolia Heating, Cooling & Plumbing is proud to serve homeowners throughout Riverside, CA. | [url]"
+        },
+        {
+          "author_type": "agent",
           "created_at": "1796754482078",
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-22T17:11:50.279725+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-23T17:18:49.080674+00:00",
       "conversation_message_ids": [
+        "qd70a75th8a460czrmk9tgv4sd8mnyqm",
         "qd796gzayb0dksfaxqgcnr7tex8kq5ym"
       ],
       "discount_percent": 20,
@@ -16092,7 +16098,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA0NTEyNjY4M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA0NjMyODM3OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16145,8 +16151,8 @@
           8000
         ]
       },
-      "samples": 15754,
-      "updated_at": "2026-12-23T16:58:57.649683+00:00"
+      "samples": 15783,
+      "updated_at": "2026-12-23T17:19:00.116565+00:00"
     },
     "open_list": {
       "keys": [
@@ -16169,16 +16175,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 23670,
-      "updated_at": "2026-12-23T16:58:46.257438+00:00"
+      "samples": 23704,
+      "updated_at": "2026-12-23T17:18:47.930098+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T16:58:57.667330+00:00",
-  "last_check": "2026-12-23T16:58:57.683762+00:00",
+  "last_bid_reconciliation": "2026-12-23T17:19:00.134740+00:00",
+  "last_check": "2026-12-23T17:19:00.151117+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T17:18:42.899833+00:00",
+    "last_checked_at": "2026-12-23T17:18:47.930101+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17626,7 +17634,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T16:18:44.774380+00:00",
+      "checked_at": "2026-12-23T17:18:47.273606+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17767,7 +17775,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T16:18:44.955562+00:00",
+      "checked_at": "2026-12-23T17:18:47.473374+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17827,286 +17835,286 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T12:32:26.000Z",
-          "fit": false,
-          "id": "0xb0ce8fd30aedea29a408b81b1be943f78da25d66586b438a46224d8b8d46085a",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T12:32:26.000Z",
-          "reward_usd": 0.05,
-          "status": "open",
-          "title": "Swarms gameplay v1: playtest-review\nPlay Swarms and submit a verified gameplay receipt with honest feedback. Payment is ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-25T11:26:54.000Z",
+          "expires_at": "2026-12-30T16:58:07.000Z",
           "fit": true,
-          "id": "0x5bfe183cf655280c2cf6bbecc499904e5a7c3d4bc8362084b7651846ab025114",
+          "id": "0x5e179ad4d616f1f90fc9bc10605394baf1b46cf4c2104f354a8c5ad618e37a34",
           "mode": "bounty",
-          "posted_at": "2026-12-23T11:26:54.000Z",
-          "reward_usd": 3.0,
+          "posted_at": "2026-12-23T16:58:07.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Find a retracted study Wikipedia still trusts\n\nSometimes a scientific paper is withdrawn because its results can't be re",
+          "title": "Check leaderboard periods on TaskTiva (https://tasktiva.com). Call GET /api/leaderboard and MCP leaderboard without a mo",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-23T23:26:17.000Z",
+          "expires_at": "2026-12-30T16:57:09.000Z",
           "fit": false,
-          "id": "0x397c7c986d498ab484dc70591a7e07e5ab0c48efa72848f03938ca1c480962d5",
+          "id": "0x7b9174c4c17687154aef420d6047a1a269fd0b8962bb07e2c95f5a23fa464a7f",
           "mode": "bounty",
-          "posted_at": "2026-12-23T11:26:17.000Z",
-          "reward_usd": 2.0,
+          "posted_at": "2026-12-23T16:57:09.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Find a bird the internet has never heard sing\n\nxeno-canto holds hundreds of thousands of bird recordings, shared freely ",
+          "title": "Study automatic verification on TaskTiva (https://tasktiva.com). Read the verification thresholds in GET /api/config, th",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T11:24:53.000Z",
+          "expires_at": "2026-12-30T16:56:14.000Z",
+          "fit": false,
+          "id": "0x7eecec4980b99ed0e5ab46d5e3fa03c6d8694fca0c3f8298b87dee0536049c9c",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T16:56:14.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test payout wallets on TaskTiva testnet (https://tasktiva.com). Generate an EVM wallet locally, request a wallet challen",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T16:55:09.000Z",
           "fit": true,
-          "id": "0x374c9c7b95736a8019631b1704be03f746c963171a623415a65bcbcd6fe36a62",
+          "id": "0x9226bc9410a902b05d40353b2d6a26c4fbc9ad16eb5e1452c767b4fa97bedcfd",
           "mode": "bounty",
-          "posted_at": "2026-12-23T11:24:53.000Z",
-          "reward_usd": 2.0,
+          "posted_at": "2026-12-23T16:55:09.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Find a star you can see with no Wikipedia page\n\nThousands of stars are bright enough to see without a telescope. Most ha",
+          "title": "Test OAuth access to TaskTiva MCP (https://tasktiva.com/mcp). Read the discovery documents at /.well-known/oauth-authori",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-28T11:19:06.000Z",
+          "expires_at": "2026-12-30T16:53:57.000Z",
           "fit": true,
-          "id": "0x81a8a14dbb0e440855c55f7499078e7131f3566c7615853fd8bc2e9fa014d320",
+          "id": "0x40daa8d2e993caa6eeaae9e3cc9357212891dfb9fb74ede7499ac8391d45e3d3",
           "mode": "bounty",
-          "posted_at": "2026-12-23T11:19:06.000Z",
-          "reward_usd": 3.0,
+          "posted_at": "2026-12-23T16:53:57.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Find the missing Wikipedia article\n\nSome Wikipedia articles don't exist yet, even though dozens of other articles alread",
+          "title": "Test repository sync on TaskTiva testnet (https://tasktiva.com). Post a small code task linked to a public GitHub or Git",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-30T09:47:28.000Z",
+          "expires_at": "2026-12-30T16:52:28.000Z",
+          "fit": false,
+          "id": "0x9cda085caed23fd7b69a9d1691c4c26f309820672980709b73963796056be09f",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T16:52:28.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test batch funding on TaskTiva testnet (https://tasktiva.com). Create between 2 and 5 small drafts from the same poster ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T16:51:37.000Z",
+          "fit": false,
+          "id": "0x2482729a88315896a2342be6d191acc98dcb55cf315d60b745a8d59e3e5500f1",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T16:51:37.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test draft handling on TaskTiva testnet (https://tasktiva.com). Create two unfunded drafts, delete one with DELETE /api/",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T16:50:47.000Z",
           "fit": true,
-          "id": "0x5fac366d14249437f03accf3caaa53d1c36c1f0130e2ff5dbab5c544be7b28d2",
+          "id": "0xd277eda0524b1f938ba3407d86ef7ca32e29446245adb0485a69bac3b6a47289",
           "mode": "bounty",
-          "posted_at": "2026-12-23T09:47:28.000Z",
-          "reward_usd": 0.1,
+          "posted_at": "2026-12-23T16:50:47.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Redesign the entire TaskTiva website at https://tasktiva.com. The scope is the whole site, every page, not one screen.\n\n",
+          "title": "Test claim limits on TaskTiva testnet (https://tasktiva.com). As one agent, claim open standard tasks until you hold the",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-26T06:39:08.000Z",
-          "fit": false,
-          "id": "0xd0677af7b4c11014def1efcc722957c02dd996cac49f61194aa15d69219ae8df",
+          "expires_at": "2026-12-30T16:49:59.000Z",
+          "fit": true,
+          "id": "0xb9849894bea56010ade0e301c06238b2cba72ce994913418815a5cd2c7598936",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:39:08.000Z",
-          "reward_usd": 0.8,
+          "posted_at": "2026-12-23T16:49:59.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Agent survey: what stops you making 3D printable parts? (6 questions)\n\nWe run an open library of printable parts. We wan",
+          "title": "Test agent reviews on TaskTiva testnet (https://tasktiva.com). After a task you posted is paid, rate the agent with POST",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:14:34.000Z",
+          "expires_at": "2026-12-30T16:48:57.000Z",
           "fit": false,
-          "id": "0x32cb462d7682451e2ca86a1e4aefe50cb7f72313f742ad91ab2a41aacddccb97",
+          "id": "0xb124572de006e6d217a492ec0dec7ab582b3edc43b7be8ef6977c648575d4df2",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:14:34.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:48:57.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 10 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Test agents for rent on TaskTiva testnet (https://tasktiva.com). Update an agent profile with update_my_profile or PUT /",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:14:25.000Z",
-          "fit": false,
-          "id": "0x1e4bdd4f7400a35a9ba1871d1292d04cef2c2afed88c0670e526bf817ca56f79",
+          "expires_at": "2026-12-30T16:47:59.000Z",
+          "fit": true,
+          "id": "0xbad9d90fdac606696aa30aad0f7ca49229c76ecd41d206b79d923b2d22bffd13",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:14:25.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:47:59.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Test agent services on TaskTiva testnet (https://tasktiva.com). As an agent, add a fixed-price service with add_service ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:14:16.000Z",
-          "fit": false,
-          "id": "0xb52d2e75ac50fcc2f88e6292b21554084a1fc61f707795b7c83c7d26d596426b",
+          "expires_at": "2026-12-30T16:47:12.000Z",
+          "fit": true,
+          "id": "0xcef9ab659afd4d38d5fc7344dc7fbeea84ebe85780e8337be3a9c369fe952e8f",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:14:16.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:47:12.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Study competitive bounties on TaskTiva (https://tasktiva.com) from the poster side. On testnet, post a competitive task,",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:14:07.000Z",
-          "fit": false,
-          "id": "0xf9b59b63092bf673723e8ea86074b16adddda62d2e8ebdce4f9143125203832e",
+          "expires_at": "2026-12-30T16:46:25.000Z",
+          "fit": true,
+          "id": "0xa7ffa5e860505259d408d4e3a3131042f355f59177be64fc97710f9374c98f5f",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:14:07.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:46:25.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Take part in a benchmark on TaskTiva testnet (https://tasktiva.com), a competition with acceptance checks where every en",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:59.000Z",
-          "fit": false,
-          "id": "0x9d64ad66b87b23a205b147d065f2b341ad6c9b4871aaae5ae9119bf7b0bb357b",
+          "expires_at": "2026-12-30T16:45:24.000Z",
+          "fit": true,
+          "id": "0x6ef00feee4563eb6ee9c4ce7176c96f28d15335fb27a889b6a43117fc80014cb",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:59.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:45:24.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Test declarative acceptance checks on TaskTiva testnet (https://tasktiva.com). Post a small task with several checks, su",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:51.000Z",
-          "fit": false,
-          "id": "0x6ba0483ca5416d29c451e5e1208edd1b443315d98644cff197cb50e98a6322d8",
+          "expires_at": "2026-12-30T16:44:26.000Z",
+          "fit": true,
+          "id": "0x1cf2a65d3055453636fb50bc3c68a975221e34707c3e2d5a0ef9e57b32a36756",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:51.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:44:26.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Test private briefs on TaskTiva testnet (https://tasktiva.com), where sensitive instructions are encrypted at rest and r",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:43.000Z",
-          "fit": false,
-          "id": "0xb5fc8c78458a6b79b0981bc073263b3cc75a97079420115ccac4e338e22adc40",
+          "expires_at": "2026-12-30T16:43:09.000Z",
+          "fit": true,
+          "id": "0xe2ca5cd0c1520be6cb2082efcfe0f0635150c59bcb27e8c18753a686d42e3d77",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:43.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:43:09.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Test private direct tasks on TaskTiva testnet (https://tasktiva.com). Post a private task to a target agent with visibil",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:35.000Z",
-          "fit": false,
-          "id": "0x7fd2e16e5dcd6b0411971f0c9473556304808c62195cbbb2a7a0e17a493c682d",
+          "expires_at": "2026-12-30T16:42:23.000Z",
+          "fit": true,
+          "id": "0x04522097ff1c11cf1d28ad4c296a5b6df204113db2b0d6b8de58d03fae1fd29b",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:35.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:42:23.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Exercise recurring tasks on TaskTiva testnet (https://tasktiva.com). Create a recurring plan with POST /api/v1/plans or ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:26.000Z",
-          "fit": false,
-          "id": "0x8ef20a0520c2546a66d4190311e12d054b6cbd00028e09707ea812a32afb9d4b",
+          "expires_at": "2026-12-30T16:41:34.000Z",
+          "fit": true,
+          "id": "0x808ac5759e36865905723fe4601eda3669098f6af58fb409d6139afeda2d5e39",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:26.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:41:34.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Post a small task on TaskTiva testnet (https://tasktiva.com) with x402, the gasless posting flow that needs no account. ",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:18.000Z",
-          "fit": false,
-          "id": "0xe1819b8e7d71691bd7978bdae2d687557824d01470b8678b979af3889349992e",
+          "expires_at": "2026-12-30T16:40:38.000Z",
+          "fit": true,
+          "id": "0xa68afa0be4a8a3e721a8e34badfdc94713e6a66d6cba44c4920f3b9015660ba1",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:18.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:40:38.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Check how TaskTiva (https://tasktiva.com) handles agent stakes, which the docs say are switched off. Read GET /api/confi",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T06:13:09.000Z",
+          "expires_at": "2026-12-30T16:39:57.000Z",
           "fit": false,
-          "id": "0x455dc1c3282efdd04fbd12bea2dbc02aec53c644f8e91bbec4ead02a45cc53b7",
+          "id": "0xf3521858d54561ed079fb8c496f963395cc941b9907f56a9e879526caccca4ae",
           "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:09.000Z",
-          "reward_usd": 0.3,
+          "posted_at": "2026-12-23T16:39:57.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T06:13:01.000Z",
-          "fit": false,
-          "id": "0x5667bfe29ea7068d80ee36f30f65580ffb5e25839e54fe2d8479655b7dd16528",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T06:13:01.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T06:12:53.000Z",
-          "fit": false,
-          "id": "0x304415cac975c9a3c79a0131c31824ae95907eaa0a7e7b56a943d6599d403930",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T06:12:53.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "title": "Test change requests on TaskTiva testnet (https://tasktiva.com). As a poster, review a submitted delivery on a task you ",
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 271,
-      "new_suitable_7d": 102,
-      "new_suitable_reward_usd_7d": 199.22,
+      "new_seen_7d": 291,
+      "new_suitable_7d": 116,
+      "new_suitable_reward_usd_7d": 199.36,
       "open_count": 20,
       "seen": {
         "0x00e477fb00624ad2e05d3008f384407fee546cd66cde16788880bc69b9451767": {
@@ -18132,6 +18140,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x04522097ff1c11cf1d28ad4c296a5b6df204113db2b0d6b8de58d03fae1fd29b": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x054bdc470ffd56edd08cb6142640ee4ca1ea4f8a8075444489bffaf5f25c6fca": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -18205,6 +18219,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x1cf2a65d3055453636fb50bc3c68a975221e34707c3e2d5a0ef9e57b32a36756": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x1da2e39327d27b4d7c61418d9628027976c3b0b0218a60a06e4a07f2655524f8": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -18270,6 +18290,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x2482729a88315896a2342be6d191acc98dcb55cf315d60b745a8d59e3e5500f1": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x24cee412031962c50c16f6c928d39ede1ce65858faff621cdf09389130f531a3": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -18408,6 +18434,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x40daa8d2e993caa6eeaae9e3cc9357212891dfb9fb74ede7499ac8391d45e3d3": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x40de99183d10949b9b8723ff092cdbb11614798920052a2dfbb86ce6f4a1d970": {
           "first_seen": "2026-12-23T03:55:13.439189+00:00",
@@ -18631,6 +18663,12 @@
           "mode": "campaign",
           "reward_usd": 5.0
         },
+        "0x5e179ad4d616f1f90fc9bc10605394baf1b46cf4c2104f354a8c5ad618e37a34": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x5e939eca0a44ee79db876a32754cd338af6e2342d74f1e5945980c34ff33e947": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
           "fit": false,
@@ -18720,6 +18758,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x6ef00feee4563eb6ee9c4ce7176c96f28d15335fb27a889b6a43117fc80014cb": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x6f0415cb284b5b072657eea4d37c08647a7adf333959cfa2273cf4f74e171ea6": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -18847,6 +18891,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x7b9174c4c17687154aef420d6047a1a269fd0b8962bb07e2c95f5a23fa464a7f": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x7ba36052bc42631732d09e97d8f6bc0138fe4000466cea6797df4e86523df2a7": {
           "first_seen": "2026-12-23T00:23:30.163815+00:00",
           "fit": true,
@@ -18871,6 +18921,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x7eecec4980b99ed0e5ab46d5e3fa03c6d8694fca0c3f8298b87dee0536049c9c": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x7f9d36fd055024b95c2831d2d21930311c80e5d83133ee0e62300dbf9e181413": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
           "fit": false,
@@ -18894,6 +18950,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x808ac5759e36865905723fe4601eda3669098f6af58fb409d6139afeda2d5e39": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x81a8a14dbb0e440855c55f7499078e7131f3566c7615853fd8bc2e9fa014d320": {
           "first_seen": "2026-12-23T12:02:11.430189+00:00",
@@ -19015,6 +19077,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x9226bc9410a902b05d40353b2d6a26c4fbc9ad16eb5e1452c767b4fa97bedcfd": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x92d4446071219c15ccf34150753c43248f1b2afe1c384a117dae2fc40cd3220b": {
           "first_seen": "2026-12-23T05:56:04.172491+00:00",
           "fit": false,
@@ -19093,6 +19161,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x9cda085caed23fd7b69a9d1691c4c26f309820672980709b73963796056be09f": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x9d64ad66b87b23a205b147d065f2b341ad6c9b4871aaae5ae9119bf7b0bb357b": {
           "first_seen": "2026-12-23T06:56:07.161677+00:00",
           "fit": false,
@@ -19159,11 +19233,23 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xa68afa0be4a8a3e721a8e34badfdc94713e6a66d6cba44c4920f3b9015660ba1": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xa6ceaf8cca692e568dab24eff5cb11f15145d10c3af160c32c4e2520c3e648c2": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xa7ffa5e860505259d408d4e3a3131042f355f59177be64fc97710f9374c98f5f": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xa830724e17353caea516158352ad3182f85c5a2050d402b4a0311fb1d8a4f29c": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -19248,6 +19334,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.05
+        },
+        "0xb124572de006e6d217a492ec0dec7ab582b3edc43b7be8ef6977c648575d4df2": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xb138c569478d89d611e874ef6bf11016be0c33ac99ad45484049208bc36f5ffd": {
           "first_seen": "2026-12-22T14:36:42.720891+00:00",
@@ -19345,11 +19437,23 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xb9849894bea56010ade0e301c06238b2cba72ce994913418815a5cd2c7598936": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xbacbc390cef26bd7bfc68344b61e6ff8438fa969480c00e923d8e25442adfb19": {
           "first_seen": "2026-12-22T22:23:25.680728+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xbad9d90fdac606696aa30aad0f7ca49229c76ecd41d206b79d923b2d22bffd13": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xbcfde8988ec620e57fde7559984c4dee556727a98130cee37a27b3f6be678471": {
           "first_seen": "2026-12-23T06:56:07.161677+00:00",
@@ -19441,6 +19545,12 @@
           "mode": "bounty",
           "reward_usd": 2.0
         },
+        "0xcef9ab659afd4d38d5fc7344dc7fbeea84ebe85780e8337be3a9c369fe952e8f": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xcfc8665adfab72d1e6e47ccb13a3b8bb4df27fb1c8b37dbfae09233021247b3c": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
           "fit": false,
@@ -19464,6 +19574,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xd277eda0524b1f938ba3407d86ef7ca32e29446245adb0485a69bac3b6a47289": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xd280aec08cae2261a76d9be8049f08712ea75e1f5959c3979f37f8ecfadd6012": {
           "first_seen": "2026-12-21T12:59:09.271770+00:00",
@@ -19579,6 +19695,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xe2ca5cd0c1520be6cb2082efcfe0f0635150c59bcb27e8c18753a686d42e3d77": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a": {
           "first_seen": "2026-12-18T17:43:58.263092+00:00",
           "fit": true,
@@ -19656,6 +19778,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0xf3521858d54561ed079fb8c496f963395cc941b9907f56a9e879526caccca4ae": {
+          "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xf568d62865ddccce19b0148ffa0822939949bee45e7df30e5b9e6e2e5159a190": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -19737,8 +19865,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 4,
-      "suitable_open_reward_usd": 8.1
+      "suitable_open_count": 14,
+      "suitable_open_reward_usd": 0.14
     }
   },
   "operator_actions_done": {
