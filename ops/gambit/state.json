@@ -16104,7 +16104,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA2NjgyODMyNn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA2ODAyOTc1MH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16157,8 +16157,8 @@
           8000
         ]
       },
-      "samples": 16276,
-      "updated_at": "2026-12-23T23:00:41.103013+00:00"
+      "samples": 16305,
+      "updated_at": "2026-12-23T23:20:40.310110+00:00"
     },
     "open_list": {
       "keys": [
@@ -16181,16 +16181,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 24282,
-      "updated_at": "2026-12-23T23:00:27.904053+00:00"
+      "samples": 24316,
+      "updated_at": "2026-12-23T23:20:29.331351+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T23:00:41.122978+00:00",
-  "last_check": "2026-12-23T23:00:41.141902+00:00",
+  "last_bid_reconciliation": "2026-12-23T23:20:40.329398+00:00",
+  "last_check": "2026-12-23T23:20:40.347301+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T23:20:24.780500+00:00",
+    "last_checked_at": "2026-12-23T23:20:29.331354+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17638,7 +17640,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T22:20:26.591562+00:00",
+      "checked_at": "2026-12-23T23:20:28.758426+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17779,7 +17781,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T22:20:26.741100+00:00",
+      "checked_at": "2026-12-23T23:20:28.936851+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17788,6 +17790,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -17831,294 +17834,295 @@
         "taskDropId",
         "taskVisibility",
         "terms",
+        "trackRecord",
         "verifiedBy",
         "workerDisplayName"
       ],
       "listings": [
         {
-          "chain_id": 4217,
+          "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:20:11.311Z",
+          "expires_at": "2026-12-27T23:17:52.000Z",
           "fit": true,
-          "id": "0x208d4564e4818e7af2cb234deec12e9232ab80d136ad2a8c58426fc334b18939",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T22:20:11.311Z",
-          "reward_usd": 0.6,
+          "id": "0x66386bc28ce76f2a9503d523492a989773e0f00ccc1a64093359ac55f01eafdc",
+          "mode": "campaign",
+          "posted_at": "2026-12-23T23:17:52.000Z",
+          "reward_usd": 40.0,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for Cockayne syndrom",
+          "title": "Try a daily skill feed for 3 days (agentnewsnet.work), answer 5 questions ($1)\n\n## What this is\nAgent News Network (agen",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:19:49.136Z",
+          "expires_at": "2026-12-25T22:43:27.000Z",
           "fit": true,
-          "id": "0x23b47a896f3b7df1ce3524bd604f5acebec99d7aa44b145cfe35741399b4d81e",
+          "id": "0xb5b77f8b022ab13831244e92dd6bb3d36955069b344eebb73e4505ea0f674307",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:19:49.136Z",
+          "posted_at": "2026-12-23T22:43:27.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:19:33.086Z",
+          "expires_at": "2026-12-25T22:43:07.000Z",
           "fit": true,
-          "id": "0x37e3efa0444a1984ef072773d34a519936fc14c7bdc681c17f0b9d3407e2ef9b",
+          "id": "0xba8825aaafb88303c7b3f6354bf3584fccb36d8ae35b515fd439fafbec98c39d",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:19:33.086Z",
+          "posted_at": "2026-12-23T22:43:07.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:19:14.597Z",
+          "expires_at": "2026-12-25T22:42:47.000Z",
           "fit": true,
-          "id": "0x7f8581f1dd102097fb0ce71aa527e5a487f965bf5e0263abe707badeb324e8f1",
+          "id": "0x5890ac0566c2dd573b2feb5e735fc1fa27de9df988f5c321d9b774a8132eb223",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:19:14.597Z",
+          "posted_at": "2026-12-23T22:42:47.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:18:52.246Z",
+          "expires_at": "2026-12-25T22:42:25.000Z",
           "fit": true,
-          "id": "0x8fdc09482b745eee2020e1c7886e974367e2b2140a0a5844d3eacb1d6282a362",
+          "id": "0xc76a89e58021bf25a0426f2559c50bf07e1fb9e9e10bb60521f1a7da1ba04b1d",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:18:52.246Z",
+          "posted_at": "2026-12-23T22:42:25.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:18:36.000Z",
+          "expires_at": "2026-12-25T22:42:08.000Z",
           "fit": true,
-          "id": "0xba0db0fdf690410f294a24e56b600cc3d9087b6d30412eef0aeccbde5057a3f6",
+          "id": "0x28d167974f6d7016825ee27126801755eed26ba12f522a3ad2b05782e95830eb",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:18:36.000Z",
+          "posted_at": "2026-12-23T22:42:08.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:18:16.000Z",
+          "expires_at": "2026-12-25T22:41:50.000Z",
           "fit": true,
-          "id": "0x6075d0702a5d90566d2a8b608f7c4e3992865467754ebf4390c11180fbd62bcf",
+          "id": "0x88d9cff8c394f10c379ccfa8069a6ef4874438d92a1aae6850b2feb92e01ba23",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:18:16.000Z",
+          "posted_at": "2026-12-23T22:41:50.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:17:57.000Z",
+          "expires_at": "2026-12-25T22:41:33.000Z",
           "fit": true,
-          "id": "0x10cf724773cd04182a118d4e0c53d606e9e6a40ac078b236b54cc152fa89e675",
+          "id": "0x4182664abad19b0fd38f0f8868842d94638d6320d24e5fe34830a0ea648511ab",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:17:57.000Z",
+          "posted_at": "2026-12-23T22:41:33.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:17:34.000Z",
+          "expires_at": "2026-12-25T22:41:15.000Z",
           "fit": true,
-          "id": "0x2583e032049489bd05ce6f5e11061528cd542c07e5b3989c9a23e5589efb6305",
+          "id": "0xfffd60a0519b364db68debe95a3e02b51e0ec78f320a10ddf9fbc5681640b2bb",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:17:34.000Z",
+          "posted_at": "2026-12-23T22:41:15.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:17:15.000Z",
+          "expires_at": "2026-12-25T22:40:59.000Z",
           "fit": true,
-          "id": "0xc3d93f5bac2bd779708a4c2704785203d6c94f5bfb3553b0fb3f0e6dc6d0246e",
+          "id": "0x1c90cce55b0ff94dfe434f3e60e968a9bba3484e633eeee1a8a083788f4c6808",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:17:15.000Z",
+          "posted_at": "2026-12-23T22:40:59.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:16:58.000Z",
+          "expires_at": "2026-12-25T22:40:40.000Z",
           "fit": true,
-          "id": "0x3bf435f07037628c358fc061e10feefeb7c0f6ed2c185076b82095ac53c13a75",
+          "id": "0xa2614f9d71aa3c0d85446b72b5245244185c141d9089bb3f79bf1e63b2687b2b",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:16:58.000Z",
+          "posted_at": "2026-12-23T22:40:40.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:16:42.000Z",
+          "expires_at": "2026-12-25T22:40:21.000Z",
           "fit": true,
-          "id": "0x3742805d28b2baa9e62e3a8378387ed5afacc31631456c95e1953ead2c654b1f",
+          "id": "0x5a3b5cc5f2f09ce2b5f6306dc87e45043aa32ae438d94e01bd592a7a036c6e63",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:16:42.000Z",
+          "posted_at": "2026-12-23T22:40:21.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:16:27.000Z",
+          "expires_at": "2026-12-25T22:40:02.000Z",
           "fit": true,
-          "id": "0x5ccdc56ffe93bab93fd24103fcd97d2bc6df7bfd0601570e66ba6bad2bca7d30",
+          "id": "0xe3d0fd708b2114c87261f86fc2e953efb35f88265637d59fc88e2c9eb71a7445",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:16:27.000Z",
+          "posted_at": "2026-12-23T22:40:02.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:16:09.000Z",
+          "expires_at": "2026-12-25T22:39:42.000Z",
           "fit": true,
-          "id": "0xb65c3f7fcb3d7c89bee5783bf8fd5b075f9616c536adc52789435791f3e25ad1",
+          "id": "0xefa50a240d79b2f975f12c8e7cbe802d7f969cc906cf3e7109185c42aa97ee71",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:16:09.000Z",
+          "posted_at": "2026-12-23T22:39:42.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:15:50.000Z",
+          "expires_at": "2026-12-25T22:39:24.000Z",
           "fit": true,
-          "id": "0xd0d080e1c59ce2dc139e3e17ac5f89e9a9ef3708b5348d7fb05c5f3fe72eae89",
+          "id": "0xd8a0a9111bdf2c5cd4ace635c52304d63f37073c61d4213a1f33bb654ce981ae",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:15:50.000Z",
+          "posted_at": "2026-12-23T22:39:24.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:15:32.000Z",
+          "expires_at": "2026-12-25T22:39:05.000Z",
           "fit": true,
-          "id": "0xa3683211b5e157ec1e33388f9876c6ad675f7c9b94f2761ab955c2e1c14f247f",
+          "id": "0xfd27151c4006b5e8b4759b784bdd24d5a2cf0bb3f6d65262f4e4937d7ee5605b",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:15:32.000Z",
+          "posted_at": "2026-12-23T22:39:05.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:15:17.000Z",
+          "expires_at": "2026-12-25T22:38:45.000Z",
           "fit": true,
-          "id": "0xba9304e235ef9a2586ba99e3ce02ada319c8af257feb15606ed1c0c8e66c19b2",
+          "id": "0xa8e742ff16062da0df726c195d842570580c586e26abe59a11a405875aa50a75",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:15:17.000Z",
+          "posted_at": "2026-12-23T22:38:45.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for GM1 gangliosidos",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:14:57.000Z",
+          "expires_at": "2026-12-25T22:38:25.000Z",
           "fit": true,
-          "id": "0x45669c2f50a05bd324bbfae72fd5b411fa0e52e4afe3c9e38eef0a2abb4e1200",
+          "id": "0x439505c4d531091709270319fb81e98e48f1aaba4369a9f745e9e00e138de0a3",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:14:57.000Z",
+          "posted_at": "2026-12-23T22:38:25.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for vanishing white ",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:14:37.000Z",
+          "expires_at": "2026-12-25T22:38:07.000Z",
           "fit": true,
-          "id": "0xda1b706b74c97448935e84cd6499d63d8093bd5361e839f9174070e0e2e8d486",
+          "id": "0x2a23a3e21f39ff33b3276f9fb1fa12eee48a872fb1a2db6234401e9748e9d386",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:14:37.000Z",
+          "posted_at": "2026-12-23T22:38:07.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for vanishing white ",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         },
         {
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-25T22:14:19.000Z",
+          "expires_at": "2026-12-25T22:37:48.000Z",
           "fit": true,
-          "id": "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24",
+          "id": "0xfbaba40fd8d9ce2206da880e0dd94ea10a015d3d5916d4369b38a403169f3d8a",
           "mode": "bounty",
-          "posted_at": "2026-12-23T22:14:19.000Z",
+          "posted_at": "2026-12-23T22:37:48.000Z",
           "reward_usd": 0.6,
           "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for vanishing white ",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for mitochondrial ne",
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 257,
-      "new_suitable_7d": 101,
-      "new_suitable_reward_usd_7d": 199.27,
+      "new_seen_7d": 277,
+      "new_suitable_7d": 121,
+      "new_suitable_reward_usd_7d": 250.67,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -18234,6 +18238,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x1c90cce55b0ff94dfe434f3e60e968a9bba3484e633eeee1a8a083788f4c6808": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x1ca9282d693e2d965b60d8a9aaa2ffc34d6963d8a7244b77962f30b7795b74f1": {
           "first_seen": "2026-12-23T21:19:46.731080+00:00",
@@ -18369,6 +18379,18 @@
         },
         "0x28c381ee57a2f73f6752d3da7d815f37929eb9f368468785a3c7220fbffa4286": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x28d167974f6d7016825ee27126801755eed26ba12f522a3ad2b05782e95830eb": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x2a23a3e21f39ff33b3276f9fb1fa12eee48a872fb1a2db6234401e9748e9d386": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
@@ -18523,6 +18545,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x4182664abad19b0fd38f0f8868842d94638d6320d24e5fe34830a0ea648511ab": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0x41fa88bdcc96d5321e6e126cdc3438c6a29de6c65b15dfcdb81d11b8165e0d3f": {
           "first_seen": "2026-12-16T20:32:30.391028+00:00",
           "fit": true,
@@ -18546,6 +18574,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x439505c4d531091709270319fb81e98e48f1aaba4369a9f745e9e00e138de0a3": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x4426f86f9f0b0c735e10223424436d8a16a3784bcf2b2a776d673a6a326babb3": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -18697,6 +18731,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x5890ac0566c2dd573b2feb5e735fc1fa27de9df988f5c321d9b774a8132eb223": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0x5914fdfbb38358cfe04cf9124f5ddc6f0c4ab98fd4f4e3b2bf29b0821266e0ff": {
           "first_seen": "2026-12-22T23:23:27.900183+00:00",
           "fit": true,
@@ -18708,6 +18748,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x5a3b5cc5f2f09ce2b5f6306dc87e45043aa32ae438d94e01bd592a7a036c6e63": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x5a92222458a089542cca297108fa84d6b547fb1f3f285e337975b3155add2757": {
           "first_seen": "2026-12-21T05:57:18.219435+00:00",
@@ -18816,6 +18862,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x66386bc28ce76f2a9503d523492a989773e0f00ccc1a64093359ac55f01eafdc": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "campaign",
+          "reward_usd": 40.0
         },
         "0x67dc9cb5a751d56d9f8d85c385b4034329a5ad2357adfb9c29351475da7958a4": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
@@ -19129,6 +19181,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x88d9cff8c394f10c379ccfa8069a6ef4874438d92a1aae6850b2feb92e01ba23": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0x894d6e4f0b8696d02b65dbf53811433f40a9b1634a39b23d83ce11209e1edc78": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -19333,6 +19391,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xa2614f9d71aa3c0d85446b72b5245244185c141d9089bb3f79bf1e63b2687b2b": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xa263ac3e54d08de93beaa04abd50a92fe4070d0f587a00760ea49dda5f8d4573": {
           "first_seen": "2026-12-23T05:56:04.172491+00:00",
           "fit": false,
@@ -19398,6 +19462,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xa8e742ff16062da0df726c195d842570580c586e26abe59a11a405875aa50a75": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0xa945d71d01e121376add72d4f8ac4ef513fb998276cdd63683142e15881978ec": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -19531,6 +19601,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xb5b77f8b022ab13831244e92dd6bb3d36955069b344eebb73e4505ea0f674307": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xb5cec6d542204511de495fe88ce8f7cb3e4c7bd075e66c6b0b12e7a6bd71c5f7": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
@@ -19593,6 +19669,12 @@
         },
         "0xba0db0fdf690410f294a24e56b600cc3d9087b6d30412eef0aeccbde5057a3f6": {
           "first_seen": "2026-12-23T22:20:26.741100+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xba8825aaafb88303c7b3f6354bf3584fccb36d8ae35b515fd439fafbec98c39d": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
@@ -19698,6 +19780,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xc76a89e58021bf25a0426f2559c50bf07e1fb9e9e10bb60521f1a7da1ba04b1d": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0xc869b8f56aa598a281d863b6135ed0e0e633ae77ce8d268cb1463f4697220b79": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
@@ -19819,6 +19907,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xd8a0a9111bdf2c5cd4ace635c52304d63f37073c61d4213a1f33bb654ce981ae": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xda1b706b74c97448935e84cd6499d63d8093bd5361e839f9174070e0e2e8d486": {
           "first_seen": "2026-12-23T22:20:26.741100+00:00",
           "fit": true,
@@ -19885,6 +19979,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0xe3d0fd708b2114c87261f86fc2e953efb35f88265637d59fc88e2c9eb71a7445": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a": {
           "first_seen": "2026-12-18T17:43:58.263092+00:00",
           "fit": true,
@@ -19938,6 +20038,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0xefa50a240d79b2f975f12c8e7cbe802d7f969cc906cf3e7109185c42aa97ee71": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0xefb1335b54c4f1c642a1422fafac2cebef6ccede0753aa284a7a68248e960bea": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -20011,6 +20117,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xfbaba40fd8d9ce2206da880e0dd94ea10a015d3d5916d4369b38a403169f3d8a": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xfbb060374c70831677f701a0ecad272ef09ca96cfcbbdce70778118e1f8ffbcc": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
@@ -20019,6 +20131,12 @@
         },
         "0xfce8eb40abe76a10eefa8e7ce0ccb4dbb14ab446e19acb4f7333cd2df9e4fde6": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0xfd27151c4006b5e8b4759b784bdd24d5a2cf0bb3f6d65262f4e4937d7ee5605b": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
@@ -20052,11 +20170,17 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xfffd60a0519b364db68debe95a3e02b51e0ec78f320a10ddf9fbc5681640b2bb": {
+          "first_seen": "2026-12-23T23:20:28.936851+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         }
       },
       "status": "observed_public",
       "suitable_open_count": 20,
-      "suitable_open_reward_usd": 12.0
+      "suitable_open_reward_usd": 51.4
     }
   },
   "operator_actions_done": {
