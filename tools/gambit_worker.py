@@ -1976,6 +1976,9 @@ EMPTY_BUYER_REPLY_MAX_ATTEMPTS = 2
 # Owner change #1 (12-18): list/research bids show ~3 real, checked, sourced
 # entries. Fresh first bids skip research for speed, so samples follow once,
 # shortly after the bid, within a small daily cap on model spend.
+# Plain-fallback bids placed before 12-23 that never queued enrichment
+# (mx72xc36sj, UAE job openings, first bid after the dee5cfa34 fix).
+SAMPLE_FALLBACK_BACKFILL_BIDS = frozenset({"p17fxew3abnbwbv9bpznyy941x8mn3p1"})
 SAMPLE_ENRICHMENT_DELAY = timedelta(minutes=10)
 SAMPLE_ENRICHMENT_DAILY_CAP = 6
 SAMPLE_ROWS_SCHEMA = {"type": "object", "properties": {
@@ -2007,7 +2010,8 @@ def sample_enrichment_due(record, now=None, state=None):
     if status is None:
         conversation = record.get("conversation") or {}
         backfill = (record.get("bid_status") == "active" and bool(bid_at)
-                    and bid_at < SAMPLE_BACKFILL_CUTOFF
+                    and (bid_at < SAMPLE_BACKFILL_CUTOFF or
+                         record.get("bid_id") in SAMPLE_FALLBACK_BACKFILL_BIDS)
                     and not conversation.get("last_incoming_at"))
         if not backfill:
             return False
@@ -2827,7 +2831,10 @@ def handle_open(item, state):
                                        declined_token or "")})
             record_bid_measurement(state, bounty_id, result.get("bid") or {},
                                    proposal=bid_note, payout=payout, submitted_at=timestamp())
-            if decision.get("_research_status") == "deferred" and not sample_rows:
+            if not sample_rows and (decision.get("_research_status") == "deferred" or plain):
+                # 12-23: a plain fallback (samples missing at bid time) also gets
+                # one later enrichment pass; enrich_bid_samples() still skips
+                # non-list briefs before any research or model call.
                 record["sample_enrichment"] = "pending"
             action = "bid_active"
             if plain:

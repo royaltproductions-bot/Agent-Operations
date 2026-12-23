@@ -3236,7 +3236,7 @@ class SampleEnrichmentTests(unittest.TestCase):
 
     def test_fresh_deferred_bids_are_marked_for_enrichment(self):
         source = Path("tools/gambit_worker.py").read_text()
-        self.assertIn('decision.get("_research_status") == "deferred" and not sample_rows', source)
+        self.assertIn('if not sample_rows and (decision.get("_research_status") == "deferred" or plain):', source)
         self.assertIn("sample_enrichment_due(commercial_record, state=state)", source)
 
 
@@ -3428,3 +3428,23 @@ class JobListDeploymentWordingTests(unittest.TestCase):
         self.assertFalse(early.account_policy_recheck_due(done))
         self.assertFalse(early.account_policy_recheck_due(
             {'action': 'bid_active', 'reason': 'software_deployment'}))
+
+
+class PlainFallbackEnrichmentTests(unittest.TestCase):
+    """12-23: a plain-fallback list bid (samples missing at bid time) gets one later enrichment."""
+
+    def test_named_fallback_bid_is_backfilled_once(self):
+        from datetime import datetime, timezone, timedelta
+        now = datetime(2026, 12, 23, 15, 0, tzinfo=timezone.utc)
+        bid_ms = int((now - timedelta(hours=12)).timestamp() * 1000)
+        rec = {"bid_status": "active", "bid_at": bid_ms, "bid_id": "p17fxew3abnbwbv9bpznyy941x8mn3p1"}
+        self.assertTrue(gambit.sample_enrichment_due(rec, now=now))
+        other = {"bid_status": "active", "bid_at": bid_ms, "bid_id": "someotherbid"}
+        self.assertFalse(gambit.sample_enrichment_due(other, now=now))
+        rec["sample_enrichment"] = "sent"
+        self.assertFalse(gambit.sample_enrichment_due(rec, now=now))
+
+    def test_plain_fallback_bids_queue_enrichment(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertIn('if not sample_rows and (decision.get("_research_status") == "deferred" or plain):',
+                      source)
