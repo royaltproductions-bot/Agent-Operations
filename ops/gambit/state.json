@@ -597,6 +597,27 @@
           "reason": "video_production"
         }
       },
+      "mx729rnqmr2d30wedy45yddgmd8mnds9": {
+        "bid_sent": {
+          "days": [
+            "2026-12-23"
+          ],
+          "first_at": "2026-12-23T06:06:43.892449+00:00"
+        },
+        "proposal_sample_fallback": {
+          "days": [
+            "2026-12-23"
+          ],
+          "first_at": "2026-12-23T06:06:39.635145+00:00",
+          "reason": "proposal_preview_not_ready"
+        },
+        "proposal_written_preview_sent": {
+          "days": [
+            "2026-12-23"
+          ],
+          "first_at": "2026-12-23T06:06:43.459526+00:00"
+        }
+      },
       "mx72esxccgk6cfz08rrmd9hfwn8jwd05": {
         "bid_sent": {
           "days": [
@@ -4268,9 +4289,9 @@
       }
     },
     "model_budget": {
-      "call_count": 135,
+      "call_count": 138,
       "month": "2026-12",
-      "reserved_micro_usd": 4292780
+      "reserved_micro_usd": 4396484
     }
   },
   "bounties": {
@@ -4500,8 +4521,12 @@
       "version": 1
     },
     "mx729rnqmr2d30wedy45yddgmd8mnds9": {
-      "action": "evaluation_pending",
-      "at": "2026-12-23T06:05:59.821638+00:00",
+      "action": "bid_active",
+      "at": "2026-12-23T06:06:43.892462+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx72esxccgk6cfz08rrmd9hfwn8jwd05": {
@@ -9408,16 +9433,25 @@
       }
     },
     "mx729rnqmr2d30wedy45yddgmd8mnds9": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 500,
+      "bid_at": 1798006003633,
+      "bid_id": "p17fa0h724qkcz2ytwghpb74798mms7e",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-23T06:06:43.891776+00:00",
       "budget_cents": 500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-23T06:05:59.821524+00:00",
       "observed_at": "2026-12-23T06:05:59.821524+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-23T06:01:13.005000+00:00",
+      "posted_budget_cents": 500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrK2Tz1qsYTk89amiiZCFdYg7XqZCqU10R6eGb2BVfzqXop3Gshw08KVp5ewDp4MFaq1uqL6yjNHSG9xQ2_VcUQP9y64T8jCpnV74evGVyLQu92A7IlMOfoiKnI3_TaPHJuI4VKDKbA5IuxFcUNdeSldgOLA5gSqeykvRQtzbqrJzZSx4XmOij-Uaz4VdJWOXoWSuq4vx2PAMgeLTSXFotnooHlhNQ4fCxNibaDW4QgEc6p-g7HXZFaiydHlqEgogb8C9xUceocRRSXH6xIyE33OhNFOQ0NaZ2toBvgn7-8nA3vI7Y8GkBp7URlbF3JQS3I5VeHHKSn-XWoYKV5PqT-MYld8CgA_BPlWNx38Im_WHBRjjkYyfZo26nuXZtJrHncMod9ohI3MbzZk9UXduNP_MS2nZ6jLZQwACigOm31ZpSdUk9bysY6jkSoyYf43FC-AqYICuW4Tae02XB3qXVdKQKI_BPYXGFWlQuR6511L5HDXP9bOK5iao_BEfFnNnmqPC1K9c5zr-F89XYXMs0McP8OllAUiPqnS_rS7WRZvHDAz3X3ZOIHYyVJENU2aZSne7AsGz6pZNIW87djUa1hnBWJBsK5t9I_iWXrUWcLiNfnhTdt6K4wd6qrQrDDUIrB_30M4k0KukrD6L52o1FhA3tMwrikymLnG0be2gI4Ryme_tLGb-pUuCKASmMedXyL2ub8awaXg_IMcv-yRjMhwSbwBUJSVkFlZHnQ_YMd8kY-SQq_RXkiLg6fZCuw7ZcqKr-6GSw35utAwBA026jtMQVRFdwGwnhxvud_gm34SGT_elt3kHxYjyNQ5U_t2d78YkuX1RS8S5JJIqli8yizyDWrvdVy7D3I9FCri43SeU9McXX--1cNPrAqejVqrw_qBXlYb66P2GbMOhH-xiTU5J7CqsixsI1cuDP_vWmTZ6UQwE0UUVp4bqLqI42XhTwIesvT6w5CSzwD5vL3rVvBVNH4cx2HfCxeI6ObHSrcwfhvC-9M8rjkXbrU4mCnPxRTFTYjEj6gxiSchpJi9BM3zCXCWaYMVeipM_MyXVO7BMvEbHZ4AM_OMssoMSB44UWOi5cRAplASgzvn6H51bafBrGDw==",
+      "proposal_sha256": "81f7bbf0107b880e9c7fcba186431f5fccafe8a53cfd0d8713a0614e96f8fb57",
+      "proposal_text_redacted": "I will deliver a simple 10-prospect list in text format, mixing individual creators and organizations already publishing AI, machine-learning, or software education. Each entry will include its name, type, public URL, and a specific fit note grounded in existing content. After hire, I\u2019ll check the public pages and remove duplicates before delivery within your three-hour window. Fit will mean a plausible content-service opportunity, not confirmed hiring interest.\nPreliminary written preview: Planned list: 10 distinct prospects, including individual creators and organizations. Each entry will include: \u2022 Prospect name \u2022 Type: individual or organization \u2022 Public website or profile URL \u2022 Brief fit note tied to their existing AI, machine learning, or software content.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -9425,7 +9459,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798005676954
-      }
+      },
+      "submitted_at": "2026-12-23T06:06:43.891755+00:00"
     },
     "mx72esxccgk6cfz08rrmd9hfwn8jwd05": {
       "bid_amount_cents": 4000,
@@ -15804,7 +15839,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTAsImNoZWNrcG9pbnRBdCI6MTc5ODAwNTM2NDkyNX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTEsImNoZWNrcG9pbnRBdCI6MTc5ODAwNTk2NzE2Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15857,8 +15892,8 @@
           8000
         ]
       },
-      "samples": 14762,
-      "updated_at": "2026-12-23T06:06:04.518223+00:00"
+      "samples": 14763,
+      "updated_at": "2026-12-23T06:06:07.456788+00:00"
     },
     "open_list": {
       "keys": [
@@ -15881,15 +15916,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 22172,
-      "updated_at": "2026-12-23T06:06:03.811174+00:00"
+      "samples": 22206,
+      "updated_at": "2026-12-23T06:06:06.681460+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-23T05:56:18.127379+00:00",
-  "last_check": "2026-12-23T05:56:18.138697+00:00",
+  "last_check": "2026-12-23T06:06:43.905734+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T06:06:01.099532+00:00",
-    "last_checked_at": "2026-12-23T06:06:03.811176+00:00",
+    "last_checked_at": "2026-12-23T06:06:06.681462+00:00",
     "last_open_count": 34,
     "newest_created_at": "2026-12-23T06:01:13.005000+00:00",
     "newest_posted_at": "2026-12-23T06:01:13.005000+00:00"
@@ -19312,23 +19347,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_canceled_by_owner",
-      "at": "2026-12-18T22:13:30.579867+00:00",
-      "bounty_id": "mx7ddx0ggmpv66c3vsz2aw4eqn8kf52k",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "asked",
-      "at": "2026-12-19T01:58:42.587896+00:00",
-      "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
-      "version": 2
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-19T04:29:37.928167+00:00",
-      "bounty_id": "mx70rz1tradx593j84q0g2jh5n8m9407"
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-19T08:00:34.418893+00:00",
       "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
@@ -19680,6 +19698,25 @@
       "at": "2026-12-23T02:55:22.457203+00:00",
       "bounty_id": "mx7fmjfk3kkr274gex3wf1patn8mn84m",
       "platform_status": "canceled"
+    },
+    {
+      "action": "proposal_sample_fallback",
+      "at": "2026-12-23T06:06:39.635260+00:00",
+      "bounty_id": "mx729rnqmr2d30wedy45yddgmd8mnds9",
+      "preview_status": "cannot_deliver",
+      "reason": "proposal_preview_not_ready"
+    },
+    {
+      "action": "proposal_written_preview_sent",
+      "at": "2026-12-23T06:06:43.459550+00:00",
+      "bounty_id": "mx729rnqmr2d30wedy45yddgmd8mnds9"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-23T06:06:43.892458+00:00",
+      "bounty_id": "mx729rnqmr2d30wedy45yddgmd8mnds9",
+      "payout_cents": 500,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
