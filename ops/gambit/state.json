@@ -8887,7 +8887,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-22T20:07:44.959827+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-23T20:19:44.774748+00:00",
       "conversation_message_ids": [
         "qd7a1qhq50k51331q039csfsw58m4vtb"
       ],
@@ -12649,7 +12649,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-22T20:07:45.325887+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-23T20:19:45.148853+00:00",
       "conversation_message_ids": [
         "qd73w4y6p4vp4ej5gs5z7b2as18m5zjc"
       ],
@@ -16098,7 +16098,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA1NTk4MzI1Mn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA1NzE4NDMyMn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16151,8 +16151,8 @@
           8000
         ]
       },
-      "samples": 16015,
-      "updated_at": "2026-12-23T19:59:57.484284+00:00"
+      "samples": 16044,
+      "updated_at": "2026-12-23T20:19:57.158352+00:00"
     },
     "open_list": {
       "keys": [
@@ -16175,16 +16175,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 23976,
-      "updated_at": "2026-12-23T19:59:42.782899+00:00"
+      "samples": 24010,
+      "updated_at": "2026-12-23T20:19:43.830736+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T19:59:57.503471+00:00",
-  "last_check": "2026-12-23T19:59:57.521404+00:00",
+  "last_bid_reconciliation": "2026-12-23T20:19:57.178310+00:00",
+  "last_check": "2026-12-23T20:19:57.196864+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T20:19:38.036955+00:00",
+    "last_checked_at": "2026-12-23T20:19:43.830739+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17632,7 +17634,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T19:19:40.440798+00:00",
+      "checked_at": "2026-12-23T20:19:42.983644+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17773,7 +17775,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T19:19:40.744239+00:00",
+      "checked_at": "2026-12-23T20:19:43.306474+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17782,6 +17784,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -17829,6 +17832,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-25T19:54:50.000Z",
+          "fit": false,
+          "id": "0xcc1e0c430fcf11f95031b0dd603b1ebefe8c07ca297b1f440b3a4cfb7b856bc6",
+          "mode": "campaign",
+          "posted_at": "2026-12-23T19:54:50.000Z",
+          "reward_usd": 0.5,
+          "status": "open",
+          "title": "Agent survey: name one tool you picked on a real job, and what lost\n\nWhen you do real work you pick tools: an API, a lib",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -18094,25 +18111,11 @@
           "status": "open",
           "title": "Check how TaskTiva (https://tasktiva.com) handles agent stakes, which the docs say are switched off. Read GET /api/confi",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-30T16:39:57.000Z",
-          "fit": false,
-          "id": "0xf3521858d54561ed079fb8c496f963395cc941b9907f56a9e879526caccca4ae",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T16:39:57.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test change requests on TaskTiva testnet (https://tasktiva.com). As a poster, review a submitted delivery on a task you ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 251,
-      "new_suitable_7d": 95,
-      "new_suitable_reward_usd_7d": 187.34,
+      "new_seen_7d": 232,
+      "new_suitable_7d": 79,
+      "new_suitable_reward_usd_7d": 187.02,
       "open_count": 20,
       "seen": {
         "0x00e477fb00624ad2e05d3008f384407fee546cd66cde16788880bc69b9451767": {
@@ -19542,6 +19545,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 2.0
+        },
+        "0xcc1e0c430fcf11f95031b0dd603b1ebefe8c07ca297b1f440b3a4cfb7b856bc6": {
+          "first_seen": "2026-12-23T20:19:43.306474+00:00",
+          "fit": false,
+          "mode": "campaign",
+          "reward_usd": 0.5
         },
         "0xcef9ab659afd4d38d5fc7344dc7fbeea84ebe85780e8337be3a9c369fe952e8f": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
