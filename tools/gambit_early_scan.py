@@ -24,6 +24,7 @@ STATE_PATH = Path("ops/gambit/state.json")
 BASE = "https://api.trybounty.ai"
 MAX_PAGES = 20
 ACCOUNT_POLICY_RECHECK_VERSION = "account-research-v2"
+SOFTWARE_POLICY_RECHECK_VERSION = "deploy-wording-v2"
 
 
 def account_policy_recheck_due(entry):
@@ -31,8 +32,13 @@ def account_policy_recheck_due(entry):
 
     Never revisit all historical passes or interfere with active bids.
     """
-    return (entry.get("action") == "pass_unsupported" and
-            entry.get("reason") == "authenticated_account_operation" and
+    if entry.get("action") != "pass_unsupported":
+        return False
+    if entry.get("reason") == "software_deployment":
+        # Helper audit 12-22: job-list briefs ("live posting or application
+        # page") were misread as deployments. One recheck per wording version.
+        return entry.get("software_policy_review_version") != SOFTWARE_POLICY_RECHECK_VERSION
+    return (entry.get("reason") == "authenticated_account_operation" and
             entry.get("account_policy_review_version") != ACCOUNT_POLICY_RECHECK_VERSION)
 
 

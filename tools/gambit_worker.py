@@ -41,7 +41,8 @@ from tools import gambit_agent_markets
 from tools import gambit_artifacts
 from tools import gambit_github_bounties
 from tools.gambit_early_scan import (fulfillment_cooling, account_policy_recheck_due,
-                                     asked_recheck_due, ACCOUNT_POLICY_RECHECK_VERSION)
+                                     asked_recheck_due, ACCOUNT_POLICY_RECHECK_VERSION,
+                                     SOFTWARE_POLICY_RECHECK_VERSION)
 
 BASE = "https://api.trybounty.ai"
 STATE_PATH = Path("ops/gambit/state.json")
@@ -1566,8 +1567,18 @@ _FINANCE_DEPLOYMENT = re.compile(
     r"(?:capital|funds?|cash|money|dry\s+powder|checks?|cheques?)\b")
 
 
+# Job-list briefs ask for "a direct link to each live posting or application
+# page": hiring language, not a hosted application (helper audit 12-22,
+# mx72xc36sj "Find UAE Marketing Analytics Job Openings").
+_JOB_APPLICATION = re.compile(
+    r"\b(?:job\s+)?applications?\s+(?:pages?|urls?|links?|forms?|deadlines?|portals?|"
+    r"process(?:es)?|instructions)\b|"
+    r"\b(?:live|active|current|open)\s+(?:job\s+)?(?:postings?|listings?|openings?|vacanc(?:y|ies)|roles?)\b")
+
+
 def without_finance_deployment(text):
-    return _FINANCE_DEPLOYMENT.sub(" capital allocation ", text)
+    text = _FINANCE_DEPLOYMENT.sub(" capital allocation ", text)
+    return _JOB_APPLICATION.sub(" job posting link ", text)
 
 
 def unsupported_deliverable(details):
@@ -1698,7 +1709,7 @@ def unsupported_deliverable(details):
     # A research-sounding title may conceal a full, interactive application
     # in the requirements. Compare the FULL requested deliverable against
     # actual execution tools before the static-site exception can apply.
-    full_spec = requested + " " + verification
+    full_spec = without_finance_deployment(requested + " " + verification)
     app_build_request = re.search(
         r"\b(?:build|develop|implement|create|deliver|produce|code|program|"
         r"provide|make)\b.{0,125}\b(?:web\s*app|application|software|"
@@ -2323,6 +2334,8 @@ def handle_open(item, state):
             # Make one policy-version recheck of prior account-related rejects,
             # but never repeatedly evaluate a still-ineligible same-version job.
             record["account_policy_review_version"] = ACCOUNT_POLICY_RECHECK_VERSION
+        if gap == "software_deployment":
+            record["software_policy_review_version"] = SOFTWARE_POLICY_RECHECK_VERSION
         state["bounties"][bounty_id] = record
         note(state, "pass_unsupported", bounty_id, reason=gap, version=version)
         return

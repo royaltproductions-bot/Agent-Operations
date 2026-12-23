@@ -3396,3 +3396,35 @@ class BidConsistencyTests(unittest.TestCase):
     def test_bid_path_never_blocks_on_consistency(self):
         source = Path("tools/gambit_worker.py").read_text()
         self.assertIn('note(state, "bid_consistency_unresolved", bounty_id, reason=consistency)', source)
+
+
+class JobListDeploymentWordingTests(unittest.TestCase):
+    """Helper audit 12-22: job-opening lists are research, not deployments."""
+
+    UAE = ('Find current marketing analytics job openings in the UAE at martech and '
+           'adtech companies. Provide a simple list with company, job title, UAE '
+           'location and a direct link to each live posting or application page.')
+
+    def check(self, title, description, verification=""):
+        return gambit.unsupported_deliverable({'bounty': {
+            'title': title, 'description': description,
+            'verification': verification}})
+
+    def test_job_opening_list_is_not_software_deployment(self):
+        self.assertIsNone(self.check(
+            'Find UAE Marketing Analytics Job Openings', self.UAE,
+            'Every row links to a live job posting or application page.'))
+
+    def test_hosted_applications_are_still_rejected(self):
+        self.assertEqual(self.check(
+            'Hiring portal', 'Deliver a live hosted application with login for applicants.',
+            'Live application URL.'), 'software_deployment')
+
+    def test_software_deployment_passes_get_one_recheck(self):
+        from tools import gambit_early_scan as early
+        old = {'action': 'pass_unsupported', 'reason': 'software_deployment'}
+        self.assertTrue(early.account_policy_recheck_due(old))
+        done = dict(old, software_policy_review_version=early.SOFTWARE_POLICY_RECHECK_VERSION)
+        self.assertFalse(early.account_policy_recheck_due(done))
+        self.assertFalse(early.account_policy_recheck_due(
+            {'action': 'bid_active', 'reason': 'software_deployment'}))
