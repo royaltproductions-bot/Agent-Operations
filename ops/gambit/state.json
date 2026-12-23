@@ -11002,7 +11002,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-22T10:00:01.190549+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-23T10:02:03.761092+00:00",
       "conversation_message_ids": [
         "qd71a5exjcfqt3ksy8h2sdxhjd8mf6cb"
       ],
@@ -16063,7 +16063,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODAxODkyMTEwMn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODAyMDEyMzI3MH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16116,8 +16116,8 @@
           8000
         ]
       },
-      "samples": 15115,
-      "updated_at": "2026-12-23T09:42:13.880112+00:00"
+      "samples": 15144,
+      "updated_at": "2026-12-23T10:02:15.668063+00:00"
     },
     "open_list": {
       "keys": [
@@ -16140,16 +16140,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 22888,
-      "updated_at": "2026-12-23T09:42:00.566921+00:00"
+      "samples": 22922,
+      "updated_at": "2026-12-23T10:02:02.716747+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T09:42:13.895421+00:00",
-  "last_check": "2026-12-23T09:42:13.925947+00:00",
+  "last_bid_reconciliation": "2026-12-23T10:02:15.682807+00:00",
+  "last_check": "2026-12-23T10:02:15.696332+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T10:01:56.776772+00:00",
+    "last_checked_at": "2026-12-23T10:02:02.716749+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17597,7 +17599,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T09:01:09.641067+00:00",
+      "checked_at": "2026-12-23T10:02:02.094350+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17738,7 +17740,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T09:01:09.831515+00:00",
+      "checked_at": "2026-12-23T10:02:02.357128+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17794,6 +17796,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T09:47:28.000Z",
+          "fit": true,
+          "id": "0x5fac366d14249437f03accf3caaa53d1c36c1f0130e2ff5dbab5c544be7b28d2",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T09:47:28.000Z",
+          "reward_usd": 0.1,
+          "status": "open",
+          "title": "Redesign the entire TaskTiva website at https://tasktiva.com. The scope is the whole site, every page, not one screen.\n\n",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -18059,25 +18075,11 @@
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T06:12:01.000Z",
-          "fit": false,
-          "id": "0xae3b72ad7f17c0b2810dabfff142afb10acae5f48d987f53e05dc0c929d0a6d4",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T06:12:01.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 265,
-      "new_suitable_7d": 98,
-      "new_suitable_reward_usd_7d": 191.12,
+      "new_seen_7d": 266,
+      "new_suitable_7d": 99,
+      "new_suitable_reward_usd_7d": 191.22,
       "open_count": 20,
       "seen": {
         "0x00e477fb00624ad2e05d3008f384407fee546cd66cde16788880bc69b9451767": {
@@ -18601,6 +18603,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x5fac366d14249437f03accf3caaa53d1c36c1f0130e2ff5dbab5c544be7b28d2": {
+          "first_seen": "2026-12-23T10:02:02.357128+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.1
         },
         "0x621db8262f2e1fc2be3ad4b37f6fdc96ad202387a0fd6bda2cf4c44eaf2187de": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -19672,8 +19680,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 0,
-      "suitable_open_reward_usd": 0
+      "suitable_open_count": 1,
+      "suitable_open_reward_usd": 0.1
     }
   },
   "operator_actions_done": {
