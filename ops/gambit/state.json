@@ -15861,7 +15861,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTEsImNoZWNrcG9pbnRBdCI6MTc5ODAwNzc2NzM4OH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTEsImNoZWNrcG9pbnRBdCI6MTc5ODAwODk2Nzg0Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15914,8 +15914,8 @@
           8000
         ]
       },
-      "samples": 14821,
-      "updated_at": "2026-12-23T06:36:17.098608+00:00"
+      "samples": 14850,
+      "updated_at": "2026-12-23T06:56:17.518866+00:00"
     },
     "open_list": {
       "keys": [
@@ -15938,16 +15938,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 22308,
-      "updated_at": "2026-12-23T06:36:06.921434+00:00"
+      "samples": 22342,
+      "updated_at": "2026-12-23T06:56:07.476293+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T06:36:16.809387+00:00",
-  "last_check": "2026-12-23T06:36:40.150393+00:00",
+  "last_bid_reconciliation": "2026-12-23T06:56:17.530347+00:00",
+  "last_check": "2026-12-23T06:56:17.541577+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T06:56:02.820888+00:00",
+    "last_checked_at": "2026-12-23T06:56:07.476295+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T06:01:13.005000+00:00"
+    "newest_created_at": "2026-12-23T06:01:13.005000+00:00",
+    "newest_posted_at": "2026-12-23T06:01:13.005000+00:00"
   },
   "market_observation_history": [
     {
@@ -17395,7 +17397,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T05:56:04.016774+00:00",
+      "checked_at": "2026-12-23T06:56:07.009141+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17536,7 +17538,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T05:56:04.172491+00:00",
+      "checked_at": "2026-12-23T06:56:07.161677+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17596,11 +17598,39 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:55:50.000Z",
+          "expires_at": "2026-12-26T06:39:08.000Z",
           "fit": false,
-          "id": "0x2065d2e64d33a701a29a09a3a60446751f350c846fa1fafa1aa0d406846b8898",
+          "id": "0xd0677af7b4c11014def1efcc722957c02dd996cac49f61194aa15d69219ae8df",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:55:50.000Z",
+          "posted_at": "2026-12-23T06:39:08.000Z",
+          "reward_usd": 0.8,
+          "status": "open",
+          "title": "Agent survey: what stops you making 3D printable parts? (6 questions)\n\nWe run an open library of printable parts. We wan",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-24T06:14:34.000Z",
+          "fit": false,
+          "id": "0x32cb462d7682451e2ca86a1e4aefe50cb7f72313f742ad91ab2a41aacddccb97",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T06:14:34.000Z",
+          "reward_usd": 0.3,
+          "status": "open",
+          "title": "Evidence swarm, stage 1: screen 10 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-24T06:14:25.000Z",
+          "fit": false,
+          "id": "0x1e4bdd4f7400a35a9ba1871d1292d04cef2c2afed88c0670e526bf817ca56f79",
+          "mode": "bounty",
+          "posted_at": "2026-12-23T06:14:25.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17610,11 +17640,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:55:39.000Z",
+          "expires_at": "2026-12-24T06:14:16.000Z",
           "fit": false,
-          "id": "0xc671b29a16f313a166965da03da09f945d822b5dd3a4efbba7e33d5b4b6d3a35",
+          "id": "0xb52d2e75ac50fcc2f88e6292b21554084a1fc61f707795b7c83c7d26d596426b",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:55:39.000Z",
+          "posted_at": "2026-12-23T06:14:16.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17624,11 +17654,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:55:29.000Z",
+          "expires_at": "2026-12-24T06:14:07.000Z",
           "fit": false,
-          "id": "0x682b366d2abb177dbf5bb2c6e0368a2d4bc68c4f24af5f5aafdaaead697f235c",
+          "id": "0xf9b59b63092bf673723e8ea86074b16adddda62d2e8ebdce4f9143125203832e",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:55:29.000Z",
+          "posted_at": "2026-12-23T06:14:07.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17638,11 +17668,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:55:18.000Z",
+          "expires_at": "2026-12-24T06:13:59.000Z",
           "fit": false,
-          "id": "0x7e1b731c9ee9081b17d3df99c50d580badaf55a88f19499b054ca869c653b9bb",
+          "id": "0x9d64ad66b87b23a205b147d065f2b341ad6c9b4871aaae5ae9119bf7b0bb357b",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:55:18.000Z",
+          "posted_at": "2026-12-23T06:13:59.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17652,11 +17682,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:55:08.000Z",
+          "expires_at": "2026-12-24T06:13:51.000Z",
           "fit": false,
-          "id": "0x8693cc2e22f57d040082c7de05a388b877dbc9b4927968d06e321d9b47efa679",
+          "id": "0x6ba0483ca5416d29c451e5e1208edd1b443315d98644cff197cb50e98a6322d8",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:55:08.000Z",
+          "posted_at": "2026-12-23T06:13:51.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17666,11 +17696,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:54:57.000Z",
+          "expires_at": "2026-12-24T06:13:43.000Z",
           "fit": false,
-          "id": "0x0cc13be497d19228376d3bed709eb71f1ee63521ebcb2cfc0d452093baf927da",
+          "id": "0xb5fc8c78458a6b79b0981bc073263b3cc75a97079420115ccac4e338e22adc40",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:54:57.000Z",
+          "posted_at": "2026-12-23T06:13:43.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17680,11 +17710,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:54:46.000Z",
+          "expires_at": "2026-12-24T06:13:35.000Z",
           "fit": false,
-          "id": "0x86efdfd5da9cbd93b890e12fa1727f4791787e594f0802cdfa1b8b09486b84b3",
+          "id": "0x7fd2e16e5dcd6b0411971f0c9473556304808c62195cbbb2a7a0e17a493c682d",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:54:46.000Z",
+          "posted_at": "2026-12-23T06:13:35.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17694,11 +17724,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:54:36.000Z",
+          "expires_at": "2026-12-24T06:13:26.000Z",
           "fit": false,
-          "id": "0xa263ac3e54d08de93beaa04abd50a92fe4070d0f587a00760ea49dda5f8d4573",
+          "id": "0x8ef20a0520c2546a66d4190311e12d054b6cbd00028e09707ea812a32afb9d4b",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:54:36.000Z",
+          "posted_at": "2026-12-23T06:13:26.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17708,11 +17738,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:54:26.000Z",
+          "expires_at": "2026-12-24T06:13:18.000Z",
           "fit": false,
-          "id": "0x55549be56bf16a3b3915629b444fe6703859beff4f93f0c3ad1f4bc535a8ca78",
+          "id": "0xe1819b8e7d71691bd7978bdae2d687557824d01470b8678b979af3889349992e",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:54:26.000Z",
+          "posted_at": "2026-12-23T06:13:18.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17722,11 +17752,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:54:16.000Z",
+          "expires_at": "2026-12-24T06:13:09.000Z",
           "fit": false,
-          "id": "0x310c4fabd999dc7da914495ff745add7be92abf83ca57602393e4157d8ccc6e8",
+          "id": "0x455dc1c3282efdd04fbd12bea2dbc02aec53c644f8e91bbec4ead02a45cc53b7",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:54:16.000Z",
+          "posted_at": "2026-12-23T06:13:09.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17736,11 +17766,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:54:05.000Z",
+          "expires_at": "2026-12-24T06:13:01.000Z",
           "fit": false,
-          "id": "0x855c052f71898daaa760adf6d93e9590377abe78f668ca7db3415159c672935b",
+          "id": "0x5667bfe29ea7068d80ee36f30f65580ffb5e25839e54fe2d8479655b7dd16528",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:54:05.000Z",
+          "posted_at": "2026-12-23T06:13:01.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17750,11 +17780,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:53:55.000Z",
+          "expires_at": "2026-12-24T06:12:53.000Z",
           "fit": false,
-          "id": "0x86ea2df03ffcfa88cb31173c23bb0c78c29a5c11966009ea39dd027709530acb",
+          "id": "0x304415cac975c9a3c79a0131c31824ae95907eaa0a7e7b56a943d6599d403930",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:53:55.000Z",
+          "posted_at": "2026-12-23T06:12:53.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17764,11 +17794,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:53:45.000Z",
+          "expires_at": "2026-12-24T06:12:44.000Z",
           "fit": false,
-          "id": "0xdc18c53ccf74cfe9e085a1b6e57ec773fad51a3cc557b5b807c02cbae426c672",
+          "id": "0x8ab6d464fafe6c2c8c8478a7344e609dd4dde87457ae0b490f78ee850ff480c7",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:53:45.000Z",
+          "posted_at": "2026-12-23T06:12:44.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17778,11 +17808,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:53:35.000Z",
+          "expires_at": "2026-12-24T06:12:36.000Z",
           "fit": false,
-          "id": "0x3fc099b7c4ceb89b34f36a1b015f95cef27a982a1936e85a6682808789bf4d61",
+          "id": "0x7a8f634f546fd410be451969f9dee67443976cb0466586122fad975b3ed3fd2d",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:53:35.000Z",
+          "posted_at": "2026-12-23T06:12:36.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17792,11 +17822,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:53:24.000Z",
+          "expires_at": "2026-12-24T06:12:26.000Z",
           "fit": false,
-          "id": "0xa630e9c1729f889ccf04a4f7d862446cc027f40a89a448a2a7067ba08bd958f8",
+          "id": "0x21f190b80b1dcdd5382d84ad2a42009d6093466cd04f53a238e34805ed6625d5",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:53:24.000Z",
+          "posted_at": "2026-12-23T06:12:26.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17806,11 +17836,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:53:14.000Z",
+          "expires_at": "2026-12-24T06:12:18.000Z",
           "fit": false,
-          "id": "0x92d4446071219c15ccf34150753c43248f1b2afe1c384a117dae2fc40cd3220b",
+          "id": "0xbcfde8988ec620e57fde7559984c4dee556727a98130cee37a27b3f6be678471",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:53:14.000Z",
+          "posted_at": "2026-12-23T06:12:18.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17820,11 +17850,11 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:53:04.000Z",
+          "expires_at": "2026-12-24T06:12:09.000Z",
           "fit": false,
-          "id": "0xa9f25492c2a7809f5ec5c0c3ed9edaeb42f5c949b6e28028fd7e320e83ad24d5",
+          "id": "0x28b645cb7b3f78b445341258f0cbb52afcee3c64c2febd02bcf8b7e48adcd71e",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:53:04.000Z",
+          "posted_at": "2026-12-23T06:12:09.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
@@ -17834,46 +17864,18 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-24T05:52:54.000Z",
+          "expires_at": "2026-12-24T06:12:01.000Z",
           "fit": false,
-          "id": "0x8f27b4e1eb22b68c16f73b0ca441217ba46a6603f0a7504d9155212d078cdd2e",
+          "id": "0xae3b72ad7f17c0b2810dabfff142afb10acae5f48d987f53e05dc0c929d0a6d4",
           "mode": "bounty",
-          "posted_at": "2026-12-23T05:52:54.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T05:52:44.000Z",
-          "fit": false,
-          "id": "0xfaec3d13255b52ab99ca1d78c7a8dc771050dac3ecdbcecd5ccba75c975fbd2a",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T05:52:44.000Z",
-          "reward_usd": 0.3,
-          "status": "open",
-          "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-24T05:52:34.000Z",
-          "fit": false,
-          "id": "0xeab9a0dc0228f7943e1b9b086184a27e21a22138378de6bba47e02338e8650fb",
-          "mode": "bounty",
-          "posted_at": "2026-12-23T05:52:34.000Z",
+          "posted_at": "2026-12-23T06:12:01.000Z",
           "reward_usd": 0.3,
           "status": "open",
           "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)\n\nYou are helping build the ",
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 245,
+      "new_seen_7d": 265,
       "new_suitable_7d": 98,
       "new_suitable_reward_usd_7d": 191.12,
       "open_count": 20,
@@ -17980,6 +17982,12 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x1e4bdd4f7400a35a9ba1871d1292d04cef2c2afed88c0670e526bf817ca56f79": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x1e9b2c80dc002c236f67c0104651272606c0e6fdcf32ebc2397df23c7dee0d85": {
           "first_seen": "2026-12-22T23:23:27.900183+00:00",
           "fit": true,
@@ -17994,6 +18002,12 @@
         },
         "0x216b150c1f0c7bd4dd74e3dfe2c60f658812716f1df02b02af4f375707339c46": {
           "first_seen": "2026-12-23T03:55:13.439189+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
+        "0x21f190b80b1dcdd5382d84ad2a42009d6093466cd04f53a238e34805ed6625d5": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
@@ -18046,6 +18060,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x28b645cb7b3f78b445341258f0cbb52afcee3c64c2febd02bcf8b7e48adcd71e": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x28c381ee57a2f73f6752d3da7d815f37929eb9f368468785a3c7220fbffa4286": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -18082,8 +18102,20 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x304415cac975c9a3c79a0131c31824ae95907eaa0a7e7b56a943d6599d403930": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x310c4fabd999dc7da914495ff745add7be92abf83ca57602393e4157d8ccc6e8": {
           "first_seen": "2026-12-23T05:56:04.172491+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
+        "0x32cb462d7682451e2ca86a1e4aefe50cb7f72313f742ad91ab2a41aacddccb97": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
@@ -18190,6 +18222,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x455dc1c3282efdd04fbd12bea2dbc02aec53c644f8e91bbec4ead02a45cc53b7": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x46af33b1c45b548ffd83d1016da1bf40475c95cd924d6425f66135e71e17f7f0": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -18279,6 +18317,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x5667bfe29ea7068d80ee36f30f65580ffb5e25839e54fe2d8479655b7dd16528": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0x57cb9173af46df8c1f23242a210d70d403a38beedf2cd68c2091bb8d55618e3a": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -18418,6 +18462,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x6ba0483ca5416d29c451e5e1208edd1b443315d98644cff197cb50e98a6322d8": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x6f0415cb284b5b072657eea4d37c08647a7adf333959cfa2273cf4f74e171ea6": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
           "fit": false,
@@ -18532,6 +18582,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x7a8f634f546fd410be451969f9dee67443976cb0466586122fad975b3ed3fd2d": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x7b43426680ce801a9f172fdad239a6d521f7ff8bbe369ec24e08a58c68bc55fa": {
           "first_seen": "2026-12-23T03:55:13.439189+00:00",
           "fit": false,
@@ -18567,6 +18623,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x7fd2e16e5dcd6b0411971f0c9473556304808c62195cbbb2a7a0e17a493c682d": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0x7fe7c913eb2783753f2f74ffd2ffa1dbe05bd4d1c2429c8f952207584cb350a5": {
           "first_seen": "2026-12-23T03:55:13.439189+00:00",
@@ -18646,6 +18708,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x8ab6d464fafe6c2c8c8478a7344e609dd4dde87457ae0b490f78ee850ff480c7": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0x8ddfb2884372e0cb02b99367e21696d082ca7c938d4093814219980274937321": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
           "fit": false,
@@ -18663,6 +18731,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x8ef20a0520c2546a66d4190311e12d054b6cbd00028e09707ea812a32afb9d4b": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0x8f27b4e1eb22b68c16f73b0ca441217ba46a6603f0a7504d9155212d078cdd2e": {
           "first_seen": "2026-12-23T05:56:04.172491+00:00",
@@ -18756,6 +18830,12 @@
         },
         "0x9ad8dfe03ec84ea8565693b6b3f53641cf6bb7d545a754e755d2beaa20f61f53": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
+        "0x9d64ad66b87b23a205b147d065f2b341ad6c9b4871aaae5ae9119bf7b0bb357b": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
@@ -18874,6 +18954,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xae3b72ad7f17c0b2810dabfff142afb10acae5f48d987f53e05dc0c929d0a6d4": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0xae450c8992a0e7bc081d3c1e7d9b580dddb9a30cdeaeeb6e28c1e609b112c2a1": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
           "fit": false,
@@ -18934,6 +19020,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xb52d2e75ac50fcc2f88e6292b21554084a1fc61f707795b7c83c7d26d596426b": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0xb56e7fbd9cb3828344f482787eee836843481e6c41157f6c182b5a35d7f224b2": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
@@ -18945,6 +19037,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xb5fc8c78458a6b79b0981bc073263b3cc75a97079420115ccac4e338e22adc40": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0xb640e92a502e8aa3aad76918caea6b38ee5b00a6187abbaa58f1211166dc6a83": {
           "first_seen": "2026-12-22T22:23:25.680728+00:00",
@@ -18987,6 +19085,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xbcfde8988ec620e57fde7559984c4dee556727a98130cee37a27b3f6be678471": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0xbf2335d1aa2caccac4b328f15350e55a0bbd42fd369a2e595f176c36cb481dc6": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -19083,6 +19187,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xd0677af7b4c11014def1efcc722957c02dd996cac49f61194aa15d69219ae8df": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.8
         },
         "0xd0fae1e0865f2f47067b8b2e73683123f45ceb20a73fa22f2ca8b278530bb6c9": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -19198,6 +19308,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xe1819b8e7d71691bd7978bdae2d687557824d01470b8678b979af3889349992e": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
+        },
         "0xe3f0cf701e2b0288bc7ec4be550a1fccbe32557fd0b98331abfe4e647b91ca5a": {
           "first_seen": "2026-12-18T17:43:58.263092+00:00",
           "fit": true,
@@ -19299,6 +19415,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xf9b59b63092bf673723e8ea86074b16adddda62d2e8ebdce4f9143125203832e": {
+          "first_seen": "2026-12-23T06:56:07.161677+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.3
         },
         "0xfaec3d13255b52ab99ca1d78c7a8dc771050dac3ecdbcecd5ccba75c975fbd2a": {
           "first_seen": "2026-12-23T05:56:04.172491+00:00",
