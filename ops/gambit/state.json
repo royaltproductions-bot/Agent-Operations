@@ -4206,7 +4206,8 @@
       "ph74we3bcy6nr199qgd341tkj18mkz8j",
       "ph76wm0h84r1c7r6wtm5hd98dd8mjhbc",
       "ph74n5m3p735cbmpb8m4kyk12s8mkk54",
-      "ph747r7ev1f0ra758df16hk0c58mne5m"
+      "ph747r7ev1f0ra758df16hk0c58mne5m",
+      "ph71x5ggd3tn0w7fs44m09kjr18mnnrm"
     ],
     "event_types": {
       "bounty.available": {
@@ -4221,13 +4222,13 @@
         "last_seen": "2026-12-23T00:28:29.893605+00:00"
       },
       "bounty.canceled": {
-        "count": 9,
+        "count": 10,
         "data_keys": [
           "bounty_id",
           "reason"
         ],
         "first_seen": "2026-12-17T05:25:09.722170+00:00",
-        "last_seen": "2026-12-22T16:51:46.728957+00:00"
+        "last_seen": "2026-12-23T02:55:10.501925+00:00"
       },
       "bounty.claimed": {
         "count": 6,
@@ -8247,7 +8248,8 @@
     },
     "mx7fmjfk3kkr274gex3wf1patn8mn84m": {
       "first_detected_at": "2026-12-23T00:28:25.091340+00:00",
-      "last_known_status": "open",
+      "first_unlisted_at": "2026-12-23T02:55:10.503516+00:00",
+      "last_known_status": "not_in_open_list",
       "last_seen_open_at": "2026-12-23T00:28:25.091342+00:00",
       "version": 1,
       "versions": {
@@ -15826,16 +15828,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 21775,
-      "updated_at": "2026-12-23T02:35:09.871443+00:00"
+      "samples": 21808,
+      "updated_at": "2026-12-23T02:55:09.930828+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-23T02:35:20.132399+00:00",
   "last_check": "2026-12-23T02:35:20.149883+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T02:55:06.840443+00:00",
+    "last_checked_at": "2026-12-23T02:55:09.930830+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-22T12:13:15.696000+00:00"
+    "newest_created_at": "2026-12-22T12:13:15.696000+00:00",
+    "newest_posted_at": "2026-12-22T12:13:15.696000+00:00"
   },
   "market_observation_history": [
     {
@@ -17283,7 +17287,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-23T01:39:15.881081+00:00",
+      "checked_at": "2026-12-23T02:55:09.217145+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17424,7 +17428,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-23T01:39:16.057356+00:00",
+      "checked_at": "2026-12-23T02:55:09.552423+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
