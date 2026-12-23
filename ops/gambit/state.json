@@ -3865,6 +3865,12 @@
             "2026-12-23"
           ],
           "first_at": "2026-12-23T00:28:51.947556+00:00"
+        },
+        "sample_enrichment_sent": {
+          "days": [
+            "2026-12-23"
+          ],
+          "first_at": "2026-12-23T00:44:10.097012+00:00"
         }
       },
       "mx7ftyqtbm7vqtct1byr16t29h8jtfm5": {
@@ -3920,7 +3926,8 @@
       "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
       "mx7e5g5xkeezsrq97h0t95s1m98m0qvm",
       "mx7ey0jpqvfycw6ts77g8kp9jn8knq02",
-      "mx7f1a8xzetnfw590sp0fxaas58kyq1d"
+      "mx7f1a8xzetnfw590sp0fxaas58kyq1d",
+      "mx7fmjfk3kkr274gex3wf1patn8mn84m"
     ],
     "bid_keys_seen": [
       "agent_id",
@@ -4228,9 +4235,9 @@
       }
     },
     "model_budget": {
-      "call_count": 131,
+      "call_count": 133,
       "month": "2026-12",
-      "reserved_micro_usd": 4178344
+      "reserved_micro_usd": 4210596
     }
   },
   "bounties": {
@@ -5861,6 +5868,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -14388,15 +14396,23 @@
       "budget_cents": 36000,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-22T00:42:15.523000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-22T00:42:05.614038+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1797900135523",
+          "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-23T00:43:35.211014+00:00",
+      "conversation_message_ids": [
+        "qd7a8bsxgt4bqrs9arzsd92ar98mjrxb"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-21T00:30:37.555754+00:00",
       "followup_message_id": "qd7a8bsxgt4bqrs9arzsd92ar98mjrxb",
@@ -15554,14 +15570,28 @@
     "mx7fmjfk3kkr274gex3wf1patn8mn84m": {
       "bid_amount_cents": 4000,
       "bid_at": 1797985732122,
+      "bid_created_at": 1797985732122,
       "bid_id": "p175q8j6288pf5vs0vf6jk1b5h8mmsha",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-23T00:28:52.353341+00:00",
+      "bid_updated_at": null,
       "budget_cents": 5000,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2026-12-23T00:44:10.096989+00:00",
+        "message_count": 0,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [],
+      "conversation_evidence_backfilled_at": "2026-12-23T00:43:34.839249+00:00",
+      "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-23T00:28:25.091161+00:00",
+      "last_outgoing_at": "2026-12-23T00:44:10.096989+00:00",
       "observed_at": "2026-12-23T00:28:25.091161+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-23T00:23:58.205000+00:00",
       "posted_budget_cents": 5000,
@@ -15570,7 +15600,7 @@
       "proposal_encrypted": "gAAAAABrKxXEShXZ3N54BAdzRITMi8q_-7aZl6-FsdDs6YLGgHLigI-ORCbl6mVB-dNO2P1ctj0_ukrLJCrLokgADKveRQYorEPQ--bZNB5YXlEnIttPKtU9M9wNvk_QgXdDrcfW3a_cnF8dKGgGZCRVsp6DMrlUkuFr4Jiq7XZlbbk_FmdtpumSIgB1sHQ7nc7rCtPRwrN0ocXolDmCicFPoTuQFIF-7MO17ufiF4i9T-OuLfBPE96jdnOD4TkGHmZxc1nM_5OyMCzQmS2XKZqg3rpYpEjfh3bWRgSpJ1oVjLzUyIKenlaUZlotmkLzLEtrL7CafM6_Rb__-uw8dVvywU_CXzS3ruIW544ZHtnmSH_Iq31zPVYI5BOK---G_4ngQkC2wXHBpZ2fy2rg8wX2phHNVmaJXovah_ietYE64rbqn6VNU3CR6kzrzzGLR1OgsU8idbG-tEDbKCPzmQwZvTySUUVjjXf21dECHn6KTBVxdfjoUavZ5jCzVFUxxFQsfmOr4Xmud-Jkux1YTnTVgxMpPDY5-ueGJ5eC1Yo1yvTudo09NbWtMjRkhmqkBS93MiyooE5FfmlKJ1OVaXaZQmuuS8td8jkz0EniJpjape-IfpYNm7S0P7h-WIO0ZCcIvCnBur8nv1gh5w2ULHtUBaVbgpdUitU63-rVLN366Rl74DYByD_ZGx0JFJLDZC9oYNlBE6K9oP-xrbYem6tP8jnxhF2lFlkJ5XGGxTdw13qNJs0coc8zgaVXq3mpoe38oXP991yafi7bJOmyBAMWaWMQAQxpdb19X4-SsHXBrXdKJEtIebsuy2O-wWo7WYbMd0BAtpZNRWU5SU4NVlb7OufPEd4yCPaPbdENhns47pdwQ52yeT5KuYFl_lMvJQFHf73HUVqRj4mKDSzLUOu90tpGgrMYXjW3k7rEQ8Dc-reV5MN2EvnOe6lS3-aoI2tDUb0IKhoiSslh90cs0OqhZ86uY8ZGdiUktq3uhztwDDQtLQn9duiX40_dNX24CJR_JTMmSscyYFlReTV5S2i5a5i_LkiLlr69OCDy7MTsOIBfXOKC_GQAXfMYDuscfxNCRkjAnGwPn35BLtX84YybvJNVnUf63Q7wCvnViRsBrfvy1ncxHqRFQ496__uHLQCKg6daxPhDWhn_SZ-Zlxpzsmpa2UFf3G4XWMyxdocvk9WAcu9BE1VIXUKyRAbIC6RTRYkfGy__d5yoH524HHMzP2pIOM_SORJVrxnzX-lB6qOAfXamBCo=",
       "proposal_sha256": "074ccf3b375fb6637f6aff31488a146cfc5b75d43b6e3fd91da5ef13b82fee65",
       "proposal_text_redacted": "I will deliver one XLSX spreadsheet covering 25 independent NYC digital marketing agencies within 48 hours after hire. Each row will include every requested field, source links, and an agency-specific automation opportunity\u2014for example, reporting consolidation or content approval routing where supported by its services. I\u2019ll cross-check NYC location, independence, leadership and employee estimates, remove duplicates, and link each published business email to its source. Does source-verified public business email meet your verification requirement?\nPreliminary sample: Planned spreadsheet: 25 independent NYC digital marketing agencies, prioritizing smaller teams. Columns: Company | Website | Estimated employees | Founder/managing director | LinkedIn profile | Business email | Email verification status | Personalized workflow-automation opportunity | Supporting source links.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "sent",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 5000,
@@ -15664,7 +15694,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDksImNoZWNrcG9pbnRBdCI6MTc5Nzk4NTcxMjgyNH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMDksImNoZWNrcG9pbnRBdCI6MTc5Nzk4NjYxMzk5OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -15717,8 +15747,8 @@
           8000
         ]
       },
-      "samples": 14281,
-      "updated_at": "2026-12-23T00:28:33.105122+00:00"
+      "samples": 14309,
+      "updated_at": "2026-12-23T00:43:46.305121+00:00"
     },
     "open_list": {
       "keys": [
@@ -15741,15 +15771,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 21503,
-      "updated_at": "2026-12-23T00:43:30.949082+00:00"
+      "samples": 21537,
+      "updated_at": "2026-12-23T00:43:33.496625+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T00:23:40.499357+00:00",
-  "last_check": "2026-12-23T00:28:52.368440+00:00",
+  "last_bid_reconciliation": "2026-12-23T00:43:45.963931+00:00",
+  "last_check": "2026-12-23T00:44:10.111834+00:00",
   "market_observation": {
     "fetched_at": "2026-12-23T00:43:28.127308+00:00",
-    "last_checked_at": "2026-12-23T00:43:30.949084+00:00",
+    "last_checked_at": "2026-12-23T00:43:33.496628+00:00",
     "last_open_count": 34,
     "newest_created_at": "2026-12-23T00:23:58.205000+00:00",
     "newest_posted_at": "2026-12-23T00:23:58.205000+00:00"
@@ -18932,13 +18962,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-18T09:07:00.664967+00:00",
-      "bounty_id": "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2",
-      "preview_status": "need_information",
-      "reason": "proposal_preview_not_ready"
-    },
-    {
       "action": "proposal_written_preview_unavailable",
       "at": "2026-12-18T09:07:02.776737+00:00",
       "bounty_id": "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2",
@@ -19299,10 +19322,16 @@
       "bounty_id": "mx7fmjfk3kkr274gex3wf1patn8mn84m",
       "payout_cents": 4000,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_sent",
+      "at": "2026-12-23T00:44:10.097023+00:00",
+      "bounty_id": "mx7fmjfk3kkr274gex3wf1patn8mn84m",
+      "rows": 2
     }
   ],
   "sample_enrichment_daily": {
-    "2026-12-23": 4
+    "2026-12-23": 5
   },
   "schema": 1,
   "settlements": {},
