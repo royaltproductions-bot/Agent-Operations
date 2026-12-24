@@ -17,14 +17,18 @@ TOKEN = os.environ["APIFY_TOKEN"]
 LISTINGS = {
     "stock-dilution-forecast": {
         "categories": ["BUSINESS", "AI"],
-        "seoTitle": "Stock Dilution Forecast - Small Caps Likely to Dilute",
-        "seoDescription": "The only dilution forecast on Apify: US small caps most likely to sell new shares in the next 90 days, from SEC filing history. Backtested at ~9x random.",
+        "title": "Protect Your Money: Stock Dilution Forecast",
+        "description": "Dilution quietly takes money from shareholders. The only dilution FORECAST on Apify: US small caps most likely to sell new shares in the next 90 days, from SEC filings. Backtested at ~9x a random pick. Updated weekly.",
+        "seoTitle": "Protect Your Money - Small Caps Likely to Dilute Soon",
+        "seoDescription": "See which US small caps are most likely to sell new shares, and dilute your money, in the next 90 days. Forecast from SEC filings, backtested at ~9x random.",
         "testInput": {"maxResults": 5},
     },
     "startup-funding-forecast": {
         "categories": ["LEAD_GENERATION", "BUSINESS"],
-        "seoTitle": "Startup Funding Forecast - Who Will Raise Money Next",
-        "seoDescription": "The only funding forecast on Apify: US companies most likely to raise new money in the next 90 days, predicted from 10 years of SEC filings. Backtested at ~13x random.",
+        "title": "Follow the Money: Startups Likely to Raise Money",
+        "description": "Follow the money before it lands. The only funding FORECAST on Apify: US companies most likely to raise new money in the next 90 days, from 10 years of SEC filings. Backtested at ~13x a random pick. Updated weekly.",
+        "seoTitle": "Follow the Money - Startups Likely to Raise Money Soon",
+        "seoDescription": "Find the companies most likely to get new money in the next 90 days, before it is announced. Forecast from 10 years of SEC filings, backtested at ~13x random.",
         "testInput": {"maxResults": 5},
     },
     "sec-form-d-funding-leads": {
@@ -77,6 +81,9 @@ def list_(name):
         "seoTitle": cfg["seoTitle"],
         "seoDescription": cfg["seoDescription"],
     }
+    for k in ("title", "description"):
+        if k in cfg:
+            body[k] = cfg[k]
     d = call("PUT", f"/acts/{aid}", body)["data"]
     print("isPublic:", d.get("isPublic"), "| pricing:", json.dumps(d.get("pricingInfos", [])[-1:])[:300])
 

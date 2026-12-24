@@ -1,6 +1,8 @@
-# Stock Dilution Forecast: Small Caps Likely to Sell New Shares Soon
+# Protect Your Money: Small Caps Likely to Dilute Soon
 
 > **Free to try:** every Apify account gets $5 of free platform credit each month. At $0.15 per company, that covers about 33 picks a month at no cost to you. Just press Start.
+
+**Dilution is money quietly leaving your pocket.** When a small cap sells new shares, every share you own becomes a smaller slice, and the stock often drops on the news. This forecast flags the US small caps most likely to do it next, before the offering is filed.
 
 **Dilution trackers tell you a company already sold shares. This forecast tells you which ones are likely to do it next.**
 

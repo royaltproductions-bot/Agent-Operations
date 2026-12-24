@@ -1,6 +1,8 @@
-# Startup Funding Forecast: Companies Likely to Raise Money Soon
+# Follow the Money: Companies Likely to Raise Money Soon
 
 > **Free to try:** every Apify account gets $5 of free platform credit each month. At $0.20 per company, that covers about 25 picks a month at no cost to you. Just press Start.
+
+**Money moves on paper first.** A company that is about to take in new money is about to spend it: on software, agencies, hires and vendors. This forecast points you at the US companies most likely to get fresh money in the next 90 days, so you can be first in line instead of the hundredth email after the press release.
 
 **Every other funding tool tells you which companies already raised money. This one forecasts which companies will raise money next.**
 

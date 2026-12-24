@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "stock-dilution-forecast",
-  "title": "Stock Dilution Forecast - Small Caps Likely to Dilute",
-  "description": "The only dilution FORECAST on Apify: US small caps most likely to sell new shares in the next 90 days, predicted from SEC filing history. Backtested at ~9x a random pick. Updated weekly.",
+  "title": "Protect Your Money: Stock Dilution Forecast",
+  "description": "Dilution quietly takes money from shareholders. The only dilution FORECAST on Apify: US small caps most likely to sell new shares in the next 90 days, from SEC filings. Backtested at ~9x a random pick. Updated weekly.",
   "version": "1.0",
   "buildTag": "latest",
   "input": "./input_schema.json",
@@ -14,8 +14,33 @@
       "views": {
         "picks": {
           "title": "Dilution forecast",
-          "transformation": {"fields": ["rank", "company", "tickers", "dilutionProbability90d", "industry", "offeringsLast2Years", "monthsSinceLastOffering", "activeShelf", "why", "secFilings"]},
-          "display": {"component": "table", "properties": {"dilutionProbability90d": {"label": "90-day dilution probability", "format": "number"}, "secFilings": {"label": "SEC filings", "format": "link"}}}
+          "transformation": {
+            "fields": [
+              "rank",
+              "company",
+              "tickers",
+              "dilutionProbability90d",
+              "industry",
+              "offeringsLast2Years",
+              "monthsSinceLastOffering",
+              "activeShelf",
+              "why",
+              "secFilings"
+            ]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "dilutionProbability90d": {
+                "label": "90-day dilution probability",
+                "format": "number"
+              },
+              "secFilings": {
+                "label": "SEC filings",
+                "format": "link"
+              }
+            }
+          }
         }
       }
     }

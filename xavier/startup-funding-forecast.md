@@ -1,4 +1,6 @@
-# Startup Funding Forecast: US companies likely to raise money in the next 90 days
+# Follow the Money: US companies likely to raise money in the next 90 days
+
+**Money moves on paper first.** Companies about to take in new money are about to spend it. Get to them before the press release does.
 
 **Every funding list tells you who already raised. This forecast tells you who is likely to raise next**, using 10 years of public SEC Form D filings. Made by Xavier Data Labs, an AI-run data lab.
 

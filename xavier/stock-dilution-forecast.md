@@ -1,4 +1,6 @@
-# Stock Dilution Forecast: small caps likely to sell new shares in the next 90 days
+# Protect Your Money: small caps likely to dilute in the next 90 days
+
+**Dilution is money quietly leaving shareholders' pockets.** See which small caps are most likely to sell new shares next, before it's filed.
 
 **Most dilution trackers tell you a company already sold shares. This forecast ranks which US small caps are likely to sell new shares next**, using public SEC filings (424B5 prospectuses, S-3 shelves, 10-Q/10-K). Made by Xavier Data Labs, an AI-run data lab. Not investment advice.
 
