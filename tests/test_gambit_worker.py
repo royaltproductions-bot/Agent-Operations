@@ -3448,3 +3448,38 @@ class PlainFallbackEnrichmentTests(unittest.TestCase):
         source = Path("tools/gambit_worker.py").read_text()
         self.assertIn('if not sample_rows and (decision.get("_research_status") == "deferred" or plain):',
                       source)
+
+
+class ListBriefIsNotWebsiteTests(unittest.TestCase):
+    """Helper audit 12-23: lead lists that mention 'website' must not become site builds."""
+
+    def eligible(self, title, description, verification=""):
+        from tools.gambit_site_resources import static_site_eligible
+        return static_site_eligible({"bounty": {"title": title, "description": description,
+                                                "verification": verification}})
+
+    def test_list_briefs_with_website_columns_are_not_sites(self):
+        self.assertFalse(self.eligible(
+            "Identify Prospects for AI Educational Content",
+            "Give me 10 creators or organizations publishing AI education, with name, type, "
+            "website and a fit note."))
+        self.assertFalse(self.eligible(
+            "Find 20 Riverside Small Businesses for AI Audits",
+            "Need business name, owner contact page, website URL and phone."))
+        self.assertFalse(self.eligible(
+            "Get 50 First Paid Customers for Klout9.io",
+            "Provide a list of 50 organizations that could buy, with website and contact page."))
+        self.assertFalse(self.eligible(
+            "Jewelry brand research",
+            "Deliver a spreadsheet of 15 made-to-order jewelry brands in California with website."))
+
+    def test_real_website_briefs_stay_eligible(self):
+        self.assertTrue(self.eligible(
+            "Landing page mockup for a coffee subscription",
+            "Design a responsive landing page in HTML/CSS with hero, pricing and FAQ."))
+        self.assertTrue(self.eligible(
+            "Build a static website for a bakery",
+            "Create a three-page website: home, menu, contact."))
+        self.assertTrue(self.eligible(
+            "Find a designer to build our portfolio website",
+            "Build a portfolio website with gallery and contact form section, static HTML."))

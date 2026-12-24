@@ -63,6 +63,25 @@ def static_site_eligible(details: dict) -> bool:
             r"portfolio page|webpage mockup|web ?site|website|"
             r"web design|multi[- ]page)\b", joined):
         return False
+    # Helper audit 12-23: list/lead briefs often ask for each company's
+    # "website"; that is a column, not a site to build. A list title, or a
+    # "list of <entities>" brief, is never a website job unless the brief
+    # explicitly asks to build/design a site.
+    site_request = re.search(
+        r"\b(?:build|design|create|develop|redesign|code|make|produce)\b.{0,60}"
+        r"\b(?:web ?site|landing[- ]page|web ?page|static site|html page|portfolio page)\b",
+        joined)
+    list_title = re.search(
+        r"^(?:find|identify|source|list|get|compile|collect|gather|scrape|"
+        r"build (?:a |an )?(?:list|database|directory|spreadsheet)|"
+        r"create (?:a |an )?(?:list|database|directory|spreadsheet))\b", title)
+    list_brief = re.search(
+        r"\b(?:list|directory|database|spreadsheet|csv|roster|shortlist) of\b.{0,80}"
+        r"\b(?:companies|businesses|brands|firms|startups|agencies|prospects|leads|"
+        r"contacts|organi[sz]ations|investors|employers|openings|jobs|creators|"
+        r"suppliers|vendors|stores|shops|restaurants|clinics|schools)\b", joined)
+    if (list_title or list_brief) and not site_request:
+        return False
     if re.search(r"\b(?:backend|back.end|database|login|authentication|server.side|"
                  r"payments?|stripe|shopify|wordpress|user accounts?|api integration|"
                  r"production deployment)\b", joined):
