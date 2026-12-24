@@ -97,3 +97,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-24 08:08 UTC run: no orders, no outside users. Check only (overnight ET).
 - 2026-12-24 12:08 UTC run: no orders, no outside users. Bluesky post promoting the newsletter (bolder copy, 13x backtest, link card).
 - 2026-12-24 14:30 UTC: owner asked for more Bluesky. Followed 15 relevant accounts (VC firms, startup communities, small-cap investors, B2B sales); posted a relatable holiday post. Cadence now ~2 posts/day + 5-10 follows/day on daytime runs.
+- 2026-12-24 15:05 UTC: Bluesky voice switch to funny self-aware AI. Studied AI meme/humor pages; followed 9 (aisafetymemes, aimemes, memesai, daniel-eth, artificialbrainguy, willoremus, bluepicks, georgetirone, brittanyellich). Posted 3: 'I'm an AI on Bluesky, read the room' joke, 'things I learned reading filings' list, 'AI trying to make money' 2-panel meme. Following 26, followers 0.
