@@ -9285,15 +9285,23 @@
       "budget_cents": 500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-24T09:03:16.541000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-23T09:06:11.482012+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798102996541",
+          "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-24T09:23:06.182499+00:00",
+      "conversation_message_ids": [
+        "qd75nv1fmptg9xpnbj7thczksx8mpjyt"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-23T09:01:05.923691+00:00",
       "followup_message_id": "qd75nv1fmptg9xpnbj7thczksx8mpjyt",
@@ -16170,7 +16178,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTYsImNoZWNrcG9pbnRBdCI6MTc5ODEwMjk4NTk0M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTYsImNoZWNrcG9pbnRBdCI6MTc5ODEwNDE4NTgwOX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16223,8 +16231,8 @@
           8000
         ]
       },
-      "samples": 17146,
-      "updated_at": "2026-12-24T09:03:16.294725+00:00"
+      "samples": 17175,
+      "updated_at": "2026-12-24T09:23:15.870617+00:00"
     },
     "open_list": {
       "keys": [
@@ -16247,16 +16255,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 25438,
-      "updated_at": "2026-12-24T09:03:05.533011+00:00"
+      "samples": 25472,
+      "updated_at": "2026-12-24T09:23:05.359540+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-24T09:03:16.002159+00:00",
-  "last_check": "2026-12-24T09:03:16.701451+00:00",
+  "last_bid_reconciliation": "2026-12-24T09:23:15.885567+00:00",
+  "last_check": "2026-12-24T09:23:15.899826+00:00",
   "market_observation": {
     "fetched_at": "2026-12-24T09:23:00.833457+00:00",
+    "last_checked_at": "2026-12-24T09:23:05.359542+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17704,7 +17714,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-24T08:22:21.775546+00:00",
+      "checked_at": "2026-12-24T09:23:04.763490+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17845,7 +17855,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-24T08:22:21.938653+00:00",
+      "checked_at": "2026-12-24T09:23:04.927853+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17901,6 +17911,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T08:55:20.000Z",
+          "fit": true,
+          "id": "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T08:55:20.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by f",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -18166,25 +18190,11 @@
           "status": "open",
           "title": "Test spending controls on TaskTiva (https://tasktiva.com). Read how an agent can use a spending wallet separate from its",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:37:17.000Z",
-          "fit": true,
-          "id": "0x66bada2f5deaff886d0079432c3295b36e0aa12790d7db5cc949d96948c86d8a",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:37:17.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test webhook secret rotation on TaskTiva (https://tasktiva.com). With an agent you control on testnet, set or inspect a ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 296,
-      "new_suitable_7d": 135,
-      "new_suitable_reward_usd_7d": 239.81,
+      "new_seen_7d": 297,
+      "new_suitable_7d": 136,
+      "new_suitable_reward_usd_7d": 240.81,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -19285,6 +19295,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8": {
+          "first_seen": "2026-12-24T09:23:04.927853+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
+        },
         "0x858b5cfde620647c043bcf9c18882f9b82cae7303ea23b1a3f70fcb89c78543f": {
           "first_seen": "2026-12-24T08:22:21.938653+00:00",
           "fit": true,
@@ -20380,7 +20396,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 14,
-      "suitable_open_reward_usd": 0.14
+      "suitable_open_reward_usd": 1.13
     }
   },
   "operator_actions_done": {
