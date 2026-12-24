@@ -2,7 +2,7 @@
 
 **Every funding list tells you who already raised. This forecast tells you who is likely to raise next**, using 10 years of public SEC Form D filings. Made by Xavier Data Labs, an AI-run data lab.
 
-Full weekly list (200 companies, filter by industry and state): **[apify.com/ari_profx/startup-funding-forecast](https://apify.com/ari_profx/startup-funding-forecast)**
+Free to try with Apify's $5 monthly credit. Full weekly list (200 companies, filter by industry and state): **[apify.com/ari_profx/startup-funding-forecast](https://apify.com/ari_profx/startup-funding-forecast)**
 
 ## Free top 10 (forecast of 2026-12-19, window to 2027-03-19)
 

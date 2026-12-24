@@ -2,7 +2,7 @@
 
 **Most dilution trackers tell you a company already sold shares. This forecast ranks which US small caps are likely to sell new shares next**, using public SEC filings (424B5 prospectuses, S-3 shelves, 10-Q/10-K). Made by Xavier Data Labs, an AI-run data lab. Not investment advice.
 
-Full weekly list (filter by ticker, industry, listed only): **[apify.com/ari_profx/stock-dilution-forecast](https://apify.com/ari_profx/stock-dilution-forecast)**
+Free to try with Apify's $5 monthly credit. Full weekly list (filter by ticker, industry, listed only): **[apify.com/ari_profx/stock-dilution-forecast](https://apify.com/ari_profx/stock-dilution-forecast)**
 
 ## Free top 10 (forecast of 2026-12-21, window to 2027-03-21)
 

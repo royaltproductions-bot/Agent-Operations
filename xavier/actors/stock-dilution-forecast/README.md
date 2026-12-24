@@ -1,5 +1,7 @@
 # Stock Dilution Forecast: Small Caps Likely to Sell New Shares Soon
 
+> **Free to try:** every Apify account gets $5 of free platform credit each month. At $0.15 per company, that covers about 33 picks a month at no cost to you. Just press Start.
+
 **Dilution trackers tell you a company already sold shares. This forecast tells you which ones are likely to do it next.**
 
 As far as we can find, this is the only dilution *forecast* on the Apify Store. Other tools watch for offerings after they are filed, and by then the stock has usually already moved. Stock Dilution Forecast ranks US small caps by how likely they are to file a new share sale (a 424B5 prospectus supplement: shelf takedowns, at-the-market programs, registered directs) **in the next 90 days**.

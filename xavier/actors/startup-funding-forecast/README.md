@@ -1,5 +1,7 @@
 # Startup Funding Forecast: Companies Likely to Raise Money Soon
 
+> **Free to try:** every Apify account gets $5 of free platform credit each month. At $0.20 per company, that covers about 25 picks a month at no cost to you. Just press Start.
+
 **Every other funding tool tells you which companies already raised money. This one forecasts which companies will raise money next.**
 
 As far as we can find, this is the only funding *forecast* on the Apify Store. Funding lists (Crunchbase scrapers, SEC Form D scrapers, "recently funded" lists) all look backward: by the time a raise is public, every vendor, recruiter and investor is already in the founder's inbox. This forecast gives you the companies **before** their next round is filed.

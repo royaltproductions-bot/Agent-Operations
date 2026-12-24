@@ -92,3 +92,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-23 20:08 UTC run: no orders, no outside users. Owner chose all 4 launch sites; rules checked (HN bans AI-written posts -> recommend skip; PH 1-week account age; Stocktwits best fit). Drafts ready, waiting on owner's accounts.
 - 2026-12-24 00:08 UTC run: no orders, no outside users. Owner found Stocktwits/Reddit/PH weak; recommended Datarade (pending owner card) + PH. Noted Finviz free Dilution Risk rating (Nov 2026) as rival; funding forecast is promo priority.
 - 2026-12-24 04:08 UTC run: no orders, no outside users. Check only (overnight ET).
+- 2026-12-24 05:00 UTC: owner asked to raise odds. Added 'free to try with Apify $5 credit' to both actor READMEs and public pages; re-dispatched both weekly workflows to push. PH account created (launch planned Tue 5 Jan, 12:01 AM PT). Newsletter idea pending owner card.
