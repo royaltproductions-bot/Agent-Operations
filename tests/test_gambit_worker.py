@@ -3483,3 +3483,26 @@ class ListBriefIsNotWebsiteTests(unittest.TestCase):
         self.assertTrue(self.eligible(
             "Find a designer to build our portfolio website",
             "Build a portfolio website with gallery and contact form section, static HTML."))
+
+
+class SamplesMissingWrittenPreviewTests(unittest.TestCase):
+    """Helper audit 12-23 #3: a list bid whose samples are missing names the buyer's fields."""
+
+    def branch(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        start = source.index('reason="proposal_samples_missing")')
+        return source, source[start:source.index("if not plain and static_site_eligible", start)]
+
+    def test_samples_missing_branch_tries_written_preview(self):
+        _, branch = self.branch()
+        self.assertIn("proposal_written_preview(details, messages, why)", branch)
+        self.assertIn('"\\nPreliminary written preview: " + written', branch)
+        self.assertIn("len(bid_note) + len(line) > 2000", branch)
+        self.assertIn("samples_missing_previewed = True", branch)
+
+    def test_previewed_bid_is_not_counted_as_plain_but_keeps_enrichment(self):
+        source, _ = self.branch()
+        self.assertIn('if plain and not samples_missing_previewed:\n'
+                      '                note(state, "proposal_plain_sent", bounty_id)', source)
+        self.assertIn('if not sample_rows and (decision.get("_research_status") == "deferred" or plain):',
+                      source)

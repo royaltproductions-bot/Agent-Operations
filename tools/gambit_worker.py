@@ -2757,6 +2757,7 @@ def handle_open(item, state):
                 cached_proposal(previous, {"decision": "bid", "note": bid_note,
                     "payout_cents": payout, "_requires_web": decision.get("_requires_web", False)})
             plain = bool(decision.get("_plain_fallback"))
+            samples_missing_previewed = False
             sample_rows = [] if plain else decision.get("_sample_rows") or []
             if not plain and decision.get("_requires_web") and len(sample_rows) < 2:
                 plain = True
@@ -2764,6 +2765,21 @@ def handle_open(item, state):
                 sample_rows = []
                 note(state, "proposal_sample_fallback", bounty_id,
                      reason="proposal_samples_missing")
+                # Helper audit 12-23 #3: name the buyer's requested fields (brief
+                # facts only) instead of sending generic text. The bid stays a
+                # plain fallback so later sample enrichment is still queued.
+                why = {}
+                written = proposal_written_preview(details, messages, why)
+                line = "\nPreliminary written preview: " + written if written else ""
+                if written and len(bid_note) + len(line) > 2000:
+                    written, why["reason"] = "", "note_over_length"
+                if written:
+                    bid_note += line
+                    samples_missing_previewed = True
+                    note(state, "proposal_written_preview_sent", bounty_id)
+                else:
+                    note(state, "proposal_written_preview_unavailable", bounty_id,
+                         reason=why.get("reason") or "unknown")
             if not plain and static_site_eligible(details) and website_capable():
                 preview = produce_website(details, messages, sources=sources)
                 if preview.get("status") != "ready":
@@ -2837,7 +2853,7 @@ def handle_open(item, state):
                 # non-list briefs before any research or model call.
                 record["sample_enrichment"] = "pending"
             action = "bid_active"
-            if plain:
+            if plain and not samples_missing_previewed:
                 note(state, "proposal_plain_sent", bounty_id)
             note(state, "bid_sent", bounty_id, payout_cents=payout, version=version)
     elif action == "claim" and current.get("flow") == "claim":
