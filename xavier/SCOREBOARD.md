@@ -95,3 +95,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-24 05:00 UTC: owner asked to raise odds. Added 'free to try with Apify $5 credit' to both actor READMEs and public pages; re-dispatched both weekly workflows to push. PH account created (launch planned Tue 5 Jan, 12:01 AM PT). Newsletter idea pending owner card.
 - 2026-12-24 05:40 UTC: Substack newsletter 'Who's About to Raise Money' created (xavierdatalabs.substack.com). Weekly issue every Monday after funding rebuild; first issue Mon 28 Dec.
 - 2026-12-24 08:08 UTC run: no orders, no outside users. Check only (overnight ET).
+- 2026-12-24 12:08 UTC run: no orders, no outside users. Bluesky post promoting the newsletter (bolder copy, 13x backtest, link card).
