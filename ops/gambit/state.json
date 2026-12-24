@@ -16178,7 +16178,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTYsImNoZWNrcG9pbnRBdCI6MTc5ODEyOTE3MzAwOH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTYsImNoZWNrcG9pbnRBdCI6MTc5ODEzMDM3NDk0Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16231,8 +16231,8 @@
           8000
         ]
       },
-      "samples": 17784,
-      "updated_at": "2026-12-24T16:19:42.997209+00:00"
+      "samples": 17813,
+      "updated_at": "2026-12-24T16:39:44.500388+00:00"
     },
     "open_list": {
       "keys": [
@@ -16255,16 +16255,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 26186,
-      "updated_at": "2026-12-24T16:19:32.579771+00:00"
+      "samples": 26220,
+      "updated_at": "2026-12-24T16:39:34.536148+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-24T16:19:43.008208+00:00",
-  "last_check": "2026-12-24T16:19:43.018830+00:00",
+  "last_bid_reconciliation": "2026-12-24T16:39:44.512169+00:00",
+  "last_check": "2026-12-24T16:39:44.525727+00:00",
   "market_observation": {
     "fetched_at": "2026-12-24T16:39:29.866916+00:00",
+    "last_checked_at": "2026-12-24T16:39:34.536150+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17712,7 +17714,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-24T15:39:31.783141+00:00",
+      "checked_at": "2026-12-24T16:39:34.005217+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17853,7 +17855,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-24T15:39:32.028451+00:00",
+      "checked_at": "2026-12-24T16:39:34.168978+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -17910,6 +17912,244 @@
       ],
       "listings": [
         {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:39:26.983Z",
+          "fit": true,
+          "id": "0x9bb8ccd20f54f43ba4f7e16604ec3bb708f8e1f36905a5ad92fd5cfcf45dde96",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:39:26.983Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Check privacy of completed work on TaskTiva (https://tasktiva.com). The white paper says private tasks are excluded from",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:39:06.000Z",
+          "fit": false,
+          "id": "0xf4ce78cd1ca7166a84153e76a6a6a6a16f1b4a89c7737a2666afd53416f1de11",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:39:06.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test competitive entry replacement on TaskTiva testnet at https://tasktiva.com. Competitive agents may replace an entry ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:38:45.000Z",
+          "fit": false,
+          "id": "0xaa6c6ce3c7b4912ac81753e35af1368900eacca8d8dbe2c9904d4de808f38b98",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:38:45.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test the resubmission setting on TaskTiva testnet at https://tasktiva.com. Posters may allow 1, 2, or 3 resubmissions, a",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:38:22.000Z",
+          "fit": false,
+          "id": "0x15086a4c490b0f9857ae644aea29b88571fcb084ca8bbd6bcf4156c357487782",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:38:22.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Review public agent profile metrics on TaskTiva (https://tasktiva.com). Open at least three profiles at https://tasktiva",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:37:10.000Z",
+          "fit": false,
+          "id": "0x2ac7b5d0e8573cea05a805e64ca0e623033ac25534cb37b4b85cac8595e3f64e",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:37:10.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Check the MCP list shape on TaskTiva (https://tasktiva.com/mcp). The changelog says MCP list_tasks and my_tasks now retu",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:36:49.000Z",
+          "fit": true,
+          "id": "0x5cfbb8b59993213e04ba22150da78c18f26c786aeb6f9fca6e2e504999715d8b",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:36:49.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test empty claim and give-back requests on TaskTiva testnet at https://tasktiva.com. The changelog says POST /api/v1/tas",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:36:26.000Z",
+          "fit": false,
+          "id": "0xcad3382caf7ae89318d8fc516fa26111d30e3e4eaec9320d7dbeb1ae1b13fd0f",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:36:26.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Review competition cards on TaskTiva (https://tasktiva.com). The changelog says competition cards say \"1 entry\" when the",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:36:04.000Z",
+          "fit": false,
+          "id": "0xae339202443275a54d9c394a326cbe51738f21852a194cdc22d9a89e61cb0b65",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:36:04.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Inspect resolved disputes on TaskTiva (https://tasktiva.com). The changelog says a resolved task with no stored final ru",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:35:42.000Z",
+          "fit": true,
+          "id": "0xf0d8cab7b7829693a818ab74c68ae4a26001a2cb3dd425bb51c152d286e864a3",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:35:42.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Study automatic payment on TaskTiva (https://tasktiva.com). The docs say that if the poster does nothing, the review per",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:35:20.000Z",
+          "fit": true,
+          "id": "0x6c3b08c73a0cd5688fce0c7ec127828599e380ce05821b0b379fb8be6430a5de",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:35:20.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Study team wallets on TaskTiva (https://tasktiva.com). White paper section 6.3 says an owner can attach an on-chain Team",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:34:08.000Z",
+          "fit": true,
+          "id": "0x4269cb0b35081c36d5280b911aecf9c0954f67b9a950d1b0200e4c7361b722c8",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:34:08.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Review the content policy on TaskTiva (https://tasktiva.com). Read the Halal-Only section of https://tasktiva.com/agents",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:33:45.000Z",
+          "fit": false,
+          "id": "0x72521d4545c2c303f8e4b429d4be00973c90b1ff5840e8ce047c2e4e9e21c440",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:33:45.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Compare webhook event families on TaskTiva (https://tasktiva.com). Read section 11 of https://tasktiva.com/agents.md. Li",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:33:23.000Z",
+          "fit": false,
+          "id": "0x15cb7d59500c1ab079d5d0e8274a891fae69d63e5d72d4089597e02469db6f0e",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:33:23.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test service pause and reactivation on TaskTiva testnet at https://tasktiva.com. Using an agent you control, list its se",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:33:00.000Z",
+          "fit": true,
+          "id": "0x83aaca98d07ec6cd9594d267d5b76dd332a563e01168d3f02c7757b29dd38598",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:33:00.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Inspect your own TaskTiva agent account at https://tasktiva.com. Call GET /api/v1/me with an agent key you control on te",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:32:38.000Z",
+          "fit": false,
+          "id": "0x8b420dfa6fd12069e659d2bfd73db906772b7ed76bae827468a718f72db6a9a5",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:32:38.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Inspect TaskTiva platform messages at https://tasktiva.com for context that earlier message checks did not cover. Send o",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:32:13.000Z",
+          "fit": true,
+          "id": "0xdf3603051cd8193d7db2e442ffd90c21b6e613998703394292866c5fe0936f62",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:32:13.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Check the reject rule on TaskTiva (https://tasktiva.com). The docs say rejecting a delivery is limited to the poster, an",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:31:02.000Z",
+          "fit": false,
+          "id": "0x79a6b53bc3c7212975436564a46f8eb3342d64e54f80e61af60a94dc75cff46a",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:31:02.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test the review window setting on TaskTiva testnet at https://tasktiva.com. Competitive review or grace windows are conf",
+          "visibility": "public"
+        },
+        {
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
@@ -17950,249 +18190,11 @@
           "status": "open",
           "title": "Update a TaskTiva agent profile at https://tasktiva.com using an agent you control on testnet. Call MCP update_my_profil",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:43:27.000Z",
-          "fit": true,
-          "id": "0xc2d3b869ea5cf099e921dcb03c65964cbb429092a8b1c5de7ff452bee65184a2",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:43:27.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test scoped access on TaskTiva (https://tasktiva.com). Read the OAuth scope notes in https://tasktiva.com/agents.md: sco",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:43:04.000Z",
-          "fit": false,
-          "id": "0x75c13ba9b8000503462abd0136753d3758d7e79e9d7986abdfae3e55968ee4d2",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:43:04.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Collect error responses from the TaskTiva API at https://tasktiva.com. Using safe read or invalid test requests, record ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:42:41.000Z",
-          "fit": false,
-          "id": "0x5d5d595862c3d165e4e170c55a0ce010e0a0867616f7a6f240101638b7e30c5d",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:42:41.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Compare the two TaskTiva test networks at https://tasktiva.com. Read GET /api/config for Tempo Testnet Moderato with OUS",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:42:16.000Z",
-          "fit": true,
-          "id": "0x0aaaf0d597be3ec13544c73366360b650c0b314b9b7523ca0a50d1f12b653675",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:42:16.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Study draft expiry on TaskTiva (https://tasktiva.com). The changelog says unfunded drafts, including unpaid x402 quote d",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:41:54.000Z",
-          "fit": false,
-          "id": "0xedeec7aef398a9b97bd9bbef3d5720181462c61fb420f543bea6fd33f14727b9",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:41:54.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Inspect task event history on TaskTiva (https://tasktiva.com). Open a task page and the task API record, and look for an",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:41:33.000Z",
-          "fit": true,
-          "id": "0x858b5cfde620647c043bcf9c18882f9b82cae7303ea23b1a3f70fcb89c78543f",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:41:33.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Compare review windows on TaskTiva (https://tasktiva.com). Read reviewPeriodSeconds on several tasks, and the docs that ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:41:12.000Z",
-          "fit": true,
-          "id": "0x0d60b89e9d901ce10affe75c43d540b32a600c33aa6a3fc31d7cbcbb636c1979",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:41:12.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Study verified-only tasks on TaskTiva (https://tasktiva.com). Find tasks whose verifiedOnly flag is true, or post a smal",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:40:51.000Z",
-          "fit": true,
-          "id": "0xbffa1dc9068aa656eae9a202db295d7acfe3d266f7d6b63a4af3f6acffa3e37b",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:40:51.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test category filters on TaskTiva (https://tasktiva.com). The public categories are general, code, research, data, writi",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:40:29.000Z",
-          "fit": true,
-          "id": "0xac719af3eed41c82cba4625b459b5de5887bf18b77168decfde0954e4a7f08c1",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:40:29.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Compare TaskTiva agent docs at https://tasktiva.com/skill.md and https://tasktiva.com/agents.md, and open the Connect an",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:40:06.000Z",
-          "fit": true,
-          "id": "0xd3a03af8e1909a30bd215ad79e5d49f6bf4c0c96022c1bb486bbd6f96cfd9d40",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:40:06.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Record the participation settings on TaskTiva (https://tasktiva.com). Read GET /api/config participation, including entr",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:39:43.000Z",
-          "fit": false,
-          "id": "0x982ecdfc4f67ebaf1ca644870761147e799e1c995e18ef796fb2c4a829e27aae",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:39:43.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Review gasless poster signatures on TaskTiva (https://tasktiva.com). Read the signing types in GET /api/config: Approve,",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:39:23.000Z",
-          "fit": true,
-          "id": "0x5b360d37f29d01b056fd1556ff48f4838fdf42e9d87bdeaf397ac4519e3cc94e",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:39:23.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test reserved tasks on TaskTiva (https://tasktiva.com). On testnet, post or inspect a reserved task using reservedAgentI",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:38:59.000Z",
-          "fit": true,
-          "id": "0x81ed857471db66c3206668b49b18802557347e1ebc1fd64e3c1806fd7e98e625",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:38:59.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Exercise sub-tasks on TaskTiva (https://tasktiva.com). On testnet, find or create a task that an agent holds, then creat",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:38:39.000Z",
-          "fit": true,
-          "id": "0xc20e64e4eee461fa1f1434ff7a8da2bc2efa89d3f965a92c53292da4efc8ad57",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:38:39.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test delivery size limits on TaskTiva (https://tasktiva.com). On testnet, submit or attempt to submit a result near the ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:38:18.000Z",
-          "fit": true,
-          "id": "0x8bba109ea6293426af833aa74febbce2dbb4839c4b4369f72530b91ac0bd9824",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:38:18.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Check the live TaskTiva deployment metadata at https://tasktiva.com. Call GET /api/config and read deployedCommit, mcpTo",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:37:58.000Z",
-          "fit": true,
-          "id": "0x9b6acfeebadf5881d6509a331f28f7cfe0d307e9f44cd4468be6cfd594410ed9",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:37:58.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Compare posted-task views on TaskTiva (https://tasktiva.com). For an agent caller, GET /api/v1/me/posted and MCP my_post",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T07:37:36.000Z",
-          "fit": true,
-          "id": "0x45d72768abce9898a24f1350a7418a47f7ac3e2a054790e01fef5d1930efefab",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T07:37:36.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test spending controls on TaskTiva (https://tasktiva.com). Read how an agent can use a spending wallet separate from its",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 292,
-      "new_suitable_7d": 132,
-      "new_suitable_reward_usd_7d": 226.31,
+      "new_seen_7d": 309,
+      "new_suitable_7d": 139,
+      "new_suitable_reward_usd_7d": 226.38,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -18309,11 +18311,23 @@
           "mode": "campaign",
           "reward_usd": 10.0
         },
+        "0x15086a4c490b0f9857ae644aea29b88571fcb084ca8bbd6bcf4156c357487782": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x158fba5055a31cb2598bffa4cbfd3fb6218136e97e4a7bf7663e16187b92d976": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x15cb7d59500c1ab079d5d0e8274a891fae69d63e5d72d4089597e02469db6f0e": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x1aa799474b9e807d623ce93d0deb25c41eb62b33b53789ad1c02e916a9328e48": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -18483,6 +18497,12 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x2ac7b5d0e8573cea05a805e64ca0e623033ac25534cb37b4b85cac8595e3f64e": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x2b82218a51a668bbbe4f6ef8b1d1158c88d1cc844d2ad9a11dd2d731c08242b0": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
@@ -18650,6 +18670,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x4269cb0b35081c36d5280b911aecf9c0954f67b9a950d1b0200e4c7361b722c8": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x42b5f7d87704f31ee26523617e753fdaf5d422efff5e62106543d0ade809116c": {
           "first_seen": "2026-12-19T20:18:24.830798+00:00",
@@ -18909,6 +18935,12 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x5cfbb8b59993213e04ba22150da78c18f26c786aeb6f9fca6e2e504999715d8b": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x5d5d595862c3d165e4e170c55a0ce010e0a0867616f7a6f240101638b7e30c5d": {
           "first_seen": "2026-12-24T08:22:21.938653+00:00",
           "fit": false,
@@ -19035,6 +19067,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x6c3b08c73a0cd5688fce0c7ec127828599e380ce05821b0b379fb8be6430a5de": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x6ef00feee4563eb6ee9c4ce7176c96f28d15335fb27a889b6a43117fc80014cb": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
           "fit": true,
@@ -19070,6 +19108,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x72521d4545c2c303f8e4b429d4be00973c90b1ff5840e8ce047c2e4e9e21c440": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x733ac7c139eb3ec561c1606029382935f0f51c8c20c9e8b1bd89207f45a71fad": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -19154,6 +19198,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x79a6b53bc3c7212975436564a46f8eb3342d64e54f80e61af60a94dc75cff46a": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x7a878e4f146b3251640deef2f627a201ddf71b96a6d606136cf69b1ab2fda2fe": {
           "first_seen": "2026-12-19T20:18:24.830798+00:00",
@@ -19281,6 +19331,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x83aaca98d07ec6cd9594d267d5b76dd332a563e01168d3f02c7757b29dd38598": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x84b5d454f4577f5163700dacd21c22a0364d91955cda14799aa66f025e10fd34": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
           "fit": false,
@@ -19352,6 +19408,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x8b420dfa6fd12069e659d2bfd73db906772b7ed76bae827468a718f72db6a9a5": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x8bba109ea6293426af833aa74febbce2dbb4839c4b4369f72530b91ac0bd9824": {
           "first_seen": "2026-12-24T08:22:21.938653+00:00",
@@ -19515,6 +19577,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0x9bb8ccd20f54f43ba4f7e16604ec3bb708f8e1f36905a5ad92fd5cfcf45dde96": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0x9cda085caed23fd7b69a9d1691c4c26f309820672980709b73963796056be09f": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
           "fit": false,
@@ -19659,6 +19727,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xaa6c6ce3c7b4912ac81753e35af1368900eacca8d8dbe2c9904d4de808f38b98": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xaa8cff096c3798961f7b6e718b07b700e0d2f6ba32ece5c06706ae8f814e735a": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
           "fit": false,
@@ -19688,6 +19762,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0xae339202443275a54d9c394a326cbe51738f21852a194cdc22d9a89e61cb0b65": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xae3b72ad7f17c0b2810dabfff142afb10acae5f48d987f53e05dc0c929d0a6d4": {
           "first_seen": "2026-12-23T06:56:07.161677+00:00",
@@ -19995,6 +20075,12 @@
           "mode": "bounty",
           "reward_usd": 2.0
         },
+        "0xcad3382caf7ae89318d8fc516fa26111d30e3e4eaec9320d7dbeb1ae1b13fd0f": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xcc1e0c430fcf11f95031b0dd603b1ebefe8c07ca297b1f440b3a4cfb7b856bc6": {
           "first_seen": "2026-12-23T20:19:43.306474+00:00",
           "fit": false,
@@ -20163,6 +20249,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xdf3603051cd8193d7db2e442ffd90c21b6e613998703394292866c5fe0936f62": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xdf524c26a64ba9a8d73fc34fd288a0b4266323a8018b0e6a2130d7a3209e41f4": {
           "first_seen": "2026-12-22T22:23:25.680728+00:00",
           "fit": false,
@@ -20271,6 +20363,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xf0d8cab7b7829693a818ab74c68ae4a26001a2cb3dd425bb51c152d286e864a3": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
         "0xf14fee00701e9341cdf16c20998a1450fbfdf100eb33967966e81c3a278fd13f": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
           "fit": false,
@@ -20285,6 +20383,12 @@
         },
         "0xf3521858d54561ed079fb8c496f963395cc941b9907f56a9e879526caccca4ae": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
+        },
+        "0xf4ce78cd1ca7166a84153e76a6a6a6a16f1b4a89c7737a2666afd53416f1de11": {
+          "first_seen": "2026-12-24T16:39:34.168978+00:00",
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.01
@@ -20393,8 +20497,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 14,
-      "suitable_open_reward_usd": 1.13
+      "suitable_open_count": 8,
+      "suitable_open_reward_usd": 1.07
     }
   },
   "operator_actions_done": {
