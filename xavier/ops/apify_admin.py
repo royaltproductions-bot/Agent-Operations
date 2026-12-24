@@ -25,10 +25,10 @@ LISTINGS = {
     },
     "startup-funding-forecast": {
         "categories": ["LEAD_GENERATION", "BUSINESS"],
-        "title": "Follow the Money: Startups Likely to Raise Money",
-        "description": "Follow the money before it lands. The only funding FORECAST on Apify: US companies most likely to raise new money in the next 90 days, from 10 years of SEC filings. Backtested at ~13x a random pick. Updated weekly.",
-        "seoTitle": "Follow the Money - Startups Likely to Raise Money Soon",
-        "seoDescription": "Find the companies most likely to get new money in the next 90 days, before it is announced. Forecast from 10 years of SEC filings, backtested at ~13x random.",
+        "title": "Follow the Money: Next Startups to Get Funding",
+        "description": "Follow the money before it lands. The only funding FORECAST on Apify: US companies most likely to get new funding in the next 90 days, from 10 years of SEC filings. Backtested at ~13x a random pick. Updated weekly.",
+        "seoTitle": "Follow the Money - Startups Likely to Get Funding Next",
+        "seoDescription": "Find the companies most likely to get new funding in the next 90 days, before it is announced. Forecast from 10 years of SEC filings, backtested at ~13x random.",
         "testInput": {"maxResults": 5},
     },
     "sec-form-d-funding-leads": {
