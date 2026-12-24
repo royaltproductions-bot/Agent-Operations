@@ -424,6 +424,13 @@
             "2026-12-23"
           ],
           "first_at": "2026-12-23T09:01:31.484286+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-24"
+          ],
+          "first_at": "2026-12-24T00:00:49.448014+00:00",
+          "reason": "not_list_brief"
         }
       },
       "mx71kmnjb2kh1wr75420taw3x18jhs2p": {
@@ -889,6 +896,13 @@
           ],
           "first_at": "2026-12-23T02:16:04.124999+00:00",
           "reason": "proposal_samples_missing"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-24"
+          ],
+          "first_at": "2026-12-24T00:01:20.115585+00:00",
+          "reason": "insufficient_rows"
         }
       },
       "mx72yefktmvhapahq80ktyrnp58m7t0m": {
@@ -4348,9 +4362,9 @@
       }
     },
     "model_budget": {
-      "call_count": 147,
+      "call_count": 149,
       "month": "2026-12",
-      "reserved_micro_usd": 4763422
+      "reserved_micro_usd": 4794114
     }
   },
   "bounties": {
@@ -4518,6 +4532,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -4698,6 +4713,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -9269,7 +9285,7 @@
       "proposal_encrypted": "gAAAAABrK43rvJE6BuaKLq0C0sHafX2fyeZ1zZ3T-U-Nii3B29CAul4BtH_1-EcgJBfGMppdwAlHiJA0cJRM0-iuEGQkN3hZp_fyk3g5StY2JcM2ltCwnleht5SyvOffbPzteDQAXeu7-lgXsHruuU2cYyI9ai_Wg0h1fK9PaCtJSXYDOITdioNrEIuqCh-xzb5VB5SSyAEf6Ex1fex6eXioUqw-sVnJhgQ0i9G7Uh279O41PSq8XnIsPzM8LENa6-vjvpFDjgTQC8-0C7jLE2aTuxsNjLqjPiqmVBAs30Er-DmcsNs3WhA2DrBzQERh5Y_8Sy7mIfztz76JGub7qYSblHb_INfdu0C5fs8my55LTEk8Rg_WQISyXOjh2zZfxfUe5ocCScQacY73s_ZatE0RLlZvjFI94MwrVagVT2gIldN5BPB6yQEndmvX-A9tQpFFhr8qfldSM10JmGr5tASaRsRqyB0b7mV2JmT5g1wfw2EhvMc82b7svc6jxqSlG7RrFaZRjxhPQpGZMnN2iBX-e0QRruH0kIw38hoz8-8udIAcNB1en2GOJLFBaBR4xAc2hr1kcX5eSLcuKYM3bxomPLWmPTjIDPvPLdIG3h-NbzkMHV4Mxjvef-U95d9U43KZkBgcnz0bxvSl08PsseoiZLqp8WE739-GH7ATzmh3VaEOqAdikQEGffcwb-4xWpdh3t05dmNqCT7gYMvzBKxq9i_R7xrqU9TS5ryrCph8VKwYCEPQdRrjz6-xSRGyHNIzqjnjoRnXL9IHkD_wb2LRHWHdLrzDRiq4grLMWB3Gb6nSIn44dMewCrgrfFPO5sKekNN-4MJt32Fr1QHiPTQD94Ygiy1WNBPmxyVLMPkUukNT5GatcsmlW9MBvxj_iAMwFwd3-7eFvv97orEazOWs6zs4wohVYbNh31Yn0PZxdckGEDfugTFdB2bQxBLiJEwgV37kpdmp0x9PpkHFwFe14McfBxB5PkxqlpF5IKi93IRy76gscyd0lf2pka6bJY85dngi1gHndljz7DgvGThj0V0Ht8HzfW1oiT0PhFUYN2qrJjch16VNsHKZQAwdluSM-f643L5XwoydlbPTnzbBkPrPo63pyvAf4KBX0cbiyjSo4Cfk7_MKzkHFbCfIpjTWlGXAT6bgZlhEgWbEGW0F9HwbVrz8q3h1q75IUnRyyi67gjhXYk6TjLfurzg2Poxgm9YeMsjcSHso7TXvoavTixhbDv_QwA==",
       "proposal_sha256": "424bba796dd66070d5ff34189c59ed7fe9ed0123565007116972e72e224947bf",
       "proposal_text_redacted": "I will create a five-slide editable PPTX comparing 20 leading Indian loan providers\u2014not a lead list\u2014within three hours after hire. The deck will cover provider selection, comparable scale metrics, business models, customer acquisition/distribution (GTM), and strategic findings through compact matrices and charts. All 20 providers will appear in the comparison, with source footnotes and fuller references in speaker notes. I will check reporting periods, metric definitions, citations, and slide readability. Should the selection span banks, NBFCs, and digital lending platforms?\nPreliminary sample: Preliminary slide framing: \u201cIndia\u2019s lending landscape: 20 providers compared by scale, business model and route to customer.\u201d Comparison fields: provider type | lending focus | dated scale metric | revenue model | acquisition and distribution channels.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 500,
@@ -10111,7 +10127,7 @@
       "proposal_encrypted": "gAAAAABrKy7kNrWAgXr0ioBfCaQbar5ee05iZrb2fJoEwZ02w-HvvTg3Nh85BFgJQIJkTkTXnjy4ZNgZyAZDzzS1WdktXH73AKxXtgtsGgF9xqXOx-UWpyyF4_VY_d3xqqPiMgFTAjsPgWU9XeT48Gl6wdf8f_VfgWNs7wcKlfyn8GH7lr_U7XyNYlRKFRN1XrH4uwQAjayTBBDIrIvibcnEfLp3bwtNLXPkOf9OvgzTDodMvh9bIsOG0bNG4I1orsynRkjy9YQzP8IhUUJaa6vV6OEYbODZQbvW9_Oy1c9dyeRrqcOdfP4IZeQd-zX2oBrLYicymDQD9PpDtbtRpFQm9RTxqI9eyg==",
       "proposal_sha256": "11e298c4b37eeed57d3840fa8fde3e90369acecb98db231dd6ad2c78f8c254c6",
       "proposal_text_redacted": "I will deliver \"Find UAE Marketing Analytics Job Openings\" to the acceptance criteria in your post, with a quality review before it reaches you.\nTurnaround: 24h.\nAssumptions: scope as described",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "insufficient",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 1700,
@@ -16105,7 +16121,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA2OTIzMDA5M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTUsImNoZWNrcG9pbnRBdCI6MTc5ODA3MDQzMzk2MH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16158,8 +16174,8 @@
           8000
         ]
       },
-      "samples": 16334,
-      "updated_at": "2026-12-23T23:40:39.589520+00:00"
+      "samples": 16363,
+      "updated_at": "2026-12-24T00:00:49.844531+00:00"
     },
     "open_list": {
       "keys": [
@@ -16182,15 +16198,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 24384,
-      "updated_at": "2026-12-24T00:00:30.327658+00:00"
+      "samples": 24418,
+      "updated_at": "2026-12-24T00:00:33.502995+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-23T23:40:39.608861+00:00",
-  "last_check": "2026-12-23T23:40:39.627024+00:00",
+  "last_bid_reconciliation": "2026-12-24T00:00:48.982953+00:00",
+  "last_check": "2026-12-24T00:01:20.134217+00:00",
   "market_observation": {
     "fetched_at": "2026-12-24T00:00:26.852614+00:00",
-    "last_checked_at": "2026-12-24T00:00:30.327661+00:00",
+    "last_checked_at": "2026-12-24T00:00:33.502998+00:00",
     "last_open_count": 34,
     "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
     "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
@@ -20197,17 +20213,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_skipped",
-      "at": "2026-12-20T09:37:49.936686+00:00",
-      "bounty_id": "mx75w9jcfzf99msjv1rkmqsf758md762",
-      "reason": "not_needed"
-    },
-    {
-      "action": "bid_followup_sent",
-      "at": "2026-12-20T09:37:50.293034+00:00",
-      "bounty_id": "mx75w9jcfzf99msjv1rkmqsf758md762"
-    },
-    {
       "action": "sample_enrichment_sent",
       "at": "2026-12-20T14:14:33.407004+00:00",
       "bounty_id": "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2",
@@ -20569,10 +20574,22 @@
       "reason": "capability_gap",
       "research_status": "available",
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-24T00:00:49.448063+00:00",
+      "bounty_id": "mx71k6ymzx1a574yev6v57mjn18mm0m9",
+      "reason": "not_list_brief"
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-24T00:01:20.115616+00:00",
+      "bounty_id": "mx72xc36sj94vhbhpsmkemvw0n8mkqj0",
+      "reason": "insufficient_rows"
     }
   ],
   "sample_enrichment_daily": {
-    "2026-12-23": 6
+    "2026-12-24": 1
   },
   "schema": 1,
   "settlements": {},
