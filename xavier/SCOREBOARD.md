@@ -96,3 +96,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-24 05:40 UTC: Substack newsletter 'Who's About to Raise Money' created (xavierdatalabs.substack.com). Weekly issue every Monday after funding rebuild; first issue Mon 28 Dec.
 - 2026-12-24 08:08 UTC run: no orders, no outside users. Check only (overnight ET).
 - 2026-12-24 12:08 UTC run: no orders, no outside users. Bluesky post promoting the newsletter (bolder copy, 13x backtest, link card).
+- 2026-12-24 14:30 UTC: owner asked for more Bluesky. Followed 15 relevant accounts (VC firms, startup communities, small-cap investors, B2B sales); posted a relatable holiday post. Cadence now ~2 posts/day + 5-10 follows/day on daytime runs.
