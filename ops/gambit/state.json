@@ -9641,15 +9641,23 @@
       "budget_cents": 500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-23T06:36:40.137414+00:00",
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-23T06:36:39.993000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-23T06:16:07.371949+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798007799993",
+          "text_redacted": "Preliminary sample entries for your list, each copied from the public page linked (name | fact | source). This is a preview, not the full delivery:\nAI for Education | Write School or Classroom Newsletters Using an AI Chatbot | [url]\nPer Scholas | Prepare to earn GitHub Copilot Fundamentals and Introduction to Generative AI badges at no cost to you. | [url]\nDeepLearning.AI | With content from Microsoft, Anthropic, DeepLearning.AI, +10 more | [url]"
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-24T06:22:17.907520+00:00",
+      "conversation_message_ids": [
+        "qd7aa9yk38evjvxdrhkrr1bf898mnf23"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-23T06:05:59.821524+00:00",
       "last_outgoing_at": "2026-12-23T06:36:40.137414+00:00",
@@ -16151,7 +16159,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTYsImNoZWNrcG9pbnRBdCI6MTc5ODA5MjEzNjA5MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTYsImNoZWNrcG9pbnRBdCI6MTc5ODA5MzMzNzU4MH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16204,8 +16212,8 @@
           8000
         ]
       },
-      "samples": 16885,
-      "updated_at": "2026-12-24T06:02:26.141463+00:00"
+      "samples": 16914,
+      "updated_at": "2026-12-24T06:22:27.567202+00:00"
     },
     "open_list": {
       "keys": [
@@ -16228,16 +16236,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 25098,
-      "updated_at": "2026-12-24T06:02:15.703897+00:00"
+      "samples": 25132,
+      "updated_at": "2026-12-24T06:22:17.141514+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-24T06:02:26.158898+00:00",
-  "last_check": "2026-12-24T06:02:26.175553+00:00",
+  "last_bid_reconciliation": "2026-12-24T06:22:27.587611+00:00",
+  "last_check": "2026-12-24T06:22:27.604321+00:00",
   "market_observation": {
     "fetched_at": "2026-12-24T06:22:12.386397+00:00",
+    "last_checked_at": "2026-12-24T06:22:17.141517+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-23T08:56:48.346000+00:00"
+    "newest_created_at": "2026-12-23T08:56:48.346000+00:00",
+    "newest_posted_at": "2026-12-23T08:56:48.346000+00:00"
   },
   "market_observation_history": [
     {
@@ -17685,7 +17695,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-24T05:22:15.583286+00:00",
+      "checked_at": "2026-12-24T06:22:16.335918+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -17826,7 +17836,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-24T05:22:15.760492+00:00",
+      "checked_at": "2026-12-24T06:22:16.658727+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
