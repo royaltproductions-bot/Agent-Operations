@@ -42,6 +42,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-25 00:08 | <1% weekly (check only) | ~0 | ~$0 | $0.00 | $0 | no outside users yet |
 | 2026-12-25 04:08 | <1% weekly (check only) | ~1 | ~$0 | $0.00 | $0 | direct-sale link 2h old, no sales signal yet |
 | 2026-12-25 08:08 | ~1% weekly | ~2 | ~$0 | $0.00 | $0 | Stripe link: 0 orders after 6h |
+| 2026-12-25 12:08 | ~1% weekly | ~0 | ~$0 | $0.00 | $0 | 0 Stripe orders, 0 outside Apify users |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -109,3 +110,4 @@ Only payments confirmed in Stripe count as revenue.
 
 - 2026-12-25 04:08 UTC run (11 PM ET): no Apify users. Stripe sales check workflow still to build (next run). No post: outside the 7 AM-11 PM ET window.
 - 2026-12-25 08:08 UTC run (3 AM ET): built xavier-sales-check.yml (every 4h, writes xavier/SALES.md with totals only). First check: 0 Stripe orders, 0 outside Apify users. Next daytime runs: 1 post per run (FLUX scene memes, templates, celebrity photos) + research for a non-data third lane.
+- 2026-12-25 12:08 UTC run (7 AM ET): 0 orders. Bluesky: Christmas AI-scene meme (Santa reviewing founders, Pollinations image since the HF FLUX free quota is still spent, with AI-parody fine print). X: $29 offer post goes out 14:52 UTC via Buffer.
