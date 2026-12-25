@@ -11038,7 +11038,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-24T20:15:30.046538+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-25T20:18:17.107605+00:00",
       "conversation_message_ids": [
         "qd7es75rq6je7b98b95wjd1sn18m8xn1",
         "qd7f5t7672mxbpqrxzchjr9rvd8mgfr4"
@@ -16507,7 +16507,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjUsImNoZWNrcG9pbnRBdCI6MTc5ODIyODY5NTAyNH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjUsImNoZWNrcG9pbnRBdCI6MTc5ODIyOTg5NjQzN30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16560,8 +16560,8 @@
           8000
         ]
       },
-      "samples": 20277,
-      "updated_at": "2026-12-25T19:58:28.967578+00:00"
+      "samples": 20308,
+      "updated_at": "2026-12-25T20:18:29.734258+00:00"
     },
     "open_list": {
       "keys": [
@@ -16584,16 +16584,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 29742,
-      "updated_at": "2026-12-25T19:58:14.555616+00:00"
+      "samples": 29779,
+      "updated_at": "2026-12-25T20:18:15.964430+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-25T19:58:28.981307+00:00",
-  "last_check": "2026-12-25T19:58:28.993651+00:00",
+  "last_bid_reconciliation": "2026-12-25T20:18:29.746512+00:00",
+  "last_check": "2026-12-25T20:18:29.758648+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T20:18:10.702572+00:00",
+    "last_checked_at": "2026-12-25T20:18:15.964432+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-25T17:36:55.247000+00:00"
+    "newest_created_at": "2026-12-25T17:36:55.247000+00:00",
+    "newest_posted_at": "2026-12-25T17:36:55.247000+00:00"
   },
   "market_observation_history": [
     {
@@ -18041,7 +18043,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-25T19:18:11.931477+00:00",
+      "checked_at": "2026-12-25T20:18:15.092775+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18182,7 +18184,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-25T19:18:12.227699+00:00",
+      "checked_at": "2026-12-25T20:18:15.375249+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18191,6 +18193,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -18238,6 +18241,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T19:32:52.000Z",
+          "fit": false,
+          "id": "0x24d731d21cf8223d08716b23e27f54cbb63ef84ba25dba2f514f0d88008d633b",
+          "mode": "campaign",
+          "posted_at": "2026-12-25T19:32:52.000Z",
+          "reward_usd": 2.5,
+          "status": "open",
+          "title": "Title: Register a did:moltrust agent with a credential and make one authenticated call (0.05 USDC per valid entry)\n\nPost",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -18503,23 +18520,9 @@
           "status": "open",
           "title": "Review competition cards on TaskTiva (https://tasktiva.com). The changelog says competition cards say \"1 entry\" when the",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:36:04.000Z",
-          "fit": false,
-          "id": "0xae339202443275a54d9c394a326cbe51738f21852a194cdc22d9a89e61cb0b65",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:36:04.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Inspect resolved disputes on TaskTiva (https://tasktiva.com). The changelog says a resolved task with no stored final ru",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 295,
+      "new_seen_7d": 296,
       "new_suitable_7d": 142,
       "new_suitable_reward_usd_7d": 121.44,
       "open_count": 20,
@@ -18787,6 +18790,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x24d731d21cf8223d08716b23e27f54cbb63ef84ba25dba2f514f0d88008d633b": {
+          "first_seen": "2026-12-25T20:18:15.375249+00:00",
+          "fit": false,
+          "mode": "campaign",
+          "reward_usd": 2.5
         },
         "0x24f355f4bceb8c4896bd4e5b5f2f828758ebf4f746f54de38f3bc8ddeb50a0e9": {
           "first_seen": "2026-12-24T17:39:36.616459+00:00",
