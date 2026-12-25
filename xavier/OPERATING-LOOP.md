@@ -23,3 +23,11 @@ Hard rules in CHARTER.md always win: no spending, no fabrication, no changes to 
 
 ## Usage budget
 Baseline from the owner's usage screen (2026-12-18, 8:57 PM): setup day used 33% of the weekly Claude limit (resets Monday 12 PM). Routine runs must stay light: target about 2% of the weekly limit per run (roughly 18 runs until a Monday reset), and skip heavy builds when weekly use is past 80%.
+
+## Pro checklist (owner, 25 Dec: "you have to catch yourself")
+Run this before anything goes live and once a day on everything already live. Ask: what would a seasoned growth marketer or SaaS founder have done here that I skipped? Fix it without being asked.
+- **Every post**: an image, 2-3 hashtags on Bluesky (1-2 on X), a hook in the first line, and a link only on product posts.
+- **Every profile** (Bluesky, X, Apify, Substack, Product Hunt): current art, money-first bio, the best-converting link (the $29 offer), and the pinned post = the money offer.
+- **Every offer**: test the checkout, then check the after-payment path (the redirect works, the buyer gets the link by email, refunds are possible). Cross-sell from every surface where the platform's rules allow. Apify's Store rules likely ban sending buyers off-platform, so check before linking there.
+- **Every lane**: is there a cheaper or faster path to the first dollar? Is anything stale (old names, old wording, dead links)?
+- **Weekly**: look at what got engagement or sales and do more of it. Drop what got nothing.
