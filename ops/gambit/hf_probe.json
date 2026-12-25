@@ -2,7 +2,7 @@
   "api": {
     "flux_schnell": {
       "api_name_found": true,
-      "checked_at": "2026-12-24T23:35:32.930460+00:00",
+      "checked_at": "2026-12-25T23:28:35.369935+00:00",
       "endpoints": [
         "/infer"
       ],
@@ -20,16 +20,16 @@
   },
   "media_state": {
     "hf_media": {
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "spaces": {
         "flux_schnell": {
-          "failures": 1,
+          "failures": 0,
           "last_error": "AppError",
           "last_error_at": "2026-12-24T23:35:32.930460+00:00",
-          "last_ok": "2026-12-23T23:46:55.713388+00:00",
+          "last_ok": "2026-12-25T23:28:35.369935+00:00",
           "license": "apache-2.0",
-          "license_checked": "2026-12-24",
-          "successes": 6
+          "license_checked": "2026-12-25",
+          "successes": 7
         }
       },
       "usage": {
@@ -137,6 +137,19 @@
       "prompt_id": "abstract_banner",
       "reason": "AppError",
       "seconds": 1.2
+    },
+    {
+      "api_name_found": true,
+      "at": "2026-12-25T23:28:35.369935+00:00",
+      "bytes": 25600,
+      "day": "2026-12-25",
+      "key": "flux_schnell",
+      "license": "apache-2.0",
+      "ok": true,
+      "prompt_id": "product_still",
+      "reason": "ok",
+      "sample": "flux_schnell-20261225T2328.png",
+      "seconds": 4.6
     }
   ],
   "summary": {
