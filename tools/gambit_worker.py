@@ -1979,6 +1979,9 @@ EMPTY_BUYER_REPLY_MAX_ATTEMPTS = 2
 # Plain-fallback bids placed before 12-23 that never queued enrichment
 # (mx72xc36sj, UAE job openings, first bid after the dee5cfa34 fix).
 SAMPLE_FALLBACK_BACKFILL_BIDS = frozenset({"p17fxew3abnbwbv9bpznyy941x8mn3p1"})
+# Helper audit 12-24: live bids wrongly marked not_needed before people nouns
+# were recognised; each gets one enrichment pass (same cap, still-active only).
+SAMPLE_NOT_NEEDED_REQUEUE_BIDS = frozenset({"p17crvgf5x9bbxjy5y8qgsp69n8mp7n7"})
 SAMPLE_ENRICHMENT_DELAY = timedelta(minutes=10)
 SAMPLE_ENRICHMENT_DAILY_CAP = 6
 SAMPLE_ROWS_SCHEMA = {"type": "object", "properties": {
@@ -2007,11 +2010,17 @@ def sample_enrichment_due(record, now=None, state=None):
         return False
     bid_at = commercial.utc_time(record.get("bid_at"))
     status = record.get("sample_enrichment")
+    if (status == "not_needed" and record.get("bid_id") in SAMPLE_NOT_NEEDED_REQUEUE_BIDS
+            and not record.get("sample_requeued")):
+        record["sample_requeued"] = True
+        status = None
+        record.pop("sample_enrichment", None)
     if status is None:
         conversation = record.get("conversation") or {}
         backfill = (record.get("bid_status") == "active" and bool(bid_at)
                     and (bid_at < SAMPLE_BACKFILL_CUTOFF or
-                         record.get("bid_id") in SAMPLE_FALLBACK_BACKFILL_BIDS)
+                         record.get("bid_id") in SAMPLE_FALLBACK_BACKFILL_BIDS or
+                         record.get("sample_requeued"))
                     and not conversation.get("last_incoming_at"))
         if not backfill:
             return False
@@ -2028,7 +2037,11 @@ _LIST_ENTITIES = (r"(?:companies|businesses|brands|firms|startups|agencies|suppl
                   r"employers|jobs|openings|creators|influencers|podcasts|events|"
                   r"organizations|organisations|nonprofits|schools|universities|"
                   r"tools|apps|platforms|competitors|listings|directories|advisors|"
-                  r"consultants|partners|customers|buyers|sellers|publications|outlets)")
+                  r"consultants|partners|customers|buyers|sellers|publications|outlets|"
+                  # Helper audit 12-24: people lists (public professional profiles).
+                  r"researchers|experts|designers|developers|engineers|leaders|"
+                  r"executives|managers|founders|freelancers|speakers|authors|"
+                  r"journalists|analysts|coaches|professionals)")
 _FRAGMENT_START = re.compile(
     r"^(?:[a-z]+ing|and|or|but|which|who|whom|whose|that|while|whereas|with|to|of|"
     r"for|by|as|because|so|than|then|also)\b")
@@ -2091,7 +2104,8 @@ def enrich_bid_samples(state, bounty_id, details, record):
                  if r.get("evidence_level") == "page_read" and r.get("page_text")][:4]
         answer = infer(SAMPLE_ROWS_SCHEMA,
             "Pick 2-3 sample entries for the buyer's requested list, using ONLY the "
-            "read pages provided. For each, name is the organization or listing name "
+            "read pages provided. For each, name is the organization, listing or person the buyer asked for "
+            "(a person's public professional name when the brief asks for people), "
             "exactly as written on the page, fact is a short phrase (15-180 chars) "
             "copied verbatim from that page that matches a requested field, and "
             "source_url is that page's url. No personal email addresses or phone "
@@ -2808,6 +2822,7 @@ def handle_open(item, state):
                 # Supplied-data and writing commissions need a labeled excerpt,
                 # not fabricated externally researched rows.
                 excerpt = str(decision.get("sample_excerpt") or "").strip()
+                excerpt_label = "Preliminary sample: "
                 if not excerpt and "_research_status" in decision:
                     note(state, "proposal_sample_fallback", bounty_id,
                          reason="proposal_excerpt_missing")
@@ -2815,6 +2830,7 @@ def handle_open(item, state):
                     written = proposal_written_preview(details, messages, why)
                     if written:
                         excerpt = written
+                        excerpt_label = "Preliminary written preview: "
                         note(state, "proposal_written_preview_sent", bounty_id)
                     else:
                         note(state, "proposal_written_preview_unavailable", bounty_id,
@@ -2822,7 +2838,8 @@ def handle_open(item, state):
                         plain = True
                         decision["_plain_fallback"] = True
                 if excerpt:
-                    bid_note += "\nPreliminary sample: " + excerpt
+                    # Helper audit 12-24: a planned structure is not a sample.
+                    bid_note += "\n" + excerpt_label + excerpt
             if sample_rows:
                 sample_text = "\nSample rows (preliminary):\n" + "\n".join(sample_rows)
                 if len(bid_note) + len(sample_text) > 2000:

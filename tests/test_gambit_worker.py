@@ -3506,3 +3506,52 @@ class SamplesMissingWrittenPreviewTests(unittest.TestCase):
                       '                note(state, "proposal_plain_sent", bounty_id)', source)
         self.assertIn('if not sample_rows and (decision.get("_research_status") == "deferred" or plain):',
                       source)
+
+
+class PeopleListBriefTests(unittest.TestCase):
+    """Helper audit 12-24: lists of people are list briefs; plan text is not a 'sample'."""
+
+    def brief(self, title, desc):
+        return {"bounty": {"title": title, "description": desc}}
+
+    def test_people_lists_are_list_briefs(self):
+        self.assertTrue(gambit.sample_list_brief(self.brief(
+            "Identify Researchers Sharing Public Marketing Measurement Insights",
+            "Find the five most relevant researchers who publicly share accessible work; "
+            "table with name, public profile or affiliation, and links.")))
+        self.assertTrue(gambit.sample_list_brief(self.brief(
+            "Identify 30 DTC Customer Support Leaders", "Name, company, LinkedIn URL.")))
+
+    def test_non_list_briefs_stay_excluded(self):
+        for title, desc in (
+                ("Compare Top 20 Indian Loan Service Providers",
+                 "A 5-slide PPT comparing GTM and business model, not leads."),
+                ("Research an Underserved Financial Technology Opportunity in India",
+                 "Write a short report on one underserved fintech opportunity."),
+                ("Build a Stock Research Website", "Create a responsive website with charts."),
+                ("Essay on AI adoption", "Write 800 words on how managers adopt AI tools.")):
+            with self.subTest(title=title):
+                self.assertFalse(gambit.sample_list_brief(self.brief(title, desc)))
+
+    def test_named_not_needed_bid_is_requeued_once(self):
+        from datetime import datetime, timezone, timedelta
+        now = datetime(2026, 12, 25, 3, 0, tzinfo=timezone.utc)
+        bid_ms = int((now - timedelta(hours=6)).timestamp() * 1000)
+        rec = {"bid_status": "active", "bid_at": bid_ms, "sample_enrichment": "not_needed",
+               "bid_id": "p17crvgf5x9bbxjy5y8qgsp69n8mp7n7"}
+        self.assertTrue(gambit.sample_enrichment_due(rec, now=now))
+        self.assertEqual(rec["sample_enrichment"], "pending")
+        rec["sample_enrichment"] = "not_needed"
+        self.assertFalse(gambit.sample_enrichment_due(rec, now=now))
+        other = {"bid_status": "active", "bid_at": bid_ms, "sample_enrichment": "not_needed",
+                 "bid_id": "someotherbid"}
+        self.assertFalse(gambit.sample_enrichment_due(other, now=now))
+        replied = dict(rec, sample_requeued=False, sample_enrichment="not_needed",
+                       conversation={"last_incoming_at": bid_ms})
+        self.assertFalse(gambit.sample_enrichment_due(replied, now=now))
+
+    def test_written_preview_is_not_labelled_a_sample(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertIn('excerpt_label = "Preliminary written preview: "', source)
+        self.assertIn('bid_note += "\\n" + excerpt_label + excerpt', source)
+        self.assertIn("a person's public professional name", source)
