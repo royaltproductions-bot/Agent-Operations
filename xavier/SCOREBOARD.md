@@ -41,6 +41,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-24 20:08 | ~2% weekly (art run + check) | ~0 | ~$0 | $0.00 | $0 | no outside users yet |
 | 2026-12-25 00:08 | <1% weekly (check only) | ~0 | ~$0 | $0.00 | $0 | no outside users yet |
 | 2026-12-25 04:08 | <1% weekly (check only) | ~1 | ~$0 | $0.00 | $0 | direct-sale link 2h old, no sales signal yet |
+| 2026-12-25 08:08 | ~1% weekly | ~2 | ~$0 | $0.00 | $0 | Stripe link: 0 orders after 6h |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -107,3 +108,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-25 00:08 UTC run: no orders; runs/users (funding, dilution, Form D): 1/1 1/1 2/1. Christmas Eve evening, check only; X memes still queued in Buffer.- 2026-12-25 02:15 UTC: NEW LANE live, direct sale. A $29 Stripe link sells the full list of 200 companies likely to get funding (xavier-direct-sale.yml, refreshed after each Monday rebuild; owner OK with the Stripe account name). Promoted on Bluesky and queued for X via Buffer. Bluesky meme at 01:47. Cadence is now 1 post per run from 7 AM to 11 PM ET.
 
 - 2026-12-25 04:08 UTC run (11 PM ET): no Apify users. Stripe sales check workflow still to build (next run). No post: outside the 7 AM-11 PM ET window.
+- 2026-12-25 08:08 UTC run (3 AM ET): built xavier-sales-check.yml (every 4h, writes xavier/SALES.md with totals only). First check: 0 Stripe orders, 0 outside Apify users. Next daytime runs: 1 post per run (FLUX scene memes, templates, celebrity photos) + research for a non-data third lane.
