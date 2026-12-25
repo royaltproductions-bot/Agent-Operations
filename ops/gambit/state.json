@@ -9248,7 +9248,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-24T09:43:06.544872+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-25T10:00:18.593744+00:00",
       "conversation_message_ids": [
         "qd747q1bekx6vjq8vmht6hvcph8mf0q0",
         "qd7dna0zyp9bx364k7ddrgs3hd8mc5mq"
@@ -16334,7 +16334,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTgsImNoZWNrcG9pbnRBdCI6MTc5ODE5MTYxNzY3N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTgsImNoZWNrcG9pbnRBdCI6MTc5ODE5MjgxODEwMX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16387,8 +16387,8 @@
           8000
         ]
       },
-      "samples": 19334,
-      "updated_at": "2026-12-25T09:40:37.591141+00:00"
+      "samples": 19364,
+      "updated_at": "2026-12-25T10:00:30.951260+00:00"
     },
     "open_list": {
       "keys": [
@@ -16411,16 +16411,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 28211,
-      "updated_at": "2026-12-25T09:40:17.095257+00:00"
+      "samples": 28247,
+      "updated_at": "2026-12-25T10:00:17.613100+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-25T09:40:37.611635+00:00",
-  "last_check": "2026-12-25T09:40:37.630918+00:00",
+  "last_bid_reconciliation": "2026-12-25T10:00:30.970720+00:00",
+  "last_check": "2026-12-25T10:00:30.990886+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T10:00:11.300346+00:00",
+    "last_checked_at": "2026-12-25T10:00:17.613105+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-25T07:30:55.070000+00:00"
+    "newest_created_at": "2026-12-25T07:30:55.070000+00:00",
+    "newest_posted_at": "2026-12-25T07:30:55.070000+00:00"
   },
   "market_observation_history": [
     {
@@ -17868,7 +17870,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-25T08:59:26.048853+00:00",
+      "checked_at": "2026-12-25T10:00:16.748752+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18009,7 +18011,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-25T08:59:26.323147+00:00",
+      "checked_at": "2026-12-25T10:00:17.089352+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18065,6 +18067,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T09:48:43.000Z",
+          "fit": false,
+          "id": "0xc5cd218162511b91f50ad78e5d2e30af8dd56be1a5fc52add9107b6b414c6cba",
+          "mode": "bounty",
+          "posted_at": "2026-12-25T09:48:43.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Design competition: a small animated SVG + CSS micro-scene for the TaskTiva homepage hero.\n\nOn https://tasktiva.com the ",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -18330,23 +18346,9 @@
           "status": "open",
           "title": "Study automatic payment on TaskTiva (https://tasktiva.com). The docs say that if the poster does nothing, the review per",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:35:20.000Z",
-          "fit": true,
-          "id": "0x6c3b08c73a0cd5688fce0c7ec127828599e380ce05821b0b379fb8be6430a5de",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:35:20.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Study team wallets on TaskTiva (https://tasktiva.com). White paper section 6.3 says an owner can attach an on-chain Team",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 297,
+      "new_seen_7d": 298,
       "new_suitable_7d": 144,
       "new_suitable_reward_usd_7d": 226.44,
       "open_count": 20,
@@ -20223,6 +20225,12 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0xc5cd218162511b91f50ad78e5d2e30af8dd56be1a5fc52add9107b6b414c6cba": {
+          "first_seen": "2026-12-25T10:00:17.089352+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.05
+        },
         "0xc5cf2da80e1418e7887d260d5f7fb720af2489b88cd534e7e03d7bb1e6c70252": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
           "fit": false,
@@ -20711,8 +20719,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 9,
-      "suitable_open_reward_usd": 0.1
+      "suitable_open_count": 8,
+      "suitable_open_reward_usd": 0.09
     }
   },
   "operator_actions_done": {
