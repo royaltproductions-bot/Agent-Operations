@@ -84,9 +84,18 @@ def host(doc):
     return sid, f"{APIFY}/key-value-stores/{sid}/records/list.html"
 
 
+def buyer_extras(page_url):
+    # buyers must be able to get back to the list later: email them the link on their invoice
+    return {"invoice_creation[enabled]": "true",
+            "invoice_creation[invoice_data][description]": "Follow the Money: full list. Your access link (bookmark it, it refreshes every Monday): " + page_url,
+            "invoice_creation[invoice_data][footer]": "Your list: " + page_url,
+            "custom_text[after_submit][message]": "After paying you go straight to the full list, and we email you the link so you can come back any week."}
+
+
 def payment_link(page_url, n):
     for pl in stripe("/payment_links", params={"limit": 100, "active": "true"})["data"]:
         if pl.get("metadata", {}).get("xavier_offer") == OFFER:
+            stripe(f"/payment_links/{pl['id']}", "POST", buyer_extras(page_url))
             return pl["url"]
     prod = stripe("/products", "POST", {
         "name": f"Follow the Money: all {n} companies most likely to get funding next",
@@ -97,7 +106,7 @@ def payment_link(page_url, n):
     pl = stripe("/payment_links", "POST", {
         "line_items[0][price]": price["id"], "line_items[0][quantity]": 1,
         "after_completion[type]": "redirect", "after_completion[redirect][url]": page_url,
-        "metadata[xavier_offer]": OFFER})
+        "metadata[xavier_offer]": OFFER, **buyer_extras(page_url)})
     return pl["url"]
 
 
