@@ -9464,15 +9464,23 @@
       "budget_cents": 1700,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-25T02:18:53.910523+00:00",
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-25T02:18:53.727000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-24T21:15:35.564604+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798165133727",
+          "text_redacted": "Preliminary sample entries for your list, each copied from the public page linked (name | fact | source). This is a preview, not the full delivery:\nPeter Cain | Peter provides a point-of-view around the application of AI in the Marketing Mix Modeling context | [url]\nOmolola Temitope Kufile | Constructing Cross-Device Ad Attribution Models for Integrated Performance Measurement | [url]"
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-25T21:18:21.270816+00:00",
+      "conversation_message_ids": [
+        "qd7byxjrmh7y7wwp07vtaj184h8msgwm"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-24T21:00:25.822814+00:00",
       "last_outgoing_at": "2026-12-25T02:18:53.910523+00:00",
@@ -16508,7 +16516,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjUsImNoZWNrcG9pbnRBdCI6MTc5ODIzMjI5NzY2MH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjUsImNoZWNrcG9pbnRBdCI6MTc5ODIzMzUwMDgyMn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16561,8 +16569,8 @@
           8000
         ]
       },
-      "samples": 20370,
-      "updated_at": "2026-12-25T20:58:30.867595+00:00"
+      "samples": 20401,
+      "updated_at": "2026-12-25T21:18:34.269805+00:00"
     },
     "open_list": {
       "keys": [
@@ -16585,16 +16593,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 29853,
-      "updated_at": "2026-12-25T20:58:17.042117+00:00"
+      "samples": 29890,
+      "updated_at": "2026-12-25T21:18:20.328615+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-25T20:58:30.881089+00:00",
-  "last_check": "2026-12-25T20:58:30.893492+00:00",
+  "last_bid_reconciliation": "2026-12-25T21:18:34.283665+00:00",
+  "last_check": "2026-12-25T21:18:34.296127+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T21:18:14.387960+00:00",
+    "last_checked_at": "2026-12-25T21:18:20.328617+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-25T17:36:55.247000+00:00"
+    "newest_created_at": "2026-12-25T17:36:55.247000+00:00",
+    "newest_posted_at": "2026-12-25T17:36:55.247000+00:00"
   },
   "market_observation_history": [
     {
@@ -18042,7 +18052,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-25T20:18:15.092775+00:00",
+      "checked_at": "2026-12-25T21:18:19.665547+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18183,7 +18193,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-25T20:18:15.375249+00:00",
+      "checked_at": "2026-12-25T21:18:19.933264+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
