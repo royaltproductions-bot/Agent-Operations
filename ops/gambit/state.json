@@ -187,6 +187,14 @@
           "reason": "proposal_excerpt_missing"
         }
       },
+      "mx70t7sprsnefvvb6aepesbrbd8msmxa": {
+        "bid_sent": {
+          "days": [
+            "2026-12-25"
+          ],
+          "first_at": "2026-12-25T17:37:55.219757+00:00"
+        }
+      },
       "mx70zyv0gks4p4rx4c6885gt698mkzxm": {
         "pass": {
           "days": [
@@ -4430,9 +4438,9 @@
       }
     },
     "model_budget": {
-      "call_count": 154,
+      "call_count": 155,
       "month": "2026-12",
-      "reserved_micro_usd": 4932854
+      "reserved_micro_usd": 4973806
     }
   },
   "bounties": {
@@ -4499,8 +4507,12 @@
       "version": 1
     },
     "mx70t7sprsnefvvb6aepesbrbd8msmxa": {
-      "action": "evaluation_pending",
-      "at": "2026-12-25T17:37:19.124544+00:00",
+      "action": "bid_active",
+      "at": "2026-12-25T17:37:55.219772+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx70wetc767hfepf80b080brn18gdh61": {
@@ -8882,16 +8894,25 @@
       "submitted_at": "2026-11-30T11:10:55.465414+00:00"
     },
     "mx70t7sprsnefvvb6aepesbrbd8msmxa": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 2400,
+      "bid_at": 1798220274969,
+      "bid_id": "p17ce80zzr7br84jzntmnv8hm58mrxh1",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-25T17:37:55.219513+00:00",
       "budget_cents": 3000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-25T17:37:19.124387+00:00",
       "observed_at": "2026-12-25T17:37:19.124387+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-25T17:36:55.247000+00:00",
+      "posted_budget_cents": 3000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrLqnzPeZtPoQldgePQUNIPYc8FCevdkeFL-9lO21hCPTkTdr8IxVoT3qEPEMvxbgpK4OiZWdh6DW7LvKK8vOgeM4T_Ma-pvpjb-B7ZteVjIiz0Xf6WCVhYesEFKLyyWjGy10Wfx-a3O_iWGxsC2rgk25OA6wsu9i-TYek5jUZm_BUvmbKn2Fy1r48K-vkm9idBKSNsasWO6Xj3N858S2tXjrvY2x-6Q3Y_0BgQsa6nG2vQDDF9CtBqe3jArgcg0NkoiXEtNoqkRJgQMr7fBYb7RMq1VKsITwsQ0HyjrdSluhAmUuDYBUPJ2t-IMspXuHkHGMauVa_tDkb7Mjm17v7nIH9A_crK6ADlEIHnONl_Gd9T9LWBs9mMtAtvmM-GZFLAOJzHWuFtmhkz7WvcHkufeRfQVzrONNl0n4zNZ0b6_q7dIAnXqD6izoz4MVCbQ39gOJlASncyshHxxDYIw9g816r3rhz7aNPeSBp5etwuI-XWEq6V6reTwR7L18t-VxhTiZIVIAfrqGIfxNooiBuIM74reGDAN7DSlQ5bJdjoLiiUY3rxwjQaqAsjy0MDZxZUiCI_5sDAfdYXq4myONPGREggd5298BM3-bBV8kXXk01Rpuhqp_ehXIJSoNQvBBbY43-SiKWlUJx7DLG4_pdNQrm9Tu7qvvqd_TsZAMEY5Qlb4CW54r9Krhjk9QXp64e9UZm1iEawZeObpstlFbXRwzfOmf3S15r444haL1_KtYwwkmV_XFC7FuV-6UfcT2tBY1oKCAPI5FAjOjLmFN4-d5UIv08Vt3jTflHspuSee4HY_9pbqEvIUekpJ8yRzMoTz7nQQjIqHJg8ck8K03tmK2nLnYHoBm-xEUKM6Ovlli0umLqkYMcJX-A1P1762CO9jWWEISa2zXFupmQkgjBmX-bwP9MdB2F5x5cJQS804alMEbfiMNiVBfWUDMW1L4y7kQzHkRBMwVOL8jP_lHbNNr3OHGrIdDxzKb33Q6xjPKSTN1i6GW13X82FmVuEQ5Q1pbQF887aMiMJNqpAG83SRcnMFqA_fHQt1xbGIgtnlrOyb1keuGRwj3cPOaeGBp_E1rc4kwYIiesIrjwYlZs8EkuPc05WZJPM_tCFLscteYvO_9wrpFsteODyepVJxOKQNsEX9T2yuaK6cfE0X4vwGcKNp6_GR3TsVjKc3jb1evFvrtzeWhtjQ_eBI5KYySVzIbCzQL38vEj2OBaw79UET-vyoK9oBsU8ezK2WgjlhICly1T1YsCUXQGiLVGKSUR-Gzl",
+      "proposal_sha256": "4207b780d7c56c42bd69cef578393505c4bdbac84fd32606d451ca9d9b1e85c0",
+      "proposal_text_redacted": "I will deliver a 5\u20137-page Voice AI go-to-market strategy in PDF and editable DOCX within 3 hours after hire. It will cover your initial customer profile, priority use case, positioning, pilot offer, acquisition channels, outreach examples, and a 90-day launch plan with funnel KPIs and illustrative budget scenarios. I\u2019ll check that the recommendations form one actionable plan and distinguish assumptions from validated facts. Assuming a B2B Voice AI product for US service businesses, which customer segment and use case should I prioritize?\nPreliminary sample: Preliminary strategy excerpt: Start with one customer segment and one measurable call-handling problem rather than positioning the product as a general-purpose Voice AI platform. Offer a narrowly scoped pilot and evaluate it using call completion, successful handoffs, and qualified appointments before expanding acquisition spend.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 3000,
@@ -8899,7 +8920,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798220216319
-      }
+      },
+      "submitted_at": "2026-12-25T17:37:55.219491+00:00"
     },
     "mx70wetc767hfepf80b080brn18gdh61": {
       "bid_amount_cents": null,
@@ -11764,7 +11786,7 @@
         "unknown_timestamp_count": 0
       },
       "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-24T17:19:36.676854+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-25T17:37:28.411132+00:00",
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-07T17:53:40.218293+00:00",
@@ -15713,7 +15735,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-24T17:19:36.981231+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-25T17:37:28.758839+00:00",
       "conversation_message_ids": [
         "qd70a75th8a460czrmk9tgv4sd8mnyqm",
         "qd796gzayb0dksfaxqgcnr7tex8kq5ym"
@@ -16372,7 +16394,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTgsImNoZWNrcG9pbnRBdCI6MTc5ODIxOTA0NTg4NH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMTksImNoZWNrcG9pbnRBdCI6MTc5ODIyMDI0Nzk2Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16425,8 +16447,8 @@
           8000
         ]
       },
-      "samples": 20025,
-      "updated_at": "2026-12-25T17:37:25.066676+00:00"
+      "samples": 20056,
+      "updated_at": "2026-12-25T17:37:41.999380+00:00"
     },
     "open_list": {
       "keys": [
@@ -16449,15 +16471,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 29076,
-      "updated_at": "2026-12-25T17:37:23.835696+00:00"
+      "samples": 29113,
+      "updated_at": "2026-12-25T17:37:27.277490+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-25T17:17:38.831406+00:00",
-  "last_check": "2026-12-25T17:17:38.843838+00:00",
+  "last_bid_reconciliation": "2026-12-25T17:37:41.737592+00:00",
+  "last_check": "2026-12-25T17:37:55.232751+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T17:37:20.837832+00:00",
-    "last_checked_at": "2026-12-25T17:37:23.835697+00:00",
+    "last_checked_at": "2026-12-25T17:37:27.277492+00:00",
     "last_open_count": 37,
     "newest_created_at": "2026-12-25T17:36:55.247000+00:00",
     "newest_posted_at": "2026-12-25T17:36:55.247000+00:00"
@@ -20781,12 +20803,6 @@
   "recent_outcomes": [
     {
       "action": "sample_enrichment_skipped",
-      "at": "2026-12-21T00:01:11.639338+00:00",
-      "bounty_id": "mx7dph5v0fye4vqg0s29we4rn58m812m",
-      "reason": "not_needed"
-    },
-    {
-      "action": "sample_enrichment_skipped",
       "at": "2026-12-21T00:01:24.161237+00:00",
       "bounty_id": "mx7ctq6fmd42qr990ntkycx1bs8m93c5",
       "reason": "insufficient_rows"
@@ -21153,6 +21169,13 @@
       "pages_read": 0,
       "reason": "capability_gap",
       "research_status": "deferred",
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-25T17:37:55.219768+00:00",
+      "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa",
+      "payout_cents": 2400,
       "version": 1
     }
   ],
