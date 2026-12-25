@@ -2107,8 +2107,11 @@ def enrich_bid_samples(state, bounty_id, details, record):
             "read pages provided. For each, name is the organization, listing or person the buyer asked for "
             "(a person's public professional name when the brief asks for people), "
             "exactly as written on the page, fact is a short phrase (15-180 chars) "
-            "copied verbatim from that page that matches a requested field, and "
-            "source_url is that page's url. No personal email addresses or phone "
+            "copied verbatim from that page that matches a requested field and shows "
+            "why the entry fits the buyer's selection criteria (not a page heading, "
+            "menu text or a passing mention), and source_url is that page's url. "
+            "Prefer the entity's own site or profile over directories and aggregators; "
+            "every entry needs a different fact. No personal email addresses or phone "
             "numbers. If the pages do not support real entries, return an empty "
             "list. Never invent. Return strict JSON.",
             {"brief": clean_context(details), "pages": pages},

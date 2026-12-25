@@ -220,7 +220,7 @@ def verified_samples(rows, evidence):
     """Only literal source-backed sample values survive; never cite snippets."""
     pages = {p.get('url'): p.get('page_text') for p in evidence.get('results', [])
              if p.get('evidence_level') == 'page_read' and p.get('page_text')}
-    result, seen = [], set()
+    result, seen, seen_facts = [], set(), set()
     for row in rows or []:
         if not isinstance(row, dict):
             continue
@@ -228,10 +228,16 @@ def verified_samples(rows, evidence):
         body = pages.get(url, '')
         if not name or len(fact) < 15 or len(fact) > 180 or name.casefold() in seen:
             continue
+        # Helper audit 12-23: two entries sharing one fact (e.g. an aggregator's
+        # "Consumer · $100K-$500K" tag) show no fit; keep only the first.
+        fact_key = ' '.join(fact.casefold().split())
+        if fact_key in seen_facts:
+            continue
         if name.casefold() not in body.casefold() or fact not in body:
             continue
         result.append(f'{name} | {fact} | {url}')
         seen.add(name.casefold())
+        seen_facts.add(fact_key)
         if len(result) == 3:
             break
     return result

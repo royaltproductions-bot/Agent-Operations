@@ -3555,3 +3555,25 @@ class PeopleListBriefTests(unittest.TestCase):
         self.assertIn('excerpt_label = "Preliminary written preview: "', source)
         self.assertIn('bid_note += "\\n" + excerpt_label + excerpt', source)
         self.assertIn("a person's public professional name", source)
+
+
+class SampleFitRuleTests(unittest.TestCase):
+    """Helper audit 12-23 #2: rows must show fit; identical facts are dropped."""
+
+    def test_rows_sharing_one_fact_keep_only_the_first(self):
+        from tools import gambit_commercial as commercial
+        page = ("Alpha Ventures Consumer · $100K–$500K. Beta Capital Consumer · $100K–$500K. "
+                "Gamma Fund leads pre-seed rounds in insurtech startups.")
+        evidence = {"results": [{"url": "https://x.example", "evidence_level": "page_read",
+                                 "page_text": page}]}
+        rows = [{"name": "Alpha Ventures", "fact": "Consumer · $100K–$500K", "source_url": "https://x.example"},
+                {"name": "Beta Capital", "fact": "Consumer · $100K–$500K", "source_url": "https://x.example"},
+                {"name": "Gamma Fund", "fact": "leads pre-seed rounds in insurtech startups",
+                 "source_url": "https://x.example"}]
+        got = commercial.verified_samples(rows, evidence)
+        self.assertEqual([r.split(" | ")[0] for r in got], ["Alpha Ventures", "Gamma Fund"])
+
+    def test_enrichment_prompt_asks_for_fit_and_own_sites(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertIn("why the entry fits the buyer's selection criteria", source)
+        self.assertIn("Prefer the entity's own site or profile over directories and aggregators", source)
