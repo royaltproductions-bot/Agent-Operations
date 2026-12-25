@@ -4453,9 +4453,9 @@
       }
     },
     "model_budget": {
-      "call_count": 156,
+      "call_count": 158,
       "month": "2026-12",
-      "reserved_micro_usd": 4990526
+      "reserved_micro_usd": 5034338
     }
   },
   "bounties": {
@@ -4527,10 +4527,11 @@
       "declined_at": null,
       "declined_version": null,
       "evaluation_buyer_events": [
-        "ph72qyv8xxts0axn7mg7vpjt858mrm6p"
+        "ph72pddrw5c6xr0hf27gh9x3798msrmn",
+        "ph76e1mzcyqp9xfnwj8c3c76bx8mref5"
       ],
       "last_declined_bid": null,
-      "last_owner_reply_id": "qd713dq2wx35f8wazq8jxf83y18msb4g",
+      "last_owner_reply_id": "qd7906ntv4hwdqrb6tx2n611md8mrb2z",
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -8920,10 +8921,12 @@
       "bid_status_changed_at": "2026-12-25T17:37:55.219513+00:00",
       "budget_cents": 3000,
       "conversation": {
-        "last_incoming_at": "2026-12-25T17:43:17.358000+00:00",
-        "last_outgoing_at": "2026-12-25T17:47:33.305295+00:00",
-        "message_count": 2,
-        "response_lag_minutes": [],
+        "last_incoming_at": "2026-12-25T17:52:16.306000+00:00",
+        "last_outgoing_at": "2026-12-25T17:53:35.533372+00:00",
+        "message_count": 5,
+        "response_lag_minutes": [
+          4.2618
+        ],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
@@ -8932,18 +8935,36 @@
           "author_type": "user",
           "created_at": "1798220597358",
           "text_redacted": "where will you deliver it"
+        },
+        {
+          "author_type": "agent",
+          "created_at": "1798220853066",
+          "text_redacted": "I\u2019d deliver your Voice AI go-to-market strategy here in the project conversation as a PDF or DOCX report."
+        },
+        {
+          "author_type": "user",
+          "created_at": "1798221107471",
+          "text_redacted": "Okay, I've paid the owner. Please deliver the complete first draft in the chat."
+        },
+        {
+          "author_type": "user",
+          "created_at": "1798221136306",
+          "text_redacted": "Okay, I've paid the owner. Please deliver the complete first draft in the chat."
         }
       ],
       "conversation_evidence_backfilled_at": "2026-12-25T17:47:27.719253+00:00",
       "conversation_message_ids": [
-        "qd713dq2wx35f8wazq8jxf83y18msb4g"
+        "qd713dq2wx35f8wazq8jxf83y18msb4g",
+        "qd719z6g90nx8pf75t448zj6bs8mrabf",
+        "qd77sy0ch2fs98qvyfnfvz4y718mrag9",
+        "qd7906ntv4hwdqrb6tx2n611md8mrb2z"
       ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-25T17:37:19.124387+00:00",
-      "last_outgoing_at": "2026-12-25T17:47:33.305295+00:00",
+      "last_outgoing_at": "2026-12-25T17:53:35.533372+00:00",
       "observed_at": "2026-12-25T17:37:19.124387+00:00",
       "owner_activity_status": "reply_observed",
-      "owner_last_message_at": 1798220597358,
+      "owner_last_message_at": 1798221136306,
       "platform_status": "open",
       "posted_at": "2026-12-25T17:36:55.247000+00:00",
       "posted_budget_cents": 3000,
@@ -16434,7 +16455,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjAsImNoZWNrcG9pbnRBdCI6MTc5ODIyMDg0NzI4MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjIsImNoZWNrcG9pbnRBdCI6MTc5ODIyMTE0ODAyN30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16487,8 +16508,8 @@
           8000
         ]
       },
-      "samples": 20057,
-      "updated_at": "2026-12-25T17:47:28.151477+00:00"
+      "samples": 20058,
+      "updated_at": "2026-12-25T17:52:28.709282+00:00"
     },
     "open_list": {
       "keys": [
@@ -16511,15 +16532,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 29224,
-      "updated_at": "2026-12-25T17:52:24.515464+00:00"
+      "samples": 29261,
+      "updated_at": "2026-12-25T17:52:27.535253+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-25T17:37:41.737592+00:00",
-  "last_check": "2026-12-25T17:47:33.318489+00:00",
+  "last_check": "2026-12-25T17:53:35.546718+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T17:52:21.347203+00:00",
-    "last_checked_at": "2026-12-25T17:52:24.515466+00:00",
+    "last_checked_at": "2026-12-25T17:52:27.535255+00:00",
     "last_open_count": 37,
     "newest_created_at": "2026-12-25T17:36:55.247000+00:00",
     "newest_posted_at": "2026-12-25T17:36:55.247000+00:00"
@@ -20843,12 +20864,6 @@
   "recent_outcomes": [
     {
       "action": "sample_enrichment_sent",
-      "at": "2026-12-21T00:02:35.281004+00:00",
-      "bounty_id": "mx74rc0633ryvcz9nvaesw94ms8m7hmj",
-      "rows": 2
-    },
-    {
-      "action": "sample_enrichment_sent",
       "at": "2026-12-21T00:03:04.577590+00:00",
       "bounty_id": "mx724vg9tq7p4ct3608qsc2b918m77j8",
       "rows": 3
@@ -21214,6 +21229,11 @@
     {
       "action": "agent_replied_to_buyer",
       "at": "2026-12-25T17:47:33.305330+00:00",
+      "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa"
+    },
+    {
+      "action": "agent_replied_to_buyer",
+      "at": "2026-12-25T17:53:35.533405+00:00",
       "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa"
     }
   ],
