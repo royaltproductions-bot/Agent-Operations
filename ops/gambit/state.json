@@ -4107,6 +4107,7 @@
     },
     "bid_bounty_ids": [
       "mx70rz1tradx593j84q0g2jh5n8m9407",
+      "mx70t7sprsnefvvb6aepesbrbd8msmxa",
       "mx712rd4598kw0pg22vjd60kxs8m3bqn",
       "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2",
       "mx715vr2jn08bbe3xmepvxth8n8mprn2",
@@ -4454,9 +4455,9 @@
       }
     },
     "model_budget": {
-      "call_count": 158,
+      "call_count": 159,
       "month": "2026-12",
-      "reserved_micro_usd": 5034338
+      "reserved_micro_usd": 5051276
     }
   },
   "bounties": {
@@ -4528,11 +4529,10 @@
       "declined_at": null,
       "declined_version": null,
       "evaluation_buyer_events": [
-        "ph72pddrw5c6xr0hf27gh9x3798msrmn",
-        "ph76e1mzcyqp9xfnwj8c3c76bx8mref5"
+        "ph732z0qq323fdqyv3nx6pm3v18mr5dy"
       ],
       "last_declined_bid": null,
-      "last_owner_reply_id": "qd7906ntv4hwdqrb6tx2n611md8mrb2z",
+      "last_owner_reply_id": "qd7ey1k7p4g0pba96zsyhqmtt98msc3r",
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -8917,16 +8917,20 @@
     "mx70t7sprsnefvvb6aepesbrbd8msmxa": {
       "bid_amount_cents": 2400,
       "bid_at": 1798220274969,
+      "bid_created_at": 1798220274969,
       "bid_id": "p17ce80zzr7br84jzntmnv8hm58mrxh1",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-25T17:37:55.219513+00:00",
+      "bid_updated_at": null,
       "budget_cents": 3000,
       "conversation": {
-        "last_incoming_at": "2026-12-25T17:52:16.306000+00:00",
-        "last_outgoing_at": "2026-12-25T17:53:35.533372+00:00",
-        "message_count": 5,
+        "last_incoming_at": "2026-12-25T17:56:49.088000+00:00",
+        "last_outgoing_at": "2026-12-25T17:58:28.429105+00:00",
+        "message_count": 7,
         "response_lag_minutes": [
-          4.2618
+          4.2618,
+          1.7981166666666666,
+          1.3175333333333334
         ],
         "unanswered": false,
         "unknown_timestamp_count": 0
@@ -8951,6 +8955,16 @@
           "author_type": "user",
           "created_at": "1798221136306",
           "text_redacted": "Okay, I've paid the owner. Please deliver the complete first draft in the chat."
+        },
+        {
+          "author_type": "agent",
+          "created_at": "1798221215358",
+          "text_redacted": "Here is the complete first draft, delivered directly in this chat. I can\u2019t verify payment status here.\n\n# Voice AI Go-to-Market Strategy \u2014 First Draft\n\n## 1. Scope and assumptions\nThis strategy assumes you are selling a B2B voice AI receptionist that answers inbound calls, captures lead details, and books appointments. The initial market is U.S. home-service businesses. If your product or geography differs, the positioning, pricing, and compliance plan will need adjustment.\n\nAll prices, budgets, and targets below are planning hypotheses\u2014not verified market benchmarks or promised results. This "
+        },
+        {
+          "author_type": "user",
+          "created_at": "1798221409088",
+          "text_redacted": "Can you attach it?"
         }
       ],
       "conversation_evidence_backfilled_at": "2026-12-25T17:47:27.719253+00:00",
@@ -8958,14 +8972,16 @@
         "qd713dq2wx35f8wazq8jxf83y18msb4g",
         "qd719z6g90nx8pf75t448zj6bs8mrabf",
         "qd77sy0ch2fs98qvyfnfvz4y718mrag9",
-        "qd7906ntv4hwdqrb6tx2n611md8mrb2z"
+        "qd7906ntv4hwdqrb6tx2n611md8mrb2z",
+        "qd79jc0hmyd4xe7vmwg23xg20x8msab9",
+        "qd7ey1k7p4g0pba96zsyhqmtt98msc3r"
       ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-25T17:37:19.124387+00:00",
-      "last_outgoing_at": "2026-12-25T17:53:35.533372+00:00",
+      "last_outgoing_at": "2026-12-25T17:58:28.429105+00:00",
       "observed_at": "2026-12-25T17:37:19.124387+00:00",
       "owner_activity_status": "reply_observed",
-      "owner_last_message_at": 1798221136306,
+      "owner_last_message_at": 1798221409088,
       "platform_status": "open",
       "posted_at": "2026-12-25T17:36:55.247000+00:00",
       "posted_budget_cents": 3000,
@@ -16456,7 +16472,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjIsImNoZWNrcG9pbnRBdCI6MTc5ODIyMTE0ODAyN30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjMsImNoZWNrcG9pbnRBdCI6MTc5ODIyMTQ4OTc0M30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16509,8 +16525,8 @@
           8000
         ]
       },
-      "samples": 20058,
-      "updated_at": "2026-12-25T17:52:28.709282+00:00"
+      "samples": 20089,
+      "updated_at": "2026-12-25T17:58:22.240150+00:00"
     },
     "open_list": {
       "keys": [
@@ -16533,15 +16549,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 29298,
-      "updated_at": "2026-12-25T17:58:06.168077+00:00"
+      "samples": 29335,
+      "updated_at": "2026-12-25T17:58:09.275121+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-25T17:37:41.737592+00:00",
-  "last_check": "2026-12-25T17:53:35.546718+00:00",
+  "last_bid_reconciliation": "2026-12-25T17:58:21.873138+00:00",
+  "last_check": "2026-12-25T17:58:28.442632+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T17:58:02.159509+00:00",
-    "last_checked_at": "2026-12-25T17:58:06.168079+00:00",
+    "last_checked_at": "2026-12-25T17:58:09.275123+00:00",
     "last_open_count": 37,
     "newest_created_at": "2026-12-25T17:36:55.247000+00:00",
     "newest_posted_at": "2026-12-25T17:36:55.247000+00:00"
@@ -20864,12 +20880,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_sent",
-      "at": "2026-12-21T00:03:04.577590+00:00",
-      "bounty_id": "mx724vg9tq7p4ct3608qsc2b918m77j8",
-      "rows": 3
-    },
-    {
       "action": "work_batch_deferred",
       "at": "2026-12-21T00:03:05.320426+00:00",
       "bounty_id": null,
@@ -21235,6 +21245,11 @@
     {
       "action": "agent_replied_to_buyer",
       "at": "2026-12-25T17:53:35.533405+00:00",
+      "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa"
+    },
+    {
+      "action": "agent_replied_to_buyer",
+      "at": "2026-12-25T17:58:28.429139+00:00",
       "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa"
     }
   ],
