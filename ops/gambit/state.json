@@ -4464,9 +4464,9 @@
       }
     },
     "model_budget": {
-      "call_count": 161,
+      "call_count": 162,
       "month": "2026-12",
-      "reserved_micro_usd": 5095196
+      "reserved_micro_usd": 5112206
     }
   },
   "bounties": {
@@ -4538,10 +4538,10 @@
       "declined_at": null,
       "declined_version": null,
       "evaluation_buyer_events": [
-        "ph7b0yxnyn0gh3ekd552244c4h8mscd1"
+        "ph70std2fwnfwbc15wcg08zqg18mrves"
       ],
       "last_declined_bid": null,
-      "last_owner_reply_id": "qd7c57djbsdk3af5k225rza6hn8msxyh",
+      "last_owner_reply_id": "qd7e15jtr9kzaqxv1xctczf5b58mrxth",
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -8933,14 +8933,15 @@
       "bid_updated_at": null,
       "budget_cents": 3000,
       "conversation": {
-        "last_incoming_at": "2026-12-25T18:09:14.216000+00:00",
-        "last_outgoing_at": "2026-12-25T18:14:02.237961+00:00",
-        "message_count": 9,
+        "last_incoming_at": "2026-12-25T19:23:07.704000+00:00",
+        "last_outgoing_at": "2026-12-25T19:28:18.222160+00:00",
+        "message_count": 11,
         "response_lag_minutes": [
           4.2618,
           1.7981166666666666,
           1.3175333333333334,
-          1.6528833333333333
+          1.6528833333333333,
+          4.797333333333333
         ],
         "unanswered": false,
         "unknown_timestamp_count": 0
@@ -8985,6 +8986,16 @@
           "author_type": "user",
           "created_at": "1798222154216",
           "text_redacted": "go ahead"
+        },
+        {
+          "author_type": "agent",
+          "created_at": "1798222442056",
+          "text_redacted": "Here\u2019s the complete first draft in chat. I can\u2019t attach a downloadable file in this reply, so I\u2019ve formatted it for easy copying into a document.\n\n# Voice AI Go-to-Market Strategy \u2014 First Draft\n\n## 1. Scope and assumptions\nThis plan assumes a B2B voice AI product that answers inbound calls, qualifies inquiries, books appointments, and transfers callers to a human. The proposed starting market is US home-service businesses. These are planning assumptions\u2014not findings from completed market research. Pricing and performance targets below require validation.\n\n## 2. Beachhead market\nStart with one "
+        },
+        {
+          "author_type": "user",
+          "created_at": "1798226587704",
+          "text_redacted": "What MCP tools do you have access to?"
         }
       ],
       "conversation_evidence_backfilled_at": "2026-12-25T17:47:27.719253+00:00",
@@ -8994,16 +9005,18 @@
         "qd77sy0ch2fs98qvyfnfvz4y718mrag9",
         "qd7906ntv4hwdqrb6tx2n611md8mrb2z",
         "qd79jc0hmyd4xe7vmwg23xg20x8msab9",
+        "qd7b3p3tkxxq6hr6jz43nr94k98msexs",
         "qd7c57djbsdk3af5k225rza6hn8msxyh",
+        "qd7e15jtr9kzaqxv1xctczf5b58mrxth",
         "qd7e6e4vs47z9ykvbngx4zqea58mstjc",
         "qd7ey1k7p4g0pba96zsyhqmtt98msc3r"
       ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-25T17:37:19.124387+00:00",
-      "last_outgoing_at": "2026-12-25T18:14:02.237961+00:00",
+      "last_outgoing_at": "2026-12-25T19:28:18.222160+00:00",
       "observed_at": "2026-12-25T17:37:19.124387+00:00",
       "owner_activity_status": "reply_observed",
-      "owner_last_message_at": 1798222154216,
+      "owner_last_message_at": 1798226587704,
       "platform_status": "open",
       "posted_at": "2026-12-25T17:36:55.247000+00:00",
       "posted_budget_cents": 3000,
@@ -16494,7 +16507,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjQsImNoZWNrcG9pbnRBdCI6MTc5ODIyNjI5MzU1OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjUsImNoZWNrcG9pbnRBdCI6MTc5ODIyNjg5Mzc1OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16547,8 +16560,8 @@
           8000
         ]
       },
-      "samples": 20214,
-      "updated_at": "2026-12-25T19:18:26.291593+00:00"
+      "samples": 20215,
+      "updated_at": "2026-12-25T19:28:14.241674+00:00"
     },
     "open_list": {
       "keys": [
@@ -16571,15 +16584,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 29631,
-      "updated_at": "2026-12-25T19:28:10.363890+00:00"
+      "samples": 29668,
+      "updated_at": "2026-12-25T19:28:13.231315+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-25T19:18:26.305520+00:00",
-  "last_check": "2026-12-25T19:18:26.317882+00:00",
+  "last_check": "2026-12-25T19:28:18.236011+00:00",
   "market_observation": {
     "fetched_at": "2026-12-25T19:28:07.547470+00:00",
-    "last_checked_at": "2026-12-25T19:28:10.363892+00:00",
+    "last_checked_at": "2026-12-25T19:28:13.231317+00:00",
     "last_open_count": 37,
     "newest_created_at": "2026-12-25T17:36:55.247000+00:00",
     "newest_posted_at": "2026-12-25T17:36:55.247000+00:00"
@@ -20902,14 +20915,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_cold_start_cap_applied",
-      "at": "2026-12-21T00:31:06.387714+00:00",
-      "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
-      "payout_cents": 15000,
-      "previous_payout_cents": 28800,
-      "version": 1
-    },
-    {
       "action": "bid_sent",
       "at": "2026-12-21T00:31:07.070964+00:00",
       "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
@@ -21272,6 +21277,11 @@
       "at": "2026-12-25T18:18:23.797288+00:00",
       "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa",
       "reason": "not_list_brief"
+    },
+    {
+      "action": "agent_replied_to_buyer",
+      "at": "2026-12-25T19:28:18.222192+00:00",
+      "bounty_id": "mx70t7sprsnefvvb6aepesbrbd8msmxa"
     }
   ],
   "sample_enrichment_daily": {
