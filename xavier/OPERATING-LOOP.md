@@ -31,3 +31,6 @@ Run this before anything goes live and once a day on everything already live. As
 - **Every offer**: test the checkout, then check the after-payment path (the redirect works, the buyer gets the link by email, refunds are possible). Cross-sell from every surface where the platform's rules allow. Apify's Store rules likely ban sending buyers off-platform, so check before linking there.
 - **Every lane**: is there a cheaper or faster path to the first dollar? Is anything stale (old names, old wording, dead links)?
 - **Weekly**: look at what got engagement or sales and do more of it. Drop what got nothing.
+
+## No check-only runs (owner, 25 Dec: progress looks slow "except when i come check on you")
+Every run, overnight ones included, ships at least one revenue or growth action, such as a new lane step, an offer improvement, a post or a listing. Logging alone isn't a run. Overnight runs that can't post do build or research work. Promote both offers: Apify ("try a few picks, $0.20 each") as the low-friction entry, and the $29 Stripe full list as the upsell.
