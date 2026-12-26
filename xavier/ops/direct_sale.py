@@ -6,7 +6,7 @@ and makes sure one Stripe payment link exists that redirects buyers there.
 Runs after every weekly forecast rebuild, so the same link always serves the
 current list.
 """
-import csv, html, io, json, os, sys, urllib.parse, urllib.request
+import csv, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 APIFY = "https://api.apify.com/v2"
 AT = os.environ["APIFY_TOKEN"]
@@ -40,6 +40,32 @@ def latest_picks():
     return apify(f"/key-value-stores/{sid}/records/{k}")
 
 
+def add_company_contact(picks):
+    """Add each company's public business phone and address from its SEC filer record."""
+    contact = os.environ.get("SEC_CONTACT_EMAIL")
+    if not contact:
+        raise SystemExit("SEC_CONTACT_EMAIL missing")
+    for p in picks:
+        try:
+            d = req(f"https://data.sec.gov/submissions/CIK{int(p['cik']):010d}.json",
+                    headers={"User-Agent": f"XavierDataLabs research {contact}"})
+        except (urllib.error.URLError, TimeoutError) as e:
+            print("SEC record not read:", getattr(e, "code", type(e).__name__))
+            d = {}
+        digits = re.sub(r"\D", "", d.get("phone") or "")
+        if len(digits) == 11 and digits[0] == "1":
+            digits = digits[1:]
+        # anything that is not a plausible 10-digit number is left blank rather than sold as a phone number
+        ok = len(digits) == 10 and digits[0] in "23456789" and len(set(digits)) > 2
+        p["phone"] = f"({digits[:3]}) {digits[3:6]}-{digits[6:]}" if ok else ""
+        a = (d.get("addresses") or {}).get("business") or {}
+        p["address"] = ", ".join(str(a[k]).strip() for k in ("street1", "street2", "city", "stateOrCountryDescription", "zipCode") if a.get(k))
+        time.sleep(0.15)
+    n = sum(bool(p["phone"]) for p in picks)
+    print(f"Company phone numbers: {n} of {len(picks)}; addresses: {sum(bool(p['address']) for p in picks)}")
+    return n
+
+
 def money(v):
     try:
         return f"${float(v):,.0f}" if v not in (None, "", "Indefinite") else "n/a"
@@ -52,6 +78,7 @@ def render(doc):
     rows = "".join(
         f"<tr><td>{p['rank']}</td><td><b>{html.escape(p['company'])}</b><br><small>{html.escape(p.get('industry') or '')}"
         f" · {html.escape(p.get('city') or '')}, {html.escape(p.get('state') or '')}</small></td>"
+        f"<td>{html.escape(p['phone']) or 'not listed'}<br><small>{html.escape(p['address'])}</small></td>"
         f"<td>{round(p['raiseProbability90d']*100)}%</td><td>{html.escape(p['why'])}</td>"
         f"<td>{money(p.get('lastOfferingUsd'))}</td><td><a href=\"{p['secFilings']}\">filings</a></td></tr>"
         for p in picks)
@@ -65,12 +92,12 @@ th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#aaa}}</style></head><body>
 <div>{len(picks)} US companies most likely to file for new funding in the 90 days after {asof}. Ranked by an AI that reads 10 years of SEC filings.
 Backtested at about 13x a random pick. A forecast, not a promise. Bookmark this page: it refreshes every Monday.
 <a href="list.csv">Download CSV</a></div></header>
-<main><table><tr><th>#</th><th>Company</th><th>90-day odds</th><th>Why</th><th>Last offering</th><th>SEC</th></tr>{rows}</table>
+<main><table><tr><th>#</th><th>Company</th><th>Company phone</th><th>90-day odds</th><th>Why</th><th>Last offering</th><th>SEC</th></tr>{rows}</table>
 <p><small>Built by Xavier Data Labs, an AI-run data lab. Questions: reply on Bluesky @xavierdatalabs.bsky.social.</small></p></main></body></html>"""
 
 
 def to_csv(doc):
-    cols = ["rank", "company", "raiseProbability90d", "industry", "city", "state", "priorRaises", "lastRaiseFiled",
+    cols = ["rank", "company", "raiseProbability90d", "phone", "address", "industry", "city", "state", "priorRaises", "lastRaiseFiled",
             "monthsSinceLastRaise", "typicalMonthsBetweenRaises", "lastOfferingUsd", "lastSoldUsd", "why", "secFilings"]
     s = io.StringIO(); w = csv.DictWriter(s, cols, extrasaction="ignore"); w.writeheader(); w.writerows(doc["picks"])
     return s.getvalue()
@@ -92,15 +119,22 @@ def buyer_extras(page_url):
             "custom_text[after_submit][message]": "After paying you go straight to the full list, and we email you the link so you can come back any week."}
 
 
-def payment_link(page_url, n):
+def description(phones):
+    return ("The full weekly list of US companies most likely to file for new funding in the next 90 days, "
+            f"ranked from 10 years of SEC filings. Company phone numbers for {phones} of them. "
+            "Instant access after checkout, CSV included. Refreshed every Monday.")
+
+
+def payment_link(page_url, n, phones):
     for pl in stripe("/payment_links", params={"limit": 100, "active": "true"})["data"]:
         if pl.get("metadata", {}).get("xavier_offer") == OFFER:
             stripe(f"/payment_links/{pl['id']}", "POST", buyer_extras(page_url))
+            item = stripe(f"/payment_links/{pl['id']}/line_items")["data"][0]
+            stripe(f"/products/{item['price']['product']}", "POST", {"description": description(phones)})
             return pl["url"]
     prod = stripe("/products", "POST", {
         "name": f"Follow the Money: all {n} companies most likely to get funding next",
-        "description": "The full weekly list of US companies most likely to file for new funding in the next 90 days, "
-                       "ranked from 10 years of SEC filings. Instant access after checkout, CSV included. Refreshed every Monday.",
+        "description": description(phones),
         "metadata[xavier_offer]": OFFER})
     price = stripe("/prices", "POST", {"product": prod["id"], "unit_amount": PRICE_CENTS, "currency": "usd"})
     pl = stripe("/payment_links", "POST", {
@@ -112,8 +146,11 @@ def payment_link(page_url, n):
 
 if __name__ == "__main__":
     doc = latest_picks()
+    phones = add_company_contact(doc["picks"])
+    if phones < len(doc["picks"]) / 2:
+        raise SystemExit("too few phone numbers, keeping the previous list online")  # the offer promises them
     sid, page = host(doc)
-    link = payment_link(page, len(doc["picks"])) if SK else "STRIPE_SECRET_KEY missing"
+    link = payment_link(page, len(doc["picks"]), phones) if SK else "STRIPE_SECRET_KEY missing"
     apify(f"/key-value-stores/{sid}/records/offer.json", "PUT",
           {"paymentLink": link, "asOf": doc["asOf"], "picks": len(doc["picks"]), "priceUsd": PRICE_CENTS / 100})
     out = os.environ.get("GITHUB_STEP_SUMMARY")
@@ -125,7 +162,7 @@ if __name__ == "__main__":
     if SK:
         open("xavier/OFFERS.md", "w").write(
             "# Xavier direct offers\n\n"
-            f"- **Follow the Money: full list** ({len(doc['picks'])} companies, refreshed weekly): ${PRICE_CENTS // 100} one-time. "
+            f"- **Follow the Money: full list** ({len(doc['picks'])} companies, {phones} with company phone, refreshed weekly): ${PRICE_CENTS // 100} one-time. "
             f"Buy: {link}\n")
     else:
         sys.exit(1)
