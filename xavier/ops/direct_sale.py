@@ -7,12 +7,14 @@ Runs after every weekly forecast rebuild, so the same link always serves the
 current list.
 """
 import csv, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+from datetime import date, timedelta
 
 APIFY = "https://api.apify.com/v2"
 AT = os.environ["APIFY_TOKEN"]
 SK = os.environ.get("STRIPE_SECRET_KEY", "")
 OFFER = "funding-list-full"
 PRICE_CENTS = 2900
+FREE = 10  # picks shown free in public
 
 
 def req(url, method="GET", data=None, headers=None, raw=False):
@@ -103,6 +105,29 @@ def to_csv(doc):
     return s.getvalue()
 
 
+def public_sample(doc):
+    """What the free web page may show: the top 10, plus industry/state/odds (no names) for the rest."""
+    picks = doc["picks"]
+    free = [{k: p.get(k) for k in ("rank", "company", "industry", "city", "state", "raiseProbability90d", "why", "secFilings")}
+            | {"phone": p["phone"] if p["rank"] <= 3 else ""} for p in picks[:FREE]]
+    rest = [[p.get("industry") or "Other", p.get("state") or "", p["raiseProbability90d"], bool(p["phone"])] for p in picks]
+    return {"asOf": doc["asOf"], "total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "free": free, "all": rest}
+
+
+def refresh_public_page(doc, path="xavier/startup-funding-forecast.md"):
+    """Keep the free top 10 on the public GitHub page current (the scorecard rows are left alone)."""
+    s = open(path).read()
+    asof = date.fromisoformat(doc["asOf"])
+    cell = lambda v: str(v or "").replace("|", "/")
+    table = "".join(f"| {p['rank']} | {cell(p['company'])} | {cell(p.get('industry'))} | {cell(p.get('state'))} |\n" for p in doc["picks"][:FREE])
+    new, n = re.subn(r"## Free top 10 .*?\n\n(\|[^\n]*\n\|[^\n]*\n)(?:\|[^\n]*\n)+",
+                     lambda m: f"## Free top 10 (forecast of {asof}, window to {asof + timedelta(days=90)})\n\n" + m.group(1) + table, s, count=1, flags=re.S)
+    if n:
+        open(path, "w").write(new)
+    else:
+        print("free top 10 table not found, public page left as is")
+
+
 def host(doc):
     sid = apify("/key-value-stores?name=xavier-paid-list", "POST")["data"]["id"]
     apify(f"/key-value-stores/{sid}", "PUT", {"generalAccess": "ANYONE_WITH_ID_CAN_READ"})
@@ -153,6 +178,10 @@ if __name__ == "__main__":
     link = payment_link(page, len(doc["picks"]), phones) if SK else "STRIPE_SECRET_KEY missing"
     apify(f"/key-value-stores/{sid}/records/offer.json", "PUT",
           {"paymentLink": link, "asOf": doc["asOf"], "picks": len(doc["picks"]), "priceUsd": PRICE_CENTS / 100})
+    os.makedirs("xavier/site", exist_ok=True)
+    with open("xavier/site/data.json", "w") as f:
+        json.dump(public_sample(doc), f, indent=1)
+    refresh_public_page(doc)
     out = os.environ.get("GITHUB_STEP_SUMMARY")
     # never print the store id or page URL: the repo and its logs are public, and the id is the paywall
     msg = f"Payment link: {link}\nPicks: {len(doc['picks'])} as of {doc['asOf']}\n"

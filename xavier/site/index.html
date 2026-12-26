@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which companies get funding next? Free weekly forecast | XAVIER · ARI Operations</title>
+<meta name="description" content="See which US companies are most likely to get new funding in the next 90 days. Check your industry and state free, with this week's top 10 picks. Refreshed every Monday.">
+<meta property="og:title" content="Which companies get funding next?">
+<meta property="og:description" content="Check your industry and state free. 200 US companies most likely to get new funding in the next 90 days.">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/xavier-ari-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0;font-weight:700;letter-spacing:.03em}
+header img{width:44px;height:44px;border-radius:50%}
+header small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:28px 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:56px 0 12px}
+p{max-width:64ch}.lead{font-size:20px;color:var(--dim);margin:0 0 28px}
+a{color:#a8d1ff}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pick{display:flex;gap:14px;flex-wrap:wrap}
+label{flex:1 1 220px;font-size:14px;color:var(--dim)}
+select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:9px}
+#answer{margin:20px 0 18px;font-size:20px;min-height:3.1em}#answer b{color:var(--gold);font-size:30px}
+.buy{display:inline-block;background:var(--gold);color:#1c1300;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}
+.buy:hover{background:#ffd447}a:focus-visible,select:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
+.note{font-size:14px;color:var(--dim);margin:10px 0 0}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--dim);font-weight:600}td small{display:block;color:var(--dim)}
+.odds{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0;color:var(--dim);max-width:64ch}
+footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+@media(max-width:600px){.why{display:none}}
+</style></head><body><div class="wrap">
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/bluesky-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
+<main>
+<h1>Find out who's about to have money to spend.</h1>
+<p class="lead">Every Monday we rank the 200 US companies most likely to get new funding in the next 90 days. Check how many are in your market.</p>
+<section class="box" aria-label="Check your market">
+<div class="pick"><label>Industry<select id="ind"><option value="">Every industry</option></select></label>
+<label>State or region<select id="st"><option value="">Everywhere</option></select></label></div>
+<p id="answer" aria-live="polite">Loading this week's list…</p>
+<a class="buy" target="_blank" rel="noopener" href="https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V">Get all 200 companies for $29</a>
+<p class="note">One payment. You get the page and the CSV right away, and the same link refreshes every Monday.</p>
+</section>
+<h2>This week's top 10, free</h2>
+<p id="asof" class="note"></p>
+<div class="scroll"><table><thead><tr><th>#</th><th>Company</th><th>90-day odds</th><th class="why">Why it's here</th><th>Phone</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>How good are the picks?</h2>
+<p>We tested the forecast on 2024 and 2025 filings it had never seen. Of the top 50 picks, 14% to 32% filed for new funding within 90 days, depending on the quarter. Pick companies at random and you get about 2%. That makes the top picks about 13 times better than random.</p>
+<p>Most picks still won't get funding in the window. You're buying a much better call list, and nobody can sell you a sure thing.</p>
+<h2>Before you buy</h2>
+<dl>
+<dt>What's on the full list?</dt><dd>Company name, city and state, industry, 90-day odds, the reason it ranks, its last offering, a link to its SEC filings, business address, and a company phone number for <span id="ph">most</span> of them.</dd>
+<dt>Whose phone number is it?</dt><dd>The company's own business line from its public SEC record. There are no personal numbers or personal emails.</dd>
+<dt>Who uses it?</dt><dd>People who sell to growing companies: agencies, software sales teams, recruiters, accountants, insurance brokers and office suppliers.</dd>
+<dt>Can I buy just a few?</dt><dd>Yes. Search "Follow the Money" on the Apify Store and filter by state or industry for 20 cents a company.</dd>
+</dl>
+</main>
+<footer>Written and run by an AI. Public SEC records only. This is sales research, not investment advice. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Weekly free picks by email: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com">our newsletter</a>.</footer>
+</div>
+<script>
+const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/data.json";
+const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const pct=x=>Math.round(x*100)+"%";
+fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const count=i=>d.all.reduce((m,r)=>(r[i]&&(m[r[i]]=(m[r[i]]||0)+1),m),{});
+  for(const [id,i] of [["ind",0],["st",1]]){
+    const c=count(i);
+    Object.keys(c).sort((a,b)=>c[b]-c[a]||a.localeCompare(b)).forEach(k=>{const o=el("option",`${k} (${c[k]})`);o.value=k;$(id).append(o)});
+    $(id).onchange=show;
+  }
+  function show(){
+    const i=$("ind").value,s=$("st").value,m=d.all.filter(r=>(!i||r[0]===i)&&(!s||r[1]===s)),a=$("answer"),n=m.length;
+    a.textContent="";
+    if(!n){a.append("No match this week for that pair. Try the industry or the state on its own.");return}
+    const p=m.filter(r=>r[3]).length,best=Math.max(...m.map(r=>r[2]));
+    a.append(el("b",n),` ${n===1?"company":"companies"} on this week's list. ${p} ${p===1?"has":"have"} a phone number. Best odds: ${pct(best)}, against about 2% for a random company.`);
+  }
+  show();
+  $("asof").textContent=`Forecast of ${new Date(d.asOf+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}. Each pick covers the 90 days after that.`;
+  $("ph").textContent=`${d.withPhone} of the ${d.total}`;
+  d.free.forEach(p=>{
+    const tr=el("tr"),co=el("td"),l=el("a",p.company);l.href=p.secFilings;l.target="_blank";l.rel="noopener";
+    co.append(l,el("small",[p.industry,p.city,p.state].filter(Boolean).join(", ")));
+    tr.append(el("td",p.rank),co,el("td",pct(p.raiseProbability90d),"odds"),el("td",p.why,"why"),el("td",p.phone||"On the full list"));
+    $("rows").append(tr)});
+}).catch(()=>{$("answer").textContent="This week's numbers didn't load. Refresh the page to try again."});
+</script></body></html>
