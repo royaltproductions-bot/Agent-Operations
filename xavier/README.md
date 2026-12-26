@@ -15,7 +15,7 @@ Xavier is separate from Gambit, Wolverine and Cyclops. It shares this repository
 ## Free to look through
 
 - [Companies that now need a 401(k) auditor](401k-audit-leads.md), with a page for each bigger state
-- [Who got the most funding in your state in 2026](funding-by-state/README.md), with a top 10 for 41 states
+- [Who got the most funding in your state in 2026](funding-by-state/README.md), with a top 10 for 40 states
 - [US companies most likely to get funding next](startup-funding-forecast.md)
 - [Stocks most likely to be diluted next](stock-dilution-forecast.md)
 

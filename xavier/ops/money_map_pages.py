@@ -13,6 +13,7 @@ D = json.load(open("xavier/site/money-map-2026.json"))
 F = json.load(open("xavier/site/data.json"))
 NAMES = dict(re.findall(r'\b([A-Z]{2}):"([^"]+)"', open("xavier/site/money-map.html").read()))
 MIN = 20  # states with fewer companies are only on the web page
+HOLD = {"WY"}  # several top names share a mail-drop town and near-equal totals we haven't confirmed
 Y = D["year"]
 slug = lambda n: re.sub(r"[^a-z]+", "-", n.lower()).strip("-")
 day = lambda s: f"{date.fromisoformat(s):%B} {date.fromisoformat(s).day}, {s[:4]}"
@@ -50,7 +51,7 @@ def page(k, s):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    states = {k: s for k, s in sorted(D["states"].items(), key=lambda x: -x[1]["total"]) if s["companies"] >= MIN}
+    states = {k: s for k, s in sorted(D["states"].items(), key=lambda x: -x[1]["total"]) if s["companies"] >= MIN and k not in HOLD}
     for k, s in states.items():
         open(f"{OUT}/{slug(NAMES[k])}.md", "w").write(page(k, s))
     out = [f"# Who got the most funding in your state in {Y}?", "",

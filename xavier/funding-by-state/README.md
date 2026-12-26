@@ -29,7 +29,6 @@
 | [Arizona](arizona.md) | $359 million | 99 | Ally Waste Services Topco, LLC |
 | [Oregon](oregon.md) | $358 million | 56 | AheadComputing, Inc. |
 | [Ohio](ohio.md) | $343 million | 116 | ENABLE INJECTIONS, INC |
-| [Wyoming](wyoming.md) | $173 million | 56 | Venice.ai |
 | [Missouri](missouri.md) | $165 million | 45 | DealerCue Automotive Corp. |
 | [Iowa](iowa.md) | $145 million | 34 | Boa Safra Ag, LLC |
 | [Wisconsin](wisconsin.md) | $141 million | 47 | Qolab, Inc. |
