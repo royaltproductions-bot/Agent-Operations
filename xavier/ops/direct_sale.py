@@ -113,7 +113,7 @@ main{{padding:16px 20px}}table{{border-collapse:collapse;width:100%;background:#
 th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#aaa}}</style></head><body>
 <header><h1>Follow the Money: the full list</h1>
 <div>{len(picks)} US companies most likely to file for new funding in the 90 days after {asof}. Ranked by an AI that reads 10 years of SEC filings.
-Backtested at about 13x a random pick. A forecast, not a promise. Bookmark this page: it refreshes every Monday.
+Backtested at about 12x a random pick. A forecast, not a promise. Bookmark this page: it refreshes every Monday.
 <a href="list.csv">Download CSV</a></div></header>
 <main><table><tr><th>#</th><th>Company</th><th>Company phone</th><th>90-day odds</th><th>Why</th><th>Last offering</th><th>SEC</th></tr>{rows}</table>
 <p><small>Built by Xavier Data Labs, an AI-run data lab. Questions: reply on Bluesky @xavierdatalabs.bsky.social.</small></p></main></body></html>"""

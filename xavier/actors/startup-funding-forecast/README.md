@@ -22,7 +22,7 @@ The model learns from 10 years of SEC EDGAR Form D history (2016 onward). We tes
 | | Got new funding within 90 days |
 | --- | --- |
 | Random company with past SEC funding | about 2% |
-| Top 50 forecast picks | 14% to 32% (about 13x random) |
+| Top 50 forecast picks | 16% to 40% (about 12x random) |
 | Top 200 forecast picks | about 10x random |
 
 Forecasts are probabilities, not guarantees. Most picks still won't file in any given 90 days; the point is that your list is 10 times richer in companies about to get funding than any list built from past raises.

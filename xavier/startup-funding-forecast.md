@@ -29,7 +29,7 @@ Tested on 2024 and 2025 filings the model never saw, at 7 quarterly dates, funds
 | | Filed for new funding within 90 days |
 | --- | --- |
 | Random company with past SEC funding | ~2% |
-| Top 50 forecast picks | 14% to 32% (about 13x random) |
+| Top 50 forecast picks | 16% to 40% (about 12x random) |
 | Top 200 forecast picks | about 10x random |
 
 ## How it works
