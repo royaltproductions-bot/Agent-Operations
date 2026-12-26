@@ -3577,3 +3577,32 @@ class SampleFitRuleTests(unittest.TestCase):
         source = Path("tools/gambit_worker.py").read_text()
         self.assertIn("why the entry fits the buyer's selection criteria", source)
         self.assertIn("Prefer the entity's own site or profile over directories and aggregators", source)
+
+
+class PrehireWorkRequestTests(unittest.TestCase):
+    """Helper audit 12-25 #1: no free full deliverable before a hire."""
+
+    def _msg(self, text):
+        return {"author_type": "user", "content": {"type": "text", "text": text}}
+
+    def test_payment_claim_gets_fixed_reply_without_model(self):
+        details = {"bounty": {"title": "Voice AI go-to-market strategy"}, "bid": {"status": "active"}}
+        with patch.object(gambit, "infer") as model:
+            result = gambit.respond_to_buyer(details, [self._msg(
+                "Okay, I've paid the owner. Please deliver the complete first draft in the chat.")])
+        model.assert_not_called()
+        self.assertEqual(result["reply_text"], gambit.PREHIRE_WORK_REPLY)
+        gambit.gambit_agent_card.check_outbound_text(result["reply_text"])
+
+    def test_full_work_requests_and_ordinary_questions(self):
+        details = {"bid": {"status": "active"}}
+        self.assertTrue(gambit.prehire_work_request(details, "Can you send the full report here?"))
+        self.assertTrue(gambit.prehire_work_request(details, "Payment has been sent."))
+        self.assertFalse(gambit.prehire_work_request(details, "where will you deliver it"))
+        self.assertFalse(gambit.prehire_work_request(details, "What sources will you use?"))
+        self.assertFalse(gambit.prehire_work_request({"bid": {"status": "accepted"}},
+                                                     "Please deliver the complete draft."))
+
+    def test_model_prompt_forbids_prehire_full_draft(self):
+        source = Path("tools/gambit_worker.py").read_text()
+        self.assertIn("The bid has NOT been accepted yet: never write the full deliverable", source)
