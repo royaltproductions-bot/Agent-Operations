@@ -11,7 +11,7 @@ from collections import Counter
 
 sys.path[:0] = ["xavier/ops", "xavier/forecasts"]
 from audit_backtest import num, rows
-from direct_sale import APIFY, apify, record_offer, stripe
+from direct_sale import APIFY, apify, record_offer, req, stripe
 
 OFFER, NAME = "audit-list-2026", "New 401(k) audits: full list"
 PRICE_CENTS = 9900
@@ -28,7 +28,8 @@ def tidy(s):
     s = " ".join((s or "").split())
     if not s.isupper():
         return s
-    words = [w if re.sub(r"\W", "", w) in KEEP_UPPER or re.fullmatch(r"(\w\.)+\w?\W*|\W*\w\W+\w\W*", w) or not re.search("[AEIOUY]", w)
+    words = [w if re.sub(r"\W", "", w) in KEEP_UPPER or re.fullmatch(r"(\w\.)+\w?\W*|\W*\w\W+\w\W*", w)
+             or (w != "ST." and not re.search("[AEIOUY]", w))
              else w.capitalize() for w in s.split()]
     return " ".join(w.lower() if i and w in ("And", "Of", "The", "For", "In", "At") else w for i, w in enumerate(words))
 
@@ -131,6 +132,8 @@ if __name__ == "__main__":
         base = f"{APIFY}/key-value-stores/{sid}/records/"
         apify(f"/key-value-stores/{sid}/records/audit.html", "PUT", render(picks).encode(), "text/html; charset=utf-8")
         apify(f"/key-value-stores/{sid}/records/audit.csv", "PUT", to_csv(picks).encode(), "text/csv; charset=utf-8")
+        for f in ("audit.html", "audit.csv"):  # what a buyer sees, without our key
+            print("buyer can open", f, len(req(base + f, raw=True)), "bytes")
         link = payment_link(base + "audit.html", len(picks), phones)
         sample["buy"] = link
         record_offer(NAME, f"({len(picks):,} companies, {phones:,} with phone, updated monthly): ${PRICE_CENTS // 100} one-time. Buy: {link}")
