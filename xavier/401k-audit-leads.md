@@ -1,0 +1,84 @@
+# 401(k) audit leads: 2,479 companies that now need a plan auditor
+
+These US companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+
+**[Check your state and industry free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html)**
+
+We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of them have since filed a report with an outside auditor named on it.
+
+## Ten companies, free
+
+| Company | Where | Industry | People with balances, 2025 | Phone |
+| --- | --- | --- | --- | --- |
+| Accel Management Company Inc. | Palo Alto, CA | Professional services | 118 to 128 | (650) 330-4248 |
+| Vista Radiology, P.C. | Knoxville, TN | Health care | 105 to 122 | (865) 595-4100 |
+| Energy Capital Partners Management, LP | Summit, NJ | Finance and insurance | 116 to 129 | (973) 671-6108 |
+| Johnston, Allison & Hord, P.A. | Charlotte, NC | Professional services | 116 to 123 | (704) 332-1181 |
+| Aeronix, Inc. | Melbourne, FL | Manufacturing | 113 to 144 | (321) 984-1671 |
+| Bassford Remele, A Professional Association | Minneapolis, MN | Professional services | 116 to 125 | (612) 333-3000 |
+| Anesthesia Company, LLC | Annapolis, MD | Health care | 111 to 134 | (410) 280-2260 |
+| Advocus Partners LLC | Washington, DC | Professional services | 108 to 126 | (512) 422-4114 |
+| Carmody Macdonald P.C. | St. Louis, MO | Professional services | 116 to 121 | (314) 854-8600 |
+| Monarch Alternative Capital LP | New York, NY | Finance and insurance | 118 to 130 | (212) 554-1731 |
+
+## Companies by state
+
+| State | Companies | List |
+| --- | --- | --- |
+| California | 388 | [California list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CA) |
+| Texas | 194 | [Texas list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=TX) |
+| Florida | 168 | [Florida list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=FL) |
+| New York | 165 | [New York list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NY) |
+| Illinois | 117 | [Illinois list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IL) |
+| Pennsylvania | 107 | [Pennsylvania list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=PA) |
+| New Jersey | 83 | [New Jersey list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NJ) |
+| Georgia | 83 | [Georgia list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=GA) |
+| Massachusetts | 77 | [Massachusetts list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MA) |
+| Virginia | 67 | [Virginia list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VA) |
+| Minnesota | 66 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MN) |
+| Ohio | 61 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OH) |
+| Michigan | 60 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MI) |
+| Colorado | 58 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CO) |
+| Arizona | 53 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AZ) |
+| North Carolina | 51 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NC) |
+| Maryland | 51 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MD) |
+| Missouri | 45 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MO) |
+| Tennessee | 40 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=TN) |
+| Washington | 40 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WA) |
+| Utah | 40 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=UT) |
+| Indiana | 39 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IN) |
+| Wisconsin | 37 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WI) |
+| Oregon | 33 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OR) |
+| Iowa | 31 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IA) |
+| South Carolina | 28 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=SC) |
+| Louisiana | 26 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=LA) |
+| Alabama | 23 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AL) |
+| Nevada | 20 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NV) |
+| Kansas | 19 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=KS) |
+| Delaware | 18 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=DE) |
+| Kentucky | 18 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=KY) |
+| Washington, DC | 17 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=DC) |
+| Oklahoma | 17 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OK) |
+| Mississippi | 16 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MS) |
+| Connecticut | 14 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CT) |
+| Idaho | 13 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ID) |
+| New Hampshire | 13 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NH) |
+| Nebraska | 11 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NE) |
+| Maine | 10 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ME) |
+| New Mexico | 9 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NM) |
+| North Dakota | 9 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ND) |
+| Arkansas | 8 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AR) |
+| Vermont | 7 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VT) |
+| South Dakota | 6 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=SD) |
+| Montana | 5 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MT) |
+| Rhode Island | 5 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=RI) |
+| West Virginia | 4 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WV) |
+| US Virgin Islands | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VI) |
+| Hawaii | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=HI) |
+| Puerto Rico | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=PR) |
+| Wyoming | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WY) |
+| Alaska | 1 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AK) |
+
+Each list has the company name, business phone where filed, address, industry, plan size, plan name and form preparer, as a page and a CSV, updated monthly.
+
+Companies correct their numbers, merge and close plans, so confirm the January 1 count before you quote. Built from public Labor Department filings by XAVIER · ARI Operations, an AI data lab. Not affiliated with the Labor Department, and not legal or accounting advice.
