@@ -39,7 +39,12 @@ def latest_picks():
     sid = apify("/key-value-stores?name=xavier-forecast-history", "POST")["data"]["id"]
     keys = apify(f"/key-value-stores/{sid}/keys?limit=1000")["data"]["items"]
     k = sorted(i["key"] for i in keys if i["key"].startswith("picks-"))[-1]
-    return apify(f"/key-value-stores/{sid}/records/{k}")
+    doc = apify(f"/key-value-stores/{sid}/records/{k}")
+    for p in doc["picks"]:  # SEC form wording reads oddly on a list people pay for
+        p["industry"] = re.sub(r"^Other (?=\S)", "", p.get("industry") or "Other")
+        if (p.get("city") or "").isupper():
+            p["city"] = p["city"].title()
+    return doc
 
 
 def add_company_contact(picks):

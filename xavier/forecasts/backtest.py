@@ -84,8 +84,13 @@ def doc(cik, fn):
     _cache[key] = out
     return out
 
+# The list is sold as US companies. SEC address codes outside this set (A1 = British Columbia, X0 = UK...) are foreign.
+US = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH "
+         "OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR".split())
+
 def operating(info):
-    return bool(info) and not info.get("pooled") and info.get("industry") not in NON_OP and info.get("industry") != ""
+    """An operating company (not a fund, bank or real estate vehicle) based in the US."""
+    return bool(info) and info.get("state") in US and not info.get("pooled") and info.get("industry") not in NON_OP and info.get("industry") != ""
 
 def main():
     rows = load()
@@ -137,7 +142,7 @@ def main():
         base = sum(y for _, y, _ in pop) / len(pop)
         pop.sort(key=lambda r: -r[0])
         kept = []
-        for sc, y, c in pop[:700]:
+        for sc, y, c in pop[:1000]:
             fn = last_file(c, T)
             if fn and operating(doc(c, fn)): kept.append((sc, y, c))
             if len(kept) >= 200: break
@@ -159,7 +164,7 @@ def main():
         live.append((rate.get(f, base_tr), c, f))
     live.sort(key=lambda r: -r[0])
     picks = []
-    for sc, c, f in live[:1500]:
+    for sc, c, f in live[:2500]:
         fn = last_file(c, T)
         info = doc(c, fn) if fn else {}
         if not operating(info): continue
