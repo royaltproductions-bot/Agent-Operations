@@ -5,8 +5,9 @@ one yet are read filing by filing. Counts money sold in new (original) filings o
 amendment restates an older offering. Funds, banks, real estate and mergers are left out.
 Writes xavier/site/money-map-2026.json. Needs SEC_CONTACT_EMAIL.
 """
-import csv, io, json, os, re, sys, time, urllib.error, urllib.request, zipfile
+import csv, html, io, json, os, re, sys, time, urllib.error, urllib.request, zipfile
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 sys.path.insert(0, "xavier/forecasts")
 from backtest import FUNDY, LINE, NON_OP, US, UA, fetch
@@ -41,7 +42,9 @@ def yes(v):
 
 
 def from_dataset(q):
-    b = get(f"https://www.sec.gov/files/structureddata/data/form-d-data-sets/{YEAR}q{q}_d.zip")
+    b = None
+    for folder in ("datastandardsinnovation", "structureddata"):  # the SEC moved the files in 2026
+        b = b or get(f"https://www.sec.gov/files/{folder}/data/form-d-data-sets/{YEAR}q{q}_d.zip")
     if not b:
         return None
     z = zipfile.ZipFile(io.BytesIO(b))
@@ -63,30 +66,34 @@ def from_dataset(q):
     return out
 
 
+def read_filing(job):
+    name, cik, acc = job
+    start = time.time()
+    b = get(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml")
+    time.sleep(max(0, 0.6 - (time.time() - start)))  # 4 readers, so under 7 requests a second (SEC allows 10)
+    if not b:
+        return None
+    x = b.decode("utf-8", "replace")
+    g = lambda t, s=x: (re.search(f"<{t}>(.*?)</{t}>", s, re.S) or [None, ""])[1].strip()
+    p = g("primaryIssuer")
+    return dict(cik=int(g("cik", p) or cik), name=html.unescape(g("entityName", p)), city=html.unescape(g("city", p)),
+                state=g("stateOrCountry", p), industry=html.unescape(g("industryGroupType")),
+                pooled="isPooledInvestmentFundType>true" in x, merger=g("isBusinessCombinationTransaction") == "true",
+                sold=num(g("totalAmountSold")), sale=g("value", g("dateOfFirstSale")), acc=acc)
+
+
 def from_filings(q):
-    out, seen = [], set()
+    jobs = {}
     for ln in fetch(YEAR, q).splitlines():
         m = LINE.match(ln) if ln.startswith("D ") else None
-        if not m:
-            continue
-        _, name, cik, _, fn = m.groups()
-        acc = fn.rsplit("/", 1)[-1].replace(".txt", "")
-        if acc in seen or FUNDY.search(name.upper()):
-            continue
-        seen.add(acc)
-        b = get(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml")
-        time.sleep(0.11)
-        if not b:
-            print("not read:", acc, file=sys.stderr)
-            continue
-        x = b.decode("utf-8", "replace")
-        g = lambda t, s=x: (re.search(f"<{t}>(.*?)</{t}>", s, re.S) or [None, ""])[1].strip()
-        p = g("primaryIssuer")
-        out.append(dict(cik=int(g("cik", p) or cik), name=g("entityName", p).replace("&amp;", "&"), city=g("city", p),
-                        state=g("stateOrCountry", p), industry=g("industryGroupType"),
-                        pooled="isPooledInvestmentFundType>true" in x, merger=g("isBusinessCombinationTransaction") == "true",
-                        sold=num(g("totalAmountSold")), sale=g("value", g("dateOfFirstSale")), acc=acc))
-    return out
+        if m and not FUNDY.search(m[2].upper()):
+            acc = m[5].rsplit("/", 1)[-1].replace(".txt", "")
+            jobs.setdefault(acc, (m[2], m[3], acc))
+    print(f"Q{q}: reading {len(jobs)} filings", flush=True)
+    with ThreadPoolExecutor(4) as ex:
+        got = list(ex.map(read_filing, jobs.values()))
+    print(f"Q{q}: {got.count(None)} not read", flush=True)
+    return [r for r in got if r]
 
 
 def main():
@@ -95,7 +102,7 @@ def main():
         r = from_dataset(q)
         basis[f"Q{q}"] = "SEC data set" if r is not None else "single filings"
         r = r if r is not None else from_filings(q)
-        print(f"Q{q}: {len(r)} filings, {basis[f'Q{q}']}")
+        print(f"Q{q}: {len(r)} filings, {basis[f'Q{q}']}", flush=True)
         rows += r
     co, dup = {}, set()
     for r in rows:
