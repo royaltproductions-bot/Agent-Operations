@@ -24,3 +24,18 @@ Gate (3x random and better than naive): **passed**. Do not market it yet:
 **By-product:** 30,836 operating companies with a first Form D in 2018-2022: 12.3% filed for new money again within 12 months, 23.6% within 24, 28.8% within 36 (median 13.8 months among those back within 36). Good content, and a reason for buyers to use the funding forecast.
 
 Code: `xavier/forecasts/ipo_backtest.py`, workflow `xavier-ipo-backtest.yml`, run 51841500759.
+
+## Round 2 (2026-12-26, run 51868855827)
+Refitted for each test date, with investor growth, officer/director count and offering-size change added.
+
+| 2025-2026 dates (6 lists of 50) | Result |
+| --- | --- |
+| Distinct companies ever listed that filed within 180 days of a listing | 8 of 106 (7.5%) |
+| Per list, the number a buyer would feel | 9 hits in 300 slots (3%), 0 to 3 per list |
+| Biotech-only top 50, distinct companies | 10 of 92 (10.9%) |
+| Everything except biotech, distinct companies | 4 of 119 (3.4%) |
+
+The launch gate written into the code (5% of distinct companies) passed, but that count flatters the model: a company listed four times gets four chances. Per list it is 3%, below 5%. **Decision: not sold as its own product.** Possible use: a free biotech IPO watchlist as content.
+
+By-product, first-time filers 2018-2022 by money sold in the first filing. Share back within 24 months / typical wait among those back within 36:
+none yet 13.0% / 13.3 months, under $1M 23.4% / 12.2, $1M-5M 27.9% / 14.8, $5M-20M 26.7% / 15.3, $20M+ 24.6% / 14.0.

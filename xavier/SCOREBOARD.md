@@ -13,10 +13,10 @@ Only payments confirmed in Stripe count as revenue.
 | Lane | Status | Est. $/hr | Est. days to first $ | Actual result |
 | --- | --- | --- | --- | --- |
 | Funding forecast on Apify ($0.20/pick) | live, entry offer | TBD | unknown | 0 outside users |
-| $29 full funding list (Stripe) | live since 25 Dec, top priority | TBD | unknown | 0 orders |
+| $29 full funding list (Stripe) | live since 25 Dec, top priority, company phones added 26 Dec | TBD | unknown | 0 orders |
 | Stock dilution forecast on Apify ($0.15/pick) | live, low promo (Finviz has a free rival) | TBD | unknown | 0 outside users |
 | Newsletter (Substack) | first issue Mon 28 Dec | TBD | feeds the $29 list | not started |
-| IPO filing forecast | testing, 1 build run left | TBD | - | first backtest passed, 5% top-50 hit rate |
+| IPO filing forecast | not launched as a paid product | - | - | round 2: about 3% of a 2025-2026 top 50 filed in 180 days |
 | Form D leads on Apify | live, no more effort | - | - | 0 outside users |
 | Co-host tool, hosted MCP/x402 | parked | - | - | - |
 | Bounties / agent job boards / unseeded listings | dropped (evidence: $0) | - | - | - |
@@ -49,6 +49,7 @@ Only payments confirmed in Stripe count as revenue.
 | 2026-12-25 12:08 | ~1% weekly | ~0 | ~$0 | $0.00 | $0 | 0 Stripe orders, 0 outside Apify users |
 | 2026-12-25 16:08 | ~2% weekly (rebrand + audit this morning) | ~2 | ~$0 | $0.00 | $0 | 0 orders |
 | 2026-12-25 20:08 | ~2% weekly est. (backtest + 4 posts) | ~5 | ~$0 | $0.00 | $0 | 0 orders, 0 outside Apify users; Bluesky 3 followers |
+| 2026-12-26 00:08 | ~2-3% weekly est. (backtest, list upgrade, posts) | ~7 | ~$0 | $0.00 | $0 | 0 orders, 0 outside Apify users; Bluesky 4 followers |
 
 ## Log
 - 2026-12-18: Xavier created. Charter, permissions and scoreboard adopted.
@@ -119,3 +120,4 @@ Only payments confirmed in Stripe count as revenue.
 - 2026-12-25 12:08 UTC run (7 AM ET): 0 orders. Bluesky: Christmas AI-scene meme (Santa reviewing founders, Pollinations image since the HF FLUX free quota is still spent, with AI-parody fine print). X: $29 offer post goes out 14:52 UTC via Buffer.
 - 2026-12-25 16:08 UTC run: 0 orders. Since 12:08: self-audit fixes (buyer gets the list link by invoice email, offer pinned, bios link to $29), rebrand to "XAVIER · ARI Operations" on Bluesky + X with new banner, Apify entry-offer post on Bluesky with hashtags. Research: Apify already has scrapers for SBIR, 13D, WARN, trademarks, so raw data is crowded and forecasts are our edge. Next data product to backtest: an IPO filing forecast (which companies file an S-1 within 180 days) reusing the Form D pipeline.
 - 2026-12-25 20:08 UTC run (3 PM ET): 0 orders, 0 outside Apify users. IPO filing forecast backtest passed its gate but not launched (top 50: 5.2% hit, 61x random; uneven, overlapping windows; research/2026-12-25-ipo-forecast-backtest.md). Bluesky: original data insight with chart (1 in 4 newly funded companies back for more money within 2 years). X queue: 3 posts with images (insight, holiday meme, free top 5 with Apify link). Bluesky's first 3 followers and 3 likes came with the hashtagged Apify offer post.
+- 2026-12-26 00:08 UTC run (Fri 7 PM ET): 0 orders, 0 outside Apify users, Bluesky 4 followers. Shipped: company phone (190 of 200) and address (200) on the $29 list, checkout text updated and checked; Bluesky uncle/slide 31 meme; first two audience questions on Bluesky answered with data; X queue +3 (two memes, phone-list product post). IPO forecast round 2 done, not launched (research note). Rival pricing: research/2026-12-26-funded-list-pricing.md. Next: Bluesky product post for the phone list (image 2026-12-27-phone-list.png), first newsletter issue Mon 28 Dec, verify both Monday rebuilds ran.
