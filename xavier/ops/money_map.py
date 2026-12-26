@@ -140,11 +140,16 @@ def main():
                                          state=r["state"], industry=re.sub(r"^Other (?=\S)", "", r["industry"]),
                                          total=0, filings=0, biggest=0, cik=r["cik"]))
         c["total"] += r["sold"]; c["filings"] += 1; c["biggest"] = max(c["biggest"], r["sold"])
-    ranked = sorted(co.values(), key=lambda c: -c["total"])
+    ranked, seen = [], set()
+    for c in sorted(co.values(), key=lambda c: -c["total"]):
+        k = (c["state"], c["total"], re.split(r"\W+", c["company"].upper())[0])
+        if k not in seen:  # sister companies that each filed the same deal count once
+            seen.add(k)
+            ranked.append(c)
     by = defaultdict(list)
     for c in ranked:
         by[c["state"]].append(c)
-    states = {s: dict(companies=len(v), total=sum(c["total"] for c in v), top=v[:5]) for s, v in by.items()}
+    states = {s: dict(companies=len(v), total=sum(c["total"] for c in v), top=v[:5], more=v[5:10]) for s, v in by.items()}
     json.dump(dict(asOf=str(date.today()), year=YEAR, basis=basis, companies=len(ranked),
                    total=sum(c["total"] for c in ranked), top=ranked[:50], states=states), open(OUT, "w"), indent=1)
     print(len(ranked), "companies;", sum(r["sale"] is None and r["sold"] > 0 for r in rows), "of", len(rows), "filings with money but no sale date")
