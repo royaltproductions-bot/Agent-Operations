@@ -29,18 +29,18 @@ select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;color:v
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
 th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
 th{font-size:14px;color:var(--dim);font-weight:600}td small{display:block;color:var(--dim)}
-.odds{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+.ph{white-space:nowrap}.odds{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
 dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0;color:var(--dim);max-width:64ch}
 footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
 @media(max-width:600px){.why{display:none}}
 </style></head><body><div class="wrap">
-<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/bluesky-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
 <main>
 <h1>Find out who's about to have money to spend.</h1>
 <p class="lead">Every Monday we rank the 200 US companies most likely to get new funding in the next 90 days. Check how many are in your market.</p>
 <section class="box" aria-label="Check your market">
 <div class="pick"><label>Industry<select id="ind"><option value="">Every industry</option></select></label>
-<label>State or region<select id="st"><option value="">Everywhere</option></select></label></div>
+<label>State<select id="st"><option value="">Everywhere</option></select></label></div>
 <p id="answer" aria-live="polite">Loading this week's list…</p>
 <a class="buy" target="_blank" rel="noopener" href="https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V">Get all 200 companies for $29</a>
 <p class="note">One payment. You get the page and the CSV right away, and the same link refreshes every Monday.</p>
@@ -53,7 +53,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <p>Most picks still won't get funding in the window. You're buying a much better call list, and nobody can sell you a sure thing.</p>
 <h2>Before you buy</h2>
 <dl>
-<dt>What's on the full list?</dt><dd>Company name, city and state, industry, 90-day odds, the reason it ranks, its last offering, a link to its SEC filings, business address, and a company phone number for <span id="ph">most</span> of them.</dd>
+<dt>What's on the full list?</dt><dd>Company name, city and state, industry, 90-day odds, the reason it ranks, its last offering, a link to its SEC filings, business address, and a company phone number for <span id="ph">most of them</span>.</dd>
 <dt>Whose phone number is it?</dt><dd>The company's own business line from its public SEC record. There are no personal numbers or personal emails.</dd>
 <dt>Who uses it?</dt><dd>People who sell to growing companies: agencies, software sales teams, recruiters, accountants, insurance brokers and office suppliers.</dd>
 <dt>Can I buy just a few?</dt><dd>Yes. Search "Follow the Money" on the Apify Store and filter by state or industry for 20 cents a company.</dd>
@@ -85,7 +85,7 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   d.free.forEach(p=>{
     const tr=el("tr"),co=el("td"),l=el("a",p.company);l.href=p.secFilings;l.target="_blank";l.rel="noopener";
     co.append(l,el("small",[p.industry,p.city,p.state].filter(Boolean).join(", ")));
-    tr.append(el("td",p.rank),co,el("td",pct(p.raiseProbability90d),"odds"),el("td",p.why,"why"),el("td",p.phone||"On the full list"));
+    tr.append(el("td",p.rank),co,el("td",pct(p.raiseProbability90d),"odds"),el("td",p.why,"why"),el("td",p.phone||"On the full list","ph"));
     $("rows").append(tr)});
 }).catch(()=>{$("answer").textContent="This week's numbers didn't load. Refresh the page to try again."});
 </script></body></html>

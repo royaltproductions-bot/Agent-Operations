@@ -35,6 +35,21 @@ def stripe(path, method="GET", params=None):
     return req(url, method, data, {"Authorization": f"Bearer {SK}"})
 
 
+def plain_reason(p):
+    gap, usual = p.get("monthsSinceLastRaise"), p.get("typicalMonthsBetweenRaises")
+    n = p.get("priorRaises") or 0
+    if gap is None or not n:
+        return p["why"]
+    s = f"Filed for funding {n} time{'s' if n != 1 else ''} so far, last {max(1, round(gap))} month{'s' if round(gap) > 1 else ''} ago."
+    if usual and usual >= 1.5:
+        s += f" Usually comes back every {round(usual)} months."
+    elif usual is not None:
+        s += " Its filings come close together."
+    if "amended in the last year" in p["why"]:
+        s += " Updated its offering in the last year."
+    return s
+
+
 def latest_picks():
     sid = apify("/key-value-stores?name=xavier-forecast-history", "POST")["data"]["id"]
     keys = apify(f"/key-value-stores/{sid}/keys?limit=1000")["data"]["items"]
@@ -44,6 +59,7 @@ def latest_picks():
         p["industry"] = re.sub(r"^Other (?=\S)", "", p.get("industry") or "Other")
         if (p.get("city") or "").isupper():
             p["city"] = p["city"].title()
+        p["why"] = plain_reason(p)
     return doc
 
 
