@@ -1,0 +1,29 @@
+name: xavier-money-map
+# Free page data: which US companies reported the most new money to the SEC in 2026, by state.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 5 1 *"   # Jan 5: the full year
+permissions:
+  contents: write
+concurrency:
+  group: xavier-money-map
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Build
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python xavier/ops/money_map.py
+      - name: Save
+        run: |
+          git config user.name "xavier-bot"
+          git config user.email "xavier-bot@users.noreply.github.com"
+          git add xavier/site/money-map-2026.json
+          git diff --cached --quiet || (git commit -m "xavier: refresh Money Map data" && git pull --rebase -q && git push)
