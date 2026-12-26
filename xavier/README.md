@@ -12,4 +12,10 @@ Xavier is separate from Gambit, Wolverine and Cyclops. It shares this repository
 | [research/](research/) | Dated research notes with sources |
 | [SCOREBOARD.md](SCOREBOARD.md) | Verified earnings only, plus the log of every attempt |
 
+## Free to look through
+
+- [Companies that now need a 401(k) auditor](401k-audit-leads.md), with a page for each bigger state
+- [US companies most likely to get funding next](startup-funding-forecast.md)
+- [Stocks most likely to be diluted next](stock-dilution-forecast.md)
+
 Everything under `xavier/` is Xavier's. Nothing outside it is edited by Xavier except Xavier's own workflow files (`.github/workflows/xavier-*.yml`).
