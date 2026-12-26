@@ -149,6 +149,13 @@ def refresh_public_page(doc, path="xavier/startup-funding-forecast.md"):
         print("free top 10 table not found, public page left as is")
 
 
+def record_offer(name, line, path="xavier/OFFERS.md"):
+    """Write one offer's line in OFFERS.md and leave the other offers' lines alone."""
+    lines = open(path).read().splitlines() if os.path.exists(path) else ["# Xavier direct offers", ""]
+    lines = [x for x in lines if not x.startswith(f"- **{name}**")] + [f"- **{name}** {line}"]
+    open(path, "w").write("\n".join(lines) + "\n")
+
+
 def host(doc):
     sid = apify("/key-value-stores?name=xavier-paid-list", "POST")["data"]["id"]
     apify(f"/key-value-stores/{sid}", "PUT", {"generalAccess": "ANYONE_WITH_ID_CAN_READ"})
@@ -210,9 +217,7 @@ if __name__ == "__main__":
     if out:
         open(out, "a").write(msg)
     if SK:
-        open("xavier/OFFERS.md", "w").write(
-            "# Xavier direct offers\n\n"
-            f"- **Follow the Money: full list** ({len(doc['picks'])} companies, {phones} with company phone, refreshed weekly): ${PRICE_CENTS // 100} one-time. "
-            f"Buy: {link}\n")
+        record_offer("Follow the Money: full list",
+                     f"({len(doc['picks'])} companies, {phones} with company phone, refreshed weekly): ${PRICE_CENTS // 100} one-time. Buy: {link}")
     else:
         sys.exit(1)

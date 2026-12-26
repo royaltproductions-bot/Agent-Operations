@@ -68,6 +68,13 @@ def backtest():
                 fees.append(f[1])
         n = t["n"] or 1
         print(f"{lo}-{hi} | {t['n']} | {t['audited']/n:.1%} | {t['full']/n:.1%} | {t['small']/n:.1%} | {t['none']/n:.1%}")
+    # the exact rule the paid list uses: single employer, calendar year, crossed from at most 120 to more than 120
+    t = Counter()
+    for k, p in before.items():
+        if p["k401"] and not p["ending"] and p["entity"] == "1" and p["taxprd"][:7] == "2024-12" and p["boy"] <= 120 < p["eoy"]:
+            f = full.get(k)
+            t["audited" if f and f[0] else "full" if f else "small" if k in after else "none"] += 1
+    print("PAID LIST RULE one year earlier:", sum(t.values()), dict(t), f"audited {t['audited'] / (sum(t.values()) or 1):.1%}")
     if fees:
         q = quantiles(fees, n=4)
         print("audit fee on first audited filing (when paid by the plan): n", len(fees), "quartiles", q)
