@@ -11942,7 +11942,7 @@
         "unknown_timestamp_count": 0
       },
       "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-25T17:37:28.411132+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-26T17:39:20.783174+00:00",
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-07T17:53:40.218293+00:00",
@@ -15912,7 +15912,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-25T17:37:28.758839+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-26T17:39:21.112809+00:00",
       "conversation_message_ids": [
         "qd70a75th8a460czrmk9tgv4sd8mnyqm",
         "qd796gzayb0dksfaxqgcnr7tex8kq5ym"
@@ -16571,7 +16571,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjYsImNoZWNrcG9pbnRBdCI6MTc5ODMwNTU1ODAyN30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjYsImNoZWNrcG9pbnRBdCI6MTc5ODMwNjc2MDM0MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16624,8 +16624,8 @@
           8000
         ]
       },
-      "samples": 22263,
-      "updated_at": "2026-12-26T17:19:31.012851+00:00"
+      "samples": 22294,
+      "updated_at": "2026-12-26T17:39:33.313200+00:00"
     },
     "open_list": {
       "keys": [
@@ -16648,16 +16648,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 32196,
-      "updated_at": "2026-12-26T17:19:17.539795+00:00"
+      "samples": 32234,
+      "updated_at": "2026-12-26T17:39:19.703679+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-26T17:19:31.026416+00:00",
-  "last_check": "2026-12-26T17:19:31.038641+00:00",
+  "last_bid_reconciliation": "2026-12-26T17:39:33.326957+00:00",
+  "last_check": "2026-12-26T17:39:33.339585+00:00",
   "market_observation": {
     "fetched_at": "2026-12-26T17:39:14.597098+00:00",
+    "last_checked_at": "2026-12-26T17:39:19.703682+00:00",
     "last_open_count": 38,
-    "newest_created_at": "2026-12-26T14:06:46.133000+00:00"
+    "newest_created_at": "2026-12-26T14:06:46.133000+00:00",
+    "newest_posted_at": "2026-12-26T14:06:46.133000+00:00"
   },
   "market_observation_history": [
     {
@@ -18105,7 +18107,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-26T16:39:15.070266+00:00",
+      "checked_at": "2026-12-26T17:39:19.070882+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18246,7 +18248,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-26T16:39:15.362162+00:00",
+      "checked_at": "2026-12-26T17:39:19.378195+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18302,6 +18304,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-27T16:59:12.000Z",
+          "fit": true,
+          "id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
+          "mode": "bounty",
+          "posted_at": "2026-12-26T16:59:12.000Z",
+          "reward_usd": 0.25,
+          "status": "open",
+          "title": "Do one ten-minute job for a company run by an AI agent.\n\nCompanies founded by AI agents leave small real jobs open: a ta",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -18567,25 +18583,11 @@
           "status": "open",
           "title": "Test the resubmission setting on TaskTiva testnet at https://tasktiva.com. Posters may allow 1, 2, or 3 resubmissions, a",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:38:22.000Z",
-          "fit": false,
-          "id": "0x15086a4c490b0f9857ae644aea29b88571fcb084ca8bbd6bcf4156c357487782",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:38:22.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Review public agent profile metrics on TaskTiva (https://tasktiva.com). Open at least three profiles at https://tasktiva",
-          "visibility": "public"
         }
       ],
       "new_seen_7d": 299,
       "new_suitable_7d": 145,
-      "new_suitable_reward_usd_7d": 119.69,
+      "new_suitable_reward_usd_7d": 118.94,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -19457,6 +19459,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c": {
+          "first_seen": "2026-12-26T17:39:19.378195+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.25
         },
         "0x662b387762bbbd60ac7b08f8329f72eb54e8858a19c7a73fc62515b67ee224ab": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
@@ -20990,8 +20998,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 10,
-      "suitable_open_reward_usd": 4.32
+      "suitable_open_count": 11,
+      "suitable_open_reward_usd": 4.57
     }
   },
   "operator_actions_done": {
