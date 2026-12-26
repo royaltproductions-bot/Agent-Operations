@@ -8,13 +8,25 @@ Writes xavier/site/money-map-2026.json. Needs SEC_CONTACT_EMAIL.
 import csv, html, io, json, os, re, sys, time, urllib.error, urllib.request, zipfile
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, datetime
 sys.path.insert(0, "xavier/forecasts")
 from backtest import FUNDY, LINE, NON_OP, US, UA, fetch
 
 YEAR = 2026
 OUT = f"xavier/site/money-map-{YEAR}.json"
 csv.field_size_limit(10**8)
+SINCE = date(YEAR - 1, 12, 1)  # first sale on or after this, so late paperwork for older rounds isn't counted
+# Big filings checked by hand on 26 Dec 2026: not new cash, or not something we could confirm.
+SKIP = {
+    2098430,  # Madison Air: filed the same week as its public offering, far above any cash it reported
+    2134523, 1909188,  # Multi-Color and Labels Buyer: shares handed out in the Chapter 11 restructuring
+    1790169,  # ZeroStack: same month as a share swap, two buyers, cash not confirmed
+    2011617,  # Sierra International Network: one or two buyers a filing, nothing independent found
+    2114584,  # a bank's share sale filed under "Other"
+}
+# Filers' own words for paper swaps rather than cash
+SWAP = re.compile(r"no cash|in exchange for|share exchange|reorgani[sz]ation|chapter 11|contribution of|consideration (?:for|in) (?:the )?(?:merger|acquisition)|purchase of .{0,30}subsidiar", re.I)
+OTHER = re.compile(r"\b(INSURANCE|EB-?5|AUTOMALL|SPONSOR|SURGERY CENTERS?|STREET|APARTMENTS?|TRANSCO)\b")
 
 
 def get(url, tries=3):
@@ -35,6 +47,16 @@ def num(v):
         return float(v)
     except (TypeError, ValueError):
         return 0.0
+
+
+def day(v):
+    """The SEC data sets write 12-AUG-2026, the filings 2026-08-12."""
+    for f in ("%Y-%m-%d", "%d-%b-%Y"):
+        try:
+            return datetime.strptime(str(v).strip()[:11], f).date()
+        except ValueError:
+            pass
+    return None
 
 
 def yes(v):
@@ -62,7 +84,7 @@ def from_dataset(q):
         out.append(dict(cik=int(r["CIK"]), name=r["ENTITYNAME"], city=r["CITY"], state=r["STATEORCOUNTRY"],
                         industry=o["INDUSTRYGROUPTYPE"], pooled=yes(o.get("ISPOOLEDINVESTMENTFUNDTYPE")),
                         merger=yes(o.get("ISBUSINESSCOMBINATIONTRANS")), sold=num(o["TOTALAMOUNTSOLD"]),
-                        sale=o.get("SALE_DATE") or "", acc=a))
+                        sale=day(o.get("SALE_DATE")), swap=bool(SWAP.search(" ".join(v for v in o.values() if isinstance(v, str)))), acc=a))
     return out
 
 
@@ -79,7 +101,7 @@ def read_filing(job):
     return dict(cik=int(g("cik", p) or cik), name=html.unescape(g("entityName", p)), city=html.unescape(g("city", p)),
                 state=g("stateOrCountry", p), industry=html.unescape(g("industryGroupType")),
                 pooled="isPooledInvestmentFundType>true" in x, merger=g("isBusinessCombinationTransaction") == "true",
-                sold=num(g("totalAmountSold")), sale=g("value", g("dateOfFirstSale")), acc=acc)
+                sold=num(g("totalAmountSold")), sale=day(g("value", g("dateOfFirstSale"))), swap=bool(SWAP.search(html.unescape(x))), acc=acc)
 
 
 def from_filings(q):
@@ -107,7 +129,8 @@ def main():
     co, dup = {}, set()
     for r in rows:
         if (r["state"] not in US or r["pooled"] or r["merger"] or r["sold"] <= 0 or r["industry"] in NON_OP
-                or not r["industry"] or FUNDY.search(r["name"].upper())):
+                or not r["industry"] or r["cik"] in SKIP or r["swap"] or "nsurance" in r["industry"]
+                or FUNDY.search(r["name"].upper()) or OTHER.search(r["name"].upper()) or (r["sale"] and r["sale"] < SINCE)):
             continue
         k = (r["cik"], r["sold"], r["sale"])
         if k in dup:  # the same sale filed twice
@@ -124,7 +147,7 @@ def main():
     states = {s: dict(companies=len(v), total=sum(c["total"] for c in v), top=v[:5]) for s, v in by.items()}
     json.dump(dict(asOf=str(date.today()), year=YEAR, basis=basis, companies=len(ranked),
                    total=sum(c["total"] for c in ranked), top=ranked[:50], states=states), open(OUT, "w"), indent=1)
-    print(len(ranked), "companies")
+    print(len(ranked), "companies;", sum(r["sale"] is None and r["sold"] > 0 for r in rows), "of", len(rows), "filings with money but no sale date")
     for i, c in enumerate(ranked[:60], 1):
         print(i, c["company"], c["state"], f"${c['total']/1e6:,.0f}M", c["filings"], c["industry"])
 
