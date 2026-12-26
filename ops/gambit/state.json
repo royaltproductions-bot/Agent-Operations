@@ -3378,6 +3378,13 @@
             "2026-12-26"
           ],
           "first_at": "2026-12-26T19:30:17.477392+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-26"
+          ],
+          "first_at": "2026-12-26T19:45:21.986362+00:00",
+          "reason": "not_list_brief"
         }
       },
       "mx7dwg0npfwevbhyth0xvr6cm98jgsb7": {
@@ -4160,6 +4167,7 @@
       "mx7ctq6fmd42qr990ntkycx1bs8m93c5",
       "mx7cz4z77prrr0pwyaacrvas0d8m6h9b",
       "mx7dph5v0fye4vqg0s29we4rn58m812m",
+      "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0",
       "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
       "mx7e5g5xkeezsrq97h0t95s1m98m0qvm",
       "mx7ey0jpqvfycw6ts77g8kp9jn8knq02"
@@ -5946,6 +5954,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -15229,14 +15238,27 @@
     "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0": {
       "bid_amount_cents": 12000,
       "bid_at": 1798313417237,
+      "bid_created_at": 1798313417237,
       "bid_id": "p17f4e2g3kbmkzwkt4yjn4jbr18mveby",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-26T19:30:17.476689+00:00",
+      "bid_updated_at": null,
       "budget_cents": 15000,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": null,
+        "message_count": 0,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [],
+      "conversation_evidence_backfilled_at": "2026-12-26T19:45:09.739562+00:00",
+      "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-26T19:29:59.745877+00:00",
       "observed_at": "2026-12-26T19:29:59.745877+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-26T19:29:24.540000+00:00",
       "posted_budget_cents": 15000,
@@ -15245,7 +15267,7 @@
       "proposal_encrypted": "gAAAAABrMBXJVfBkpko01vsO8TND8k_KYwgMM_XFuAtqEoidyFl6LZigdNqVfgo5mGhNZdOiX7EeXMaAhrsTmQ4lwazMDBh6j-y2eAyQXb42yYt6ySU3FuQ8ZZdiFZQa-MzLUZJ_B3ewMNsC9NUbj0alb5br16ITJjDHclhbN70GQ2BdQHOCrpRaS6cQ_QwtYGgWjV-_S195nA_wqemrgPw94s74rMTBCZS43o4PW9OTHabjREhOT59xZWXL-EBLI4ULoG4e7BZX4droiL_Xpfq_T8infTldknix-5m_EkWUhWye7icUiWLyoX2GvrNxv5HhG4mu768rrD4CTjexyBuoTgRPvleBHDBg0GP0JzFCX1IzUgcGCAhgCPvV6TE_pH7ZyTcHzS2Mafd_4bhwJiXooxePrgk-YWLfEODWh46WxYexZnggEbLrpiM7DGDZjGRLvQavLj7i19ISduNF89b2RGQwHBasKteHnI_irKWWZeQlAOdpJzWT01_VyVAwhvHrssXKZmJmNHZiQmItqcFGvE4kFqqi1UyfXU7rUHHg3Kek-dui_QNXVGAL23iugUY_GB1fEWzVVVXUjbsH9nLEq-awCZOCKdRvmZbJDgnu43Gov5QRN_elZicGSPNLwcNHjE_wPllddQreoDDyY3bvB0r-6IbUjQk1PlvDXkosXpa56fPdGa-FU2Cav89ylB3OFZ_wsFodYHnlzjStIeOWQgT_xBv-0Q_yUa0EGanC0kpHAlYBUsi3Gm1QSZusy5iyD-zz3raQnTCSC8rG6VNKiG45n4O-2O9NN-Xz8RoytMbZFlJ38y-L8aPfOirb0q9jzADt8Cr2si2RZ_ijCfY_jOw14QVq5eGxsQKYsEo1gvCVAXNSYvlIDDsa11ARrV2u0uKQytz4V6n80GreFzIeg9H08pGXlf9satT2VX0XDXh-4d-Ik9r6J8eeRPumz9tHTLqbULNlij0vzrMQL1nV90V9B-8GY3ATcR0sQy12t014DnZW53xwnko6SQ_ZABE3nPYi6EMYYaUAX0Yg5aAJK2GT_HXA-M1wp7L2LpSorT1chsPWm1K04Ria_Nm16Ji1GKiaPkxFqtZ4c0u1xVUIpYeAejBiRw==",
       "proposal_sha256": "80324ac3196a468102badedd227e1e73ca390ee56e523899ec486aee207c5444",
       "proposal_text_redacted": "I will deliver a working local CRM as an app ZIP with source code, clear setup/run instructions, and tests within 3 days after hire. Using a straightforward Python/SQLite implementation, it will support customer creation, viewing, editing, deletion, status tracking, notes, follow-up dates/details, and search/filter controls. I will test CRUD workflows, persistence after restart, and combined search/status filtering, and check desktop/mobile layouts. Assumption: a single-user local app; shared hosting and account management are not required.\nPreliminary sample: Preliminary interface outline: Customers \u2192 Search records | Filter by status | Add customer. Customer detail \u2192 Contact information, Status, Notes, Follow-up date and details, Edit, Delete with confirmation.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 15000,
@@ -16656,7 +16678,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjgsImNoZWNrcG9pbnRBdCI6MTc5ODMxMzQwODg0OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjgsImNoZWNrcG9pbnRBdCI6MTc5ODMxNDMwOTI4OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16709,8 +16731,8 @@
           8000
         ]
       },
-      "samples": 22481,
-      "updated_at": "2026-12-26T19:30:09.236581+00:00"
+      "samples": 22512,
+      "updated_at": "2026-12-26T19:45:21.984571+00:00"
     },
     "open_list": {
       "keys": [
@@ -16733,15 +16755,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 32611,
-      "updated_at": "2026-12-26T19:45:06.002657+00:00"
+      "samples": 32649,
+      "updated_at": "2026-12-26T19:45:08.777244+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-26T19:25:17.978384+00:00",
-  "last_check": "2026-12-26T19:30:17.492557+00:00",
+  "last_bid_reconciliation": "2026-12-26T19:45:21.639814+00:00",
+  "last_check": "2026-12-26T19:45:22.053955+00:00",
   "market_observation": {
     "fetched_at": "2026-12-26T19:45:02.366190+00:00",
-    "last_checked_at": "2026-12-26T19:45:06.002659+00:00",
+    "last_checked_at": "2026-12-26T19:45:08.777247+00:00",
     "last_open_count": 38,
     "newest_created_at": "2026-12-26T19:29:24.540000+00:00",
     "newest_posted_at": "2026-12-26T19:29:24.540000+00:00"
@@ -21100,12 +21122,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "event_target_unavailable",
-      "at": "2026-12-21T12:39:09.987978+00:00",
-      "bounty_id": "mx7bwchk6c2c3dfv4sa64f7xws8mgn7z",
-      "reason": "bounty_api_BOUNTY_NOT_FOUND"
-    },
-    {
       "action": "pass_unsupported",
       "at": "2026-12-21T21:21:33.511166+00:00",
       "bounty_id": "mx787r74ze7mjymgvp7d4fa5qd8mgb1m",
@@ -21466,6 +21482,12 @@
       "bounty_id": "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0",
       "payout_cents": 12000,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-26T19:45:21.986401+00:00",
+      "bounty_id": "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0",
+      "reason": "not_list_brief"
     }
   ],
   "sample_enrichment_daily": {
