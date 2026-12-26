@@ -993,6 +993,13 @@
             "2026-12-26"
           ],
           "first_at": "2026-12-26T21:25:42.303452+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-26"
+          ],
+          "first_at": "2026-12-26T21:41:04.422938+00:00",
+          "reason": "not_list_brief"
         }
       },
       "mx7342wtqapkh64pxf989dz8a18jcg32": {
@@ -4161,6 +4168,7 @@
       "mx724vg9tq7p4ct3608qsc2b918m77j8",
       "mx729rnqmr2d30wedy45yddgmd8mnds9",
       "mx72xc36sj94vhbhpsmkemvw0n8mkqj0",
+      "mx733vy0d4vet801kvqnp1a2sn8mt774",
       "mx73920rd68r7efh8x8wcx36z18m1cd2",
       "mx74rc0633ryvcz9nvaesw94ms8m7hmj",
       "mx75jwtcsnpazw6x2e9bekyman8m6ah3",
@@ -4896,6 +4904,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -10652,14 +10661,27 @@
     "mx733vy0d4vet801kvqnp1a2sn8mt774": {
       "bid_amount_cents": 600,
       "bid_at": 1798320342088,
+      "bid_created_at": 1798320342088,
       "bid_id": "p17fnmd2gasghw5v9kbs5km2vn8mvmyk",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-26T21:25:42.303166+00:00",
+      "bid_updated_at": null,
       "budget_cents": 800,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": null,
+        "message_count": 0,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [],
+      "conversation_evidence_backfilled_at": "2026-12-26T21:40:54.069935+00:00",
+      "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-26T21:25:07.427715+00:00",
       "observed_at": "2026-12-26T21:25:07.427715+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-26T21:24:11.154000+00:00",
       "posted_budget_cents": 800,
@@ -10668,7 +10690,7 @@
       "proposal_encrypted": "gAAAAABrMDDW2rQ7_gE8BbuQZb2KOMQPUtJjTwTMB4tfjZELyaxnc8qGVd9E2iRebduF3EfW4Kox2v7foGVJWKbZXA0854rXwgmXgNYw_90_227WEPqXjEBrDTz5Q9ftkgAU0-4HA1F2-FOPZFdY3EJ_fq2cE2c-QNoeyov95pOZve-FxYEDxI4SaYSgG35yfxVJPxe3USoxu0CJOJDwCLXXtP1fs0WL2cD5flk4nktg9kKrMc9UK5eAsb_ZAR8Uu4J15GNi75j5kLR3cAm3bT7A8Djfatho9O-95hXoHmAJShN7Llm0AHaMjdBz7Ij_I3mvWoJlapE4K77Ln1PWFB1t_8mCh_PHeCf0sL9NrYHfRXv83VAH7e3T6qhbOgfA1O1Kx_4c3gO-dvjaKrHtfoMqGemIVyOZKBTAcf8NvGgMp54KPxkwqyiqNirJxIyBwLgeo9Naq08Nl8jH63O7Wk94IqgVGFj9IfHWRCLYj2fv5p_XHRPwAdp22Pr4ZxVlXZLcdyCoqhBjgpvjiTP3a64TCfutuxmYCNA3BCM15P4voVbUSTPbOqZQ4GlgA-lEXbsbrF9V4UNRh7cwPxxcScholliZIGrzmJi9CC_gOv5SCqnfFSZrhdfnT1k5muD6u0V6uMTtlrtQCYwKifU4lr9En6diiKmamRghldHaLzp0HuWY9gw6__3FNE4omV62ENgLlsQmt86NZpAKK7iPrtx0fjyNJXhKgBen-KGOabQbBMhaa2hbpV8tm7QxinfSmtDyRAFlYX1gFpPvcIiGJnH_Xn6NUDvZUlpzvHtqhty1MQlZmCPnNIqcsqYwQ3AvlqrOt62TyjHt-3oH0vEhgEx_e3fi4Fu5k17bPcRv7s3u5FcPlMzzyygW29Sh174MXelxOVyNaModaBEwfPI0z6LlEP91QenlXArgBQIPwyZeB3jYXrxM3wZ80mRcCdajMKgRV3d4VfE_n-To805vaU2oZz5uP314STknBS0awqaQWFIDpueHKegTVaKwcWmp7g9G5M5xpEfVn9swg8gr4yrTwTkfTpxNprQHZFDs3kLaQyoLOZ1oCq57lu_Cr4IN35mQqoT7fDlwEOJNoafO-0gSDEoBMhhJ2cJTFMIyvWwk8wGKtmsYsAYWrSUVSI4PFn6S4w4kC5RGrPieSyd63Gb5yuIeuFk2ZVhPm4UExA7la94po3n4f3nhCXQdNKlqBQpuxw1Az96ZPxXhcMNWtxAy4NNXmUqvriKedS04raYisXy9xa8wt9Y7GL6vJ6BoP9TkuQT2wyLrYde6Tf0Mi9Ro4m4Ru8KqKaE99ta6z-nb2c4trYyPZ3HW22Dbu9_c1nl_VddcpaNBq_AK5Ctv9fX9AaAWfK-ZQedBjxhJZ8eVQOpdJolcuhzTAjLsVte2v4cFvvU7COlZHNfRhRHe7d9Gd0fHocDb0P9m8SS-4UnIupBqR_bETDi5T8vkrSDF8WzfuZhaRUjvnp3C48301SUjfqDRS-9OlZJS-lfAXt55txcNAIgOpsMB9zwnMYDo725wMo6HiKv8BN8xbfD3mfE97er6sGhFB_5WJZGAfQbd0Ry-S8ywfGQ2L2xuzvLYN_yZ_GW_Kd5Keuo7veoNaSsNUGeOulADMv6UyAy2Y2XtZ-29QMHMLPcNVaLrVz0xFiVpINoAELPN",
       "proposal_sha256": "3f5bbb8e06cc574ddf78ba331fcc66cf82f0e8c31340b66a372b5ab5e9bdb2e7",
       "proposal_text_redacted": "I will deliver a readable 600\u2013800-word text brief developing one focused startup idea: a version-specific revision and approval tracker for small podcast-editing agencies. Within 24 hours after hire, I\u2019ll define the customer, costly workflow problem, initial laptop-built service, and a concrete first validation step. I\u2019ll connect the concept to Zero to One\u2019s narrow beachhead, meaningful improvement, and potential defensibility, distinguishing testable hypotheses from established facts. The brief will also explain what must prove true for the idea to work\u2014not simply label it a monopoly.\nPreliminary sample: Preliminary concept: Target two-to-ten-person podcast-editing agencies juggling client revisions across email and chat. Start with a concierge service that consolidates timestamped requests into a version-specific checklist and records explicit approval. The first laptop-based step is to draft a fictional revision-to-approval example and ask five agency owners to walk through how they currently handle that workflow. A possible longer-term advantage is embedding reusable, client-approved editing preferences into repeat production\u2014not merely adding another checklist.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 800,
@@ -16738,7 +16760,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjksImNoZWNrcG9pbnRBdCI6MTc5ODMyMDMxNTg2Nn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjksImNoZWNrcG9pbnRBdCI6MTc5ODMyMTI1MzY5NH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16791,8 +16813,8 @@
           8000
         ]
       },
-      "samples": 22669,
-      "updated_at": "2026-12-26T21:25:29.595516+00:00"
+      "samples": 22701,
+      "updated_at": "2026-12-26T21:41:04.420880+00:00"
     },
     "open_list": {
       "keys": [
@@ -16815,15 +16837,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 32918,
-      "updated_at": "2026-12-26T21:40:50.599078+00:00"
+      "samples": 32957,
+      "updated_at": "2026-12-26T21:40:53.302680+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-26T21:25:29.263240+00:00",
-  "last_check": "2026-12-26T21:25:42.318434+00:00",
+  "last_bid_reconciliation": "2026-12-26T21:41:04.150345+00:00",
+  "last_check": "2026-12-26T21:41:04.440393+00:00",
   "market_observation": {
     "fetched_at": "2026-12-26T21:40:47.777939+00:00",
-    "last_checked_at": "2026-12-26T21:40:50.599080+00:00",
+    "last_checked_at": "2026-12-26T21:40:53.302683+00:00",
     "last_open_count": 39,
     "newest_created_at": "2026-12-26T21:24:11.154000+00:00",
     "newest_posted_at": "2026-12-26T21:24:11.154000+00:00"
@@ -21183,12 +21205,6 @@
   "recent_outcomes": [
     {
       "action": "sample_enrichment_skipped",
-      "at": "2026-12-22T00:02:11.984863+00:00",
-      "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3",
-      "reason": "not_needed"
-    },
-    {
-      "action": "sample_enrichment_skipped",
       "at": "2026-12-22T00:02:16.019073+00:00",
       "bounty_id": "mx7cz4z77prrr0pwyaacrvas0d8m6h9b",
       "reason": "not_needed"
@@ -21548,6 +21564,12 @@
       "bounty_id": "mx733vy0d4vet801kvqnp1a2sn8mt774",
       "payout_cents": 600,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-26T21:41:04.422978+00:00",
+      "bounty_id": "mx733vy0d4vet801kvqnp1a2sn8mt774",
+      "reason": "not_list_brief"
     }
   ],
   "sample_enrichment_daily": {
