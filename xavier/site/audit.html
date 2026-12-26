@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html">
 <title>401(k) audit leads: companies that now need a plan auditor | XAVIER · ARI Operations</title>
 <meta name="description" content="US companies whose 401(k) just grew past the audit line, with phone numbers. Check your state and industry free. 3 in 4 companies flagged this way a year earlier went on to file an audit.">
 <meta property="og:title" content="These companies now need a 401(k) auditor">
@@ -43,7 +44,8 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <label>Industry<select id="ind"><option value="">Every industry</option></select></label></div>
 <p id="answer" aria-live="polite">Loading the list…</p>
 <a class="buy" id="buy" target="_blank" rel="noopener" href="https://buy.stripe.com/4gM5kCak00Iv9vQ4ET7Re0W">Get the full US list for $99</a>
-<p class="note">One payment for every state. You get the page and the CSV right away, and the same link is updated every month.</p>
+<p class="note" id="alt" hidden></p>
+<p class="note">One payment. You get the page and the CSV right away, and the same link is updated every month.</p>
 </section>
 <h2>Ten companies from the list, free</h2>
 <div class="scroll"><table><thead><tr><th>Company</th><th>People with balances, 2025</th><th class="why">Plan assets</th><th>Phone</th></tr></thead><tbody id="rows"></tbody></table></div>
@@ -67,18 +69,24 @@ const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operat
 const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const fmt=n=>n.toLocaleString("en-US");
 fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  if(d.buy)$("buy").href=d.buy;
+  const all=`Get the full US list for $99`,offers=d.stateOffers||{};
   for(const [id,i] of [["ind",0],["st",1]]){
     const c={};d.counts.forEach(r=>c[r[i]]=(c[r[i]]||0)+r[2]);
     Object.keys(c).sort((a,b)=>id==="st"?a.localeCompare(b):c[b]-c[a]).forEach(k=>{const o=el("option",`${k} (${fmt(c[k])})`);o.value=k;$(id).append(o)});
     $(id).onchange=show;
   }
   function show(){
-    const i=$("ind").value,s=$("st").value,n=d.counts.reduce((t,r)=>t+((!i||r[0]===i)&&(!s||r[1]===s)?r[2]:0),0),a=$("answer");
+    const i=$("ind").value,s=$("st").value,o=offers[s],b=$("buy"),alt=$("alt");
+    b.href=o?o.buy:d.buy||b.href;b.textContent=o?`Get all ${fmt(o.companies)} ${o.name} companies for $${o.priceUsd}`:all;
+    alt.hidden=!o;alt.textContent="";
+    if(o){const l=el("a",`all ${fmt(d.total)} US companies for $99`);l.href=d.buy;l.target="_blank";l.rel="noopener";alt.append("Work in more than one state? Get ",l,".")}
+    const n=d.counts.reduce((t,r)=>t+((!i||r[0]===i)&&(!s||r[1]===s)?r[2]:0),0),a=$("answer");
     a.textContent="";
     if(!n){a.append("No match for that pair. Try the state or the industry on its own.");return}
     a.append(el("b",fmt(n)),` ${n===1?"company":"companies"} went over the audit line${s?" in "+s:""}${i?" in "+i.toLowerCase():""}.`);
   }
+  const want=(new URLSearchParams(location.search).get("state")||"").toUpperCase();
+  if([...$("st").options].some(o=>o.value===want))$("st").value=want;
   show();
   $("ph").textContent=`${fmt(d.withPhone)} of the ${fmt(d.total)} have a phone number.`;
   d.free.forEach(p=>{

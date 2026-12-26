@@ -16,6 +16,17 @@ from direct_sale import APIFY, apify, record_offer, req, stripe
 OFFER, NAME = "audit-list-2026", "New 401(k) audits: full list"
 PRICE_CENTS = 9900
 YEAR, LINE, FREE = 2025, 120, 10
+STATE_PRICE_CENTS = 2900
+# Single-state lists, only where the count is worth the price. Kept at 10: the Stripe account is shared and other tools read just its first 100 links.
+STATES = {"CA": "California", "TX": "Texas", "FL": "Florida", "NY": "New York", "IL": "Illinois", "PA": "Pennsylvania",
+          "GA": "Georgia", "NJ": "New Jersey", "MA": "Massachusetts", "VA": "Virginia"}
+OTHER_PLACES = {"MN": "Minnesota", "OH": "Ohio", "MI": "Michigan", "CO": "Colorado", "AZ": "Arizona", "MD": "Maryland", "NC": "North Carolina", "MO": "Missouri",
+                "TN": "Tennessee", "UT": "Utah", "WA": "Washington", "IN": "Indiana", "WI": "Wisconsin", "OR": "Oregon", "IA": "Iowa", "SC": "South Carolina",
+                "LA": "Louisiana", "AL": "Alabama", "NV": "Nevada", "KS": "Kansas", "DE": "Delaware", "KY": "Kentucky", "DC": "Washington, DC", "OK": "Oklahoma",
+                "MS": "Mississippi", "CT": "Connecticut", "ID": "Idaho", "NH": "New Hampshire", "NE": "Nebraska", "ME": "Maine", "NM": "New Mexico",
+                "ND": "North Dakota", "AR": "Arkansas", "VT": "Vermont", "SD": "South Dakota", "MT": "Montana", "RI": "Rhode Island", "WV": "West Virginia",
+                "HI": "Hawaii", "VI": "US Virgin Islands", "PR": "Puerto Rico", "WY": "Wyoming", "AK": "Alaska"}
+SITE = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html"
 SECTORS = {"11": "Farming", "21": "Mining and energy", "22": "Utilities", "23": "Construction", "31": "Manufacturing", "32": "Manufacturing",
            "33": "Manufacturing", "42": "Wholesale", "44": "Retail", "45": "Retail", "48": "Transport and storage", "49": "Transport and storage",
            "51": "Media and software", "52": "Finance and insurance", "53": "Real estate", "54": "Professional services", "55": "Holding companies",
@@ -64,19 +75,20 @@ def build():
     return out
 
 
-def render(picks):
+def render(picks, place=""):
     e = html.escape
+    title = f"New 401(k) audits: {place}" if place else NAME
     body = "".join(
         f"<tr data-s=\"{p['state']}\"><td><b>{e(p['company'])}</b><br><small>{e(p['industry'])}</small></td><td>{p['phone'] or 'not listed'}<br><small>{e(p['address'])}, "
         f"{e(p['city'])}, {p['state']} {p['zip']}</small></td><td>{p['savers_start_2025']} to <b>{p['savers_end_2025']}</b></td>"
         f"<td>${p['plan_assets_usd']:,}</td><td>{e(p['plan_name'])}<br><small>{e(p['form_preparer_firm'])}</small></td></tr>" for p in picks)
     states = "".join(f"<option value=\"{s}\">{s} ({n})</option>" for s, n in sorted(Counter(p["state"] for p in picks).items()))
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>{NAME}</title>
+<meta name="robots" content="noindex"><title>{title}</title>
 <style>body{{font:15px/1.45 system-ui,Arial,sans-serif;margin:0;background:#0f0a1e;color:#eee}}header,main{{padding:20px}}h1{{color:#ffc400;margin:0 0 6px}}
 p{{max-width:75ch}}.s{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;background:#17112b}}td,th{{padding:8px;border-bottom:1px solid #2c2448;vertical-align:top;text-align:left}}
 th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#b6adcb}}select{{font:inherit;padding:8px}}</style></head><body>
-<header><h1>{NAME}</h1><p>{len(picks):,} US companies whose 401(k) went over 120 people with balances during {YEAR}. They filed as a small plan with no audit for {YEAR},
+<header><h1>{title}</h1><p>{len(picks):,} {place or "US"} companies whose 401(k) went over 120 people with balances during {YEAR}. They filed as a small plan with no audit for {YEAR},
 and most will need an independent auditor for the {YEAR + 1} plan year. That report is due July 31, {YEAR + 2}, or October 15 with an extension.</p>
 <p>Check the starting count with the company before you quote: some plans correct their numbers, merge or close. Bookmark this page, it is updated every month.
 <a href="audit.csv">Download the CSV</a></p><label>State <select id="st"><option value="">All</option>{states}</select></label></header>
@@ -100,23 +112,82 @@ def public_sample(picks):
     return {"total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "free": free, "counts": [[i, s, n] for (i, s), n in sorted(pairs.items())]}
 
 
-def payment_link(page_url, n, phones):
-    desc = (f"{n:,} US companies whose 401(k) grew past 120 people with balances in {YEAR} while filing without an audit. Most will need an auditor for {YEAR + 1}. "
+def active_links():
+    out, after = [], {}
+    while True:
+        page = stripe("/payment_links", params={"limit": 100, "active": "true", **after})
+        out += page["data"]
+        if not page.get("has_more"):
+            return out
+        after = {"starting_after": page["data"][-1]["id"]}
+
+
+def payment_link(links, page_url, n, phones, place="", code=""):
+    """Reuse this offer's link if it exists, otherwise create it. With a place, the offer is that state's list only."""
+    offer = f"{OFFER}-{code.lower()}" if code else OFFER
+    title = f"New 401(k) audits: {place}" if place else NAME
+    desc = (f"{n:,} {place or 'US'} companies whose 401(k) grew past 120 people with balances in {YEAR} while filing without an audit. Most will need an auditor for {YEAR + 1}. "
             f"Phone numbers for {phones:,} of them, address, plan size and form preparer. Page plus CSV, updated monthly.")
     extras = {"invoice_creation[enabled]": "true",
-              "invoice_creation[invoice_data][description]": f"{NAME}. Your access link (bookmark it, it is updated every month): {page_url}",
+              "invoice_creation[invoice_data][description]": f"{title}. Your access link (bookmark it, it is updated every month): {page_url}",
               "invoice_creation[invoice_data][footer]": "Your list: " + page_url,
               "custom_text[after_submit][message]": "After paying you go straight to the full list, and we email you the link so you can come back."}
-    for pl in stripe("/payment_links", params={"limit": 100, "active": "true"})["data"]:
-        if pl.get("metadata", {}).get("xavier_offer") == OFFER:
+    for pl in links:
+        if pl.get("metadata", {}).get("xavier_offer") == offer:
             stripe(f"/payment_links/{pl['id']}", "POST", extras)
             item = stripe(f"/payment_links/{pl['id']}/line_items")["data"][0]
             stripe(f"/products/{item['price']['product']}", "POST", {"description": desc})
             return pl["url"]
-    prod = stripe("/products", "POST", {"name": "Companies that now need a 401(k) audit: full US list", "description": desc, "metadata[xavier_offer]": OFFER})
-    price = stripe("/prices", "POST", {"product": prod["id"], "unit_amount": PRICE_CENTS, "currency": "usd"})
+    prod = stripe("/products", "POST", {"name": f"Companies that now need a 401(k) audit: {place or 'full US list'}", "description": desc, "metadata[xavier_offer]": offer})
+    price = stripe("/prices", "POST", {"product": prod["id"], "unit_amount": STATE_PRICE_CENTS if code else PRICE_CENTS, "currency": "usd"})
     return stripe("/payment_links", "POST", {"line_items[0][price]": price["id"], "line_items[0][quantity]": 1, "after_completion[type]": "redirect",
-                                             "after_completion[redirect][url]": page_url, "metadata[xavier_offer]": OFFER, **extras})["url"]
+                                             "after_completion[redirect][url]": page_url, "metadata[xavier_offer]": offer, **extras})["url"]
+
+
+def host(store, picks, place=""):
+    """Put a buyer page and its CSV online and return the page address. Each list has its own store, because the id is the paywall."""
+    sid = apify(f"/key-value-stores?name={store}", "POST")["data"]["id"]  # never print
+    apify(f"/key-value-stores/{sid}", "PUT", {"generalAccess": "ANYONE_WITH_ID_CAN_READ"})
+    base = f"{APIFY}/key-value-stores/{sid}/records/"
+    apify(f"/key-value-stores/{sid}/records/audit.html", "PUT", render(picks, place).encode(), "text/html; charset=utf-8")
+    apify(f"/key-value-stores/{sid}/records/audit.csv", "PUT", to_csv(picks).encode(), "text/csv; charset=utf-8")
+    page, sheet = (req(base + f, raw=True).decode() for f in ("audit.html", "audit.csv"))  # what a buyer sees, without our key
+    if page.count("<tr data-s=") != len(picks) or len(list(csv.reader(io.StringIO(sheet)))) != len(picks) + 1:
+        raise SystemExit(f"buyer page for {place or 'the US'} does not show every company")
+    print("buyer can open", place or "US", len(picks), "companies")
+    return base + "audit.html"
+
+
+def public_page(picks, sample, path="xavier/401k-audit-leads.md"):
+    """Search-friendly public page: free sample and the count in every state."""
+    cell = lambda v: str(v).replace("|", "/")
+    offers = sample["stateOffers"]
+    by_state = Counter(p["state"] for p in picks)
+    free = "".join(f"| {cell(p['company'])} | {cell(p['city'])}, {p['state']} | {cell(p['industry'])} | {p['savers_start_2025']} to {p['savers_end_2025']} | {p['phone']} |\n" for p in sample["free"])
+    states = "".join(f"| {STATES.get(s) or OTHER_PLACES.get(s, s)} | {n} | " + (f"[{STATES[s]} list, $29]({SITE}?state={s})" if s in offers else f"[In the US list, $99]({SITE}?state={s})") + " |\n"
+                     for s, n in by_state.most_common())
+    open(path, "w").write(f"""# 401(k) audit leads: {len(picks):,} companies that now need a plan auditor
+
+These US companies filed their {YEAR} 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the {YEAR + 1} plan year. That report is due July 31, {YEAR + 2}, or October 15 with an extension.
+
+**[Check your state and industry free]({SITE})**
+
+We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of them have since filed a report with an outside auditor named on it.
+
+## Ten companies, free
+
+| Company | Where | Industry | People with balances, {YEAR} | Phone |
+| --- | --- | --- | --- | --- |
+{free}
+## Companies by state
+
+| State | Companies | List |
+| --- | --- | --- |
+{states}
+Each list has the company name, business phone where filed, address, industry, plan size, plan name and form preparer, as a page and a CSV, updated monthly.
+
+Companies correct their numbers, merge and close plans, so confirm the January 1 count before you quote. Built from public Labor Department filings by XAVIER · ARI Operations, an AI data lab. Not affiliated with the Labor Department, and not legal or accounting advice.
+""")
 
 
 if __name__ == "__main__":
@@ -127,16 +198,20 @@ if __name__ == "__main__":
         raise SystemExit("list looks wrong, keeping the previous one online")
     sample = public_sample(picks)
     if os.environ.get("PUBLISH") == "true":
-        sid = apify("/key-value-stores?name=xavier-paid-audit-list", "POST")["data"]["id"]  # never print: the id is the paywall
-        apify(f"/key-value-stores/{sid}", "PUT", {"generalAccess": "ANYONE_WITH_ID_CAN_READ"})
-        base = f"{APIFY}/key-value-stores/{sid}/records/"
-        apify(f"/key-value-stores/{sid}/records/audit.html", "PUT", render(picks).encode(), "text/html; charset=utf-8")
-        apify(f"/key-value-stores/{sid}/records/audit.csv", "PUT", to_csv(picks).encode(), "text/csv; charset=utf-8")
-        for f in ("audit.html", "audit.csv"):  # what a buyer sees, without our key
-            print("buyer can open", f, len(req(base + f, raw=True)), "bytes")
-        link = payment_link(base + "audit.html", len(picks), phones)
+        links = active_links()
+        print("active payment links in the account:", len(links))
+        page = host("xavier-paid-audit-list", picks)
+        link = payment_link(links, page, len(picks), phones)
         sample["buy"] = link
         record_offer(NAME, f"({len(picks):,} companies, {phones:,} with phone, updated monthly): ${PRICE_CENTS // 100} one-time. Buy: {link}")
+        sample["stateOffers"] = {}
+        for code, place in STATES.items():
+            own = [p for p in picks if p["state"] == code]
+            page = host(f"xavier-paid-audit-{code.lower()}", own, place)
+            url = payment_link(links, page, len(own), sum(bool(p["phone"]) for p in own), place, code)
+            sample["stateOffers"][code] = {"name": place, "companies": len(own), "priceUsd": STATE_PRICE_CENTS // 100, "buy": url}
+        record_offer("New 401(k) audits: one state", f"${STATE_PRICE_CENTS // 100} one-time each. " + ", ".join(f"{o['name']} ({o['companies']}): {o['buy']}" for o in sample["stateOffers"].values()))
+        public_page(picks, sample)
         with open("xavier/site/audit.json", "w") as f:
             json.dump(sample, f, indent=1)
     print(json.dumps(sample["free"], indent=1))

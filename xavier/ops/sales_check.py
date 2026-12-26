@@ -7,7 +7,13 @@ def get(path, **p):
                                headers={"Authorization": f"Bearer {SK}"})
     return json.load(urllib.request.urlopen(r))
 
-links = [pl for pl in get("/payment_links", limit=100)["data"] if pl.get("metadata", {}).get("xavier_offer")]
+every, after = [], {}
+while True:
+    page = get("/payment_links", limit=100, **after)
+    every += page["data"]
+    if not page.get("has_more"): break
+    after = {"starting_after": page["data"][-1]["id"]}
+links = [pl for pl in every if pl.get("metadata", {}).get("xavier_offer")]
 lines, total_n, total_c = [], 0, 0
 for pl in links:
     n = c = 0; after = None
