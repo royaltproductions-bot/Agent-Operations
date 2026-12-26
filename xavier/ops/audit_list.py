@@ -17,6 +17,7 @@ OFFER, NAME = "audit-list-2026", "New 401(k) audits: full list"
 PRICE_CENTS = 9900
 YEAR, LINE, FREE = 2025, 120, 10
 STATE_PRICE_CENTS = 2900
+STATE_PAGE_MIN, STATE_FREE = 30, 3  # public pages only for states with enough companies to be useful
 # Single-state lists, only where the count is worth the price. Kept at 10: the Stripe account is shared and other tools read just its first 100 links.
 STATES = {"CA": "California", "TX": "Texas", "FL": "Florida", "NY": "New York", "IL": "Illinois", "PA": "Pennsylvania",
           "GA": "Georgia", "NJ": "New Jersey", "MA": "Massachusetts", "VA": "Virginia"}
@@ -158,13 +159,74 @@ def host(store, picks, place=""):
     return base + "audit.html"
 
 
+def state_page(code, place, own, offer):
+    """One search-friendly page per bigger state: counts by industry and city, and a few free companies."""
+    cell = lambda v: str(v).replace("|", "/")
+    table = lambda counter: "".join(f"| {cell(k)} | {n} |\n" for k, n in counter.most_common(8))
+    free = [p for p in own if p["phone"] and p["savers_start_2025"] >= 80 and p["savers_end_2025"] <= 300][:STATE_FREE]
+    names = "".join(f"| {cell(p['company'])} | {cell(p['city'])} | {cell(p['industry'])} | {p['savers_start_2025']} to {p['savers_end_2025']} | {p['phone']} |\n" for p in free)
+    phones = sum(bool(p["phone"]) for p in own)
+    buy = (f"**[Get all {len(own)} {place} companies for ${offer['priceUsd']}]({offer['buy']})**" if offer
+           else f"**[Get the full US list, {place} included, for ${PRICE_CENTS // 100}]({SITE}?state={code})**")
+    return f"""# {place} companies that now need a 401(k) audit ({YEAR + 1} plan year)
+
+{len(own)} {place} companies filed their {YEAR} 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the {YEAR + 1} plan year. That report is due July 31, {YEAR + 2}, or October 15 with an extension.
+
+{buy}
+
+{phones} of the {len(own)} have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+
+## {len(free)} {place} companies, free
+
+| Company | City | Industry | People with balances, {YEAR} | Phone |
+| --- | --- | --- | --- | --- |
+{names}
+## By industry
+
+| Industry | Companies |
+| --- | --- |
+{table(Counter(p["industry"] for p in own))}
+## By city
+
+| City | Companies |
+| --- | --- |
+{table(Counter(p["city"] for p in own))}
+## Do they really hire an auditor?
+
+We applied the same rule to the whole US a year earlier. It flagged 2,135 companies, and 76% of them have since filed a report with an outside auditor named on it. Companies correct their numbers, merge and close plans, so confirm the January 1 count before you quote.
+
+[All states](../401k-audit-leads.md) · [Check a state and industry together]({SITE}?state={code})
+
+Built from public Labor Department filings by XAVIER · ARI Operations, an AI data lab. Not affiliated with the Labor Department, and not legal or accounting advice.
+"""
+
+
+def state_pages(picks, offers, folder="xavier/401k-audit-leads"):
+    """Write the state pages and return {state code: file name} for linking."""
+    os.makedirs(folder, exist_ok=True)
+    pages = {}
+    for code, n in Counter(p["state"] for p in picks).most_common():
+        place = STATES.get(code) or OTHER_PLACES.get(code)
+        if n < STATE_PAGE_MIN or not place:
+            continue
+        pages[code] = place.lower().replace(" ", "-") + ".md"
+        with open(f"{folder}/{pages[code]}", "w") as f:
+            f.write(state_page(code, place, [p for p in picks if p["state"] == code], offers.get(code)))
+    for old in set(os.listdir(folder)) - set(pages.values()):
+        os.remove(f"{folder}/{old}")
+    print("state pages:", len(pages))
+    return pages
+
+
 def public_page(picks, sample, path="xavier/401k-audit-leads.md"):
     """Search-friendly public page: free sample and the count in every state."""
     cell = lambda v: str(v).replace("|", "/")
     offers = sample["stateOffers"]
     by_state = Counter(p["state"] for p in picks)
+    pages = state_pages(picks, offers)
+    label = lambda s: STATES.get(s) or OTHER_PLACES.get(s, s)
     free = "".join(f"| {cell(p['company'])} | {cell(p['city'])}, {p['state']} | {cell(p['industry'])} | {p['savers_start_2025']} to {p['savers_end_2025']} | {p['phone']} |\n" for p in sample["free"])
-    states = "".join(f"| {STATES.get(s) or OTHER_PLACES.get(s, s)} | {n} | " + (f"[{STATES[s]} list, $29]({SITE}?state={s})" if s in offers else f"[In the US list, $99]({SITE}?state={s})") + " |\n"
+    states = "".join(f"| " + (f"[{label(s)}](401k-audit-leads/{pages[s]})" if s in pages else label(s)) + f" | {n} | " + (f"[{STATES[s]} list, $29]({SITE}?state={s})" if s in offers else f"[In the US list, $99]({SITE}?state={s})") + " |\n"
                      for s, n in by_state.most_common())
     open(path, "w").write(f"""# 401(k) audit leads: {len(picks):,} companies that now need a plan auditor
 
