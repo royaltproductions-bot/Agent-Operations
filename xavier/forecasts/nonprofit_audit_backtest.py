@@ -4,7 +4,7 @@ Source: IRS annual extract of Form 990 data (public). Prints counts only, never 
 """
 import csv, io, sys, urllib.request, zipfile
 
-BASE = "https://www.irs.gov/pub/irs-soi/{y}eofinextract990.zip"
+BASE = "https://www.irs.gov/pub/irs-soi/{y}eoextract990.zip"
 UA = {"User-Agent": "Mozilla/5.0 (public data research)"}
 csv.field_size_limit(10**8)
 
@@ -21,15 +21,18 @@ def open_extract(yy):
 
 
 def probe():
-    for yy in ("26", "25", "24", "23", "22"):
-        try:
-            name, rows = open_extract(yy)
-        except Exception as e:
-            print(yy, "not available:", e)
-            continue
+    import re
+    for yy in ("25", "24"):
+        name, rows = open_extract(yy)
         r = next(rows)
         print(yy, name, len(rows.fieldnames), "columns")
         print(" ".join(f"{k}={v}" for k, v in r.items() if k.lower() != "ein"))
+    doc = urllib.request.urlopen(urllib.request.Request("https://www.irs.gov/pub/irs-soi/25eofinextractdoc.xlsx", headers=UA)).read()
+    z = zipfile.ZipFile(io.BytesIO(doc))
+    text = [re.sub("<[^>]+>", "", t) for t in re.findall(r"<si>(.*?)</si>", z.read("xl/sharedStrings.xml").decode(), re.S)]
+    for i, t in enumerate(text):
+        if re.search("audit|accountant|contributions|grants|total revenue|program service rev|dues", t, re.I):
+            print("DOC", text[i - 1][:40], "|", t[:110], "|", text[i + 1][:40] if i + 1 < len(text) else "")
 
 
 if __name__ == "__main__":
