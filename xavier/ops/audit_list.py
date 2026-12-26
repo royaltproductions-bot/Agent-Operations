@@ -52,14 +52,14 @@ def build():
                 or r["SF_TAX_PRD"][:7] != f"{YEAR}-12" or not start <= LINE < end or not r["SF_SPONS_US_STATE"]):
             continue
         z = r["SF_SPONS_US_ZIP"] or ""
-        out.append({"company": tidy(r["SF_SPONSOR_NAME"]), "phone": phone(r["SF_SPONS_PHONE_NUM"]),
+        out.append({"company": tidy(r["SF_SPONSOR_NAME"]).rstrip(" ,&"), "phone": phone(r["SF_SPONS_PHONE_NUM"]),
                     "address": tidy(" ".join(filter(None, (r["SF_SPONS_US_ADDRESS1"], r["SF_SPONS_US_ADDRESS2"])))),
                     "city": tidy(r["SF_SPONS_US_CITY"]), "state": r["SF_SPONS_US_STATE"], "zip": z[:5],
                     "industry": SECTORS.get((r["SF_BUSINESS_CODE"] or "")[:2], "Not listed"), "savers_start_2025": start, "savers_end_2025": end,
                     "plan_assets_usd": num(r["SF_NET_ASSETS_EOY_AMT"]), "plan_name": tidy(r["SF_PLAN_NAME"]),
                     "form_preparer_firm": tidy(r["SF_PREPARER_FIRM_NAME"])})
-    # biggest plans first: they are the furthest over the line and the largest engagements
-    out.sort(key=lambda p: (-p["savers_end_2025"], -p["plan_assets_usd"]))
+    # biggest plans by assets first; a count that explodes from almost nothing is sometimes a typing error, so it is no ranking signal
+    out.sort(key=lambda p: (-p["plan_assets_usd"], p["company"]))
     return out
 
 
@@ -93,7 +93,7 @@ def public_sample(picks):
     """Free page data: 10 full entries spread over 10 states, and counts for everything else (no names)."""
     free, seen = [], set()
     for p in picks:
-        if p["phone"] and p["state"] not in seen and len(free) < FREE:
+        if p["phone"] and p["savers_start_2025"] >= 80 and p["savers_end_2025"] <= 300 and p["state"] not in seen and len(free) < FREE:
             seen.add(p["state"]); free.append({k: p[k] for k in ("company", "city", "state", "industry", "phone", "savers_start_2025", "savers_end_2025", "plan_assets_usd")})
     pairs = Counter((p["industry"], p["state"]) for p in picks)
     return {"total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "free": free, "counts": [[i, s, n] for (i, s), n in sorted(pairs.items())]}
