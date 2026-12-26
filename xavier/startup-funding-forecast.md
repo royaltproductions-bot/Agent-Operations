@@ -6,20 +6,20 @@
 
 Free to try with Apify's $5 monthly credit. Full weekly list (200 companies, filter by industry and state): **[apify.com/ari_profx/startup-funding-forecast](https://apify.com/ari_profx/startup-funding-forecast)**
 
-## Free top 10 (forecast of 2026-12-24, window to 2027-03-24)
+## Free top 10 (forecast of 2026-12-26, window to 2027-03-26)
 
 | # | Company | Industry | State/region |
 | --- | --- | --- | --- |
-| 1 | Elevationshot Inc | Other Health Care | UT |
+| 1 | Elevationshot Inc | Health Care | UT |
 | 2 | Trellis Bioscience, Inc. | Biotechnology | CA |
 | 3 | Monocacy Therapeutics Inc. | Biotechnology | MD |
-| 4 | Tavaci Technologies Inc. | Other Technology | UT |
+| 4 | Tavaci Technologies Inc. | Technology | UT |
 | 5 | Signature Athletics, Inc. | Other | FL |
-| 6 | Zodiac Gold Inc. | Other | A1 |
-| 7 | Wonder Group, Inc. | Restaurants | NY |
-| 8 | American Heritage International Inc. | Manufacturing | TX |
-| 9 | Consciouss AI, Inc. | Other Technology | CA |
-| 10 | Kaliber Labs Inc. | Other Health Care | CA |
+| 6 | Wonder Group, Inc. | Restaurants | NY |
+| 7 | American Heritage International Inc. | Manufacturing | TX |
+| 8 | Consciouss AI, Inc. | Technology | CA |
+| 9 | Kaliber Labs Inc. | Health Care | CA |
+| 10 | SmartCharts Inc. | Other | IL |
 
 These are forecasts, not guarantees. Every pick will be scored in public when its 90-day window closes.
 
