@@ -1935,7 +1935,13 @@ def assess(details, messages=None, sources=None, unreadable_count=0, priority=Fa
     # with deterministic capability and payout checks still enforced by
     # handle_open(). Re-review only a PASS to catch missed viable work.
     posted_budget = int((details.get("bounty") or details).get("budget_cents") or 0)
-    if (not priority and decision.get("decision") == "pass" and posted_budget >= 2500 and
+    # 12-25/12-26: two fresh $150 listings were passed as capability_gap with
+    # research deferred and no second look (auto-recovery also keeps capability
+    # passes). A fresh capability_gap pass now gets the same re-review.
+    fresh_capability_pass = (priority and
+                             decision.get("pass_reason") == "capability_gap")
+    if ((not priority or fresh_capability_pass) and decision.get("decision") == "pass"
+            and posted_budget >= 2500 and
             context["web_evidence"].get("status") not in {"unavailable", "partial"}):
         decision = cross_check_decision(
             context, decision, num_ctx=14000 if context["web_evidence"].get("results")

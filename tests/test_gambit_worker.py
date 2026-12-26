@@ -187,6 +187,32 @@ class GambitTests(unittest.TestCase):
         repeated.assert_called_once()
 
 
+    def test_fresh_capability_gap_pass_gets_second_opinion(self):
+        details = {"bounty": {"_id": "fresh", "version": 1, "status": "open",
+                              "title": "Write a market entry report",
+                              "description": "Plain written report", "budget_cents": 15000,
+                              "flow": "bid"}}
+        negative = {"decision": "pass", "reason": "Hard", "pass_reason": "capability_gap"}
+        reconsidered = {"decision": "bid", "payout_cents": 12000, "note": "Report"}
+        with patch.object(gambit, "infer", side_effect=[negative]), \
+             patch.object(gambit, "cross_check_decision",
+                          return_value=reconsidered) as repeated:
+            result = gambit.assess(details, priority=True)
+        self.assertEqual(result["decision"], "bid")
+        repeated.assert_called_once()
+
+    def test_fresh_non_capability_pass_keeps_single_decision(self):
+        details = {"bounty": {"_id": "fresh2", "version": 1, "status": "open",
+                              "title": "Write a market entry report",
+                              "description": "Plain written report", "budget_cents": 15000,
+                              "flow": "bid"}}
+        negative = {"decision": "pass", "reason": "Dup", "pass_reason": "duplicate"}
+        with patch.object(gambit, "infer", side_effect=[negative]), \
+             patch.object(gambit, "cross_check_decision") as repeated:
+            result = gambit.assess(details, priority=True)
+        self.assertEqual(result["decision"], "pass")
+        repeated.assert_not_called()
+
     def test_small_pass_uses_one_decision_without_second_opinion(self):
         details = {"bounty": {"_id": "small", "version": 1, "status": "open",
                               "budget_cents": 500, "title": "Short report",
