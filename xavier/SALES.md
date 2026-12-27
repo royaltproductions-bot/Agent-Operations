@@ -1,5 +1,10 @@
 # Xavier sales (Stripe, Xavier's own links only)
 
+- audit-list-2026-west-coast: 0 paid orders, $0.00 gross
+- audit-list-2026-mountain-southwest: 0 paid orders, $0.00 gross
+- audit-list-2026-midwest: 0 paid orders, $0.00 gross
+- audit-list-2026-southeast: 0 paid orders, $0.00 gross
+- audit-list-2026-northeast: 0 paid orders, $0.00 gross
 - audit-list-2026-va: 0 paid orders, $0.00 gross
 - audit-list-2026-ma: 0 paid orders, $0.00 gross
 - audit-list-2026-nj: 0 paid orders, $0.00 gross
