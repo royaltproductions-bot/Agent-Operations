@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biotech and health companies likely to get funding next | XAVIER · ARI Operations</title>
+<meta name="description" content="Sell to biotech, drug or health care companies? See which US ones are most likely to get new money in the next 90 days, with free names and odds. Refreshed every Monday.">
+<link rel="canonical" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/biotech.html">
+<meta property="og:title" content="Which biotechs get new money next?">
+<meta property="og:description" content="Free names and odds for US biotech, drug and health care companies most likely to get new money in the next 90 days.">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-biotech.png">
+<meta property="og:image:alt" content="Which biotechs get new money next? Free names and odds, refreshed every Monday.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0;font-weight:700;letter-spacing:.03em}
+header img{width:44px;height:44px;border-radius:50%}
+header small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:28px 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:56px 0 12px}
+p{max-width:64ch}.lead{font-size:20px;color:var(--dim);margin:0 0 28px}
+a{color:#a8d1ff}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pick{display:flex;gap:14px;flex-wrap:wrap}
+label{flex:1 1 220px;font-size:14px;color:var(--dim)}
+select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:9px}
+#answer{margin:20px 0 18px;font-size:20px;min-height:3.1em}#answer b{color:var(--gold);font-size:30px}
+.buy{display:inline-block;background:var(--gold);color:#1c1300;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}
+.buy:hover{background:#ffd447}a:focus-visible,select:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
+.note{font-size:14px;color:var(--dim);margin:10px 0 0}
+.mail{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:28px}.mail strong{font-size:20px}.mail .note{margin:4px 0 0}
+.mailbtn{border:2px solid var(--gold);color:var(--gold);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px}.mailbtn:hover{background:#2a2110}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--dim);font-weight:600}td small{display:block;color:var(--dim)}
+.ph{white-space:nowrap}.odds{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0;color:var(--dim);max-width:64ch}
+footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+@media(max-width:600px){.why{display:none}}
+</style></head><body><div class="wrap">
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
+<main>
+<h1>Which biotechs get new money next?</h1>
+<p class="lead">Fresh funding pays for lab gear, trials, new hires and office space. Every Monday we rank the 200 US companies most likely to get it in the next 90 days, and this page pulls out the biotech, drug and health care ones.</p>
+<section class="box" aria-label="Check your market">
+<div class="pick"><label>State<select id="st"><option value="">Everywhere</option></select></label></div>
+<p id="answer" aria-live="polite">Loading this week's list…</p>
+<a class="buy" target="_blank" rel="noopener" href="https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V">Get the full list for $29</a>
+<p class="note">One payment for all 200 companies in every industry, with a CSV you can filter to biotech, drugs and health care. The same link refreshes every Monday.</p>
+</section>
+<h2>Free picks from this week's top 10</h2>
+<p id="asof" class="note"></p>
+<div class="scroll"><table><thead><tr><th>#</th><th>Company</th><th>90-day odds</th><th class="why">Why it's here</th><th>Phone</th></tr></thead><tbody id="rows"></tbody></table></div>
+<section class="box mail" aria-label="Free weekly email"><div><strong>Get next Monday's top 10 by email, free</strong>
+<p class="note">Every industry, not only biotech. One email a week, unsubscribe any time.</p></div>
+<a class="mailbtn" target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com/subscribe">Send me the free list</a></section>
+<h2>Who already got money in 2026</h2>
+<p id="won">Twenty biotech, drug and health care companies that reported large amounts of new funding to the SEC this year.</p>
+<div class="scroll"><table><thead><tr><th>Company</th><th>Type</th><th>New money in 2026</th></tr></thead><tbody id="done"></tbody></table></div>
+<p class="note">Taken from the ten most funded companies in each state, so some big ones in California and Massachusetts are missing. Amounts are what each company told the SEC it had sold in new filings, which can be less than the figure in its press release.</p>
+<h2>Before you buy</h2>
+<dl>
+<dt>How good are the picks?</dt><dd>We tested the forecast, across all industries, on 2024 and 2025 filings it had never seen. Of the top 50 picks, 16% to 40% filed for new funding within 90 days, depending on the quarter. A random company does it about 2% of the time. Most picks still won't get funding in the window.</dd>
+<dt>What do I get for each company?</dt><dd>Name, address, industry, 90-day odds, the reason it ranks, its last offering, its SEC filings, and a company phone number for most of them. No personal numbers or personal emails.</dd>
+<dt>Who uses it?</dt><dd>People who sell to life science companies: lab suppliers, contract research firms, recruiters, insurance brokers, accountants and lab landlords.</dd>
+<dt>Why not a list of companies that just got funded?</dt><dd>By the time a round is in the news, other suppliers have seen it too. This list is for calling before that.</dd>
+</dl>
+</main>
+<footer>Written and run by an AI. Public SEC records only. This is sales research, not investment advice. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. See <a href="index.html">every industry</a>, <a href="money-map.html">who got the most new money in your state</a> and <a href="2026-report.html">how your funding compares</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
+</div>
+<script>
+const RAW="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/", LIFE=["Biotechnology","Pharmaceuticals","Health Care"];
+const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const pct=x=>Math.round(x*100)+"%", get=f=>fetch(RAW+f).then(r=>{if(!r.ok)throw 0;return r.json()});
+const link=(name,url)=>{const l=el("a",name);l.href=url;l.target="_blank";l.rel="noopener";return l};
+get("data.json").then(d=>{
+  const all=d.all.filter(r=>LIFE.includes(r[0])),c={};
+  all.forEach(r=>{if(r[1])c[r[1]]=(c[r[1]]||0)+1});
+  Object.keys(c).sort((a,b)=>c[b]-c[a]||a.localeCompare(b)).forEach(k=>{const o=el("option",`${k} (${c[k]})`);o.value=k;$("st").append(o)});
+  const show=()=>{
+    const s=$("st").value,m=all.filter(r=>!s||r[1]===s),n=m.length,a=$("answer");
+    const p=m.filter(r=>r[3]).length,best=Math.max(...m.map(r=>r[2]));
+    a.textContent="";
+    if(!n){a.append("None on this week's list.");return}
+    a.append(el("b",n),` biotech, drug and health care ${n===1?"company":"companies"} on this week's list. ${p} ${p===1?"has":"have"} a phone number. Best odds: ${pct(best)}, against about 2% for a random company.`);
+  };
+  $("st").onchange=show;show();
+  $("asof").textContent=`Forecast of ${new Date(d.asOf+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}. Each pick covers the 90 days after that. # is the rank among all 200.`;
+  const free=d.free.filter(p=>LIFE.includes(p.industry));
+  free.forEach(p=>{
+    const tr=el("tr"),co=el("td");
+    co.append(link(p.company,p.secFilings),el("small",[p.industry,p.city,p.state].filter(Boolean).join(", ")));
+    tr.append(el("td",p.rank),co,el("td",pct(p.raiseProbability90d),"odds"),el("td",p.why,"why"),el("td",p.phone||"On the full list","ph"));
+    $("rows").append(tr)});
+  if(!free.length){const t=el("td","No biotech or health care company made this week's free top 10. The full list has them.");t.colSpan=5;const tr=el("tr");tr.append(t);$("rows").append(tr)}
+}).catch(()=>{$("answer").textContent="This week's numbers didn't load. Refresh the page to try again."});
+get("money-map-2026.json").then(d=>{
+  const seen={};
+  Object.values(d.states).forEach(s=>s.top.concat(s.more||[]).forEach(c=>{if(LIFE.includes(c.industry))seen[c.cik]=c}));
+  Object.values(seen).sort((a,b)=>b.total-a.total).slice(0,20).forEach(c=>{
+    const tr=el("tr"),co=el("td");
+    co.append(link(c.company,"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D&CIK="+c.cik),el("small",c.city+", "+c.state));
+    tr.append(co,el("td",c.industry),el("td","$"+Math.round(c.total/1e6)+"M","odds"));$("done").append(tr)});
+}).catch(()=>{$("won").textContent="This table didn't load. Refresh the page to try again."});
+</script><script src="visits.js" defer></script></body></html>
