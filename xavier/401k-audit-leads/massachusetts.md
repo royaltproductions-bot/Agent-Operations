@@ -4,6 +4,8 @@
 
 **[Get all 77 Massachusetts companies for $29](https://buy.stripe.com/3cI7sK77Obn9bDY1sH7Re15)**
 
+Work across state lines? [The Northeast list has 567 companies for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17).
+
 76 of the 77 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 
 ## 3 Massachusetts companies, free

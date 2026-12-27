@@ -4,6 +4,8 @@
 
 **[Get all 107 Pennsylvania companies for $29](https://buy.stripe.com/6oUeVcbo4fDp9vQ3AP7Re12)**
 
+Work across state lines? [The Northeast list has 567 companies for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17).
+
 107 of the 107 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 
 ## 3 Pennsylvania companies, free

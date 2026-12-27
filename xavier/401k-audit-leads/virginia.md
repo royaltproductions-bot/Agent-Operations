@@ -4,6 +4,8 @@
 
 **[Get all 67 Virginia companies for $29](https://buy.stripe.com/14A8wO1NugHt4bwdbp7Re16)**
 
+Work across state lines? [The Southeast list has 532 companies for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18).
+
 67 of the 67 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 
 ## 3 Virginia companies, free

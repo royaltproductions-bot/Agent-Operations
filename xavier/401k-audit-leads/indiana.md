@@ -2,7 +2,9 @@
 
 39 Indiana companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
 
-**[Get the full US list, Indiana included, for $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IN)**
+**[Get the Midwest list, all 39 Indiana companies included, for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19)**
+
+That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 
 39 of the 39 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 

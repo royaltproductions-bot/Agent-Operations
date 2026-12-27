@@ -4,6 +4,8 @@
 
 **[Get all 168 Florida companies for $29](https://buy.stripe.com/7sY8wO63K9f1fUe8V97Re0Z)**
 
+Work across state lines? [The Southeast list has 532 companies for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18).
+
 166 of the 168 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 
 ## 3 Florida companies, free

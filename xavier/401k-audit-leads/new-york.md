@@ -4,6 +4,8 @@
 
 **[Get all 165 New York companies for $29](https://buy.stripe.com/bJe4gy2Ry62PazU9Zd7Re10)**
 
+Work across state lines? [The Northeast list has 567 companies for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17).
+
 163 of the 165 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 
 ## 3 New York companies, free

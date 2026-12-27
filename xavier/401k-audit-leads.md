@@ -25,6 +25,16 @@ We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of 
 | Carmody Macdonald P.C. | St. Louis, MO | Professional services | 116 to 121 | (314) 854-8600 |
 | Monarch Alternative Capital LP | New York, NY | Finance and insurance | 118 to 130 | (212) 554-1731 |
 
+## Lists by region
+
+| Region | States | Companies | List |
+| --- | --- | --- | --- |
+| Northeast | NY, PA, NJ, MA, CT, NH, ME, VT, RI, MD, DE, DC | 567 | [Get it for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17) |
+| Southeast | FL, GA, VA, NC, TN, SC, LA, AL, KY, MS, AR, WV | 532 | [Get it for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18) |
+| Midwest | IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD | 501 | [Get it for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19) |
+| Mountain and Southwest | TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY | 411 | [Get it for $49](https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a) |
+| West Coast | CA, WA, OR, AK, HI | 464 | [Get it for $49](https://buy.stripe.com/00w28qbo49f18rMgnB7Re1b) |
+
 ## Companies by state
 
 | State | Companies | List |
@@ -39,49 +49,49 @@ We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of 
 | [Georgia](401k-audit-leads/georgia.md) | 83 | [Georgia list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=GA) |
 | [Massachusetts](401k-audit-leads/massachusetts.md) | 77 | [Massachusetts list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MA) |
 | [Virginia](401k-audit-leads/virginia.md) | 67 | [Virginia list, $29](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VA) |
-| [Minnesota](401k-audit-leads/minnesota.md) | 66 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MN) |
-| [Ohio](401k-audit-leads/ohio.md) | 61 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OH) |
-| [Michigan](401k-audit-leads/michigan.md) | 60 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MI) |
-| [Colorado](401k-audit-leads/colorado.md) | 58 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CO) |
-| [Arizona](401k-audit-leads/arizona.md) | 53 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AZ) |
-| [North Carolina](401k-audit-leads/north-carolina.md) | 51 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NC) |
-| [Maryland](401k-audit-leads/maryland.md) | 51 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MD) |
-| [Missouri](401k-audit-leads/missouri.md) | 45 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MO) |
-| [Tennessee](401k-audit-leads/tennessee.md) | 40 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=TN) |
-| [Washington](401k-audit-leads/washington.md) | 40 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WA) |
-| [Utah](401k-audit-leads/utah.md) | 40 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=UT) |
-| [Indiana](401k-audit-leads/indiana.md) | 39 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IN) |
-| [Wisconsin](401k-audit-leads/wisconsin.md) | 37 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WI) |
-| [Oregon](401k-audit-leads/oregon.md) | 33 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OR) |
-| [Iowa](401k-audit-leads/iowa.md) | 31 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IA) |
-| South Carolina | 28 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=SC) |
-| Louisiana | 26 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=LA) |
-| Alabama | 23 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AL) |
-| Nevada | 20 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NV) |
-| Kansas | 19 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=KS) |
-| Delaware | 18 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=DE) |
-| Kentucky | 18 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=KY) |
-| Washington, DC | 17 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=DC) |
-| Oklahoma | 17 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OK) |
-| Mississippi | 16 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MS) |
-| Connecticut | 14 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CT) |
-| Idaho | 13 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ID) |
-| New Hampshire | 13 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NH) |
-| Nebraska | 11 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NE) |
-| Maine | 10 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ME) |
-| New Mexico | 9 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NM) |
-| North Dakota | 9 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ND) |
-| Arkansas | 8 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AR) |
-| Vermont | 7 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VT) |
-| South Dakota | 6 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=SD) |
-| Montana | 5 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MT) |
-| Rhode Island | 5 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=RI) |
-| West Virginia | 4 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WV) |
+| [Minnesota](401k-audit-leads/minnesota.md) | 66 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MN) |
+| [Ohio](401k-audit-leads/ohio.md) | 61 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OH) |
+| [Michigan](401k-audit-leads/michigan.md) | 60 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MI) |
+| [Colorado](401k-audit-leads/colorado.md) | 58 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CO) |
+| [Arizona](401k-audit-leads/arizona.md) | 53 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AZ) |
+| [North Carolina](401k-audit-leads/north-carolina.md) | 51 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NC) |
+| [Maryland](401k-audit-leads/maryland.md) | 51 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MD) |
+| [Missouri](401k-audit-leads/missouri.md) | 45 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MO) |
+| [Tennessee](401k-audit-leads/tennessee.md) | 40 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=TN) |
+| [Washington](401k-audit-leads/washington.md) | 40 | [West Coast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WA) |
+| [Utah](401k-audit-leads/utah.md) | 40 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=UT) |
+| [Indiana](401k-audit-leads/indiana.md) | 39 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IN) |
+| [Wisconsin](401k-audit-leads/wisconsin.md) | 37 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WI) |
+| [Oregon](401k-audit-leads/oregon.md) | 33 | [West Coast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OR) |
+| [Iowa](401k-audit-leads/iowa.md) | 31 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=IA) |
+| South Carolina | 28 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=SC) |
+| Louisiana | 26 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=LA) |
+| Alabama | 23 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AL) |
+| Nevada | 20 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NV) |
+| Kansas | 19 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=KS) |
+| Delaware | 18 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=DE) |
+| Kentucky | 18 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=KY) |
+| Washington, DC | 17 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=DC) |
+| Oklahoma | 17 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=OK) |
+| Mississippi | 16 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MS) |
+| Connecticut | 14 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=CT) |
+| Idaho | 13 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ID) |
+| New Hampshire | 13 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NH) |
+| Nebraska | 11 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NE) |
+| Maine | 10 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ME) |
+| New Mexico | 9 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NM) |
+| North Dakota | 9 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=ND) |
+| Arkansas | 8 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AR) |
+| Vermont | 7 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VT) |
+| South Dakota | 6 | [Midwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=SD) |
+| Montana | 5 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MT) |
+| Rhode Island | 5 | [Northeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=RI) |
+| West Virginia | 4 | [Southeast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WV) |
 | US Virgin Islands | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=VI) |
-| Hawaii | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=HI) |
+| Hawaii | 2 | [West Coast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=HI) |
 | Puerto Rico | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=PR) |
-| Wyoming | 2 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WY) |
-| Alaska | 1 | [In the US list, $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AK) |
+| Wyoming | 2 | [Mountain and Southwest list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=WY) |
+| Alaska | 1 | [West Coast list, $49](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=AK) |
 
 Each list has the company name, business phone where filed, address, industry, plan size, plan name and form preparer, as a page and a CSV, updated monthly.
 

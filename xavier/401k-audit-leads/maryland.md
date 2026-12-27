@@ -2,7 +2,9 @@
 
 51 Maryland companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
 
-**[Get the full US list, Maryland included, for $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=MD)**
+**[Get the Northeast list, all 51 Maryland companies included, for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17)**
+
+That is 567 companies in NY, PA, NJ, MA, CT, NH, ME, VT, RI, MD, DE, DC.
 
 50 of the 51 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 

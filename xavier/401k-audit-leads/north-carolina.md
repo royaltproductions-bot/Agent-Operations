@@ -2,7 +2,9 @@
 
 51 North Carolina companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
 
-**[Get the full US list, North Carolina included, for $99](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NC)**
+**[Get the Southeast list, all 51 North Carolina companies included, for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18)**
+
+That is 532 companies in FL, GA, VA, NC, TN, SC, LA, AL, KY, MS, AR, WV.
 
 51 of the 51 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
 
