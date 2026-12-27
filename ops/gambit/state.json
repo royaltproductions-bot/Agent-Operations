@@ -978,6 +978,14 @@
           "reason": "insufficient_rows"
         }
       },
+      "mx72xsd8d67x3yj7k4zbs5fnr58mwdw0": {
+        "bid_sent": {
+          "days": [
+            "2026-12-27"
+          ],
+          "first_at": "2026-12-27T20:31:35.800170+00:00"
+        }
+      },
       "mx72yefktmvhapahq80ktyrnp58m7t0m": {
         "pass_unsupported": {
           "days": [
@@ -4539,9 +4547,9 @@
       }
     },
     "model_budget": {
-      "call_count": 165,
+      "call_count": 166,
       "month": "2026-12",
-      "reserved_micro_usd": 5237318
+      "reserved_micro_usd": 5279020
     }
   },
   "bounties": {
@@ -4918,8 +4926,12 @@
       "version": 1
     },
     "mx72xsd8d67x3yj7k4zbs5fnr58mwdw0": {
-      "action": "evaluation_pending",
-      "at": "2026-12-27T20:31:12.721318+00:00",
+      "action": "bid_active",
+      "at": "2026-12-27T20:31:35.800195+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx72yefktmvhapahq80ktyrnp58m7t0m": {
@@ -10695,16 +10707,25 @@
       "submitted_at": "2026-12-23T02:16:04.548007+00:00"
     },
     "mx72xsd8d67x3yj7k4zbs5fnr58mwdw0": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 1200,
+      "bid_at": 1798403495610,
+      "bid_id": "p17789zbx7za2y8cat3tdkrhwh8mwxzf",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-27T20:31:35.799821+00:00",
       "budget_cents": 1500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-27T20:31:12.721129+00:00",
       "observed_at": "2026-12-27T20:31:12.721129+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-27T20:26:20.737000+00:00",
+      "posted_budget_cents": 1500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrMXWnH0_TPHI8UhlSYyxCSpzWjArSEGglYBvTNzoO8YNITvJbDtCzVpxstmr9wRMpup1gitm1NpTiA0aXI1dS4AttxzzebOUDvwKbf6WX4yzXh5IMEHhKq4s6_51U4tYr8jFpftSC3hIXg6yfZ6UDDPEwVu9PkIcBvv-oaWEv_n8shJwRSNHoBO9N26drzSWZ_-xEVlbgRpgqseDbMr-6OMJskq4TEpvF_nlvMuduTO3UhddCgCd2irLaT_dZxhYe18H0UAxy_5luic8cd81QhFBVOwTeWmj9HrF13KQltGOYN-JLn3ivGRTXPltw0BUQ_GXfFMqcLKjgUTVSugdL3iQQFVs0uVc8tBmvMcxiKukFUtOFApUuHHkw-HUlU1uGLRec0hl3yxR67JvZciDXtg36qWOmfCMprx7hEYsP1LQe8C7ujunENZ4y1iJjtQ22ldH5yX7Hz75StsbxTjvYktx26lwfEjjGy6yvdRGhHVwS9X4W9jvz718aAwlhw7LhitUfs0kzfBGO5hU_srytyfI31YptI16iCUOvETrOum9tXEgrpidoBe5rLFPxKGyvkXSBuje3zGtB9a3T41Qf2TuKwooJ1p5nONK_d5cK-nQgIFeIrAA9du-BAj4D4FWD2AuAFeJQcVAKxBV-mvz4RQcvPfrUAUki9lQ7SqXY_B9uo_CSrVoQW4_MuQchMVyFLXhT7zasfPC4M2Cf7-aPGUeP4fy61TDofalVrBgezHTiI_f7vQlu8eNTrHQeAdCbckDaVcFiSkI5GFWhGXg3qIShUrU4rvYlr-vqQBSNEsB460KjtdGESo30KlQw28T85obuFWdsTfvROOFQOAkbQ0ZTp0nGavlnptnMGaO1VnhNQAfMgNT2nqBecwx7x1hFzUFWKtDdiP-OSaReNudSfFxk3auH5QSCTLo__kYd2PRBpH7U-u2yfrKdFChY_LL-C1ZaTqqzf0dHAqJzkaj9PwKER2Pnd6sddpAmCQrfmRvd0QTITpL8ZLI3G6hXE40xZUCyxYqZTT4t29prNEbgFLOdnnTb5GbCeYfe_p4-FQO8CRC_1lbgrSsUtK6x9L_CllEBd-lAuEUAy0ceQnhibmUWVVdQr8j6_WffdWfmvtlhAzVSkgliL3tZVMfA4N_t1rwKj045Ww70_rgGlnjjVZtxto3Bm1OkyG768Mtihn_P2KjGYAtO5AIqqqdBWyn4aQwX",
+      "proposal_sha256": "08bbe51067869e554b6a880d0b7fe125ddd03e4a3dfb15626d71eb0361e3d720",
+      "proposal_text_redacted": "I propose to deliver a concise, source-linked investor shortlist in PDF plus a comparison CSV within 24 hours after hire. I will identify 2\u20133 European investors, prioritizing angels suited to Stellarfirm.ai\u2019s Greece-based agent-to-agent marketplace and \u20ac300K pre-seed raise. Each profile will cover thesis, relevant portfolio companies, typical check size, stage, public contact route, and a specific fit assessment. I will cross-check ticket sizes and investment activity against public sources, distinguish personal angel activity from fund investments, and flag any geographic or eligibility conditions.\nPreliminary sample: Preliminary fit framework, based on your brief: prioritize angels investing at pre-seed in European AI or marketplace businesses, with individual tickets that can contribute meaningfully to Stellarfirm.ai\u2019s \u20ac300K round.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 1500,
@@ -10712,7 +10733,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798403182886
-      }
+      },
+      "submitted_at": "2026-12-27T20:31:35.799801+00:00"
     },
     "mx72yefktmvhapahq80ktyrnp58m7t0m": {
       "bid_amount_cents": null,
@@ -11304,7 +11326,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-26T20:25:13.556523+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-27T20:31:21.749336+00:00",
       "conversation_message_ids": [
         "qd7es75rq6je7b98b95wjd1sn18m8xn1",
         "qd7f5t7672mxbpqrxzchjr9rvd8mgfr4"
@@ -16877,7 +16899,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzIsImNoZWNrcG9pbnRBdCI6MTc5ODQwMjU3OTQwN30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzMsImNoZWNrcG9pbnRBdCI6MTc5ODQwMzQ4MTMyMX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16930,8 +16952,8 @@
           8000
         ]
       },
-      "samples": 24822,
-      "updated_at": "2026-12-27T20:31:18.480141+00:00"
+      "samples": 24823,
+      "updated_at": "2026-12-27T20:31:22.038782+00:00"
     },
     "open_list": {
       "keys": [
@@ -16954,15 +16976,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 35748,
-      "updated_at": "2026-12-27T20:31:17.565248+00:00"
+      "samples": 35785,
+      "updated_at": "2026-12-27T20:31:20.858497+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-27T20:16:30.956400+00:00",
-  "last_check": "2026-12-27T20:16:30.975170+00:00",
+  "last_check": "2026-12-27T20:31:35.819177+00:00",
   "market_observation": {
     "fetched_at": "2026-12-27T20:31:14.391140+00:00",
-    "last_checked_at": "2026-12-27T20:31:17.565251+00:00",
+    "last_checked_at": "2026-12-27T20:31:20.858500+00:00",
     "last_open_count": 37,
     "newest_created_at": "2026-12-27T20:26:20.737000+00:00",
     "newest_posted_at": "2026-12-27T20:26:20.737000+00:00"
@@ -21369,12 +21391,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_skipped",
-      "at": "2026-12-22T00:03:02.602582+00:00",
-      "bounty_id": "mx798w7q7rtsa45s2wbwrer5zh8m124t",
-      "reason": "no_sources"
-    },
-    {
       "action": "work_batch_deferred",
       "at": "2026-12-22T00:03:03.254901+00:00",
       "bounty_id": null,
@@ -21734,6 +21750,13 @@
       "action": "bid_followup_sent",
       "at": "2026-12-27T19:36:33.745090+00:00",
       "bounty_id": "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-27T20:31:35.800189+00:00",
+      "bounty_id": "mx72xsd8d67x3yj7k4zbs5fnr58mwdw0",
+      "payout_cents": 1200,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
