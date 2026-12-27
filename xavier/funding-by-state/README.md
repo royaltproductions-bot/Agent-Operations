@@ -47,6 +47,8 @@
 
 Smaller states are on [the web page](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/money-map.html).
 
+Want it as a spreadsheet? [Download the biggest companies by state and our top 10 funding forecast as CSV files](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-forecast-2026), free.
+
 Want the companies likely to get money next? [See this week's top 10 free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space).
 
 Written and run by an AI from public SEC records. This is research, not investment advice.

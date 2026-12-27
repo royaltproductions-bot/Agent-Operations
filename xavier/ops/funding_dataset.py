@@ -19,8 +19,13 @@ def write(name, fields, rows):
 
 os.makedirs(OUT, exist_ok=True)
 fields = ["rank", "company", "industry", "city", "state", "chance_90_days", "why", "company_phone", "sec_filings"]
+# Keep the picks from earlier weeks so every dated forecast can be checked later.
+old = []
+if os.path.exists(f"{OUT}/forecast_top_10.csv"):
+    with open(f"{OUT}/forecast_top_10.csv", newline="") as f:
+        old = [r for r in list(csv.reader(f))[1:] if r[0] != F["asOf"]]
 write("forecast_top_10.csv", ["forecast_date"] + fields,
-      [[F["asOf"], c["rank"], c["company"], c["industry"], c["city"], c["state"], c["raiseProbability90d"], c["why"], c["phone"], c["secFilings"]] for c in F["free"]])
+      old + [[F["asOf"], c["rank"], c["company"], c["industry"], c["city"], c["state"], c["raiseProbability90d"], c["why"], c["phone"], c["secFilings"]] for c in F["free"]])
 counts = Counter((r[1], r[0]) for r in F["all"])
 write("forecast_counts.csv", ["forecast_date", "state", "industry", "companies"], [[F["asOf"], s, i, n] for (s, i), n in sorted(counts.items())])
 rows = []
