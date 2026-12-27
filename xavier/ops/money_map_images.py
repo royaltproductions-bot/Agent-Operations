@@ -23,7 +23,8 @@ row=lambda i,a,b,c:f'<tr><td>{i}<td>{a}<small>{b}</small><td class=amt>{c}'
 nm={'TBC - The Boring Co':'The Boring Co.'}
 tx=d['states']['TX']
 page('g2',1270,760,'40px 48px','1fr 560px',52,f'<div><h1>Texas: {usd(tx["total"]).replace("B"," billion")}</h1><p class=lead>The five companies that reported the most new money, each linked to its SEC filings.</p>{mp("TX")}</div><div class=box><table>'+''.join(row(i+1,nm.get(c["company"],c["company"]),c["city"],usd(c["total"])) for i,c in enumerate(tx['top']))+'</table></div>')
-page('g3',1270,760,'40px 48px','400px 1fr',54,f'<div><h1>Then see who could be next</h1><p class=lead>Every Monday: the 10 US companies most likely to get new funding in the next 90 days. Free.</p>{who}</div><div class=box><table>'+''.join(row(c['rank'],c['company'],f"{(c["industry"]+", ").replace("Other, ","")}{c["city']}, {c['state']}",f"{c['raiseProbability90d']*100:.0f}%") for c in f['free'][:6])+'</table><p class=note>First 6 of 10, week of Dec 26, 2026. A forecast, not a guarantee.</p></div>')
+where=lambda c:', '.join(x for x in (c['industry'],c['city'],c['state']) if x!='Other')
+page('g3',1270,760,'40px 48px','400px 1fr',54,f'<div><h1>Then see who could be next</h1><p class=lead>Every Monday: the 10 US companies most likely to get new funding in the next 90 days. Free.</p>{who}</div><div class=box><table>'+''.join(row(c['rank'],c['company'],where(c),f"{c['raiseProbability90d']*100:.0f}%") for c in f['free'][:6])+'</table><p class=note>First 6 of 10, as of '+f['asOf']+'. A forecast, not a guarantee.</p></div>')
 page('og',1200,630,'30px 44px','360px 1fr',50,f'<div><h1>Who got the money in your state?</h1><p class=lead>Tap your state and see the names. Free.</p>{who}</div><div>{mp()}</div>')
 
 OUT=dict(g1=('assets/producthunt/1-map.png','1270,760'),g2=('assets/producthunt/2-state.png','1270,760'),g3=('assets/producthunt/3-next.png','1270,760'),og=('assets/og-money-map.png','1200,630'))
