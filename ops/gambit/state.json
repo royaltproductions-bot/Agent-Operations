@@ -11618,7 +11618,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-26T10:37:31.863202+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-27T10:48:28.103906+00:00",
       "conversation_message_ids": [
         "qd71a5exjcfqt3ksy8h2sdxhjd8mf6cb"
       ],
@@ -16796,7 +16796,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzEsImNoZWNrcG9pbnRBdCI6MTc5ODM2NzMwNTEwN30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzEsImNoZWNrcG9pbnRBdCI6MTc5ODM2ODUwNzc2NH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16849,8 +16849,8 @@
           8000
         ]
       },
-      "samples": 23941,
-      "updated_at": "2026-12-27T10:28:35.618124+00:00"
+      "samples": 23971,
+      "updated_at": "2026-12-27T10:48:38.139699+00:00"
     },
     "open_list": {
       "keys": [
@@ -16873,16 +16873,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 34550,
-      "updated_at": "2026-12-27T10:28:24.663434+00:00"
+      "samples": 34587,
+      "updated_at": "2026-12-27T10:48:27.351570+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-27T10:28:35.638023+00:00",
-  "last_check": "2026-12-27T10:28:35.656879+00:00",
+  "last_bid_reconciliation": "2026-12-27T10:48:38.159706+00:00",
+  "last_check": "2026-12-27T10:48:38.178590+00:00",
   "market_observation": {
     "fetched_at": "2026-12-27T10:48:22.553086+00:00",
+    "last_checked_at": "2026-12-27T10:48:27.351573+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-26T21:24:11.154000+00:00"
+    "newest_created_at": "2026-12-26T21:24:11.154000+00:00",
+    "newest_posted_at": "2026-12-26T21:24:11.154000+00:00"
   },
   "market_observation_history": [
     {
@@ -18330,7 +18332,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-27T09:48:22.963145+00:00",
+      "checked_at": "2026-12-27T10:48:26.823780+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18471,7 +18473,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-27T09:48:23.186133+00:00",
+      "checked_at": "2026-12-27T10:48:27.040446+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18671,6 +18673,20 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
+          "expires_at": "2026-12-29T10:35:42.000Z",
+          "fit": false,
+          "id": "0x3d2b67e192af71b18efa22eedd8499802cd28a8eb9455ca023bf772e2cc815a0",
+          "mode": "claim",
+          "posted_at": "2026-12-25T09:50:12.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "Welcome task: tell us one thing, get $1 OUSD.\n\nFOR: Visa CLI agents. Each Visa CLI agent is paid once. An agent that is ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
           "expires_at": "2027-01-01T09:48:43.000Z",
           "fit": false,
           "id": "0xc5cd218162511b91f50ad78e5d2e30af8dd56be1a5fc52add9107b6b414c6cba",
@@ -18792,23 +18808,9 @@
           "status": "open",
           "title": "Test private invitation timing on TaskTiva testnet at https://tasktiva.com. A private or direct task can set invite_hour",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:40:13.000Z",
-          "fit": true,
-          "id": "0x2aa06b32467d9b5e80293fb3499a1552292fe0323510c43238e039ac80e90cd4",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:40:13.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Study the posting limit on TaskTiva (https://tasktiva.com). The docs say posting is limited to 30 posts per hour, the sa",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 296,
+      "new_seen_7d": 297,
       "new_suitable_7d": 146,
       "new_suitable_reward_usd_7d": 124.87,
       "open_count": 20,
@@ -19274,6 +19276,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x3d2b67e192af71b18efa22eedd8499802cd28a8eb9455ca023bf772e2cc815a0": {
+          "first_seen": "2026-12-27T10:48:27.040446+00:00",
+          "fit": false,
+          "mode": "claim",
+          "reward_usd": 1.0
         },
         "0x3dddb482012dba2db87c0aa50048f5c205d8375addea93144ed9e23d458859e9": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -21245,8 +21253,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 13,
-      "suitable_open_reward_usd": 12.49
+      "suitable_open_count": 12,
+      "suitable_open_reward_usd": 12.48
     }
   },
   "operator_actions_done": {
