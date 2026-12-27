@@ -3,12 +3,13 @@
 Source: Form D. Finished quarters come from the SEC's quarterly data sets; quarters without
 one yet are read filing by filing. Counts money sold in new (original) filings only, because an
 amendment restates an older offering. Funds, banks, real estate and mergers are left out.
-Writes xavier/site/money-map-2026.json. Needs SEC_CONTACT_EMAIL.
+Writes xavier/site/money-map-2026.json and xavier/site/report-2026.json. Needs SEC_CONTACT_EMAIL.
 """
 import csv, html, io, json, os, re, sys, time, urllib.error, urllib.request, zipfile
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
+from statistics import median
 sys.path.insert(0, "xavier/forecasts")
 from backtest import FUNDY, LINE, NON_OP, US, UA, fetch
 
@@ -118,6 +119,31 @@ def from_filings(q):
     return [r for r in got if r]
 
 
+def report(ranked, kept):
+    """The year in numbers for site/2026-report.html: how the money split across all the companies, not just the giants."""
+    tot = [c["total"] for c in ranked]
+    n, money = len(tot), sum(tot)
+    def group(key, least):
+        g = defaultdict(list)
+        for c in ranked:
+            g[key(c)].append(c["total"])
+        return sorted(({"name": k, "companies": len(v), "total": sum(v), "median": median(v)} for k, v in g.items() if len(v) >= least),
+                      key=lambda x: -x["companies"])
+    steps = [(0, 1e6), (1e6, 5e6), (5e6, 25e6), (25e6, 1e8), (1e8, 1e15)]
+    months = defaultdict(lambda: [0, 0])
+    for r in kept:
+        if r["sale"] and r["sale"].year == YEAR:
+            months[r["sale"].month][0] += 1; months[r["sale"].month][1] += r["sold"]
+    json.dump(dict(asOf=str(date.today()), year=YEAR, companies=n, total=money, median=median(tot), mean=money / n,
+                   top10=sum(tot[:10]), top1pct=sum(tot[:n // 100]), top1pctCompanies=n // 100,
+                   twice=sum(c["filings"] > 1 for c in ranked),
+                   sizes=[dict(low=a, high=b, companies=sum(a <= t < b for t in tot), total=sum(t for t in tot if a <= t < b)) for a, b in steps],
+                   industries=group(lambda c: c["industry"], 40), states=group(lambda c: c["state"], 40),
+                   cities=group(lambda c: f"{c['city'].strip().title()}, {c['state']}", 25)[:25],
+                   months=[dict(month=m, sales=v[0], total=v[1]) for m, v in sorted(months.items())]),
+              open(f"xavier/site/report-{YEAR}.json", "w"), indent=1)
+
+
 def main():
     rows, basis = [], {}
     for q in range(1, (date.today().month + 2) // 3 + 1 if date.today().year == YEAR else 5):
@@ -126,7 +152,7 @@ def main():
         r = r if r is not None else from_filings(q)
         print(f"Q{q}: {len(r)} filings, {basis[f'Q{q}']}", flush=True)
         rows += r
-    co, dup = {}, set()
+    co, dup, kept = {}, set(), []
     for r in rows:
         if (r["state"] not in US or r["pooled"] or r["merger"] or r["sold"] <= 0 or r["industry"] in NON_OP
                 or not r["industry"] or r["cik"] in SKIP or r["swap"] or "nsurance" in r["industry"]
@@ -136,6 +162,7 @@ def main():
         if k in dup:  # the same sale filed twice
             continue
         dup.add(k)
+        kept.append(r)
         c = co.setdefault(r["cik"], dict(company=r["name"], city=r["city"].title() if r["city"].isupper() else r["city"],
                                          state=r["state"], industry=re.sub(r"^Other (?=\S)", "", r["industry"]),
                                          total=0, filings=0, biggest=0, cik=r["cik"]))
@@ -152,6 +179,7 @@ def main():
     states = {s: dict(companies=len(v), total=sum(c["total"] for c in v), top=v[:5], more=v[5:10]) for s, v in by.items()}
     json.dump(dict(asOf=str(date.today()), year=YEAR, basis=basis, companies=len(ranked),
                    total=sum(c["total"] for c in ranked), top=ranked[:50], states=states), open(OUT, "w"), indent=1)
+    report(ranked, kept)
     print(len(ranked), "companies;", sum(r["sale"] is None and r["sold"] > 0 for r in rows), "of", len(rows), "filings with money but no sale date")
     for i, c in enumerate(ranked[:60], 1):
         print(i, c["company"], c["state"], f"${c['total']/1e6:,.0f}M", c["filings"], c["industry"])
