@@ -170,6 +170,18 @@ def main():
                                          state=r["state"], industry=re.sub(r"^Other (?=\S)", "", r["industry"]),
                                          total=0, filings=0, biggest=0, cik=r["cik"]))
         c["total"] += r["sold"]; c["filings"] += 1; c["biggest"] = max(c["biggest"], r["sold"])
+    # Five or more LLCs in one town whose names start with the same word are one sponsor's deal vehicles, not companies
+    fam = defaultdict(list)
+    for c in co.values():
+        w = re.split(r"\W+", c["company"].upper())[0]
+        if "LLC" in c["company"].upper().replace(".", "") and len(w) > 2 and w != "THE":
+            fam[w, c["city"].upper()].append(c["cik"])
+    for k, v in fam.items():
+        if len(v) >= 5:
+            print("deal vehicles left out:", *k, len(v), [co[x]["company"] for x in v[:4]], flush=True)
+            for x in v:
+                del co[x]
+    kept = [r for r in kept if r["cik"] in co]
     ranked, seen = [], set()
     for c in sorted(co.values(), key=lambda c: -c["total"]):
         k = (c["state"], c["total"], re.split(r"\W+", c["company"].upper())[0])
