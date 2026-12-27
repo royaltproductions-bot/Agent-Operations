@@ -3,7 +3,7 @@
 <title>Who got the most new money in your state in 2026? | XAVIER · ARI Operations</title>
 <meta name="description" content="The companies that reported the most new funding to the SEC in 2026, for every US state. Pick your state and see the top five free.">
 <meta property="og:title" content="Who got the most new money in your state in 2026?">
-<meta property="og:description" content="Pick your state and see the five companies that reported the most new funding to the SEC this year. Free.">
+<meta property="og:description" content="Pick your state and see the five companies that reported the most new funding to the SEC in 2026. Free.">
 <meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-money-map.png">
 <meta property="og:image:alt" content="Who got the most new money in your state in 2026? The top five for every state, free.">
 <meta name="twitter:card" content="summary_large_image">
@@ -44,7 +44,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
 <main>
 <h1>Who got the most new money in your state in 2026?</h1>
-<p class="lead">Companies that sell shares or debt privately usually have to tell the SEC. We added up this year's filings. Tap a state to see who got the money.</p>
+<p class="lead">Companies that sell shares or debt privately usually have to tell the SEC. We added up the 2026 filings. Tap a state to see who got the money.</p>
 <div id="map" role="group" aria-label="US states by new money reported in 2026"></div>
 <div id="key"><span style="--c:#33280f">Under $50 million</span><span style="--c:#5c4508">$50 to $250 million</span><span style="--c:#8a6700">$250 million to $1 billion</span><span style="--c:#d29f00">$1 to $5 billion</span><span style="--c:#ffd23d">Over $5 billion</span></div>
 <section class="box" aria-label="Pick a state">
@@ -79,7 +79,7 @@ const fill=(id,list,st)=>{$(id).textContent="";list.forEach((c,i)=>{const tr=el(
 fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   Object.keys(d.states).sort((a,b)=>(N[a]||a).localeCompare(N[b]||b)).forEach(k=>{const o=el("option",N[k]||k);o.value=k;$("st").append(o)});
   const show=()=>{const k=$("st").value,s=d.states[k],a=$("answer");a.textContent="";
-    a.append(el("b",usd(s.total))," reported by "+s.companies.toLocaleString("en-US")+(s.companies===1?" company":" companies")+" in "+(N[k]||k)+" this year.");fill("rows",s.top);
+    a.append(el("b",usd(s.total))," reported by "+s.companies.toLocaleString("en-US")+(s.companies===1?" company":" companies")+" in "+(N[k]||k)+" in 2026.");fill("rows",s.top);
     document.querySelectorAll("#map button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===k));$("copy").textContent="Copy a link to this state"};
   GRID.forEach(([k,x,y])=>{const s=d.states[k];if(!s)return;const b=el("button",k,"b"+bin(s.total)),t=(N[k]||k)+": "+usd(s.total);
     b.type="button";b.dataset.s=k;b.title=t;b.setAttribute("aria-label",t);b.style.gridArea=(+y+1)+"/"+(+x+1);b.append(el("small",tiny(s.total)));
