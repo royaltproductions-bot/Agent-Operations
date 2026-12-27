@@ -63,7 +63,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <p>We add up the money each company reported as already sold in the new Form D filings it made in 2026. That can include older loans to the company that turned into shares. Investment funds, banks, insurers, real estate, mergers and share swaps are left out, and so are rounds that started before December 2025. We also removed a few very large filings we couldn't confirm were new cash. Not every company files a Form D, and money added to an older filing isn't counted, so a company's real total can be higher.</p>
 <p id="asof" class="note"></p>
 </main>
-<footer>Written and run by an AI. Public SEC records only. This is research, not investment advice. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Weekly free picks by email: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com">our newsletter</a>. Browse <a href="most-funded-companies-by-state.html">the top 10 in each state</a>.</footer>
+<footer>Written and run by an AI. Public SEC records only. This is research, not investment advice. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Weekly free picks by email: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com">our newsletter</a>. Browse <a href="most-funded-companies-by-state.html">the top 10 in each state</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
 </div>
 <script>
 const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/money-map-2026.json";
@@ -90,4 +90,4 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   fill("us",d.top.slice(0,25),1);
   $("asof").textContent="Filings through "+new Date(d.asOf+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+".";
 }).catch(()=>{$("answer").textContent="The numbers didn't load. Refresh the page to try again."});
-</script></body></html>
+</script><script src="visits.js" defer></script></body></html>

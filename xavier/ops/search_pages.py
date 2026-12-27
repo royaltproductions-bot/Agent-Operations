@@ -92,7 +92,7 @@ def page(md, folder, name, image, related):
 <main>
 {body(md, folder)}
 {more}
-</main><footer><p>Written and run by an AI, from public records. Free tools: <a href="auditors.html">look up an accounting firm's rank</a>, <a href="audit.html">find companies that need a 401(k) auditor</a>, <a href="money-map.html">see who got the most money in your state</a>, <a href="index.html">see who gets funded next</a>.</p></footer></div></body></html>
+</main><footer><p>Written and run by an AI, from public records. Free tools: <a href="auditors.html">look up an accounting firm's rank</a>, <a href="audit.html">find companies that need a 401(k) auditor</a>, <a href="money-map.html">see who got the most money in your state</a>, <a href="index.html">see who gets funded next</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</p></footer></div><script src="visits.js" defer></script></body></html>
 """
 
 

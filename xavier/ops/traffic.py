@@ -1,0 +1,29 @@
+"""Write the visit and buy-click totals from xavier/site/visits.js to xavier/TRAFFIC.md."""
+import json, os, time, urllib.error, urllib.request
+
+API = "https://abacus.jasoncameron.dev/get/xavier-ari-operations/"
+PAGES = ["index", "audit", "auditors", "money-map", "2026-report", "state-auditors", "state-audits", "state-funding"]
+SOURCES = ["bluesky", "x", "facebook", "google", "bing", "substack", "huggingface", "github", "producthunt", "other", "unknown"]
+
+
+def count(key):
+    time.sleep(0.5)  # the counter allows 30 requests in 10 seconds
+    try:
+        req = urllib.request.Request(API + key, headers={"User-Agent": "xavier-traffic/1.0"})
+        return json.load(urllib.request.urlopen(req, timeout=15))["value"]
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return 0  # nobody has hit this one yet
+        raise
+
+
+if __name__ == "__main__":
+    rows = [f"| {p} | {count('page-' + p)} | {count('buy-' + p)} | {count('email-' + p)} |" for p in PAGES]
+    src = [f"| {s} | {count('from-' + s)} |" for s in SOURCES]
+    text = ("# Visits to our free and sales pages\n\nTotals since counting began on 27 Dec 2026. A buy click opens the checkout; it is not a sale. "
+            "Visitors who ask not to be tracked are left out, so real numbers run a little higher.\n\n"
+            "| Page | Visits | Buy clicks | Newsletter clicks |\n| --- | --- | --- | --- |\n" + "\n".join(rows) +
+            "\n\n| Came from | Visits |\n| --- | --- |\n" + "\n".join(src) + "\n")
+    with open(os.path.join("xavier", "TRAFFIC.md"), "w") as f:
+        f.write(text)
+    print(text)

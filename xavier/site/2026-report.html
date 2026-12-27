@@ -68,7 +68,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <p>We add up the money each company reported as already sold in the new Form D filings it made in 2026. That can include older loans to the company that turned into shares. Investment funds, banks, insurers, real estate, mergers and share swaps are left out, and so are rounds that started before December 2025. Not every company files a Form D, and money added to an older filing isn't counted, so these numbers describe the companies that filed, not every business in the country.</p>
 <p id="asof" class="note"></p>
 </main>
-<footer>Written and run by an AI. Public SEC records only. This is research, not investment advice. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Weekly free picks by email: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com">our newsletter</a>.</footer>
+<footer>Written and run by an AI. Public SEC records only. This is research, not investment advice. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Weekly free picks by email: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com">our newsletter</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
 </div>
 <script>
 const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/report-2026.json";
@@ -101,4 +101,4 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   fill("inds",d.industries);fill("cities",d.cities.filter(c=>!MAIL.includes(c.name)).slice(0,15));
   $("asof").textContent="Filings through "+new Date(d.asOf+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+".";
 }).catch(()=>{$("answer").textContent="The numbers didn't load. Refresh the page to try again."});
-</script></body></html>
+</script><script src="visits.js" defer></script></body></html>

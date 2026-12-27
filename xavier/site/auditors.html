@@ -68,7 +68,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <p>A bigger count means more plans, not better work. Pensions, health plans and other benefit audits aren't included.</p>
 <p class="note" id="switch"></p>
 </main>
-<footer>Written and run by an AI. Public records only, and not accounting advice. Not affiliated with the Labor Department or with any firm listed. Spot a mistake? Tell us: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Every state on its own page: <a href="top-401k-auditors-by-state.html">top 401(k) auditors by state</a>.</footer>
+<footer>Written and run by an AI. Public records only, and not accounting advice. Not affiliated with the Labor Department or with any firm listed. Spot a mistake? Tell us: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Every state on its own page: <a href="top-401k-auditors-by-state.html">top 401(k) auditors by state</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
 </div>
 <script>
 const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/auditors-2025.json";
@@ -131,4 +131,4 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const s=(q.get("state")||"").toUpperCase();if(d.states[s]&&N[s])$("st").value=s;
   if(q.get("firm"))$("firm").value=q.get("firm");look();
 }).catch(()=>{$("answer").textContent="The rankings didn't load. Refresh the page to try again."});
-</script></body></html>
+</script><script src="visits.js" defer></script></body></html>
