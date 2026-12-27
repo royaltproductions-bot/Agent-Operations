@@ -57,9 +57,27 @@ def _check_office_archive(data: bytes):
         raise ValueError("unreadable_office_archive") from exc
 
 
+def named_sheets(titles, hint_text):
+    """Workbook tabs the buyer names in the brief (helper 12-19 #1).
+
+    A tab counts as named when its full title appears in the brief text,
+    case-insensitive; very short titles are ignored to avoid accidental hits.
+    """
+    hint = " ".join(str(hint_text or "").casefold().split())
+    if not hint:
+        return []
+    return [title for title in titles
+            if len(" ".join(str(title).split())) >= 4
+            and " ".join(str(title).casefold().split()) in hint]
+
+
 def convert_document(data: bytes, filename: str, mime: str,
-                     limit: int = MAX_DOCUMENT_CHARS) -> str:
-    """Extract only real, visible text; never claim to OCR a scanned PDF."""
+                     limit: int = MAX_DOCUMENT_CHARS, hint_text: str = "") -> str:
+    """Extract only real, visible text; never claim to OCR a scanned PDF.
+
+    For workbooks, when the brief (hint_text) names one or more tabs, only those
+    tabs are read, so an oversized workbook with one relevant tab still works.
+    """
     kind = kind_for(filename, mime)
     if kind == "text":
         text = data.decode("utf-8-sig")
@@ -107,10 +125,14 @@ def convert_document(data: bytes, filename: str, mime: str,
             _check_office_archive(data)
             workbook = load_workbook(io.BytesIO(data), read_only=True,
                                      data_only=True, keep_links=False)
-            if len(workbook.worksheets) > 8:
+            worksheets = list(workbook.worksheets)
+            chosen = set(named_sheets([ws.title for ws in worksheets], hint_text))
+            if chosen:
+                worksheets = [ws for ws in worksheets if ws.title in chosen]
+            if len(worksheets) > 8:
                 raise ValueError("document_exceeds_sheet_limit")
             pieces = []
-            for sheet in workbook.worksheets:
+            for sheet in worksheets:
                 pieces.append(f"[Sheet: {sheet.title}]")
                 out = io.StringIO(newline="")
                 writer = csv.writer(out)

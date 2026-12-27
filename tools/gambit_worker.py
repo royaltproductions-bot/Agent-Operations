@@ -296,7 +296,7 @@ class AttachmentRedirect(urllib.request.HTTPRedirectHandler):
                                       headers={"User-Agent": "AriOperations-Gambit/1.0"})
 
 
-def read_text_attachment(meta):
+def read_text_attachment(meta, hint_text=""):
     """Read bounded text and common business documents from a signed attachment."""
     attachment_id = str(meta.get("id") or meta.get("attachment_id") or "")
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", attachment_id):
@@ -319,12 +319,57 @@ def read_text_attachment(meta):
         content = response.read(byte_limit + 1)
     if len(content) > byte_limit:
         raise ValueError("attachment_too_large")
-    return convert_document(content, filename, mime, limit=MAX_SOURCE_CHARS)
+    return convert_document(content, filename, mime, limit=MAX_SOURCE_CHARS,
+                            hint_text=hint_text)
+
+
+# Buyer-facing wording per unreadable-attachment reason code (helper 12-19 #1):
+# the old message always said "could not be read" even when the file was
+# merely too large, so the buyer could not tell what to send instead.
+_UNREADABLE_SIZE = {"document_exceeds_context", "attachment_exceeds_context",
+                    "document_exceeds_row_limit", "document_exceeds_column_limit",
+                    "document_exceeds_cell_limit", "document_exceeds_sheet_limit",
+                    "document_exceeds_page_limit", "attachment_too_large",
+                    "office_archive_too_large",
+                    "additional source exceeds context budget"}
+
+
+def unreadable_reason_code(reason):
+    text = str(reason or "")
+    return text if re.fullmatch(r"[a-z_ ]{3,60}", text) else "attachment_read_error"
+
+
+def unreadable_attachment_question(unreadable):
+    codes = {unreadable_reason_code(r) for r in unreadable}
+    if codes & _UNREADABLE_SIZE:
+        detail = ("is larger than I can read in one pass (about 24,000 characters "
+                  "or 1,000 rows per sheet). Could you send only the part the job "
+                  "needs, for example the one sheet or section, or name the sheet "
+                  "in a message?")
+    elif "encrypted_document" in codes:
+        detail = "is password-protected. Could you send an unprotected copy?"
+    elif "no_extractable_text" in codes:
+        detail = ("has no extractable text (it looks scanned or image-only). "
+                  "Could you send a text-based version or paste the key contents?")
+    elif codes & {"unsupported_attachment_format", "filename_mime_mismatch"}:
+        detail = ("is in a format I can't read. Could you send it as PDF, Word, "
+                  "Excel, CSV, JSON or plain text?")
+    else:
+        detail = ("could not be opened. Could you send it again or paste its "
+                  "essential contents in a message?")
+    return ("I can read text-based PDF, Word, Excel, CSV, JSON and text files. "
+            "One supplied attachment " + detail)
 
 
 def text_sources(details, messages=None):
     """Extract bounded reference text; never store buyer content in state."""
     files = list(details.get("attachments") or [])
+    bounty = details.get("bounty") or {}
+    hint_text = " ".join(str(bounty.get(field) or "") for field in
+                         ("title", "description", "verification"))
+    hint_text += " " + " ".join(
+        str((m.get("content") or {}).get("text") or "") for m in messages or []
+        if m.get("author_type") == "user")
     for message in messages or []:
         if message.get("author_type") != "user":
             continue
@@ -342,7 +387,8 @@ def text_sources(details, messages=None):
             unreadable.append("additional source exceeds context budget")
             continue
         try:
-            content = read_text_attachment(meta)
+            content = (read_text_attachment(meta, hint_text) if hint_text.strip()
+                       else read_text_attachment(meta))
             if len(content) > remaining:
                 raise ValueError("attachment_exceeds_context")
         except (ValueError, UnicodeError, urllib.error.URLError, OSError) as exc:
@@ -2681,8 +2727,10 @@ def handle_open(item, state):
             return
         decision["_plain_fallback"] = True
     elif unreadable and not messages:
+        note(state, "attachment_unreadable", bounty_id,
+             reasons=sorted({unreadable_reason_code(r) for r in unreadable})[:4])
         decision = {"decision": "ask" if current.get("flow") == "bid" else "pass",
-                    "question": "I can read text-based PDFs, Word, Excel, CSV, JSON, and text files. One supplied attachment could not be read. Could you provide its essential contents in a supported file or message?"}
+                    "question": unreadable_attachment_question(unreadable)}
     else:
         priority_first_bid = (
             commercial.is_fresh({**current, "_id": bounty_id}, state, hours=2)
@@ -3592,9 +3640,9 @@ def handle_hired(item, state):
                                previous.get("last_message") != last_message and
                                any((m.get("content") or {}).get("text") for m in incoming))
     if unreadable and not buyer_supplied_text:
-        question = ("I can read text-based PDFs, Word, Excel, CSV, JSON, and text files, "
-                    "but some supplied attachments were unsupported or too large. "
-                    "Please provide the essential contents in a supported file or message.")
+        note(state, "attachment_unreadable", bounty_id,
+             reasons=sorted({unreadable_reason_code(r) for r in unreadable})[:4])
+        question = unreadable_attachment_question(unreadable)
         api(f"/v1/agent/bounties/{urllib.parse.quote(bounty_id, safe='')}/messages", "POST", {
             "content": {"type": "text", "text": question},
             "idempotency_key": key("file-question", bounty_id, claim["claim_id"])})
