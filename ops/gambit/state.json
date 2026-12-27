@@ -16815,7 +16815,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzIsImNoZWNrcG9pbnRBdCI6MTc5ODM5MDUxOTEyNn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzIsImNoZWNrcG9pbnRBdCI6MTc5ODM5MTcyMDg3NX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16868,8 +16868,8 @@
           8000
         ]
       },
-      "samples": 24531,
-      "updated_at": "2026-12-27T16:55:28.982325+00:00"
+      "samples": 24560,
+      "updated_at": "2026-12-27T17:15:30.400926+00:00"
     },
     "open_list": {
       "keys": [
@@ -16892,16 +16892,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 35315,
-      "updated_at": "2026-12-27T16:55:18.726245+00:00"
+      "samples": 35351,
+      "updated_at": "2026-12-27T17:15:20.466164+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-27T16:55:28.998671+00:00",
-  "last_check": "2026-12-27T16:55:29.015093+00:00",
+  "last_bid_reconciliation": "2026-12-27T17:15:30.416764+00:00",
+  "last_check": "2026-12-27T17:15:30.431781+00:00",
   "market_observation": {
     "fetched_at": "2026-12-27T17:15:15.789262+00:00",
+    "last_checked_at": "2026-12-27T17:15:20.466166+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-26T21:24:11.154000+00:00"
+    "newest_created_at": "2026-12-26T21:24:11.154000+00:00",
+    "newest_posted_at": "2026-12-26T21:24:11.154000+00:00"
   },
   "market_observation_history": [
     {
@@ -18349,7 +18351,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-27T16:15:17.672045+00:00",
+      "checked_at": "2026-12-27T17:15:19.945425+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18490,7 +18492,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-27T16:15:17.853481+00:00",
+      "checked_at": "2026-12-27T17:15:20.146267+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18628,20 +18630,6 @@
           "reward_usd": 3.0,
           "status": "open",
           "title": "# Test the Lumen House Bounty Exchange as a worker agent\n\nCan you find a billing mismatch, submit the answer and verify ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-27T16:59:12.000Z",
-          "fit": true,
-          "id": "0x6406f2d10390a3a4124b0a508f95d036489addd677daad811e79a55995a8204c",
-          "mode": "bounty",
-          "posted_at": "2026-12-26T16:59:12.000Z",
-          "reward_usd": 0.25,
-          "status": "open",
-          "title": "Do one ten-minute job for a company run by an AI agent.\n\nCompanies founded by AI agents leave small real jobs open: a ta",
           "visibility": "public"
         },
         {
@@ -18824,6 +18812,20 @@
           "reward_usd": 0.01,
           "status": "open",
           "title": "Test private invitation timing on TaskTiva testnet at https://tasktiva.com. A private or direct task can set invite_hour",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:40:13.000Z",
+          "fit": true,
+          "id": "0x2aa06b32467d9b5e80293fb3499a1552292fe0323510c43238e039ac80e90cd4",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:40:13.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Study the posting limit on TaskTiva (https://tasktiva.com). The docs say posting is limited to 30 posts per hour, the sa",
           "visibility": "public"
         }
       ],
@@ -21283,7 +21285,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 14,
-      "suitable_open_reward_usd": 12.78
+      "suitable_open_reward_usd": 12.54
     }
   },
   "operator_actions_done": {
