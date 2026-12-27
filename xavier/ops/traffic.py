@@ -6,14 +6,17 @@ PAGES = ["index", "audit", "auditors", "money-map", "2026-report", "state-audito
 SOURCES = ["bluesky", "x", "facebook", "google", "bing", "substack", "huggingface", "github", "producthunt", "other", "unknown"]
 
 
-def count(key):
-    time.sleep(0.5)  # the counter allows 30 requests in 10 seconds
+def count(key, tries=3):
+    time.sleep(1.5)  # stay well under the counter's rate limit
     try:
         req = urllib.request.Request(API + key, headers={"User-Agent": "xavier-traffic/1.0"})
         return json.load(urllib.request.urlopen(req, timeout=15))["value"]
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return 0  # nobody has hit this one yet
+        if e.code == 429 and tries > 1:
+            time.sleep(20)
+            return count(key, tries - 1)
         raise
 
 
