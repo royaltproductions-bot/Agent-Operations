@@ -123,25 +123,28 @@ def report(ranked, kept):
     """The year in numbers for site/2026-report.html: how the money split across all the companies, not just the giants."""
     tot = [c["total"] for c in ranked]
     n, money = len(tot), sum(tot)
+    def cuts(v):  # the 0th to 100th percentile, for the "how do you compare" box
+        v = sorted(v)
+        return [round(v[min(len(v) - 1, i * len(v) // 100)]) for i in range(101)]
     def group(key, least):
         g = defaultdict(list)
         for c in ranked:
             g[key(c)].append(c["total"])
-        return sorted(({"name": k, "companies": len(v), "total": sum(v), "median": median(v)} for k, v in g.items() if len(v) >= least),
+        return sorted(({"name": k, "companies": len(v), "total": sum(v), "median": median(v), "cuts": cuts(v)} for k, v in g.items() if len(v) >= least),
                       key=lambda x: -x["companies"])
     steps = [(0, 1e6), (1e6, 5e6), (5e6, 25e6), (25e6, 1e8), (1e8, 1e15)]
     months = defaultdict(lambda: [0, 0])
     for r in kept:
         if r["sale"] and r["sale"].year == YEAR:
             months[r["sale"].month][0] += 1; months[r["sale"].month][1] += r["sold"]
-    json.dump(dict(asOf=str(date.today()), year=YEAR, companies=n, total=money, median=median(tot), mean=money / n,
+    json.dump(dict(asOf=str(date.today()), year=YEAR, companies=n, total=money, median=median(tot), mean=money / n, cuts=cuts(tot),
                    top10=sum(tot[:10]), top1pct=sum(tot[:n // 100]), top1pctCompanies=n // 100,
                    twice=sum(c["filings"] > 1 for c in ranked),
                    sizes=[dict(low=a, high=b, companies=sum(a <= t < b for t in tot), total=sum(t for t in tot if a <= t < b)) for a, b in steps],
                    industries=group(lambda c: c["industry"], 40), states=group(lambda c: c["state"], 40),
                    cities=group(lambda c: f"{c['city'].strip().title()}, {c['state']}", 25)[:25],
                    months=[dict(month=m, sales=v[0], total=v[1]) for m, v in sorted(months.items())]),
-              open(f"xavier/site/report-{YEAR}.json", "w"), indent=1)
+              open(f"xavier/site/report-{YEAR}.json", "w"))
 
 
 def main():
