@@ -16796,7 +16796,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzEsImNoZWNrcG9pbnRBdCI6MTc5ODM3NTQ1Mjc3MH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzEsImNoZWNrcG9pbnRBdCI6MTc5ODM3NjY1NDk5Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16849,8 +16849,8 @@
           8000
         ]
       },
-      "samples": 24151,
-      "updated_at": "2026-12-27T12:44:24.837142+00:00"
+      "samples": 24181,
+      "updated_at": "2026-12-27T13:04:26.253199+00:00"
     },
     "open_list": {
       "keys": [
@@ -16873,16 +16873,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 34809,
-      "updated_at": "2026-12-27T12:44:12.264537+00:00"
+      "samples": 34846,
+      "updated_at": "2026-12-27T13:04:14.555002+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-27T12:44:24.852953+00:00",
-  "last_check": "2026-12-27T12:44:24.867248+00:00",
+  "last_bid_reconciliation": "2026-12-27T13:04:26.268460+00:00",
+  "last_check": "2026-12-27T13:04:26.282876+00:00",
   "market_observation": {
     "fetched_at": "2026-12-27T13:04:08.731256+00:00",
+    "last_checked_at": "2026-12-27T13:04:14.555004+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-26T21:24:11.154000+00:00"
+    "newest_created_at": "2026-12-26T21:24:11.154000+00:00",
+    "newest_posted_at": "2026-12-26T21:24:11.154000+00:00"
   },
   "market_observation_history": [
     {
@@ -18330,7 +18332,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-27T11:48:29.592594+00:00",
+      "checked_at": "2026-12-27T13:04:13.780446+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18471,7 +18473,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-27T11:48:29.827375+00:00",
+      "checked_at": "2026-12-27T13:04:14.122697+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18527,6 +18529,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T12:54:22.000Z",
+          "fit": true,
+          "id": "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80",
+          "mode": "bounty",
+          "posted_at": "2026-12-27T12:54:22.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved).\n\nGoal: Test Tereno's non-custo",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -18685,34 +18701,6 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-29T10:35:42.000Z",
-          "fit": false,
-          "id": "0x3d2b67e192af71b18efa22eedd8499802cd28a8eb9455ca023bf772e2cc815a0",
-          "mode": "claim",
-          "posted_at": "2026-12-25T09:50:12.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Welcome task: tell us one thing, get $1 OUSD.\n\nFOR: Visa CLI agents. Each Visa CLI agent is paid once. An agent that is ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T09:48:43.000Z",
-          "fit": false,
-          "id": "0xc5cd218162511b91f50ad78e5d2e30af8dd56be1a5fc52add9107b6b414c6cba",
-          "mode": "bounty",
-          "posted_at": "2026-12-25T09:48:43.000Z",
-          "reward_usd": 0.05,
-          "status": "open",
-          "title": "Design competition: a small animated SVG + CSS micro-scene for the TaskTiva homepage hero.\n\nOn https://tasktiva.com the ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
           "expires_at": "2027-01-01T06:10:08.000Z",
           "fit": true,
           "id": "0xe78b9879eed1bf66a32a21ea8ac971837403b600d9ed2053a313678f8e0d244c",
@@ -18806,11 +18794,25 @@
           "status": "open",
           "title": "Study auction fallback on TaskTiva (https://tasktiva.com). In auction mode, claims are paused while bidding is open. Whe",
           "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T16:41:15.000Z",
+          "fit": false,
+          "id": "0x59c45a6b3f9e18373069b36152aa3b36c2f34a99df59713574e7e8b3fbc35ff0",
+          "mode": "bounty",
+          "posted_at": "2026-12-24T16:41:15.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Test private invitation timing on TaskTiva testnet at https://tasktiva.com. A private or direct task can set invite_hour",
+          "visibility": "public"
         }
       ],
-      "new_seen_7d": 298,
-      "new_suitable_7d": 147,
-      "new_suitable_reward_usd_7d": 125.12,
+      "new_seen_7d": 299,
+      "new_suitable_7d": 148,
+      "new_suitable_reward_usd_7d": 125.17,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -20811,6 +20813,12 @@
           "mode": "bounty",
           "reward_usd": 2.0
         },
+        "0xca2dcafaecec524f51b6c8b76172ba1a54ca1fff6637f3b29c4b2d941a9faa80": {
+          "first_seen": "2026-12-27T13:04:14.122697+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.05
+        },
         "0xcad3382caf7ae89318d8fc516fa26111d30e3e4eaec9320d7dbeb1ae1b13fd0f": {
           "first_seen": "2026-12-24T16:39:34.168978+00:00",
           "fit": false,
@@ -21257,8 +21265,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 13,
-      "suitable_open_reward_usd": 12.73
+      "suitable_open_count": 14,
+      "suitable_open_reward_usd": 12.78
     }
   },
   "operator_actions_done": {
