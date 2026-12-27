@@ -53,7 +53,7 @@ It also has the 2026 winners: the companies that reported the most new money in 
 | Column | Meaning |
 | --- | --- |
 | state, rank_in_state, company, city, industry | Up to 10 companies per state |
-| new_money_usd | Money the company reported as already sold in new Form D filings it made in 2026, through December 26 |
+| new_money_usd | Money the company reported as already sold in new Form D filings it made in 2026, through December 27 |
 | filings | How many filings that adds up |
 | sec_filings | Link to the filings |
 
