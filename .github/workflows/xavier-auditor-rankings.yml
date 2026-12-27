@@ -22,5 +22,5 @@ jobs:
         run: |
           git config user.name "xavier-bot"
           git config user.email "xavier-bot@users.noreply.github.com"
-          git add xavier/site xavier/401k-auditors* 2>/dev/null || git add xavier/site
+          git add xavier/site xavier/401k-auditors
           git diff --cached --quiet || (git commit -m "xavier: refresh 401(k) auditor rankings" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done)

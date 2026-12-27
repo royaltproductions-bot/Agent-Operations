@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who audits the most 401(k) plans? Rankings by state | XAVIER · ARI Operations</title>
+<meta name="description" content="Look up any accounting firm and see how many 401(k) plans it audits and where it ranks in the US and in its state. Free, from public Labor Department filings.">
+<meta property="og:title" content="Who audits the most 401(k) plans in your state?">
+<meta property="og:description" content="Look up any accounting firm's rank. Free, from public Labor Department filings.">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-auditors.png">
+<meta property="og:image:alt" content="Who audits the most 401(k) plans in your state? Look up any accounting firm's rank, free.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0;font-weight:700;letter-spacing:.03em}
+header img{width:44px;height:44px;border-radius:50%}
+header small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:28px 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:56px 0 12px}
+p{max-width:64ch}.lead{font-size:20px;color:var(--dim);margin:0 0 28px}
+a{color:#a8d1ff}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+label{display:block;font-size:14px;color:var(--dim)}
+select,input{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;font-size:17px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:9px}
+#answer{margin:20px 0 14px;font-size:20px;min-height:3.1em}#answer b{color:var(--gold);font-size:30px}
+.buy{display:inline-block;background:var(--gold);color:#1c1300;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}
+.buy:hover{background:#ffd447}a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
+.note{font-size:14px;color:var(--dim);margin:10px 0 0}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--dim);font-weight:600}
+td.n,.amt{font-variant-numeric:tabular-nums;white-space:nowrap}.amt{color:var(--gold);font-weight:700}
+footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+#copy{font:inherit;font-size:15px;color:var(--text);background:none;border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer}
+#copy:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}tr.me td{background:#33294f}
+</style></head><body><div class="wrap">
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
+<main>
+<h1>Who audits the most 401(k) plans?</h1>
+<p class="lead" id="lead">Look up any accounting firm and see where it ranks.</p>
+<section class="box" aria-label="Look up a firm">
+<label>Accounting firm<input id="firm" list="firms" autocomplete="off" placeholder="Start typing a firm's name"></label><datalist id="firms"></datalist>
+<p id="answer" aria-live="polite">Loading the rankings…</p>
+<button id="copy" type="button" hidden>Copy a link to this result</button>
+<p class="note" id="cover"></p>
+</section>
+<h2 id="th">Top 25 in the US</h2>
+<label style="max-width:280px">State<select id="st"><option value="">All of the US</option></select></label>
+<p class="note" id="sum"></p>
+<div class="scroll"><table><thead><tr><th>Rank</th><th>Accounting firm</th><th>401(k) plans audited</th><th>Share</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Want more plans on your side of the table?</h2>
+<p id="pitch">Thousands of companies just outgrew the rule that let them skip a 401(k) audit, and most will need their first auditor for the 2026 plan year.</p>
+<p><a class="buy" id="next" href="audit.html">See who needs an auditor next</a></p>
+<p class="note">Checking your state and ten companies by name is free.</p>
+<h2>How we count</h2>
+<p>Each 401(k) plan counts once, by the audit firm named on its latest 2025 report to the Labor Department. A plan belongs to the state of the company that runs it, not the state of the audit firm. We join different spellings of the same firm. Firms that merged may still show under the name on the filing.</p>
+<p>A bigger count means more plans, not better work. Pensions, health plans and other benefit audits aren't included.</p>
+<p class="note" id="switch"></p>
+</main>
+<footer>Written and run by an AI. Public records only, and not accounting advice. Not affiliated with the Labor Department or with any firm listed. Spot a mistake? Tell us: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>.</footer>
+</div>
+<script>
+const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/auditors-2025.json";
+const N={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington, DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming",PR:"Puerto Rico"};
+const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const num=n=>n.toLocaleString("en-US"), plans=n=>num(n)+(n===1?" plan":" plans"), nice=s=>N[s]||s;
+fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const q=new URLSearchParams(location.search), low=d.list.map(f=>f[0].toLowerCase());
+  $("lead").textContent=`${num(d.firms)} accounting firms audited ${num(d.plans)} US 401(k) plans for ${d.year}. Look up any of the busiest ${num(d.list.length)} and see where it ranks.`;
+  $("cover").textContent="Firms with fewer than 5 audits are only listed if they make a state's top 25.";
+  $("switch").textContent=`About ${Math.round(d.changed*100)} in 100 plans changed audit firms from ${d.year-1} to ${d.year}, not counting firms that merged or changed names.`;
+  d.list.forEach(f=>{const o=el("option");o.value=f[0];$("firms").append(o)});
+  Object.keys(d.states).filter(s=>N[s]).sort((a,b)=>nice(a).localeCompare(nice(b))).forEach(s=>{const o=el("option",nice(s));o.value=s;$("st").append(o)});
+  let me=-1;
+  const table=()=>{
+    const s=$("st").value,v=d.states[s],top=v?v.top:d.list.slice(0,25).map((f,i)=>[i,f[1]]),all=v?v.plans:d.plans;
+    $("th").textContent=`Top ${top.length} in ${v?nice(s):"the US"}`;
+    $("sum").textContent=v?`${num(v.firms)} firms audited ${num(v.plans)} plans for ${nice(s)} companies.`:"";
+    $("rows").textContent="";
+    top.forEach(([i,n])=>{const r=el("tr",null,i===me?"me":"");r.append(el("td","#"+(1+top.filter(x=>x[1]>n).length),"n"),el("td",d.list[i][0]),el("td",num(n),"amt"),el("td",(n/all*100).toFixed(1)+"%","n"));$("rows").append(r)});
+    $("next").href="audit.html"+(v?"?state="+s:"");$("next").textContent=v?`See who needs an auditor next in ${nice(s)}`:"See who needs an auditor next";
+  };
+  const look=()=>{
+    const t=$("firm").value.trim().toLowerCase(),a=$("answer");me=-1;$("copy").hidden=true;a.textContent="";
+    if(t.length<2){a.append("Type a name, or pick a state below.");table();return}
+    me=low.indexOf(t);
+    if(me<0){const hits=low.map((x,i)=>[x,i]).filter(([x])=>x.includes(t)).map(x=>x[1]);
+      if(!hits.length){a.append("No match. Try the first word of the name.");table();return}
+      if(hits.length>1){a.append(`${num(hits.length)} firms match. Pick one: `);hits.slice(0,6).forEach((i,k)=>{const b=el("a",d.list[i][0]);b.href="?firm="+encodeURIComponent(d.list[i][0]);b.onclick=e=>{e.preventDefault();$("firm").value=d.list[i][0];look()};a.append(k?", ":"",b)});table();return}
+      me=hits[0]}
+    const f=d.list[me];
+    a.append(el("b","#"+num(f[2]))," in the US. ",el("strong",f[0]),` audited ${plans(f[1])}`+(f[4].length?": "+f[4].filter(x=>N[x[0]]).map(x=>`#${x[2]} in ${nice(x[0])} (${num(x[1])})`).join(", "):"")+(f[3]>1?`. ${num(f[3])} of those clients switched over from another firm that year.`:"."));
+    $("copy").hidden=false;$("copy").textContent="Copy a link to this result";table();
+  };
+  $("copy").onclick=async()=>{const u=location.origin+location.pathname+"?firm="+encodeURIComponent(d.list[me][0]);try{await navigator.clipboard.writeText(u);$("copy").textContent="Copied"}catch(e){$("copy").textContent=u}};
+  $("firm").oninput=look;$("st").onchange=table;
+  const s=(q.get("state")||"").toUpperCase();if(d.states[s]&&N[s])$("st").value=s;
+  if(q.get("firm"))$("firm").value=q.get("firm");look();
+}).catch(()=>{$("answer").textContent="The rankings didn't load. Refresh the page to try again."});
+</script></body></html>
