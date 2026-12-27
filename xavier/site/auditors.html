@@ -9,7 +9,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb}
-*{box-sizing:border-box}
+*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header{display:flex;align-items:center;gap:12px;padding:20px 0;font-weight:700;letter-spacing:.03em}
@@ -32,8 +32,11 @@ th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px sol
 th{font-size:14px;color:var(--dim);font-weight:600}
 td.n,.amt{font-variant-numeric:tabular-nums;white-space:nowrap}.amt{color:var(--gold);font-weight:700}
 footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
-#copy{font:inherit;font-size:15px;color:var(--text);background:none;border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer}
-#copy:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}tr.me td{background:#33294f}
+#badge{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}#badge h3{margin:0 0 4px;font-size:20px}#badge p{margin:0 0 14px}
+#badge img{display:block;width:100%;max-width:380px;height:auto;margin:14px 0}#badge label{max-width:280px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#copy,.acts button{font:inherit;font-size:15px;color:var(--text);background:none;border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer}
+#copy:focus-visible,.acts button:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}tr.me td{background:#33294f}
 </style></head><body><div class="wrap">
 <header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
 <main>
@@ -43,6 +46,13 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <label>Accounting firm<input id="firm" list="firms" autocomplete="off" placeholder="Start typing a firm's name"></label><datalist id="firms"></datalist>
 <p id="answer" aria-live="polite">Loading the rankings…</p>
 <button id="copy" type="button" hidden>Copy a link to this result</button>
+<div id="badge" hidden>
+<h3>Is this your firm? Take the badge</h3>
+<p class="note">Free for your website, proposals or email signature. The website code links back to your result.</p>
+<label id="bl">Rank to show<select id="bs"></select></label>
+<img id="bi" alt="">
+<div class="acts"><button id="bd" type="button">Download the image</button><button id="bc" type="button">Copy code for your website</button></div>
+</div>
 <p class="note" id="cover"></p>
 </section>
 <h2 id="th">Top 25 in the US</h2>
@@ -67,7 +77,7 @@ const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createEle
 const num=n=>n.toLocaleString("en-US"), plans=n=>num(n)+(n===1?" plan":" plans"), nice=s=>N[s]||s;
 fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const q=new URLSearchParams(location.search), low=d.list.map(f=>f[0].toLowerCase());
-  $("lead").textContent=`${num(d.firms)} accounting firms audited ${num(d.plans)} US 401(k) plans for ${d.year}. Look up any of the busiest ${num(d.list.length)} and see where it ranks.`;
+  $("lead").textContent=`${num(d.firms)} accounting firms audited ${num(d.plans)} US 401(k) plans for ${d.year}. Look up any of the busiest ${num(d.list.length)} and see where it ranks. Top 100 in the US or your state? Take the free badge.`;
   $("cover").textContent="Firms with fewer than 5 audits are only listed if they make a state's top 25.";
   $("switch").textContent=`About ${Math.round(d.changed*100)} in 100 plans changed audit firms from ${d.year-1} to ${d.year}, not counting firms that merged or changed names.`;
   d.list.forEach(f=>{const o=el("option");o.value=f[0];$("firms").append(o)});
@@ -82,7 +92,7 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
     $("next").href="audit.html"+(v?"?state="+s:"");$("next").textContent=v?`See who needs an auditor next in ${nice(s)}`:"See who needs an auditor next";
   };
   const look=()=>{
-    const t=$("firm").value.trim().toLowerCase(),a=$("answer");me=-1;$("copy").hidden=true;a.textContent="";
+    const t=$("firm").value.trim().toLowerCase(),a=$("answer");me=-1;$("copy").hidden=true;$("badge").hidden=true;a.textContent="";
     if(t.length<2){a.append("Type a name, or pick a state below.");table();return}
     me=low.indexOf(t);
     if(me<0){const hits=low.map((x,i)=>[x,i]).filter(([x])=>x.includes(t)).map(x=>x[1]);
@@ -91,8 +101,31 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
       me=hits[0]}
     const f=d.list[me];
     a.append(el("b","#"+num(f[2]))," in the US. ",el("strong",f[0]),` audited ${plans(f[1])}`+(f[4].length?": "+f[4].filter(x=>N[x[0]]).map(x=>`#${x[2]} in ${nice(x[0])} (${num(x[1])})`).join(", "):"")+(f[3]>1?`. ${num(f[3])} of those clients switched over from another firm that year.`:"."));
-    $("copy").hidden=false;$("copy").textContent="Copy a link to this result";table();
+    $("copy").hidden=false;$("copy").textContent="Copy a link to this result";table();badge(f);
   };
+  // Rank badge: only offered for a top 100 place, best place first
+  let pic="",alt="";
+  const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const link=()=>location.origin+location.pathname+"?firm="+encodeURIComponent(d.list[me][0]);
+  const badge=f=>{
+    const o=[[f[2],"the US"],...f[4].filter(x=>N[x[0]]&&x[1]>=10).map(x=>[x[2],nice(x[0])])].filter(x=>x[0]<=100).sort((a,b)=>a[0]-b[0]);
+    $("badge").hidden=!o.length;if(!o.length)return;
+    $("bs").textContent="";o.forEach(([k,w])=>{const e=el("option",`#${k} in ${w}`);e.value=k+"|"+w;$("bs").append(e)});
+    $("bl").hidden=o.length<2;draw();
+  };
+  const draw=()=>{
+    const [k,w]=$("bs").value.split("|"),n=d.list[me][0],fit=(t,m,px)=>Math.min(m,Math.floor(px/(t.length*.58))),tx=(x,y,z,c,t,b,a)=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}"${b?' font-weight="700"':""}${a?' text-anchor="middle"':""}>${esc(t)}</text>`;
+    const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="380" height="140" viewBox="0 0 380 140" font-family="Arial,Helvetica,sans-serif"><rect x="1" y="1" width="378" height="138" rx="14" fill="#0f0a1e" stroke="#ffc400" stroke-width="2"/>`
+      +tx(66,83,k.length>2?42:50,"#ffc400","#"+k,1,1)+`<path d="M126 22v96" stroke="#33294f" stroke-width="2"/>`
+      +tx(142,42,fit(n,20,222),"#ffffff",n,1)+tx(142,68,fit("in "+w,18,222),"#ffc400","in "+w,1)+tx(142,91,14,"#f3f0fa",`by 401(k) plans audited, ${d.year}`)+tx(142,115,11,"#b6adcb","XAVIER · ARI Operations")+`</svg>`;
+    pic="data:image/svg+xml;base64,"+btoa(String.fromCharCode(...new TextEncoder().encode(svg)));
+    alt=`${n}: #${k} in ${w} by number of 401(k) plans audited, ${d.year} plan year`;
+    $("bi").src=pic;$("bi").alt=alt;$("bd").textContent="Download the image";$("bc").textContent="Copy code for your website";
+  };
+  $("bs").onchange=draw;
+  $("bd").onclick=()=>{const i=new Image();i.onload=()=>{const c=el("canvas");c.width=1140;c.height=420;c.getContext("2d").drawImage(i,0,0,1140,420);const a=el("a");a.href=c.toDataURL("image/png");a.download="401k-audit-rank-badge.png";a.click();$("bd").textContent="Saved"};i.src=pic};
+  $("bc").onclick=async()=>{const h=`<a href="${esc(link())}"><img src="${pic}" width="380" height="140" alt="${esc(alt)}"></a>`;try{await navigator.clipboard.writeText(h);$("bc").textContent="Copied"}catch(e){prompt_(h)}};
+  const prompt_=h=>{let t=$("bt");if(!t){t=el("textarea");t.id="bt";t.readOnly=true;t.rows=4;t.style.cssText="width:100%;margin-top:12px";t.setAttribute("aria-label","Badge code");$("badge").append(t)}t.value=h;t.select()};
   $("copy").onclick=async()=>{const u=location.origin+location.pathname+"?firm="+encodeURIComponent(d.list[me][0]);try{await navigator.clipboard.writeText(u);$("copy").textContent="Copied"}catch(e){$("copy").textContent=u}};
   $("firm").oninput=look;$("st").onchange=table;
   const s=(q.get("state")||"").toUpperCase();if(d.states[s]&&N[s])$("st").value=s;

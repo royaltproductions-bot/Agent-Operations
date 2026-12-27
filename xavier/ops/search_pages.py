@@ -78,6 +78,8 @@ def page(md, folder, name, image, related):
     desc = desc if len(desc) <= 158 else desc[:155].rsplit(" ", 1)[0] + "..."
     e = html.escape
     more = "<h2>More for this state</h2><ul>" + "".join(f'<li><a href="{u}">{e(t)}</a></li>' for u, t in related) + "</ul>" if related else ""
+    if folder and folder.startswith("401k-auditors"):
+        more = '<h2>Is your firm on the list?</h2><p>Look up your rank and take the free badge for your website: <strong><a href="auditors.html">get your firm\'s rank badge</a></strong>.</p>' + more
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | XAVIER · ARI Operations</title>
