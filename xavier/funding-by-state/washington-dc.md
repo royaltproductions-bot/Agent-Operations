@@ -1,6 +1,6 @@
 # Washington, DC companies that got the most funding in 2026
 
-**$480 million** in new private funding, reported to the SEC by 33 companies in Washington, DC. These are the 10 biggest. Filings through December 26, 2026.
+**$480 million** in new private funding, reported to the SEC by 33 companies in Washington, DC. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

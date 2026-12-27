@@ -1,6 +1,6 @@
 # Georgia companies that got the most funding in 2026
 
-**$919 million** in new private funding, reported to the SEC by 112 companies in Georgia. These are the 10 biggest. Filings through December 26, 2026.
+**$919 million** in new private funding, reported to the SEC by 112 companies in Georgia. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

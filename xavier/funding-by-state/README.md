@@ -1,6 +1,6 @@
 # Who got the most funding in your state in 2026?
 
-6,149 US companies reported $107.2 billion in new private funding to the SEC through December 26, 2026. Pick a state for its top 10.
+6,149 US companies reported $107.2 billion in new private funding to the SEC through December 27, 2026. Pick a state for its top 10.
 
 | State | New money | Companies | Biggest |
 | --- | --- | --- | --- |

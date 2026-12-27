@@ -1,6 +1,6 @@
 # Massachusetts companies that got the most funding in 2026
 
-**$5.6 billion** in new private funding, reported to the SEC by 346 companies in Massachusetts. These are the 10 biggest. Filings through December 26, 2026.
+**$5.6 billion** in new private funding, reported to the SEC by 346 companies in Massachusetts. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

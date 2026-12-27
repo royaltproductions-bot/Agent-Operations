@@ -1,6 +1,6 @@
 # Delaware companies that got the most funding in 2026
 
-**$2.2 billion** in new private funding, reported to the SEC by 309 companies in Delaware. These are the 10 biggest. Filings through December 26, 2026.
+**$2.2 billion** in new private funding, reported to the SEC by 309 companies in Delaware. These are the 10 biggest. Filings through December 27, 2026.
 
 Many startups that work elsewhere give the SEC a Delaware address, so they show up here.
 

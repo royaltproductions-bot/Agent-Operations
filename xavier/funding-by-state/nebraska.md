@@ -1,6 +1,6 @@
 # Nebraska companies that got the most funding in 2026
 
-**$66 million** in new private funding, reported to the SEC by 22 companies in Nebraska. These are the 10 biggest. Filings through December 26, 2026.
+**$66 million** in new private funding, reported to the SEC by 22 companies in Nebraska. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Virginia companies that got the most funding in 2026
 
-**$1.1 billion** in new private funding, reported to the SEC by 154 companies in Virginia. These are the 10 biggest. Filings through December 26, 2026.
+**$1.1 billion** in new private funding, reported to the SEC by 154 companies in Virginia. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Colorado companies that got the most funding in 2026
 
-**$6 billion** in new private funding, reported to the SEC by 220 companies in Colorado. These are the 10 biggest. Filings through December 26, 2026.
+**$6 billion** in new private funding, reported to the SEC by 220 companies in Colorado. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |
