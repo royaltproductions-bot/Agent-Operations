@@ -34,6 +34,42 @@ PLAN_SCHEMA = {"type":"object","properties":{
         "type":"object","properties":{"path":{"type":"string"},"purpose":{"type":"string"}},
         "required":["path","purpose"],"additionalProperties":False}}
     },"required":["status","question","app_name","files"],"additionalProperties":False}
+# Helper audit 12-26 #1: the sandbox mounts the source read-only (only /tmp
+# is writable), sandbox failures came back as one generic code, the test file
+# was never chosen for repair, and repairs had no limit.
+MAX_APP_REPAIRS = 6
+DATA_DIR_RULE = ("The source folder is READ-ONLY when tested: any SQLite database or "
+    "data file must live in the directory named by the APP_DATA_DIR environment "
+    "variable (default: the app folder, for the buyer's local use), created if "
+    "missing; tests must also use APP_DATA_DIR or a tempfile directory, never the "
+    "source folder. ")
+
+
+class SandboxFailure(ValueError):
+    """A failed sandbox run. str() stays a short code; detail is a trimmed
+    diagnostic kept only in the encrypted checkpoint, never printed or noted."""
+
+    def __init__(self, code, detail=""):
+        super().__init__(code)
+        self.detail = str(detail or "")[-900:]
+
+
+def repair_target(exc):
+    """Pick the one file to rewrite from the failure and its diagnostic."""
+    text = str(exc)
+    if "device" in text or "visual" in text:
+        return "index.html"
+    detail = getattr(exc, "detail", "")
+    frames = re.findall(r'File "(?:/workspace/)?([^"]+)"', detail)
+    own = [f for f in frames if not f.startswith("/")]
+    if own and own[-1] == "tests/test_app.py" and not re.search(
+            r"AssertionError|HTTPError|ConnectionRefused|URLError", detail):
+        return "tests/test_app.py"
+    if "sandbox" in text or "http" in text or "SyntaxError" in type(exc).__name__:
+        return "server.py"
+    return "tests/test_app.py"
+
+
 FILE_SCHEMA = {"type":"object","properties":{
     "path":{"type":"string"},"content":{"type":"string"}},
     "required":["path","content"],"additionalProperties":False}
@@ -223,7 +259,7 @@ def verify_project(files, render):
             "--user","65534:65534",
             "--tmpfs","/tmp:rw,nosuid,size=32m",
             "--volume",folder+":/workspace:ro","--workdir","/workspace",
-            "--env","PYTHONDONTWRITEBYTECODE=1",
+            "--env","PYTHONDONTWRITEBYTECODE=1","--env","APP_DATA_DIR=/tmp",
             "python:3.12-slim","python","-B","-c",
             "import subprocess,sys\n"
             "a=subprocess.run(['python','-B','-m','unittest','discover','-s','tests','-t','tests','-q'],"
@@ -237,7 +273,7 @@ def verify_project(files, render):
                 "DOCKER_HOST":os.environ.get("DOCKER_HOST","unix:///var/run/docker.sock")
             })
         except subprocess.TimeoutExpired as exc:
-            raise ValueError("app_sandbox_timeout") from exc
+            raise SandboxFailure("app_sandbox_timeout") from exc
         if result.returncode:
             if os.environ.get("GAMBIT_APP_TEST_DIAGNOSTICS")=="1":
                 # Use only for the repository's PUBLIC synthetic test fixture.
@@ -245,7 +281,8 @@ def verify_project(files, render):
                 print("APP_TEST_DOCKER_CODE", result.returncode)
                 print("APP_TEST_DOCKER_STDERR",result.stderr[-1100:])
                 print("APP_TEST_DOCKER_STDOUT",result.stdout[-1100:])
-            raise ValueError("app_sandbox_tests_failed")
+            raise SandboxFailure("app_sandbox_tests_failed",
+                                 (result.stderr or "")[-700:] + "\n" + (result.stdout or "")[-200:])
         # Use the established Playwright desktop AND mobile QA resource.
         assets={name:code.encode() for name,code in files.items()
                 if name!="index.html" and name.startswith("assets/")}
@@ -284,7 +321,7 @@ def progress(details,state,bounty_id,claim_id,infer,render):
             "README.md, tests/test_app.py. Add only necessary assets/app.js, "
             "assets/app.css and other source files. tests/test_app.py must run "
             "offline using unittest. README must explain local operation and "
-            "environment variables for external API keys if requested. Never "
+            "environment variables for external API keys if requested. " + DATA_DIR_RULE + "Never "
             "claim offline tests verify live third-party API calls. Provide a "
             "specific per-file purpose and no placeholders. Return strict JSON.",
             brief,num_predict=1400,num_ctx=7000)
@@ -310,11 +347,11 @@ def progress(details,state,bounty_id,claim_id,infer,render):
             "on 127.0.0.1, and serve index.html for GET /. Use stdlib only; "
             "provide local API routes relevant to buyer. Frontend must render "
             "without calling remote URLs on page load, to enable offline device "
-            "QA. Tests use unittest and exercise actual endpoints. "
+            "QA. Tests use unittest and exercise actual endpoints. " + DATA_DIR_RULE +
             "Avoid repeating other files; be consistent with their interfaces. "
             "Return JSON with EXACT requested path and complete content.",
             {"brief":brief,"plan":plan,"requested_file":pending,
-             "existing_files":[{"path":name,"preview":content[:1400]}
+             "existing_files":[{"path":name,"preview":content[:3500]}
                                for name,content in obj["files"].items()],
              "repair_feedback":obj.get("feedback","")},
             num_predict=3300,num_ctx=12000)
@@ -331,13 +368,20 @@ def progress(details,state,bounty_id,claim_id,infer,render):
         evidence=verify_project(obj["files"],render)
     except (ValueError,RuntimeError,SyntaxError) as exc:
         obj["repairs"]=int(obj.get("repairs") or 0)+1
+        if obj["repairs"]>MAX_APP_REPAIRS:
+            state["app_projects"][bounty_id]=seal(obj)
+            return {"status":"failed","reason":"app_repairs_exhausted",
+                    "question":("I've built the app source, but its automated tests are "
+                                "still failing after several repair passes, so I won't "
+                                "submit it as finished. Would a narrower first version "
+                                "(the core create, view, edit and delete flow) work for "
+                                "you while I keep the rest of the scope open?")}
         # Repair one file each cycle, retaining all other completed sections.
-        name="server.py" if ("sandbox" in str(exc) or "http" in str(exc)
-                             or "SyntaxError" in type(exc).__name__) else "tests/test_app.py"
-        if "device" in str(exc) or "visual" in str(exc):
-            name="index.html"
+        name=repair_target(exc)
         obj["files"].pop(name,None)
-        obj["feedback"]=str(exc)[:220]
+        detail=getattr(exc,"detail","")
+        obj["feedback"]=(str(exc)[:220]+("\nSandbox output (trimmed):\n"+detail
+                                          if detail else ""))[:1200]
         state["app_projects"][bounty_id]=seal(obj)
         return {"status":"building","stage":"repair", "failed_check":str(exc)[:90],
                 "completed":len(obj["files"]),"total":len(paths)}

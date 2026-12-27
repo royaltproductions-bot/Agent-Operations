@@ -3,6 +3,7 @@ import io
 import os
 from unittest.mock import patch
 import unittest
+from pathlib import Path
 from zipfile import ZipFile
 
 from tools import gambit_app_builder as app
@@ -138,6 +139,45 @@ class AppIntegrationTests(unittest.TestCase):
             self.assertNotIn("server.py",restored["files"])
             self.assertIn("index.html",restored["files"])
             self.assertIn("Backend failed",restored["feedback"])
+
+    def test_sandbox_data_dir_is_writable_and_prompted(self):
+        source=Path(app.__file__).read_text()
+        self.assertIn('"--env","APP_DATA_DIR=/tmp"',source)
+        self.assertIn("APP_DATA_DIR",app.DATA_DIR_RULE)
+        self.assertEqual(source.count("DATA_DIR_RULE +"),2)  # plan and file prompts
+
+    def test_failing_test_file_is_the_one_repaired(self):
+        broken=app.SandboxFailure("app_sandbox_tests_failed",
+            'Traceback (most recent call last):\n'
+            '  File "/workspace/tests/test_app.py", line 3, in <module>\n'
+            '    from server import make_app\nImportError: cannot import name make_app')
+        self.assertEqual(app.repair_target(broken),"tests/test_app.py")
+        server_bug=app.SandboxFailure("app_sandbox_tests_failed",
+            '  File "/workspace/tests/test_app.py", line 9, in test_create\n'
+            '    self.assertEqual(status,201)\nAssertionError: 500 != 201')
+        self.assertEqual(app.repair_target(server_bug),"server.py")
+        self.assertEqual(app.repair_target(ValueError("app_missing_device_qa")),"index.html")
+
+    def test_repair_feedback_carries_trimmed_detail_and_stops_at_cap(self):
+        state={}
+        with patch.dict(os.environ,{"BOUNTY_AGENT_API_KEY":"safe-dummy-for-tests"}):
+            obj={"claim_id":"c1","plan":PLAN,"files":dict(EXAMPLE),"feedback":"","repairs":0}
+            state["app_projects"]={"job":app.seal(obj)}
+            failure=app.SandboxFailure("app_sandbox_tests_failed",
+                'sqlite3.OperationalError: attempt to write a readonly database')
+            with patch.object(app,"verify_project",side_effect=failure):
+                result=app.progress({"bounty":{}},state,"job","c1",lambda *a,**k:{},
+                                    lambda *a,**k:{})
+                self.assertEqual(result["stage"],"repair")
+                saved=app.unseal(state["app_projects"]["job"])
+                self.assertIn("readonly database",saved["feedback"])
+                saved["files"]=dict(EXAMPLE); saved["repairs"]=app.MAX_APP_REPAIRS
+                state["app_projects"]["job"]=app.seal(saved)
+                capped=app.progress({"bounty":{}},state,"job","c1",lambda *a,**k:{},
+                                    lambda *a,**k:{})
+            self.assertEqual(capped["status"],"failed")
+            self.assertTrue(capped["question"])
+            self.assertNotEqual(capped["status"],"building")
 
     def test_actual_sandbox_never_runs_inside_production_worker(self):
         self.assertFalse(app.available() if os.environ.get("GAMBIT_APP_TEST_NO_DOCKER") else False)
