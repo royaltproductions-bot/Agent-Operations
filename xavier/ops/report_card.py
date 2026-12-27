@@ -44,5 +44,5 @@ av(im, 60, 40, 70); d.text((146, 75), 'XAVIER · ARI Operations', font=f('Bold',
 fit(d, (600, 210), 'HOW MUCH MONEY DO', 'Black', 88, 1080, WH)
 fit(d, (600, 305), 'COMPANIES REALLY GET?', 'Black', 88, 1080, WH)
 d.rounded_rectangle((60, 385, 1140, 505), 26, fill=Y); fit(d, (600, 446), 'SEE HOW YOURS COMPARES, FREE', 'Black', 62, 1010, INK)
-d.text((600, 565), f"{D['companies']:,} US companies funded in 2026, by state and industry", font=f('Medium', 30), fill=BLUE, anchor='mm')
+d.text((600, 565), 'Thousands of US companies funded in 2026, by state and industry', font=f('Medium', 30), fill=BLUE, anchor='mm')
 im.save('xavier/assets/og-report.png')
