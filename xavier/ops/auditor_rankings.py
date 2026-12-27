@@ -14,6 +14,7 @@ YEAR, TOP, FIRM_MIN, STATE_MIN = 2025, 25, 5, 100
 OUT = "xavier/site/auditors-2025.json"
 SUFFIX = r"\b(LLP|LLC|PLLC|PLLP|LLLP|PC|PA|PSC|PLC|LTD|INC|CO|COMPANY|CORP|CORPORATION|CPAS?|APC|SC|LP|APAC|AC|CHARTERED|THE|AND|CERTIFIED|PUBLIC|ACCOUNTANTS?|ACCOUNTANCY|PROFESSIONAL|US|USA)\b"
 KEEP = {"LLP", "LLC", "PLLC", "PLLP", "LLLP", "PC", "PA", "PSC", "PLC", "CPA", "SC", "LP", "APC", "II", "III", "US", "USA", "BDO", "UHY", "CBIZ", "KMCO", "LTD"}
+ALIAS = {"BONADIOGROUP": "BONADIO"}  # same firm, two names
 STYLED = {"Cpas": "CPAs", "Cpa's": "CPAs", "Cliftonlarsonallen": "CliftonLarsonAllen", "Withumsmith+brown": "WithumSmith+Brown", "Cohnreznick": "CohnReznick", "Eisneramper": "EisnerAmper",
           "Pricekubecka": "PriceKubecka", "Pricewaterhousecoopers": "PricewaterhouseCoopers", "Rubinbrown": "RubinBrown", "Hogantaylor": "HoganTaylor", "Greerwalker": "GreerWalker", "Ltd": "Ltd.", "LTD": "Ltd."}
 PLACE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware",
@@ -31,7 +32,8 @@ def key(name):
     s = re.sub(r"\b(\w)\.(?=\w\b)", r"\1", name.upper().replace("&", " AND "))
     s = re.sub(r"[^A-Z0-9 ]", " ", re.sub(r"(?<=\w)\.(?=\w)|['’]", "", s))
     short = re.sub(SUFFIX, " ", s).split()
-    return "".join(short or s.split())
+    k = "".join(short or s.split())
+    return ALIAS.get(k, k)
 
 
 def show(name):
@@ -43,6 +45,7 @@ def show(name):
             bare = re.sub(r"\W", "", w)
             words.append(w if bare in KEEP or not re.search("[AEIOUY]", w) or re.fullmatch(r"(\w\.)+\w?\W*", w)
                          else "and" if w == "AND" else re.sub(r"[A-Z]+", lambda m: m[0].capitalize(), w).replace("'S", "'s"))
+            words[-1] = re.sub(r"^Mc([a-z])", lambda m: "Mc" + m[1].upper(), words[-1])
         s = " ".join(words)
     s = re.sub(r"[\w+']+", lambda m: STYLED.get(m[0], STYLED.get(m[0].capitalize(), m[0]) if "+" in m[0] else m[0]), s)
     return re.sub(r"\b(\w\.\w)$", r"\1.", re.sub(r"(?<!\.\w)(?<!Ltd)\.$", "", s)).replace("..", ".")
