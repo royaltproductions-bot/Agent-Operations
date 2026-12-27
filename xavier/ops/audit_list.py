@@ -234,6 +234,8 @@ These US companies filed their {YEAR} 401(k) report without an audit, then finis
 
 **[Check your state and industry free]({SITE})**
 
+Accounting firm? [See where you rank by 401(k) plans audited](401k-auditors/README.md)
+
 [Download a free sample: 76 companies by name, plus counts by state and industry](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026)
 
 We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of them have since filed a report with an outside auditor named on it.
