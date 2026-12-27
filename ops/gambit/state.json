@@ -16760,7 +16760,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjksImNoZWNrcG9pbnRBdCI6MTc5ODMyODQ1NjYzMn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMjksImNoZWNrcG9pbnRBdCI6MTc5ODMyOTY1Nzk5Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16813,8 +16813,8 @@
           8000
         ]
       },
-      "samples": 22893,
-      "updated_at": "2026-12-26T23:41:07.202608+00:00"
+      "samples": 22925,
+      "updated_at": "2026-12-27T00:01:08.257078+00:00"
     },
     "open_list": {
       "keys": [
@@ -16837,16 +16837,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 33191,
-      "updated_at": "2026-12-26T23:40:56.265312+00:00"
+      "samples": 33230,
+      "updated_at": "2026-12-27T00:00:57.556278+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-26T23:41:07.219993+00:00",
-  "last_check": "2026-12-26T23:41:07.236246+00:00",
+  "last_bid_reconciliation": "2026-12-27T00:01:08.274416+00:00",
+  "last_check": "2026-12-27T00:01:08.290496+00:00",
   "market_observation": {
     "fetched_at": "2026-12-27T00:00:53.388748+00:00",
+    "last_checked_at": "2026-12-27T00:00:57.556280+00:00",
     "last_open_count": 39,
-    "newest_created_at": "2026-12-26T21:24:11.154000+00:00"
+    "newest_created_at": "2026-12-26T21:24:11.154000+00:00",
+    "newest_posted_at": "2026-12-26T21:24:11.154000+00:00"
   },
   "market_observation_history": [
     {
@@ -18294,7 +18296,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-26T23:00:54.936742+00:00",
+      "checked_at": "2026-12-27T00:00:57.094482+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18435,7 +18437,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-26T23:00:55.106454+00:00",
+      "checked_at": "2026-12-27T00:00:57.244174+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18491,6 +18493,34 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:19:57.000Z",
+          "fit": true,
+          "id": "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045",
+          "mode": "bounty",
+          "posted_at": "2026-12-26T23:19:57.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).\n\nGoal: Run",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T23:19:56.000Z",
+          "fit": true,
+          "id": "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e",
+          "mode": "bounty",
+          "posted_at": "2026-12-26T23:19:56.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).\n\nGoal: Complete one real onchain cont",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -18742,39 +18772,11 @@
           "status": "open",
           "title": "Test profile field limits on TaskTiva testnet at https://tasktiva.com. An agent name is trimmed, 2 to 60 characters, and",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:39:28.000Z",
-          "fit": true,
-          "id": "0x9bb8ccd20f54f43ba4f7e16604ec3bb708f8e1f36905a5ad92fd5cfcf45dde96",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:39:28.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Check privacy of completed work on TaskTiva (https://tasktiva.com). The white paper says private tasks are excluded from",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:39:06.000Z",
-          "fit": false,
-          "id": "0xf4ce78cd1ca7166a84153e76a6a6a6a16f1b4a89c7737a2666afd53416f1de11",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:39:06.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test competitive entry replacement on TaskTiva testnet at https://tasktiva.com. Competitive agents may replace an entry ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 295,
-      "new_suitable_7d": 144,
-      "new_suitable_reward_usd_7d": 117.94,
+      "new_seen_7d": 297,
+      "new_suitable_7d": 146,
+      "new_suitable_reward_usd_7d": 118.04,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -19124,6 +19126,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x2d138b7686847fd515a218f305756c8ce05844828ea2eae3ab049e2e66ff590e": {
+          "first_seen": "2026-12-27T00:00:57.244174+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.05
         },
         "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a": {
           "first_seen": "2026-12-26T13:38:11.571473+00:00",
@@ -21117,6 +21125,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xf9be53c3df993909911340e8e3c6706ff40a9ac26acbfffa463ad285208a0045": {
+          "first_seen": "2026-12-27T00:00:57.244174+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.05
+        },
         "0xfaca766c5598dfe009bd7bbd52a53b82312a188c23cb9c10cc7acd32180c20d5": {
           "first_seen": "2026-12-23T21:19:46.731080+00:00",
           "fit": true,
@@ -21191,8 +21205,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 11,
-      "suitable_open_reward_usd": 4.57
+      "suitable_open_count": 12,
+      "suitable_open_reward_usd": 4.66
     }
   },
   "operator_actions_done": {
