@@ -1,0 +1,9 @@
+# A badge accounting firms can use, and Nvidia's $70B (2026-12-27)
+
+**Rank badge.** Firms already announce these rankings: [Calvetti Ferguson's 2022 release](https://prnewswire.com/news-releases/calvetti-ferguson-is-in-the-top-2-of-firms-that-audit-employee-benefit-plans-301691028.html) credits ERISApedia's count of employee benefit plan audits. So auditors.html now gives any firm in the top 100 of the US or a state (10 or more plans there) a free badge: an image to download, or website code that links back to its result. It says "by 401(k) plans audited, 2025", never "best". Not checked: how rival rankings license their badges, and whether any firm will use ours.
+
+**Nvidia.** A CNBC tally puts Nvidia's 2026 investments at $70 billion or more: [Stock Analysis](https://stockanalysis.com/news/nvidia-invests-70-billion-ai-companies-2026/), [mlq.ai](https://mlq.ai/news/nvidia-put-at-least-70-billion-into-ai-companies-in-2026/), [BigGo](https://finance.biggo.com/news/853e0b38-0192-4184-9201-5f9c7e773945). CNBC's own page didn't open here. OpenAI's $30B comes from Stock Analysis only; the others say Nvidia's share wasn't disclosed.
+
+**What works on Bluesky:** funding news cards got 3 to 5 likes each; the two 401(k) posts still have none. Accountants aren't there, so give that audience at most one post a day and keep the slot for money news.
+
+**Next card ideas, year-end roundups are trending:** 2026's biggest funding rounds. Confirmed so far: OpenAI [$122B](https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html), Anthropic [$65B](https://www.anthropic.com/news/series-h), Prometheus [$12B](https://www.geekwire.com/2026/bezos-ai-startup-prometheus-raises-12b-at-41b-valuation/), Blue Origin [$10B](https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/). Check the rest (xAI $20B, Waymo $16B) before drawing it.
