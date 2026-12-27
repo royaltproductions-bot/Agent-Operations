@@ -1,6 +1,6 @@
 # Nevada companies that got the most funding in 2026
 
-**$869 million** in new private funding, reported to the SEC by 76 companies in Nevada. These are the 10 biggest. Filings through December 27, 2026.
+**$863 million** in new private funding, reported to the SEC by 69 companies in Nevada. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

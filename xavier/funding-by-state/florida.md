@@ -1,6 +1,6 @@
 # Florida companies that got the most funding in 2026
 
-**$2.7 billion** in new private funding, reported to the SEC by 375 companies in Florida. These are the 10 biggest. Filings through December 27, 2026.
+**$2.4 billion** in new private funding, reported to the SEC by 368 companies in Florida. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

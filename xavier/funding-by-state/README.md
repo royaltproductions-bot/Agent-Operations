@@ -1,26 +1,26 @@
 # Who got the most funding in your state in 2026?
 
-6,149 US companies reported $107.2 billion in new private funding to the SEC through December 27, 2026. Pick a state for its top 10.
+6,039 US companies reported $106.6 billion in new private funding to the SEC through December 27, 2026. Pick a state for its top 10.
 
 | State | New money | Companies | Biggest |
 | --- | --- | --- | --- |
 | [California](california.md) | $49.7 billion | 1,140 | X.AI Holdings Corp. |
-| [New York](new-york.md) | $13.4 billion | 587 | Ramp Business Corp |
-| [Texas](texas.md) | $10.8 billion | 503 | TBC - The Boring Co |
+| [New York](new-york.md) | $13.1 billion | 581 | Ramp Business Corp |
+| [Texas](texas.md) | $10.8 billion | 482 | TBC - The Boring Co |
 | [Colorado](colorado.md) | $6 billion | 220 | Crusoe Inc. |
-| [Massachusetts](massachusetts.md) | $5.6 billion | 346 | Lovable Labs Inc |
+| [Massachusetts](massachusetts.md) | $5.6 billion | 341 | Lovable Labs Inc |
 | [Washington](washington.md) | $2.8 billion | 197 | Stoke Space Technologies, Inc. |
-| [Florida](florida.md) | $2.7 billion | 375 | ThreatLocker, Inc. |
+| [Florida](florida.md) | $2.4 billion | 368 | ThreatLocker, Inc. |
 | [Delaware](delaware.md) | $2.2 billion | 309 | Legora, Inc. |
 | [North Carolina](north-carolina.md) | $1.3 billion | 131 | Vulcan Elements Holdings Corp. |
 | [Pennsylvania](pennsylvania.md) | $1.2 billion | 183 | WhiteHawk Minerals Corp. |
 | [Virginia](virginia.md) | $1.1 billion | 154 | Quartermaster AI, Inc |
 | [Maryland](maryland.md) | $946 million | 107 | Brown Advisory Group Holdings LLC |
-| [Georgia](georgia.md) | $919 million | 112 | Tractian Inc. |
+| [Georgia](georgia.md) | $910 million | 107 | Tractian Inc. |
 | [Illinois](illinois.md) | $871 million | 151 | Pathos AI, Inc. |
-| [Nevada](nevada.md) | $869 million | 76 | Send Cut Send, Inc. |
+| [Nevada](nevada.md) | $863 million | 69 | Send Cut Send, Inc. |
 | [Connecticut](connecticut.md) | $747 million | 69 | Curaleaf Holdings, Inc. |
-| [Utah](utah.md) | $675 million | 90 | Databento Inc. |
+| [Utah](utah.md) | $670 million | 89 | Databento Inc. |
 | [Tennessee](tennessee.md) | $596 million | 96 | Firebird Music Holdings, LLC |
 | [New Jersey](new-jersey.md) | $518 million | 115 | Eve Nexus Inc. |
 | [Washington, DC](washington-dc.md) | $480 million | 33 | US Chemical Technologies, Inc. |
@@ -41,7 +41,6 @@
 | [Nebraska](nebraska.md) | $66 million | 22 | Virtual Incision Corp |
 | [Maine](maine.md) | $45 million | 24 | MedRhythms, Inc. |
 | [Kentucky](kentucky.md) | $42 million | 30 | Definity Workforce Solutions, Inc. |
-| [Vermont](vermont.md) | $39 million | 68 | Farmer Companies, LLC |
 | [New Hampshire](new-hampshire.md) | $36 million | 21 | Beckley Clinical, P.B.C. |
 | [Louisiana](louisiana.md) | $33 million | 27 | Starget Pharma Inc. |
 

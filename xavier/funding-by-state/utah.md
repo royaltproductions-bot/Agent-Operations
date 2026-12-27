@@ -1,6 +1,6 @@
 # Utah companies that got the most funding in 2026
 
-**$675 million** in new private funding, reported to the SEC by 90 companies in Utah. These are the 10 biggest. Filings through December 27, 2026.
+**$670 million** in new private funding, reported to the SEC by 89 companies in Utah. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Texas companies that got the most funding in 2026
 
-**$10.8 billion** in new private funding, reported to the SEC by 503 companies in Texas. These are the 10 biggest. Filings through December 27, 2026.
+**$10.8 billion** in new private funding, reported to the SEC by 482 companies in Texas. These are the 10 biggest. Filings through December 27, 2026.
 
 | # | Company | City | Industry | New money, 2026 |
 | --- | --- | --- | --- | --- |
