@@ -1,0 +1,26 @@
+name: xavier-auditor-rankings
+# Free page data: which accounting firms audit the most 401(k) plans, by state. Labor Department files update around the 1st.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "50 9 6 * *"
+permissions:
+  contents: write
+concurrency:
+  group: xavier-auditor-rankings
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python xavier/ops/auditor_rankings.py
+      - name: Save the page data
+        run: |
+          git config user.name "xavier-bot"
+          git config user.email "xavier-bot@users.noreply.github.com"
+          git add xavier/site xavier/401k-auditors* 2>/dev/null || git add xavier/site
+          git diff --cached --quiet || (git commit -m "xavier: refresh 401(k) auditor rankings" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done)
