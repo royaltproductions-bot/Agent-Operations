@@ -27,6 +27,13 @@ OTHER_PLACES = {"MN": "Minnesota", "OH": "Ohio", "MI": "Michigan", "CO": "Colora
                 "MS": "Mississippi", "CT": "Connecticut", "ID": "Idaho", "NH": "New Hampshire", "NE": "Nebraska", "ME": "Maine", "NM": "New Mexico",
                 "ND": "North Dakota", "AR": "Arkansas", "VT": "Vermont", "SD": "South Dakota", "MT": "Montana", "RI": "Rhode Island", "WV": "West Virginia",
                 "HI": "Hawaii", "VI": "US Virgin Islands", "PR": "Puerto Rico", "WY": "Wyoming", "AK": "Alaska"}
+# Regional lists fill the gap between one state and the whole US: most firms work across a few neighbouring states.
+REGION_PRICE_CENTS = 4900
+REGIONS = {"northeast": ("Northeast", "NY PA NJ MA CT NH ME VT RI MD DE DC"),
+           "southeast": ("Southeast", "FL GA VA NC TN SC LA AL KY MS AR WV"),
+           "midwest": ("Midwest", "IL MN OH MI MO IN WI IA KS NE ND SD"),
+           "mountain-southwest": ("Mountain and Southwest", "TX CO AZ UT NV OK ID NM MT WY"),
+           "west-coast": ("West Coast", "CA WA OR AK HI")}
 SITE = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html"
 SECTORS = {"11": "Farming", "21": "Mining and energy", "22": "Utilities", "23": "Construction", "31": "Manufacturing", "32": "Manufacturing",
            "33": "Manufacturing", "42": "Wholesale", "44": "Retail", "45": "Retail", "48": "Transport and storage", "49": "Transport and storage",
@@ -123,8 +130,8 @@ def active_links():
         after = {"starting_after": page["data"][-1]["id"]}
 
 
-def payment_link(links, page_url, n, phones, place="", code=""):
-    """Reuse this offer's link if it exists, otherwise create it. With a place, the offer is that state's list only."""
+def payment_link(links, page_url, n, phones, place="", code="", cents=PRICE_CENTS):
+    """Reuse this offer's link if it exists, otherwise create it. With a place, the offer is that state's or region's list only."""
     offer = f"{OFFER}-{code.lower()}" if code else OFFER
     title = f"New 401(k) audits: {place}" if place else NAME
     desc = (f"{n:,} {place or 'US'} companies whose 401(k) grew past 120 people with balances in {YEAR} while filing without an audit. Most will need an auditor for {YEAR + 1}. "
@@ -140,7 +147,7 @@ def payment_link(links, page_url, n, phones, place="", code=""):
             stripe(f"/products/{item['price']['product']}", "POST", {"description": desc})
             return pl["url"]
     prod = stripe("/products", "POST", {"name": f"Companies that now need a 401(k) audit: {place or 'full US list'}", "description": desc, "metadata[xavier_offer]": offer})
-    price = stripe("/prices", "POST", {"product": prod["id"], "unit_amount": STATE_PRICE_CENTS if code else PRICE_CENTS, "currency": "usd"})
+    price = stripe("/prices", "POST", {"product": prod["id"], "unit_amount": cents, "currency": "usd"})
     return stripe("/payment_links", "POST", {"line_items[0][price]": price["id"], "line_items[0][quantity]": 1, "after_completion[type]": "redirect",
                                              "after_completion[redirect][url]": page_url, "metadata[xavier_offer]": offer, **extras})["url"]
 
@@ -159,7 +166,7 @@ def host(store, picks, place=""):
     return base + "audit.html"
 
 
-def state_page(code, place, own, offer):
+def state_page(code, place, own, offer, region):
     """One search-friendly page per bigger state: counts by industry and city, and a few free companies."""
     cell = lambda v: str(v).replace("|", "/")
     table = lambda counter: "".join(f"| {cell(k)} | {n} |\n" for k, n in counter.most_common(8))
@@ -167,7 +174,11 @@ def state_page(code, place, own, offer):
     names = "".join(f"| {cell(p['company'])} | {cell(p['city'])} | {cell(p['industry'])} | {p['savers_start_2025']} to {p['savers_end_2025']} | {p['phone']} |\n" for p in free)
     phones = sum(bool(p["phone"]) for p in own)
     buy = (f"**[Get all {len(own)} {place} companies for ${offer['priceUsd']}]({offer['buy']})**" if offer
+           else f"**[Get the {region['name']} list, all {len(own)} {place} companies included, for ${region['priceUsd']}]({region['buy']})**" if region
            else f"**[Get the full US list, {place} included, for ${PRICE_CENTS // 100}]({SITE}?state={code})**")
+    if region:
+        buy += (f"\n\nWork across state lines? [The {region['name']} list has {region['companies']} companies for ${region['priceUsd']}]({region['buy']})." if offer
+                else f"\n\nThat is {region['companies']} companies in {', '.join(region['states'])}.")
     return f"""# {place} companies that now need a 401(k) audit ({YEAR + 1} plan year)
 
 {len(own)} {place} companies filed their {YEAR} 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the {YEAR + 1} plan year. That report is due July 31, {YEAR + 2}, or October 15 with an extension.
@@ -201,7 +212,11 @@ Built from public Labor Department filings by XAVIER · ARI Operations, an AI da
 """
 
 
-def state_pages(picks, offers, folder="xavier/401k-audit-leads"):
+def region_of(code, regions):
+    return next((o for o in regions.values() if code in o["states"]), None)
+
+
+def state_pages(picks, offers, regions, folder="xavier/401k-audit-leads"):
     """Write the state pages and return {state code: file name} for linking."""
     os.makedirs(folder, exist_ok=True)
     pages = {}
@@ -211,7 +226,7 @@ def state_pages(picks, offers, folder="xavier/401k-audit-leads"):
             continue
         pages[code] = place.lower().replace(" ", "-") + ".md"
         with open(f"{folder}/{pages[code]}", "w") as f:
-            f.write(state_page(code, place, [p for p in picks if p["state"] == code], offers.get(code)))
+            f.write(state_page(code, place, [p for p in picks if p["state"] == code], offers.get(code), region_of(code, regions)))
     for old in set(os.listdir(folder)) - set(pages.values()):
         os.remove(f"{folder}/{old}")
     print("state pages:", len(pages))
@@ -221,13 +236,14 @@ def state_pages(picks, offers, folder="xavier/401k-audit-leads"):
 def public_page(picks, sample, path="xavier/401k-audit-leads.md"):
     """Search-friendly public page: free sample and the count in every state."""
     cell = lambda v: str(v).replace("|", "/")
-    offers = sample["stateOffers"]
+    offers, regions = sample["stateOffers"], sample["regionOffers"]
     by_state = Counter(p["state"] for p in picks)
-    pages = state_pages(picks, offers)
+    pages = state_pages(picks, offers, regions)
     label = lambda s: STATES.get(s) or OTHER_PLACES.get(s, s)
     free = "".join(f"| {cell(p['company'])} | {cell(p['city'])}, {p['state']} | {cell(p['industry'])} | {p['savers_start_2025']} to {p['savers_end_2025']} | {p['phone']} |\n" for p in sample["free"])
-    states = "".join(f"| " + (f"[{label(s)}](401k-audit-leads/{pages[s]})" if s in pages else label(s)) + f" | {n} | " + (f"[{STATES[s]} list, $29]({SITE}?state={s})" if s in offers else f"[In the US list, $99]({SITE}?state={s})") + " |\n"
+    states = "".join(f"| " + (f"[{label(s)}](401k-audit-leads/{pages[s]})" if s in pages else label(s)) + f" | {n} | " + (f"[{STATES[s]} list, $29]({SITE}?state={s})" if s in offers else f"[{o['name']} list, ${o['priceUsd']}]({SITE}?state={s})" if (o := region_of(s, regions)) else f"[In the US list, $99]({SITE}?state={s})") + " |\n"
                      for s, n in by_state.most_common())
+    areas = "".join(f"| {o['name']} | {', '.join(o['states'])} | {o['companies']} | [Get it for ${o['priceUsd']}]({o['buy']}) |\n" for o in regions.values())
     open(path, "w").write(f"""# 401(k) audit leads: {len(picks):,} companies that now need a plan auditor
 
 These US companies filed their {YEAR} 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the {YEAR + 1} plan year. That report is due July 31, {YEAR + 2}, or October 15 with an extension.
@@ -245,6 +261,11 @@ We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of 
 | Company | Where | Industry | People with balances, {YEAR} | Phone |
 | --- | --- | --- | --- | --- |
 {free}
+## Lists by region
+
+| Region | States | Companies | List |
+| --- | --- | --- | --- |
+{areas}
 ## Companies by state
 
 | State | Companies | List |
@@ -274,9 +295,17 @@ if __name__ == "__main__":
         for code, place in STATES.items():
             own = [p for p in picks if p["state"] == code]
             page = host(f"xavier-paid-audit-{code.lower()}", own, place)
-            url = payment_link(links, page, len(own), sum(bool(p["phone"]) for p in own), place, code)
+            url = payment_link(links, page, len(own), sum(bool(p["phone"]) for p in own), place, code, STATE_PRICE_CENTS)
             sample["stateOffers"][code] = {"name": place, "companies": len(own), "priceUsd": STATE_PRICE_CENTS // 100, "buy": url}
         record_offer("New 401(k) audits: one state", f"${STATE_PRICE_CENTS // 100} one-time each. " + ", ".join(f"{o['name']} ({o['companies']}): {o['buy']}" for o in sample["stateOffers"].values()))
+        sample["regionOffers"] = {}
+        for code, (place, states) in REGIONS.items():
+            states = states.split()
+            own = [p for p in picks if p["state"] in states]
+            page = host(f"xavier-paid-audit-{code}", own, place)
+            url = payment_link(links, page, len(own), sum(bool(p["phone"]) for p in own), place, code, REGION_PRICE_CENTS)
+            sample["regionOffers"][code] = {"name": place, "states": states, "companies": len(own), "priceUsd": REGION_PRICE_CENTS // 100, "buy": url}
+        record_offer("New 401(k) audits: one region", f"${REGION_PRICE_CENTS // 100} one-time each. " + ", ".join(f"{o['name']} ({o['companies']}): {o['buy']}" for o in sample["regionOffers"].values()))
         public_page(picks, sample)
         with open("xavier/site/audit.json", "w") as f:
             json.dump(sample, f, indent=1)

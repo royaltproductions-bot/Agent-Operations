@@ -71,17 +71,21 @@ const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operat
 const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const fmt=n=>n.toLocaleString("en-US");
 fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  const all=`Get the full US list for $99`,offers=d.stateOffers||{};
+  const all=`Get the full US list for $99`,offers=d.stateOffers||{},regions=Object.values(d.regionOffers||{});
   for(const [id,i] of [["ind",0],["st",1]]){
     const c={};d.counts.forEach(r=>c[r[i]]=(c[r[i]]||0)+r[2]);
     Object.keys(c).sort((a,b)=>id==="st"?a.localeCompare(b):c[b]-c[a]).forEach(k=>{const o=el("option",`${k} (${fmt(c[k])})`);o.value=k;$(id).append(o)});
     $(id).onchange=show;
   }
   function show(){
-    const i=$("ind").value,s=$("st").value,o=offers[s],b=$("buy"),alt=$("alt");
-    b.href=o?o.buy:d.buy||b.href;b.textContent=o?`Get all ${fmt(o.companies)} ${o.name} companies for $${o.priceUsd}`:all;
-    alt.hidden=!o;alt.textContent="";
-    if(o){const l=el("a",`all ${fmt(d.total)} US companies for $99`);l.href=d.buy;l.target="_blank";l.rel="noopener";alt.append("Work in more than one state? Get ",l,".")}
+    const i=$("ind").value,s=$("st").value,area=regions.find(r=>r.states.includes(s)),o=offers[s]||area,b=$("buy"),alt=$("alt");
+    const link=(t,u)=>{const l=el("a",t);l.href=u;l.target="_blank";l.rel="noopener";return l};
+    b.href=o?o.buy:d.buy||b.href;b.textContent=!o?all:o===area?`Get the ${o.name} list, ${s} included, for $${o.priceUsd}`:`Get all ${fmt(o.companies)} ${o.name} companies for $${o.priceUsd}`;
+    alt.hidden=!o&&(s||!regions.length);alt.textContent="";
+    const whole=()=>link(`all ${fmt(d.total)} US companies for $99`,d.buy);
+    if(o&&o===area)alt.append(`${fmt(o.companies)} companies in ${o.states.join(", ")}. Or get `,whole(),".");
+    else if(o){alt.append("Work in more than one state? Get ");if(area)alt.append(link(`the ${fmt(area.companies)} ${area.name} companies for $${area.priceUsd}`,area.buy)," or ");alt.append(whole(),".")}
+    else if(!s&&regions.length){alt.append("Or one region for $"+regions[0].priceUsd+": ");regions.forEach((r,i)=>alt.append(i?", ":"",link(`${r.name} (${fmt(r.companies)})`,r.buy)));alt.append(". The ten biggest states are also sold alone for $29.")}
     const n=d.counts.reduce((t,r)=>t+((!i||r[0]===i)&&(!s||r[1]===s)?r[2]:0),0),a=$("answer");
     a.textContent="";
     if(!n){a.append("No match for that pair. Try the state or the industry on its own.");return}

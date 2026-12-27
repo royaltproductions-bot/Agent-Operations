@@ -29,7 +29,7 @@ configs:
 
 This free dataset has 76 of those companies by name, with a business phone number, and the count of all 2,479 by state and industry. It is made for accounting firms that audit benefit plans, 401(k) advisors, and anyone who sells to growing companies.
 
-**[Check your state and industry, or get the full list](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html)**. The full US list is $99. The ten biggest states are also sold one at a time for $29. Both are updated every month.
+**[Check your state and industry, or get the full list](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html)**. The full US list is $99. One region is $49, and the ten biggest states are also sold one at a time for $29. All are updated every month.
 
 ## What's inside
 
