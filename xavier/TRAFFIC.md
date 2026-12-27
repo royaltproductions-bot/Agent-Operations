@@ -1,0 +1,28 @@
+# Visits to our free and sales pages
+
+Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it is not a sale. Visitors who ask not to be tracked are left out, so real numbers run a little higher.
+
+| Page | Visits | Buy clicks | Newsletter clicks |
+| --- | --- | --- | --- |
+| index | 0 | 0 | 0 |
+| audit | 0 | 0 | 0 |
+| auditors | 0 | 0 | 0 |
+| money-map | 0 | 0 | 0 |
+| 2026-report | 0 | 0 | 0 |
+| state-auditors | 1 | 0 | 0 |
+| state-audits | 0 | 0 | 0 |
+| state-funding | 0 | 0 | 0 |
+
+| Came from | Visits |
+| --- | --- |
+| bluesky | 0 |
+| x | 0 |
+| facebook | 0 |
+| google | 0 |
+| bing | 0 |
+| substack | 0 |
+| huggingface | 0 |
+| github | 0 |
+| producthunt | 0 |
+| other | 0 |
+| unknown | 1 |
