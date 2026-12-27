@@ -1,12 +1,12 @@
 # Top 401(k) auditors in New York (2025 plan year)
 
-460 accounting firms audited 3,566 401(k) plans for New York companies. These are the 25 with the most.
+459 accounting firms audited 3,566 401(k) plans for New York companies. These are the 25 with the most.
 
 **[Look up any firm's rank free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/auditors.html?state=NY)** · **[See which New York companies need their first 401(k) audit next](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=NY)**
 
 | Rank | Accounting firm | New York 401(k) plans audited | Share |
 | --- | --- | --- | --- |
-| 1 | Bonadio & Co., LLP | 188 | 5.3% |
+| 1 | Bonadio & Co., LLP | 200 | 5.6% |
 | 2 | WithumSmith+Brown, PC | 156 | 4.4% |
 | 3 | PKF O'Connor Davies, LLP | 137 | 3.8% |
 | 4 | Baker Tilly US, LLP | 133 | 3.7% |

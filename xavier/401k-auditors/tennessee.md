@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | 1 | LBMC, PC | 170 | 17.2% |
 | 2 | Coulter & Justus | 41 | 4.1% |
-| 2 | Henderson, Hutcherson & Mccullough | 41 | 4.1% |
+| 2 | Henderson, Hutcherson & McCullough | 41 | 4.1% |
 | 4 | Baker Tilly US, LLP | 40 | 4.0% |
 | 5 | CBIZ CPAs P.C. | 36 | 3.6% |
 | 6 | Forvis Mazars, LLP | 31 | 3.1% |

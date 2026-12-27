@@ -16,7 +16,7 @@
 | 7 | Deloitte & Touche LLP | 9 | 2.2% |
 | 9 | Ryan + Mann LLC | 8 | 2.0% |
 | 10 | Grafton & Associates, P.C. | 7 | 1.8% |
-| 11 | Mcmillen Dovali Co., P.C. | 6 | 1.5% |
+| 11 | McMillen Dovali Co., P.C. | 6 | 1.5% |
 | 12 | Bergankdv, Ltd. | 5 | 1.2% |
 | 12 | Blackman & Associates, P.C. | 5 | 1.2% |
 | 12 | Core CPAs, PC | 5 | 1.2% |
@@ -25,7 +25,7 @@
 | 15 | Gardiner + Company | 4 | 1.0% |
 | 15 | Dana F. Cole & Company, LLP | 4 | 1.0% |
 | 15 | Agsn, P.C. | 4 | 1.0% |
-| 15 | Mcfarlin & Brokke, P.C. | 4 | 1.0% |
+| 15 | McFarlin & Brokke, P.C. | 4 | 1.0% |
 | 15 | Hocking & Schulenberg, LLC | 4 | 1.0% |
 | 15 | O'Donnell, Ficenec, Wills & Ferdig | 4 | 1.0% |
 | 23 | Caron & Bletzer, PLLC | 3 | 0.8% |

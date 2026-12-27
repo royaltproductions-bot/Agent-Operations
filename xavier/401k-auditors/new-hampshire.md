@@ -15,7 +15,7 @@
 | 7 | Nathan Wechsler & Company, P.A. | 10 | 3.8% |
 | 8 | Baker Tilly US, LLP | 8 | 3.1% |
 | 8 | Wipfli LLP | 8 | 3.1% |
-| 8 | Leone, Mcdonnell & Roberts, PA | 8 | 3.1% |
+| 8 | Leone, McDonnell & Roberts, PA | 8 | 3.1% |
 | 11 | TSS Financial Partners, LLP | 7 | 2.7% |
 | 12 | Aafcpas, Inc | 6 | 2.3% |
 | 13 | CliftonLarsonAllen LLP | 5 | 1.9% |

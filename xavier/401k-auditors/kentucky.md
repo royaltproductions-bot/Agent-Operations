@@ -28,7 +28,7 @@
 | 20 | CliftonLarsonAllen LLP | 6 | 1.0% |
 | 20 | Clark, Schaefer, Hackett & Co | 6 | 1.0% |
 | 20 | Elliott Davis, LLC | 6 | 1.0% |
-| 20 | Henderson, Hutcherson & Mccullough | 6 | 1.0% |
+| 20 | Henderson, Hutcherson & McCullough | 6 | 1.0% |
 | 24 | Deloitte & Touche LLP | 5 | 0.9% |
 | 24 | Ata, PC | 5 | 0.9% |
 

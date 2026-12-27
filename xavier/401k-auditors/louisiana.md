@@ -11,7 +11,7 @@
 | 3 | Hannis T. Bourgeois, LLP | 37 | 6.8% |
 | 4 | Darnall, Sikes & Frederick | 27 | 4.9% |
 | 5 | Bourgeois Bennett LLC | 26 | 4.8% |
-| 6 | Heard, Mcelroy & Vestal, LLC | 22 | 4.0% |
+| 6 | Heard, McElroy & Vestal, LLC | 22 | 4.0% |
 | 7 | Wegmann Dazet, APC | 21 | 3.8% |
 | 8 | Carr, Riggs & Ingram, LLC | 19 | 3.5% |
 | 9 | Ericksen Krentel LLP | 15 | 2.7% |
@@ -24,7 +24,7 @@
 | 15 | Duplantier, Hrapmann, Hogan & Maher | 6 | 1.1% |
 | 17 | CliftonLarsonAllen LLP | 5 | 0.9% |
 | 17 | Silas Simmons, LLP | 5 | 0.9% |
-| 17 | Rozier, Mckay & Willis | 5 | 0.9% |
+| 17 | Rozier, McKay & Willis | 5 | 0.9% |
 | 17 | Malcolm M. Dienes, LLC | 5 | 0.9% |
 | 21 | Forvis Mazars, LLP | 4 | 0.7% |
 | 21 | Langley, Williams & Co., LLC | 4 | 0.7% |

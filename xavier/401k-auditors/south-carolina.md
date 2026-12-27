@@ -26,7 +26,7 @@
 | 16 | Doeren Mayhew Assurance | 6 | 1.1% |
 | 16 | Draffin & Tucker, LLP | 6 | 1.1% |
 | 16 | Davis & Company | 6 | 1.1% |
-| 16 | Mcgregor & Company, LLP | 6 | 1.1% |
+| 16 | McGregor & Company, LLP | 6 | 1.1% |
 | 16 | Jones, Pounder & Associates, PC | 6 | 1.1% |
 | 23 | Halliday, Schwartz & Co | 5 | 1.0% |
 | 24 | CBIZ CPAs P.C. | 4 | 0.8% |

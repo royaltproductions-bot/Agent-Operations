@@ -6,7 +6,7 @@
 
 | Rank | Accounting firm | Vermont 401(k) plans audited | Share |
 | --- | --- | --- | --- |
-| 1 | Mcsoley Mccoy & Co | 43 | 32.1% |
+| 1 | McSoley McCoy & Co | 43 | 32.1% |
 | 2 | Gallagher, Flynn & Company | 20 | 14.9% |
 | 3 | Caron & Bletzer, PLLC | 14 | 10.4% |
 | 4 | Kittell Branagan & Sargent | 7 | 5.2% |
@@ -30,7 +30,7 @@
 | 13 | Sorren CPAs P.C. | 1 | 0.7% |
 | 13 | Moore Colson | 1 | 0.7% |
 | 13 | Skibbie CPA Inc | 1 | 0.7% |
-| 13 | Dannible & Mckee, LLP | 1 | 0.7% |
+| 13 | Dannible & McKee, LLP | 1 | 0.7% |
 
 ## How we count
 

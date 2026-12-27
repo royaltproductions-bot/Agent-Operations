@@ -1,6 +1,6 @@
 # Top 401(k) auditors in Texas (2025 plan year)
 
-488 accounting firms audited 3,962 401(k) plans for Texas companies. These are the 25 with the most.
+487 accounting firms audited 3,962 401(k) plans for Texas companies. These are the 25 with the most.
 
 **[Look up any firm's rank free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/auditors.html?state=TX)** · **[See which Texas companies need their first 401(k) audit next](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html?state=TX)**
 

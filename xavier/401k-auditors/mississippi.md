@@ -9,7 +9,7 @@
 | 1 | BDO USA, P.C. | 22 | 9.4% |
 | 2 | Harper, Rains, Knight & Company | 20 | 8.5% |
 | 3 | BMSS, LLC | 14 | 6.0% |
-| 3 | Nail Mckinney, PA | 14 | 6.0% |
+| 3 | Nail McKinney, PA | 14 | 6.0% |
 | 5 | Forvis Mazars, LLP | 13 | 5.6% |
 | 6 | T.E. Lott & Company | 11 | 4.7% |
 | 7 | Carr, Riggs & Ingram, LLC | 10 | 4.3% |
@@ -26,7 +26,7 @@
 | 14 | Brown, Ewing & Co., P.A. | 4 | 1.7% |
 | 14 | Taylor, Powell, Wilson & Hartford | 4 | 1.7% |
 | 20 | Warren Averett, LLC | 3 | 1.3% |
-| 20 | Henderson, Hutcherson & Mccullough | 3 | 1.3% |
+| 20 | Henderson, Hutcherson & McCullough | 3 | 1.3% |
 | 20 | Watkins Uiberall, PLLC | 3 | 1.3% |
 | 20 | Silas Simmons, LLP | 3 | 1.3% |
 | 20 | BFMW Group, PLLC | 3 | 1.3% |

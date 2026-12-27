@@ -22,10 +22,10 @@
 | 13 | Smith & Howard, PC | 10 | 1.7% |
 | 15 | Mda Professional Group, P.C. | 9 | 1.5% |
 | 16 | Aprio LLP | 8 | 1.4% |
-| 16 | Mcdaniel and Associates PC | 8 | 1.4% |
+| 16 | McDaniel and Associates PC | 8 | 1.4% |
 | 18 | LBMC, PC | 7 | 1.2% |
 | 18 | Doeren Mayhew Assurance | 7 | 1.2% |
-| 18 | Henderson, Hutcherson & Mccullough | 7 | 1.2% |
+| 18 | Henderson, Hutcherson & McCullough | 7 | 1.2% |
 | 18 | Klichs LLP | 7 | 1.2% |
 | 18 | Kassouf & Co | 7 | 1.2% |
 | 23 | Jamisonmoneyfarmer PC | 6 | 1.0% |

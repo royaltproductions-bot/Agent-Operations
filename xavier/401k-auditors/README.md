@@ -1,6 +1,6 @@
 # Who audits the most 401(k) plans? 2025 rankings by state
 
-2,731 accounting firms audited 53,061 US 401(k) plans. Find the biggest in each state, or [look up any firm free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/auditors.html).
+2,730 accounting firms audited 53,061 US 401(k) plans. Find the biggest in each state, or [look up any firm free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/auditors.html).
 
 ## By state
 
@@ -51,7 +51,7 @@
 | [Tennessee](tennessee.md) | 991 | LBMC, PC |
 | [Texas](texas.md) | 3,962 | Baker Tilly US, LLP |
 | [Utah](utah.md) | 596 | Tanner LLC |
-| [Vermont](vermont.md) | 134 | Mcsoley Mccoy & Co |
+| [Vermont](vermont.md) | 134 | McSoley McCoy & Co |
 | [Virginia](virginia.md) | 1,670 | Forvis Mazars, LLP |
 | [Washington](washington.md) | 1,149 | Baker Tilly US, LLP |
 | [Washington, DC](washington-dc.md) | 396 | CliftonLarsonAllen LLP |
@@ -97,8 +97,8 @@
 | 33 | Warren Averett, LLC | 259 |
 | 34 | Holthouse Carlin & Van Trigt LLP | 256 |
 | 35 | Deloitte & Touche LLP | 254 |
-| 36 | Templeton & Company | 239 |
-| 37 | Bonadio & Co., LLP | 238 |
+| 36 | Bonadio & Co., LLP | 252 |
+| 37 | Templeton & Company | 239 |
 | 38 | Carr, Riggs & Ingram, LLC | 229 |
 | 39 | Clark, Schaefer, Hackett & Co | 228 |
 | 40 | Kimberlin Company, PLLC | 215 |

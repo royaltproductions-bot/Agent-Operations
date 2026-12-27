@@ -7,7 +7,7 @@
 | Rank | Accounting firm | Kansas 401(k) plans audited | Share |
 | --- | --- | --- | --- |
 | 1 | Forvis Mazars, LLP | 81 | 14.4% |
-| 2 | Pickett, Chaney & Mcmullen LLP | 65 | 11.5% |
+| 2 | Pickett, Chaney & McMullen LLP | 65 | 11.5% |
 | 3 | Allen, Gibbs & Houlik, L.C. | 43 | 7.6% |
 | 4 | CBIZ CPAs P.C. | 31 | 5.5% |
 | 5 | SJHL, LLC | 29 | 5.2% |

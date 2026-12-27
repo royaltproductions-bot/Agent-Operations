@@ -11,7 +11,7 @@
 | 3 | CliftonLarsonAllen LLP | 67 | 7.8% |
 | 4 | Metz CPA, PLLC | 64 | 7.5% |
 | 5 | Baker Tilly US, LLP | 59 | 6.9% |
-| 6 | Mansperger Patterson & Mcmullin PLC | 51 | 6.0% |
+| 6 | Mansperger Patterson & McMullin PLC | 51 | 6.0% |
 | 7 | Forvis Mazars, LLP | 37 | 4.3% |
 | 8 | Eide Bailly LLP | 29 | 3.4% |
 | 8 | Beachfleischman PLLC | 29 | 3.4% |

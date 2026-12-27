@@ -18,7 +18,7 @@
 | 10 | Mauldin & Jenkins, LLC | 43 | 2.9% |
 | 11 | Forvis Mazars, LLP | 30 | 2.0% |
 | 12 | CliftonLarsonAllen LLP | 29 | 1.9% |
-| 13 | Mcnair, Mclemore, Middlebrooks & Co | 27 | 1.8% |
+| 13 | McNair, McLemore, Middlebrooks & Co | 27 | 1.8% |
 | 14 | BDO USA, P.C. | 26 | 1.7% |
 | 15 | Cherry Bekaert LLP | 23 | 1.5% |
 | 16 | Nichols, Cauley & Associates, LLC | 20 | 1.3% |

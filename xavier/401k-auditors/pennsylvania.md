@@ -13,7 +13,7 @@
 | 5 | Schneider Downs & Co., Inc | 93 | 3.8% |
 | 6 | LBMC, PC | 59 | 2.4% |
 | 7 | CBIZ CPAs P.C. | 51 | 2.1% |
-| 8 | Mckonly & Asbury, LLP | 49 | 2.0% |
+| 8 | McKonly & Asbury, LLP | 49 | 2.0% |
 | 9 | Boyer & Ritter LLC | 39 | 1.6% |
 | 10 | RSM US LLP | 38 | 1.6% |
 | 11 | Kronick Kalada Berdy & Co | 36 | 1.5% |

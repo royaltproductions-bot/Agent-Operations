@@ -28,7 +28,7 @@
 | 17 | Bdg-CPAs | 3 | 0.9% |
 | 17 | Windes, Inc | 3 | 0.9% |
 | 17 | Pepper Auditors PLLC | 3 | 0.9% |
-| 17 | Mcconnell & Jones LLP | 3 | 0.9% |
+| 17 | McConnell & Jones LLP | 3 | 0.9% |
 | 17 | Larson & Company PC | 3 | 0.9% |
 | 17 | Rich Wightman & Company CPAs | 3 | 0.9% |
 

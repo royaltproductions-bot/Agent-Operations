@@ -9,7 +9,7 @@
 | 1 | Forvis Mazars, LLP | 118 | 12.5% |
 | 2 | RubinBrown LLP | 98 | 10.4% |
 | 3 | Armanino LLP | 67 | 7.1% |
-| 4 | Pickett, Chaney & Mcmullen LLP | 65 | 6.9% |
+| 4 | Pickett, Chaney & McMullen LLP | 65 | 6.9% |
 | 5 | UHY LLP | 62 | 6.6% |
 | 6 | CliftonLarsonAllen LLP | 41 | 4.3% |
 | 7 | CBIZ CPAs P.C. | 33 | 3.5% |

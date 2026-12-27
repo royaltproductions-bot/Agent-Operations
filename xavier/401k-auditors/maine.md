@@ -21,7 +21,7 @@
 | 13 | CliftonLarsonAllen LLP | 2 | 0.9% |
 | 13 | EisnerAmper LLP | 2 | 0.9% |
 | 13 | Ernst & Young LLP | 2 | 0.9% |
-| 13 | Mcsoley Mccoy & Co | 2 | 0.9% |
+| 13 | McSoley McCoy & Co | 2 | 0.9% |
 | 13 | Wolf & Company, P.C. | 2 | 0.9% |
 | 13 | Tawney, PLLC | 2 | 0.9% |
 | 13 | Lauren Corey Consulting, LLC | 2 | 0.9% |
