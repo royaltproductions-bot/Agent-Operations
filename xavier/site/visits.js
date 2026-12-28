@@ -13,7 +13,10 @@
   try { from = new URL(document.referrer).hostname } catch {}
   if (from !== location.hostname) {
     const known = [["bluesky", /bsky\.app$/], ["x", /(^|\.)(t\.co|x\.com|twitter\.com)$/], ["facebook", /facebook\.com$/], ["google", /(^|\.)google\./], ["bing", /bing\.com$/], ["substack", /substack\.com$/], ["huggingface", /(huggingface\.co|\.hf\.space)$/], ["github", /github\.com$/], ["producthunt", /producthunt\.com$/]];
-    hit("from-" + (from ? (known.find(k => k[1].test(from)) || ["other"])[0] : "unknown"));
+    // Phone apps often hide where a visitor came from, so our own links can say it: page.html?from=bluesky
+    const tag = new URLSearchParams(location.search).get("from");
+    const tagged = known.find(k => k[0] === tag) || (tag === "tiktok" && ["tiktok"]);
+    hit("from-" + (tagged ? tagged[0] : from ? (known.find(k => k[1].test(from)) || ["other"])[0] : "unknown"));
   }
   document.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest("a[href]");
