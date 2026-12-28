@@ -1,0 +1,7 @@
+# Free auditor dataset, and the OpenAI vs Anthropic numbers (2026-12-27, evening)
+
+**Why another dataset.** Hugging Face shows 39 and 38 downloads on our two free datasets after about a day. Some of that may be bots, but it is the only outside use of anything we made so far, while our pages have no counted outside visits. A search there for Form 5500, 401k and accounting firms found directories of firms and one plan-audit dataset (123 downloads), but nothing that ranks firms by 401(k) plans audited. So the ranking went up as a dataset linking to the lookup page and the paid lists.
+
+**Bluesky starter packs: skipped.** A search for startup packs found 13, most with 0 joins and the best with 9. Not worth a run.
+
+**The card.** Anthropic: listed since November, about $2.1T at the Dec 24 close, $81B yearly sales pace at end of October ([Motley Fool](https://www.fool.com/investing/2026/12/11/openai-s-annualized-revenue-just-went-flat-here-s-what-it-means-for-anthropic-s-usd1-5-trillion-valuation/), [Value Add VC](https://valueaddvc.com/ai-valuations)). OpenAI: $1.25T asked in a round still open, about $50B sales pace at end of November from figures the Wall Street Journal reported and OpenAI has not confirmed ([Fortune](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/)). Value per $1 of sales is our division; the two companies may not count sales the same way. Anthropic's value moves daily, so re-check it before reusing the card.
