@@ -7,11 +7,11 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | index | 3 | 0 | 0 |
 | audit | 2 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
-| money-map | 2 | 0 | 0 |
+| money-map | 3 | 0 | 0 |
 | 2026-report | 0 | 0 | 0 |
 | biotech | 0 | 0 | 0 |
 | state-auditors | 1 | 0 | 0 |
-| state-audits | 2 | 0 | 0 |
+| state-audits | 3 | 0 | 0 |
 | state-funding | 0 | 0 | 0 |
 
 | Came from | Visits |
@@ -26,4 +26,4 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | github | 0 |
 | producthunt | 0 |
 | other | 0 |
-| unknown | 13 |
+| unknown | 17 |
