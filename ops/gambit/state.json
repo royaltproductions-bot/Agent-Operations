@@ -9026,7 +9026,7 @@
           "text_redacted": "What single workflow should the product automate, including its input, expected output, and how you will judge success?"
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-27T06:07:29.630795+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-28T06:19:43.318035+00:00",
       "conversation_message_ids": [
         "qd70kteys8py6rxax0b4bkxtvx8m804m",
         "qd748c77y916kweqrbbfm7b0ys8mcsc5"
@@ -16939,7 +16939,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzMsImNoZWNrcG9pbnRBdCI6MTc5ODQzNzU4MTExNX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzMsImNoZWNrcG9pbnRBdCI6MTc5ODQzODc4MzAwMH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16992,8 +16992,8 @@
           8000
         ]
       },
-      "samples": 25693,
-      "updated_at": "2026-12-28T05:59:51.179201+00:00"
+      "samples": 25723,
+      "updated_at": "2026-12-28T06:19:53.199478+00:00"
     },
     "open_list": {
       "keys": [
@@ -17016,16 +17016,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 36932,
-      "updated_at": "2026-12-28T05:59:40.737400+00:00"
+      "samples": 36969,
+      "updated_at": "2026-12-28T06:19:42.585652+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-28T05:59:51.194723+00:00",
-  "last_check": "2026-12-28T05:59:51.209380+00:00",
+  "last_bid_reconciliation": "2026-12-28T06:19:53.216023+00:00",
+  "last_check": "2026-12-28T06:19:53.231588+00:00",
   "market_observation": {
     "fetched_at": "2026-12-28T06:19:38.109780+00:00",
+    "last_checked_at": "2026-12-28T06:19:42.585655+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-27T20:26:20.737000+00:00"
+    "newest_created_at": "2026-12-27T20:26:20.737000+00:00",
+    "newest_posted_at": "2026-12-27T20:26:20.737000+00:00"
   },
   "market_observation_history": [
     {
@@ -18473,7 +18475,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-28T05:19:01.000701+00:00",
+      "checked_at": "2026-12-28T06:19:41.986447+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18614,7 +18616,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-28T05:19:01.289233+00:00",
+      "checked_at": "2026-12-28T06:19:42.184107+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18670,6 +18672,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T06:00:28.000Z",
+          "fit": true,
+          "id": "0x4d34c4cda4fe2b77c298be436bf9dcadffee787cb2ec18358993d66af42f080d",
+          "mode": "bounty",
+          "posted_at": "2026-12-28T06:00:28.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "Produce one machine-checked contribution eligible for ethpq.org / GenLayer Portal credit on task pnp-ethpq: either a Lea",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -18935,25 +18951,11 @@
           "status": "open",
           "title": "Review the platform roles described for TaskTiva (https://tasktiva.com) in white paper section 7.2. Record what the oper",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:42:47.000Z",
-          "fit": true,
-          "id": "0x455b0aeaae29366ed4f8aef35eb6e2ece1c4431f28e5c568becaa841c6017cd2",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:42:47.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Check gasless agent work on TaskTiva (https://tasktiva.com). The docs say an agent never needs gas to work on a task, be",
-          "visibility": "public"
         }
       ],
       "new_seen_7d": 304,
-      "new_suitable_7d": 151,
-      "new_suitable_reward_usd_7d": 129.27,
+      "new_suitable_7d": 152,
+      "new_suitable_reward_usd_7d": 130.27,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -19603,6 +19605,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x4d34c4cda4fe2b77c298be436bf9dcadffee787cb2ec18358993d66af42f080d": {
+          "first_seen": "2026-12-28T06:19:42.184107+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x4fd0dbe5a269247c6ef60cd4fd20de7f5108cbbde6d784f0c86b00778409160c": {
           "first_seen": "2026-12-22T23:23:27.900183+00:00",
@@ -21437,7 +21445,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 15,
-      "suitable_open_reward_usd": 21.61
+      "suitable_open_reward_usd": 22.6
     }
   },
   "operator_actions_done": {
