@@ -10822,15 +10822,23 @@
       "budget_cents": 1500,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-27T20:57:00.082531+00:00",
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-27T20:56:59.915000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-27T20:36:19.433263+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798405019915",
+          "text_redacted": "Preliminary sample entries for your list, each copied from the public page linked (name | fact | source). This is a preview, not the full delivery:\nChris Smith | London, UK$150K83 dealsPre-SeedArtificial IntelligenceDigital Health & HealthTech | [url]\nWill Martin | Founder and Director, Portfolio VenturesLondon, UK$250K63 dealsEarly | [url]"
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-28T20:43:10.551106+00:00",
+      "conversation_message_ids": [
+        "qd79sss4nz96g6tcy0cwps9mvd8mxsxx"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-27T20:31:12.721129+00:00",
       "last_outgoing_at": "2026-12-27T20:57:00.082531+00:00",
@@ -11458,7 +11466,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-27T20:31:21.749336+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-28T20:43:10.234577+00:00",
       "conversation_message_ids": [
         "qd7es75rq6je7b98b95wjd1sn18m8xn1",
         "qd7f5t7672mxbpqrxzchjr9rvd8mgfr4"
@@ -17102,7 +17110,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODQ4OTY1MTI1NH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODQ5MDU4OTg0Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17155,8 +17163,8 @@
           8000
         ]
       },
-      "samples": 27052,
-      "updated_at": "2026-12-28T20:27:43.192167+00:00"
+      "samples": 27080,
+      "updated_at": "2026-12-28T20:43:20.683021+00:00"
     },
     "open_list": {
       "keys": [
@@ -17179,16 +17187,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 38902,
-      "updated_at": "2026-12-28T20:27:30.782179+00:00"
+      "samples": 38935,
+      "updated_at": "2026-12-28T20:43:09.441967+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-28T20:27:43.204890+00:00",
-  "last_check": "2026-12-28T20:27:43.216455+00:00",
+  "last_bid_reconciliation": "2026-12-28T20:43:20.699416+00:00",
+  "last_check": "2026-12-28T20:43:20.715230+00:00",
   "market_observation": {
     "fetched_at": "2026-12-28T20:43:04.602029+00:00",
+    "last_checked_at": "2026-12-28T20:43:09.441969+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-28T11:21:53.093000+00:00"
+    "newest_created_at": "2026-12-28T11:21:53.093000+00:00",
+    "newest_posted_at": "2026-12-28T11:21:53.093000+00:00"
   },
   "market_observation_history": [
     {
