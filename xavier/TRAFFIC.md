@@ -11,6 +11,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | 2026-report | 3 | 0 | 0 |
 | biotech | 3 | 0 | 0 |
 | does-my-401k-need-an-audit | 3 | 0 | 0 |
+| who-got-more | 0 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
 | state-audits | 3 | 0 | 0 |
@@ -29,3 +30,5 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 |
 | other | 0 |
 | unknown | 27 |
+
+Games finished on who-got-more: 0
