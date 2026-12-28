@@ -3,7 +3,8 @@
 Run after a refresh of the state pages, commit, then upload xavier/site/search/* to the root of the
 Hugging Face Space by hand and run the xavier-indexnow workflow.
 """
-import glob, html, os, re, shutil
+import collections, glob, html, json, os, re, shutil
+from urllib.parse import quote
 
 SITE = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/"
 KEY = "6f1d0c8a4b7e4e52a9c3d5f08b1e7a26"  # public on purpose: IndexNow reads it from our site
@@ -21,7 +22,7 @@ LIVE = ["index.html", "audit.html", "auditors.html", "money-map.html", "2026-rep
 
 def target(url, folder):
     """Point links between Markdown files at the matching web page."""
-    if url.startswith("http"):
+    if url.startswith("http") or re.match(r"[a-z0-9-]+\.html", url):
         return url
     path = os.path.normpath(os.path.join("" if folder is None else folder, url)).replace(os.sep, "/")
     for name, (page, index, index_page, _, _) in SETS.items():
@@ -71,6 +72,78 @@ p,li{max-width:66ch}a{color:#a8d1ff}a:focus-visible{outline:3px solid #a8d1ff;ou
 th{font-size:14px;color:var(--dim)}footer{margin-top:48px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}"""
 
 
+FIRMS_INDEX = "top-100-401k-audit-firms.html"
+
+
+def firm_pages():
+    """{firm name: (file name, Markdown)} for the 100 busiest 401(k) audit firms, plus the index page."""
+    from auditor_rankings import PLACE
+    d = json.load(open("xavier/site/auditors-2025.json"))
+    need = collections.Counter()  # companies on the paid audit list, by state
+    for _, s, n in json.load(open("xavier/site/audit.json"))["counts"]:
+        need[s] += n
+    y, busy = d["year"], [(i, f) for i, f in enumerate(d["list"]) if f[2] <= 100]
+    slug = lambda n: "401k-auditor-" + re.sub(r"[^a-z0-9]+", "-", re.sub(r"['.]", "", n.lower())).strip("-") + ".html"
+    names = {f[0]: slug(f[0]) for _, f in busy}
+    assert len(set(names.values())) == len(names), "two firms share a file name"
+    out = {}
+    for pos, (i, (name, plans, rank, won, top3)) in enumerate(busy):
+        spots = {s: (n, r) for s, n, r in top3 if s in PLACE}
+        for s, v in d["states"].items():
+            for j, n in v["top"]:
+                if j == i and s in PLACE:
+                    spots[s] = (n, 1 + sum(m > n for _, m in v["top"]))
+        order = sorted(spots, key=lambda s: (-spots[s][0], PLACE[s]))
+        best = min(order, key=lambda s: (spots[s][1], -spots[s][0]))
+        rows = "".join(f"| [{PLACE[s]}](top-401k-auditors-{PLACE[s].lower().replace(',', '').replace(' ', '-')}.html) | {spots[s][0]:,} | #{spots[s][1]} |\n" if s in d["states"]
+                       else f"| {PLACE[s]} | {spots[s][0]:,} | #{spots[s][1]} |\n" for s in order)
+        near = "".join(f"| #{f[2]} | {f'[{f[0]}]({names[f[0]]})' if f[0] != name else f'**{f[0]}**'} | {f[1]:,} |\n" for _, f in busy[max(0, pos - 3):pos + 4])
+        moved = f" {won} of those plans had a different audit firm the year before." if won > 1 else ""
+        first = order[0]
+        lead = f"**[See the {need[first]:,} {PLACE[first]} companies that just grew past the 401(k) audit line](audit.html?state={first})**" if need.get(first) else "**[See the companies that just grew past the 401(k) audit line](audit.html)**"
+        out[name] = (names[name], f"""# {name}: 401(k) plans audited and rank ({y})
+
+{name} audited {plans:,} US 401(k) plans for the {y} plan year. That puts it at #{rank} of {d["firms"]:,} accounting firms in the country, and #{spots[best][1]} in {PLACE[best]}.{moved}
+
+## Where {name} ranks by state
+
+| State | 401(k) plans audited | Rank in the state |
+| --- | --- | --- |
+{rows}
+The table covers the firm's three busiest states and any other state where it is among the 25 busiest.
+
+## Firms closest in size
+
+| US rank | Accounting firm | 401(k) plans audited |
+| --- | --- | --- |
+{near}
+[See all 100](top-100-401k-audit-firms.html)
+
+## Do you work here?
+
+Your rank comes with a free badge for your website: **[get the {name} badge](auditors.html?firm={quote(name)})**.
+
+Looking for new audit clients? {lead}
+
+## How we count
+
+Each 401(k) plan counts once, by the audit firm named on its latest {y} report to the Labor Department and the state of the company that runs it. Different spellings of a firm's name are joined, and firms that merged may still show under the name on the filing. A bigger count means more plans, not better work. This page is not affiliated with or approved by {name.rstrip('.')}.
+""")
+    table = "".join(f"| #{f[2]} | [{f[0]}]({names[f[0]]}) | {f[1]:,} |\n" for _, f in busy)
+    index = f"""# The 100 busiest 401(k) audit firms in the US ({y})
+
+{d["firms"]:,} accounting firms audited {d["plans"]:,} US 401(k) plans for the {y} plan year. These {len(busy)} did the most. Pick one to see where it ranks in each state.
+
+| US rank | Accounting firm | 401(k) plans audited |
+| --- | --- | --- |
+{table}
+Firm not here? [Look up any of the busiest {len(d["list"]):,}](auditors.html), or see [the leaders in your state](top-401k-auditors-by-state.html).
+
+Counts come from public Labor Department filings. A bigger count means more plans, not better work.
+"""
+    return out, index
+
+
 def page(md, folder, name, image, related):
     title = re.match(r"# (.+)", md)[1]
     para = next(b for b in re.split(r"\n\s*\n", md)[1:] if b[0] not in "#|-")
@@ -111,6 +184,16 @@ def main():
             name = pattern.format(s)
             names.append(name)
             open(f"{OUT}/{name}", "w").write(page(open(f"xavier/{folder}/{s}.md").read(), folder, name, image, related))
+    firms, index = firm_pages()
+    for name, md in [(FIRMS_INDEX, index)] + list(firms.values()):
+        names.append(name)
+        open(f"{OUT}/{name}", "w").write(page(md, None, name, "og-auditors.png", []))
+    for p in glob.glob(f"{OUT}/top-401k-auditors-*.html"):  # firm names on the state pages lead to the firm's own page
+        t = open(p).read()
+        for firm, (name, _) in firms.items():
+            t = t.replace(f"<td>{html.escape(firm, quote=False)}</td>", f'<td><a href="{name}">{html.escape(firm, quote=False)}</a></td>')
+        t = t.replace("</main>", f'<p><a href="{FIRMS_INDEX}">The 100 busiest 401(k) audit firms in the US</a></p>\n</main>')
+        open(p, "w").write(t)
     for name in names:  # every link between our own pages must exist
         for u in re.findall(r'href="([^":]+?)(?:\?[^"]*)?"', open(f"{OUT}/{name}").read()):
             if u not in names + LIVE:
