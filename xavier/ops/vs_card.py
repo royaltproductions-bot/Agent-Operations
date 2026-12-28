@@ -8,13 +8,13 @@ F='/usr/share/fonts/opentype/inter/'
 def f(w,s): return ImageFont.truetype(F+f'Inter-{w}.otf',s)
 def fd(w,s): return ImageFont.truetype(F+f'InterDisplay-{w}.otf',s)
 CARD=dict(
- title='Same business. $73 billion apart.', sub='Both give companies cards and track what they spend',
- left=('Eric Glyman','Ramp co-founder'), right=('Henrique Dubugras','Brex co-founder'), names=('Ramp','Brex'),
+ title='Anthropic passed OpenAI by $850 billion', sub='The maker of Claude is now worth more than the maker of ChatGPT',
+ left=('Sam Altman','OpenAI CEO'), right=('Dario Amodei','Anthropic CEO'), names=('OpenAI','Anthropic'),
  # (label, left value, right value, winner 0/1/None)
- rows=[('Value in early 2022','$8.1B','$12.3B',1),('Value in 2026','$78B','$5.15B*',0),
-       ('Customers','100,000','35,000+',0),('Started','2019','2017',None)],
- foot=['*Price Capital One paid for Brex. Customers: Ramp as of Dec 2026, Brex as of Jan 2026.',
-       'Sources: TechCrunch, Capital One, Crowdfund Insider. Photos (2015, 2019): TechCrunch, CC BY 2.0, cropped'])
+ rows=[('Value','$1.25T*','$2.1T',1),('Yearly sales pace','$50B','$81B',1),
+       ('Value per $1 of sales','$25','$26',None),('On the stock market','Not yet','Since Nov',None)],
+ foot=['*Reported price in a funding round that is still open. Anthropic: market value Dec 24. Sales pace: OpenAI Nov (press report), Anthropic Oct.',
+       'Sources: Fortune, Wall Street Journal, Motley Fool. Photos (2019, 2023): TechCrunch, CC BY 2.0, cropped'])
 W,H=1200,1500
 INK=(12,14,32);DIM=(98,104,128);GR=(214,243,224);GD=(8,92,52)
 im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im)
