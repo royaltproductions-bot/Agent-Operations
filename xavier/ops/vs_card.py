@@ -8,13 +8,13 @@ F='/usr/share/fonts/opentype/inter/'
 def f(w,s): return ImageFont.truetype(F+f'Inter-{w}.otf',s)
 def fd(w,s): return ImageFont.truetype(F+f'InterDisplay-{w}.otf',s)
 CARD=dict(
- title='Anthropic passed OpenAI by $850 billion', sub='The maker of Claude is now worth more than the maker of ChatGPT',
- left=('Sam Altman','OpenAI CEO'), right=('Dario Amodei','Anthropic CEO'), names=('OpenAI','Anthropic'),
+ title='$5 billion each. Who built it better?', sub='MrBeast sells chocolate and videos. Kim Kardashian sells shapewear.',
+ left=('MrBeast','Beast Industries founder'), right=('Kim Kardashian','Skims co-founder'), names=('Beast Industries','Skims'),
  # (label, left value, right value, winner 0/1/None)
- rows=[('Value','$1.25T*','$2.1T',1),('Yearly sales pace','$50B','$81B',1),
-       ('Value per $1 of sales','$25','$26',None),('On the stock market','Not yet','Since Nov',None)],
- foot=['*Reported price in a funding round that is still open. Anthropic: market value Dec 24. Sales pace: OpenAI Nov (press report), Anthropic Oct.',
-       'Sources: Fortune, Wall Street Journal, Motley Fool. Photos (2019, 2023): TechCrunch, CC BY 2.0, cropped'])
+ rows=[('Value','$5.3B','$5B',0),('2025 sales forecast','$900M','$1B+',1),
+       ('Makes a profit','Due 2026*','Since 2023',1),('Started','2012','2019',None)],
+ foot=["*What its CEO expects. 2012 is the first video channel. Beast value: MrBeast in court, Dec 2026. Skims value: Nov 2025.",
+       'Sources: PiQ, TIME, Bloomberg, Fortune, Fox Business. Photos: Fidias (2022), Ashley Graham (2018), CC BY 3.0, cropped'])
 W,H=1200,1500
 INK=(12,14,32);DIM=(98,104,128);GR=(214,243,224);GD=(8,92,52)
 im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im)
@@ -31,7 +31,7 @@ for k in (0,1):
     px=60+k*570;im.paste(p,(px,200),m.resize((510,439),Image.LANCZOS))
     n,r=CARD['left'] if k==0 else CARD['right']
     d.text((px+255,682),n,font=fd('Bold',46),fill=INK,anchor='mm');d.text((px+255,730),r,font=f('Medium',28),fill=DIM,anchor='mm')
-    d.text((px+255 if k==0 else px+255,810),CARD['names'][k],font=fd('Black',66),fill=INK,anchor='mm')
+    d.text((px+255 if k==0 else px+255,810),CARD['names'][k],font=fit(CARD['names'][k],'Black',fd,66,500),fill=INK,anchor='mm')
 y=870
 for i,(lab,a,b,win) in enumerate(CARD['rows']):
     hh=132 if i<2 else 100;c=y+hh//2;ft=fd('Black',84 if i<2 else 56)
