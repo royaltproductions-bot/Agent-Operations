@@ -2117,10 +2117,18 @@
       "older_than_24h": 186,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 8
+        "canceled": 9
       },
       "seven_day_unique_observed_hired_claimed_completed": 0,
-      "today_transitions": [],
+      "today_transitions": [
+        {
+          "at": "2026-12-28T17:52:12.950236+00:00",
+          "bounty_id": "mx7616428mfhe5zsx4kphtd4hn8m27qs",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
       "tracked": 200
     },
     "source": "gambit_state_observed"
