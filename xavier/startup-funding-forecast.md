@@ -6,7 +6,7 @@
 
 Free to try with Apify's $5 monthly credit. Full weekly list (200 companies, filter by industry and state): **[apify.com/ari_profx/startup-funding-forecast](https://apify.com/ari_profx/startup-funding-forecast)**
 
-## Free top 10 (forecast of 2026-12-26, window to 2027-03-26)
+## Free top 10 (forecast of 2026-12-28, window to 2027-03-28)
 
 | # | Company | Industry | State/region |
 | --- | --- | --- | --- |
