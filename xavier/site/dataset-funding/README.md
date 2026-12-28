@@ -35,7 +35,7 @@ It also has the 2026 winners: the companies that reported the most new money in 
 
 ## What's inside
 
-**forecast_top_10.csv** (the 10 highest-ranked companies on the forecast dated December 28, 2026)
+**forecast_top_10.csv** (the 10 highest-ranked companies on each dated forecast, 20 rows so far, newest December 28, 2026)
 
 | Column | Meaning |
 | --- | --- |
