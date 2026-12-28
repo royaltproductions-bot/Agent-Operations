@@ -40,7 +40,7 @@ def plain_reason(p):
     n = p.get("priorRaises") or 0
     if gap is None or not n:
         return p["why"]
-    s = f"Filed for funding {n} time{'s' if n != 1 else ''} so far, last {max(1, round(gap))} month{'s' if round(gap) > 1 else ''} ago."
+    s = f"Filed for funding {n} time{'s' if n != 1 else ''} so far, most recently {max(1, round(gap))} month{'s' if round(gap) > 1 else ''} ago."
     if usual and usual >= 1.5:
         s += f" Usually comes back every {round(usual)} months."
     elif usual is not None:
