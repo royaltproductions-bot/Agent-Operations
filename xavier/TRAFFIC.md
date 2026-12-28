@@ -8,9 +8,10 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | audit | 2 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
 | money-map | 3 | 0 | 0 |
-| 2026-report | 0 | 0 | 0 |
-| biotech | 0 | 0 | 0 |
-| state-auditors | 1 | 0 | 0 |
+| 2026-report | 3 | 0 | 0 |
+| biotech | 3 | 0 | 0 |
+| does-my-401k-need-an-audit | 3 | 0 | 0 |
+| state-auditors | 3 | 0 | 0 |
 | state-audits | 3 | 0 | 0 |
 | state-funding | 0 | 0 | 0 |
 
@@ -26,4 +27,4 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | github | 0 |
 | producthunt | 0 |
 | other | 0 |
-| unknown | 17 |
+| unknown | 23 |
