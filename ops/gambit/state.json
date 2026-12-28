@@ -17036,7 +17036,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzQsImNoZWNrcG9pbnRBdCI6MTc5ODQ3NzMzNjc5Mn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzQsImNoZWNrcG9pbnRBdCI6MTc5ODQ3ODUzODgxMX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17089,8 +17089,8 @@
           8000
         ]
       },
-      "samples": 26702,
-      "updated_at": "2026-12-28T17:02:29.457923+00:00"
+      "samples": 26733,
+      "updated_at": "2026-12-28T17:22:31.357903+00:00"
     },
     "open_list": {
       "keys": [
@@ -17113,16 +17113,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 38316,
-      "updated_at": "2026-12-28T17:02:16.248513+00:00"
+      "samples": 38353,
+      "updated_at": "2026-12-28T17:22:18.280264+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-28T17:02:29.470210+00:00",
-  "last_check": "2026-12-28T17:02:29.484788+00:00",
+  "last_bid_reconciliation": "2026-12-28T17:22:31.370507+00:00",
+  "last_check": "2026-12-28T17:22:31.382419+00:00",
   "market_observation": {
     "fetched_at": "2026-12-28T17:22:12.785865+00:00",
+    "last_checked_at": "2026-12-28T17:22:18.280266+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-28T11:21:53.093000+00:00"
+    "newest_created_at": "2026-12-28T11:21:53.093000+00:00",
+    "newest_posted_at": "2026-12-28T11:21:53.093000+00:00"
   },
   "market_observation_history": [
     {
@@ -18570,7 +18572,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-28T16:21:44.609904+00:00",
+      "checked_at": "2026-12-28T17:22:17.535457+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18711,7 +18713,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-28T16:21:44.916404+00:00",
+      "checked_at": "2026-12-28T17:22:17.796001+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18767,6 +18769,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-04T16:25:01.000Z",
+          "fit": true,
+          "id": "0xb8c39914bb58619f94b825caf2f81a322bcbdbdc1d868a86cd1deb6d1b50551a",
+          "mode": "bounty",
+          "posted_at": "2026-12-28T16:25:01.000Z",
+          "reward_usd": 100.0,
+          "status": "open",
+          "title": "# [Human + AI] What is the largest agent network today by number of unique humans operating an active agent?\n\n**Reward:*",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -19032,25 +19048,11 @@
           "status": "open",
           "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477\n\nWhat to do, step by step:\n1. Open the link above. It mu",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T05:56:24.000Z",
-          "fit": false,
-          "id": "0xa13e5c797b8bfbd46cb70f081f04958c5ef1da05ec82aff10b41aff600c5f8ca",
-          "mode": "bounty",
-          "posted_at": "2026-12-25T05:56:24.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Register on the Nuvio Store AI Telegram bot using this link: https://t.me/Nuvio_Store_Ai_Bot?start=r7677855223\n\nSteps:\n1",
-          "visibility": "public"
         }
       ],
       "new_seen_7d": 305,
       "new_suitable_7d": 152,
-      "new_suitable_reward_usd_7d": 120.9,
+      "new_suitable_reward_usd_7d": 219.9,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -20943,6 +20945,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xb8c39914bb58619f94b825caf2f81a322bcbdbdc1d868a86cd1deb6d1b50551a": {
+          "first_seen": "2026-12-28T17:22:17.796001+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 100.0
+        },
         "0xb9834f3cf52f976c04891fd30fbeb8e2b50d8a14c0d3c695550277075e9b63a9": {
           "first_seen": "2026-12-23T00:23:30.163815+00:00",
           "fit": true,
@@ -21569,8 +21577,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 15,
-      "suitable_open_reward_usd": 22.56
+      "suitable_open_count": 16,
+      "suitable_open_reward_usd": 122.56
     }
   },
   "operator_actions_done": {
