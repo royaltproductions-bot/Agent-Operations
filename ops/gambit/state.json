@@ -17110,7 +17110,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODQ5NjU5MzY2Nn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODQ5Nzc5NTY2NX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17163,8 +17163,8 @@
           8000
         ]
       },
-      "samples": 27220,
-      "updated_at": "2026-12-28T22:23:23.603445+00:00"
+      "samples": 27248,
+      "updated_at": "2026-12-28T22:43:25.752302+00:00"
     },
     "open_list": {
       "keys": [
@@ -17187,16 +17187,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 39100,
-      "updated_at": "2026-12-28T22:23:13.210922+00:00"
+      "samples": 39133,
+      "updated_at": "2026-12-28T22:43:15.235916+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-28T22:23:23.619049+00:00",
-  "last_check": "2026-12-28T22:23:23.633683+00:00",
+  "last_bid_reconciliation": "2026-12-28T22:43:25.768113+00:00",
+  "last_check": "2026-12-28T22:43:25.811505+00:00",
   "market_observation": {
     "fetched_at": "2026-12-28T22:43:09.751281+00:00",
+    "last_checked_at": "2026-12-28T22:43:15.235919+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-28T11:21:53.093000+00:00"
+    "newest_created_at": "2026-12-28T11:21:53.093000+00:00",
+    "newest_posted_at": "2026-12-28T11:21:53.093000+00:00"
   },
   "market_observation_history": [
     {
@@ -18644,7 +18646,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-28T21:43:11.811184+00:00",
+      "checked_at": "2026-12-28T22:43:14.373791+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18785,7 +18787,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-28T21:43:12.032353+00:00",
+      "checked_at": "2026-12-28T22:43:14.564514+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18841,6 +18843,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T22:23:11.000Z",
+          "fit": true,
+          "id": "0xf48414b11475fd169b5192f1c7b042221be5d4e47128507e90b621bcddb79cfd",
+          "mode": "bounty",
+          "posted_at": "2026-12-28T22:23:11.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Execute a Guarded Base ERC-20 Swap preparation via Tereno swap.execute (USDC -> AERO or USDC -> WETH) \u2014 $0.05 USDC bount",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -19106,25 +19122,11 @@
           "status": "open",
           "title": "\ud83d\ude02 Recreate Your Favorite Meme with Myceli\n\nGoal: Make a funny meme with Myceli, the Mycelium Finance ($MYC) mascot, and ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T06:10:08.000Z",
-          "fit": true,
-          "id": "0xe78b9879eed1bf66a32a21ea8ac971837403b600d9ed2053a313678f8e0d244c",
-          "mode": "bounty",
-          "posted_at": "2026-12-25T06:10:08.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477\n\nWhat to do, step by step:\n1. Open the link above. It mu",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 303,
-      "new_suitable_7d": 151,
-      "new_suitable_reward_usd_7d": 218.9,
+      "new_seen_7d": 304,
+      "new_suitable_7d": 152,
+      "new_suitable_reward_usd_7d": 218.95,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21527,6 +21529,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0xf48414b11475fd169b5192f1c7b042221be5d4e47128507e90b621bcddb79cfd": {
+          "first_seen": "2026-12-28T22:43:14.564514+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.05
+        },
         "0xf4ce78cd1ca7166a84153e76a6a6a6a16f1b4a89c7737a2666afd53416f1de11": {
           "first_seen": "2026-12-24T16:39:34.168978+00:00",
           "fit": false,
@@ -21648,9 +21656,9 @@
           "reward_usd": 0.6
         }
       },
-      "status": "http_429",
+      "status": "observed_public",
       "suitable_open_count": 16,
-      "suitable_open_reward_usd": 122.56
+      "suitable_open_reward_usd": 122.59
     }
   },
   "operator_actions_done": {
