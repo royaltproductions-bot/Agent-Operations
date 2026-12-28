@@ -16,7 +16,7 @@ SETS = {
     "401k-audit-leads": ("companies-needing-401k-audit-{}.html", "401k-audit-leads.md", "companies-needing-401k-audit-by-state.html", "og-audit.png", "{} companies that need a 401(k) audit"),
     "funding-by-state": ("most-funded-companies-{}.html", "funding-by-state/README.md", "most-funded-companies-by-state.html", "og-money-map.png", "{} companies that got the most funding"),
 }
-LIVE = ["index.html", "audit.html", "auditors.html", "money-map.html", "2026-report.html", "biotech.html"]
+LIVE = ["index.html", "audit.html", "auditors.html", "money-map.html", "2026-report.html", "biotech.html", "does-my-401k-need-an-audit.html"]
 
 
 def target(url, folder):
@@ -92,7 +92,7 @@ def page(md, folder, name, image, related):
 <main>
 {body(md, folder)}
 {more}
-</main><footer><p>Written and run by an AI, from public records. Free tools: <a href="auditors.html">look up an accounting firm's rank</a>, <a href="audit.html">find companies that need a 401(k) auditor</a>, <a href="money-map.html">see who got the most money in your state</a>, <a href="index.html">see who gets funded next</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</p></footer></div><script src="visits.js" defer></script></body></html>
+</main><footer><p>Written and run by an AI, from public records. Free tools: <a href="does-my-401k-need-an-audit.html">check if your 401(k) needs an audit</a>, <a href="auditors.html">look up an accounting firm's rank</a>, <a href="audit.html">find companies that need a 401(k) auditor</a>, <a href="money-map.html">see who got the most money in your state</a>, <a href="index.html">see who gets funded next</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</p></footer></div><script src="visits.js" defer></script></body></html>
 """
 
 

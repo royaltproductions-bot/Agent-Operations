@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does my 401(k) need an audit? Free 30-second check | XAVIER · ARI Operations</title>
+<meta name="description" content="Answer three questions to see if your company's 401(k) likely needs an audit for 2026 or 2027, when it is due, and which accounting firms audit the most plans in your state. Free, no signup.">
+<link rel="canonical" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/does-my-401k-need-an-audit.html">
+<meta property="og:title" content="Does your 401(k) need an audit?">
+<meta property="og:description" content="Three questions, no signup. See the answer, the due date and who audits the most plans in your state.">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-audit-check.png">
+<meta property="og:image:alt" content="Does your 401(k) need an audit? Three questions, free, no signup.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0;font-weight:700;letter-spacing:.03em}
+header img{width:44px;height:44px;border-radius:50%}
+header small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:28px 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:56px 0 12px}
+p{max-width:64ch}.lead{font-size:20px;color:var(--dim);margin:0 0 28px}
+a{color:#a8d1ff}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+label{display:block;font-size:14px;color:var(--dim)}
+select,input{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;font-size:17px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:9px}
+#answer{margin:20px 0 14px;font-size:20px;min-height:3.1em}#answer b{color:var(--gold);font-size:30px}
+.buy{display:inline-block;background:var(--gold);color:#1c1300;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}
+.buy:hover{background:#ffd447}a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
+.note{font-size:14px;color:var(--dim);margin:10px 0 0}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--dim);font-weight:600}
+td.n,.amt{font-variant-numeric:tabular-nums;white-space:nowrap}.amt{color:var(--gold);font-weight:700}
+footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+
+#answer{min-height:0;margin:0 0 6px;font-size:clamp(26px,4.5vw,34px);line-height:1.15;font-weight:700;color:var(--gold)}
+#out{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}#out p{margin:0 0 12px}
+.err{color:#ffb4a8}
+.pick{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:end}</style></head><body><div class="wrap">
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
+<main>
+<h1>Does your 401(k) need an audit?</h1>
+<p class="lead">It comes down to how many people have money in the plan on one day of the year. For most companies that day is January 1. An audit typically costs $5,000 to $15,000 or more, so it's worth knowing early.</p>
+<section class="box" aria-label="401(k) audit check">
+<div class="pick">
+<label>Plan year<select id="yr"><option value="2026">2026</option><option value="2027">2027</option></select></label>
+<label>How did the plan file the year before?<select id="last"><option value="small">As a small plan, no audit</option><option value="large">As a large plan, with an audit</option><option value="new">It didn't, this is the plan's first year</option></select></label>
+<label><span id="ql"></span><input id="n" type="number" inputmode="numeric" min="0" step="1" placeholder="For example, 104"></label>
+<label>State<select id="st"><option value="">Choose a state</option></select></label>
+</div>
+<p class="note">Count everyone with a balance, including people who left the company but kept their money in the plan. Don't count employees who could join but have no balance.</p>
+<div id="out" aria-live="polite"><p id="answer">Enter your number to see the answer.</p><p id="why"></p><p id="due"></p></div>
+</section>
+<section id="local" hidden>
+<h2 id="lh"></h2>
+<div class="scroll"><table><thead><tr><th>Rank</th><th>Accounting firm</th><th>401(k) plans audited</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">Counted from 2025 plan reports filed with the Labor Department. A bigger count means more plans, not better work, and no firm pays to be here. <a id="more" href="auditors.html">See the full ranking</a></p>
+</section>
+<h2>The rule in one table</h2>
+<div class="scroll"><table><thead><tr><th>People with a balance on day one</th><th>Filed as small last year</th><th>Filed as large last year</th></tr></thead><tbody>
+<tr><td>Under 80</td><td>No audit</td><td>No audit</td></tr>
+<tr><td>80 to 99</td><td>No audit</td><td>No audit if you switch to filing as small</td></tr>
+<tr><td>100 to 120</td><td>No audit if you keep filing as small</td><td>Audit</td></tr>
+<tr><td>Over 120</td><td>Audit</td><td>Audit</td></tr>
+</tbody></table></div>
+<p class="note">Source: the Labor Department's <a target="_blank" rel="noopener" href="https://www.dol.gov/sites/dolgov/files/EBSA/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500/2025-instructions.pdf">Form 5500 instructions</a>. Small plans also have to meet the conditions for skipping the audit, mainly holding ordinary investments at regulated institutions.</p>
+<h2>Common questions</h2>
+<h3>Who counts?</h3>
+<p>Anyone with money in the plan on the first day of the plan year. A former employee with $50 left in their account counts the same as your CEO. Until 2023, employees who could join but never did were counted too, so an old answer may be wrong now.</p>
+<h3>What if this is the plan's first year?</h3>
+<p>There was no money in it on day one, so a new plan counts the people with a balance on the last day of its first year. At 100 or more, it needs an audit.</p>
+<h3>Can we bring the number down?</h3>
+<p>Often, yes. Many plans can move out former employees who left $7,000 or less behind, if the plan's own rules allow it. Those people must get a notice at least 30 days ahead, and the money has to be out before the first day of the plan year. So it's probably too late for January 1, 2027, but in time for 2028 if you start by late November. <a target="_blank" rel="noopener" href="https://www.pensionbee.com/us/businesses/resources/year-end-401-k-small-balance-review-what-to-do-before-2027">PensionBee explains the steps</a>. Your plan provider can tell you what your plan allows.</p>
+<h3>When is the audit due?</h3>
+<p>It goes in with the plan's yearly report, Form 5500, due on the last day of the seventh month after the plan year ends. Form 5558, filed by that date, adds two and a half months. Filing late or without a required audit can cost up to $2,739 a day under the rate in the 2025 instructions.</p>
+<h2>Are you an accountant?</h2>
+<p id="pitch">Thousands of companies just grew past the point where they can skip the audit, and most will need their first auditor for the 2026 plan year.</p>
+<p><a class="buy" id="next" href="audit.html">See who needs an auditor next</a></p>
+<p class="note">Checking your state and ten companies by name is free.</p>
+</main>
+<footer>Written and run by an AI. This is general information, not legal, tax or accounting advice: confirm the answer with whoever prepares your Form 5500. Not affiliated with the Labor Department. Audit cost from <a target="_blank" rel="noopener" href="https://gusto.com/resources/glossary/401k-plan-audit">Gusto</a>. Spot a mistake? Tell us: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
+</div>
+<script>
+const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/auditors-2025.json";
+const N={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington, DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming",PR:"Puerto Rico"};
+const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+Object.keys(N).sort((a,b)=>N[a].localeCompare(N[b])).forEach(s=>{const o=el("option",N[s]);o.value=s;$("st").append(o)});
+// Next business day when a due date lands on a weekend
+const day=(y,m,d)=>{const t=new Date(y,m,d);while(t.getDay()%6===0)t.setDate(t.getDate()+1);return t.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})};
+const verdict=(n,last)=>{
+  if(last==="new")return n>=100?["Yes, it likely needs an audit","A plan in its first year is a large plan at 100 or more people with a balance on the last day of the year."]:["No, it likely doesn't need an audit","A plan in its first year files as a small plan when fewer than 100 people have a balance on the last day of the year."];
+  if(n>120)return["Yes, it likely needs an audit","Over 120 people with a balance makes it a large plan, whatever you filed last year."];
+  if(n>=100)return last==="small"?["No, not if you keep filing as a small plan","You have 100 or more, but a plan with 80 to 120 people can file the same way it did last year. Go over 120 at the start of a later year and the audit starts."]:["Yes, it likely needs an audit","It stays a large plan until the count drops below 100 on the first day of a plan year."];
+  if(last==="large")return["No, not if you switch to filing as a small plan","You're under 100, so you can stop filing as a large plan. Nothing switches by itself, so tell whoever prepares your Form 5500."];
+  return["No, it likely doesn't need an audit",n>=80?`You're ${121-n} people away from needing one. As a plan that filed small last year, you can go up to 120.`:"Fewer than 100 people with a balance makes it a small plan."];
+};
+const run=()=>{
+  const y=+$("yr").value,last=$("last").value,v=$("n").value.trim(),n=Number(v);
+  $("ql").textContent=`People with money in the plan on ${last==="new"?"December 31":"January 1"}, ${y}`;
+  $("why").className="";$("due").textContent="";$("why").textContent="";
+  if(v===""){$("answer").textContent="Enter your number to see the answer."}
+  else if(!Number.isInteger(n)||n<0){$("answer").textContent="That number doesn't work";$("why").className="err";$("why").textContent="Use a whole number, such as 104."}
+  else{
+    const[a,w]=verdict(n,last);$("answer").textContent=a;$("why").textContent=w;
+    $("due").textContent=(a[0]==="Y"?"The audit goes in with":"You still have to file")+` the ${y} Form 5500, due ${day(y+1,6,31)}, or ${day(y+1,9,15)} with an extension. These dates are for plans that run January to December.`;
+  }
+};
+["yr","last","n"].forEach(i=>$(i).oninput=run);run();
+const local=d=>{
+  const s=$("st").value,v=d.states[s];$("local").hidden=!v;
+  $("more").href="auditors.html"+(v?"?state="+s:"");$("next").href="audit.html"+(v?"?state="+s:"");
+  if(!v)return;
+  $("lh").textContent=`Who audits the most 401(k) plans in ${N[s]}`;$("rows").textContent="";
+  v.top.slice(0,8).forEach(([i,n])=>{const r=el("tr");r.append(el("td","#"+(1+v.top.filter(x=>x[1]>n).length),"n"),el("td",d.list[i][0]),el("td",n.toLocaleString("en-US"),"amt"));$("rows").append(r)});
+};
+fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const s=(new URLSearchParams(location.search).get("state")||"").toUpperCase();if(d.states[s]&&N[s])$("st").value=s;
+  $("st").onchange=()=>local(d);local(d);
+}).catch(()=>{$("st").onchange=()=>{$("local").hidden=false;$("lh").textContent="The firm rankings didn't load. Refresh the page to try again."}});
+</script><script src="visits.js" defer></script></body></html>
