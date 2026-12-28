@@ -5,6 +5,7 @@
   try { off = off || localStorage.nocount } catch {}
   if (off) return;
   const hit = key => fetch("https://abacus.jasoncameron.dev/hit/xavier-ari-operations/" + key, {keepalive: true, credentials: "omit", referrerPolicy: "no-referrer"}).catch(() => {});
+  window.xavierHit = hit;  // lets a page count its own events, such as a finished game
   const file = (location.pathname.split("/").pop() || "index.html").replace(/\.html$/, "");
   const page = /^(401k-auditor-|top-100-)/.test(file) ? "firm-pages" : /^top-401k/.test(file) ? "state-auditors" : /^companies-needing/.test(file) ? "state-audits" : /^most-funded/.test(file) ? "state-funding" : file;
   hit("page-" + page);
