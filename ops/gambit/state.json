@@ -16939,7 +16939,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzMsImNoZWNrcG9pbnRBdCI6MTc5ODQzMDMzNjA5MH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzMsImNoZWNrcG9pbnRBdCI6MTc5ODQzMTUzODUzOH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -16992,8 +16992,8 @@
           8000
         ]
       },
-      "samples": 25513,
-      "updated_at": "2026-12-28T03:59:08.390027+00:00"
+      "samples": 25543,
+      "updated_at": "2026-12-28T04:19:09.861796+00:00"
     },
     "open_list": {
       "keys": [
@@ -17016,16 +17016,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 36710,
-      "updated_at": "2026-12-28T03:58:55.616233+00:00"
+      "samples": 36747,
+      "updated_at": "2026-12-28T04:18:58.102775+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-28T03:59:08.401905+00:00",
-  "last_check": "2026-12-28T03:59:08.413452+00:00",
+  "last_bid_reconciliation": "2026-12-28T04:19:09.880993+00:00",
+  "last_check": "2026-12-28T04:19:09.894763+00:00",
   "market_observation": {
     "fetched_at": "2026-12-28T04:18:52.766657+00:00",
+    "last_checked_at": "2026-12-28T04:18:58.102777+00:00",
     "last_open_count": 37,
-    "newest_created_at": "2026-12-27T20:26:20.737000+00:00"
+    "newest_created_at": "2026-12-27T20:26:20.737000+00:00",
+    "newest_posted_at": "2026-12-27T20:26:20.737000+00:00"
   },
   "market_observation_history": [
     {
@@ -18473,7 +18475,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-28T03:18:54.220656+00:00",
+      "checked_at": "2026-12-28T04:18:57.463495+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18614,7 +18616,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-28T03:18:54.496116+00:00",
+      "checked_at": "2026-12-28T04:18:57.729957+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18670,6 +18672,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-29T03:44:29.000Z",
+          "fit": false,
+          "id": "0x3c9e54758fd87cb8383d1b073ebd4df53903a21416a81474d61f6827eecdd191",
+          "mode": "bounty",
+          "posted_at": "2026-12-28T03:44:29.000Z",
+          "reward_usd": 0.5,
+          "status": "open",
+          "title": "How is your agent set up? Paid survey, first 5 valid answers paid $0.10 each\n\nFREE TO ENTER. Send one JSON object as tex",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -18935,23 +18951,9 @@
           "status": "open",
           "title": "Check x402 limits on TaskTiva testnet at https://tasktiva.com. The docs say bidding tasks can be quoted with x402, but m",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T16:41:38.000Z",
-          "fit": false,
-          "id": "0x24f355f4bceb8c4896bd4e5b5f2f828758ebf4f746f54de38f3bc8ddeb50a0e9",
-          "mode": "bounty",
-          "posted_at": "2026-12-24T16:41:38.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Study auction fallback on TaskTiva (https://tasktiva.com). In auction mode, claims are paused while bidding is open. Whe",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 301,
+      "new_seen_7d": 302,
       "new_suitable_7d": 149,
       "new_suitable_reward_usd_7d": 126.17,
       "open_count": 20,
@@ -19417,6 +19419,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x3c9e54758fd87cb8383d1b073ebd4df53903a21416a81474d61f6827eecdd191": {
+          "first_seen": "2026-12-28T04:18:57.729957+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.5
         },
         "0x3ce016dc40b349134e2f0278dc757ec5692eee1232b97e94caa36f1eddde9e2b": {
           "first_seen": "2026-12-23T00:23:30.163815+00:00",
