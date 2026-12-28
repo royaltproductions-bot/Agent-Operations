@@ -1415,6 +1415,13 @@
             "2026-12-28"
           ],
           "first_at": "2026-12-28T11:26:00.513304+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-28"
+          ],
+          "first_at": "2026-12-28T11:41:54.922005+00:00",
+          "reason": "insufficient_rows"
         }
       },
       "mx75jrevnm0cd1nc5328ahps8x8j8yyf": {
@@ -4236,6 +4243,7 @@
       "mx72xsd8d67x3yj7k4zbs5fnr58mwdw0",
       "mx733vy0d4vet801kvqnp1a2sn8mt774",
       "mx74rc0633ryvcz9nvaesw94ms8m7hmj",
+      "mx75br31tjq2p4jsyz9e9ptcan8myv3s",
       "mx75jwtcsnpazw6x2e9bekyman8m6ah3",
       "mx75w9jcfzf99msjv1rkmqsf758md762",
       "mx7616428mfhe5zsx4kphtd4hn8m27qs",
@@ -4582,9 +4590,9 @@
       }
     },
     "model_budget": {
-      "call_count": 170,
+      "call_count": 172,
       "month": "2026-12",
-      "reserved_micro_usd": 5375352
+      "reserved_micro_usd": 5407714
     }
   },
   "bounties": {
@@ -5134,6 +5142,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -11521,14 +11530,27 @@
     "mx75br31tjq2p4jsyz9e9ptcan8myv3s": {
       "bid_amount_cents": 700,
       "bid_at": 1798457160708,
+      "bid_created_at": 1798457160708,
       "bid_id": "p179t7xpgj5n0gta2pg8q6fz498mzxmx",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-28T11:26:00.889798+00:00",
+      "bid_updated_at": null,
       "budget_cents": 850,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": null,
+        "message_count": 0,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [],
+      "conversation_evidence_backfilled_at": "2026-12-28T11:40:48.396323+00:00",
+      "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-28T11:25:36.246074+00:00",
       "observed_at": "2026-12-28T11:25:36.246074+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-28T11:21:53.093000+00:00",
       "posted_budget_cents": 850,
@@ -11537,7 +11559,7 @@
       "proposal_encrypted": "gAAAAABrMkdIp2zuPy0UxB5Q3hJ47QUhndoIRpROfqNUk8dPbx6NuQNQEO59hFQdi8C1qLHAKpmI6tudFmLXhZBCDmXoBK8VBMv4Z41iaoMRIDq7U13DvRMvu7IdEaW5aNN2yB0CKEhErPAz0TZ5rNMvCimLwRv0amziQDWUvSmLR3AyhX5_uBvv5AA6lua_NoZNpnzJQ6cKhPrsJK9k9tnLgePS27kGKlf8Umd8uZ1qv51AHixmuY28CiPEz9kDMROaWB9cEACs6vHfJavG_h8uk8j53EgHVzBaFVdiTQVR-KOj6XQks-FrEAieHZGxebq39izu_etAeKUNXvQVDbODx8xisHU-5zL8kexd3Ou3dg1a2NIWVVCBsRCfuOnSGExI8zL4e7e0LFoDb6C_9jt1JHWqFoNTUmpSU5FjCZLjL5T9nEwe7QiydQpRHeNicvd6KLZVk16doM40Y4nsdl-jVVGIBCiJjyquIxvLC8YPKug1Cg7TKYWvYbDqwEHFBbmWKOv3oJOXAjrfEjwDYdZ2pwzbTNY-40pZHw2ekl2fAkOOzDMDeb3N5ewITHzcYNrf055ms02hipMad_FeMdYQEJoLwubpMi57eMi1WkJsUYJnzifQVgqPX2FzFh-Ec8HOyEgsRiGvBBxDMgk09G4D7J4XS8w_2vIRAx83ghSeDzLkkxRz8DWkiPEJXByosEiJlnIagLz_CpfKz0le4NAExUpVfzQ8GuishhORY6UTO3j0JUtMuClzbRtIO08W4yoxM5OTZMe6RguXFbTj085t6vRYHlyQF8W-KQKUfNYkotvN7pkkUDRS5qxU6StOT4JYlGlKfuEntQpebXLxoOMZFkQYd29XdbGiJOvrQSPMr8hsT6Ak7zbh0lmrdQU2WNXV3DHrQ0QdfXBvHZF-rCczu-mfNWYgB1404eq2Y3921r3AQN08OLxNNBAjtlertBp__CVrYsoxGxddmBojh_K85f4_9SLBDEMXCp312vNn2BwLbtMvFJGNFzOY2xPIfwitFrEf_aFsfmGCYlVEXhlQgGvjRhLlhY6xkuPM9WU1RmleLmgcuQ0hmVDGVxLBILw9rCUFv7CWiZghtr-ZIoy6mmQ_AfQuv9rKMSnlSbm-NoPnd2CnXg4V_1rondXA0AEYnDhvlDHtGkIcdTWbxf0jBvQbxrpDyQ==",
       "proposal_sha256": "b3b492e1c1f61f12581904e78110dfc360296c4f19ee9f80ff7ae88ed8d42b3e",
       "proposal_text_redacted": "I will deliver one XLSX spreadsheet covering exactly five DFM-listed companies within 24 hours after hire. Each row will include company name, sector, latest reported annual revenue in AED, financial year, prior-year revenue, and one plain sentence explaining whether revenue rose or fell. I will link both revenue figures to public disclosures, check AED units and reporting periods, and verify each company\u2019s DFM listing. Sources and calculations will be visible for straightforward manual review.\nPreliminary written preview: Planned spreadsheet: exactly five different DFM-listed companies, with columns for company name, sector, latest reported annual revenue (AED), financial year, prior-year annual revenue (AED), one plain sentence stating whether revenue rose or fell, and public source links for every figure.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "insufficient",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 850,
@@ -17012,7 +17034,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzQsImNoZWNrcG9pbnRBdCI6MTc5ODQ1NzE0NDQyNX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzQsImNoZWNrcG9pbnRBdCI6MTc5ODQ1ODA0Nzk2MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17065,8 +17087,8 @@
           8000
         ]
       },
-      "samples": 26175,
-      "updated_at": "2026-12-28T11:25:44.744099+00:00"
+      "samples": 26206,
+      "updated_at": "2026-12-28T11:40:59.707500+00:00"
     },
     "open_list": {
       "keys": [
@@ -17089,15 +17111,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 37638,
-      "updated_at": "2026-12-28T11:40:44.578384+00:00"
+      "samples": 37676,
+      "updated_at": "2026-12-28T11:40:47.534596+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-28T11:20:53.610922+00:00",
-  "last_check": "2026-12-28T11:26:00.910952+00:00",
+  "last_bid_reconciliation": "2026-12-28T11:40:59.396387+00:00",
+  "last_check": "2026-12-28T11:41:54.939753+00:00",
   "market_observation": {
     "fetched_at": "2026-12-28T11:40:38.465373+00:00",
-    "last_checked_at": "2026-12-28T11:40:44.578387+00:00",
+    "last_checked_at": "2026-12-28T11:40:47.534599+00:00",
     "last_open_count": 38,
     "newest_created_at": "2026-12-28T11:21:53.093000+00:00",
     "newest_posted_at": "2026-12-28T11:21:53.093000+00:00"
@@ -21546,12 +21568,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_sent",
-      "at": "2026-12-23T00:04:16.795371+00:00",
-      "bounty_id": "mx73920rd68r7efh8x8wcx36z18m1cd2",
-      "rows": 2
-    },
-    {
       "action": "sample_enrichment_skipped",
       "at": "2026-12-23T00:04:17.077639+00:00",
       "bounty_id": "mx7e5g5xkeezsrq97h0t95s1m98m0qvm",
@@ -21908,10 +21924,16 @@
       "bounty_id": "mx75br31tjq2p4jsyz9e9ptcan8myv3s",
       "payout_cents": 700,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-28T11:41:54.922058+00:00",
+      "bounty_id": "mx75br31tjq2p4jsyz9e9ptcan8myv3s",
+      "reason": "insufficient_rows"
     }
   ],
   "sample_enrichment_daily": {
-    "2026-12-27": 1
+    "2026-12-28": 1
   },
   "schema": 1,
   "settlements": {},
