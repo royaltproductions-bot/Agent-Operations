@@ -18,7 +18,7 @@ groups = [('us', 'United States', R)] + [(t, g['name'], g) for t, k in (('state'
 # With under 100 companies the top 1% is one company, so the 99th percentile is left blank.
 write('benchmarks.csv', ['group_type', 'group', 'companies', 'total_usd', 'average_usd'] + [f'p{p}_usd' for p in P],
       [[t, n, g['companies'], round(g['total']), round(g['total'] / g['companies'])] +
-       ['' if p == 99 and g['companies'] < 100 else round(g['cuts'][p]) for p in P] for t, n, g in groups])
+       ['' if p == 99 and g['companies'] < 100 else round(g['median'] if p == 50 else g['cuts'][p]) for p in P] for t, n, g in groups])
 write('size_bands.csv', ['from_usd', 'to_usd', 'companies', 'share_of_companies_pct', 'total_usd', 'share_of_money_pct'],
       [[round(s['low']), '' if s['high'] > 1e12 else round(s['high']), s['companies'], round(100 * s['companies'] / R['companies'], 1),
         round(s['total']), round(100 * s['total'] / R['total'], 1)] for s in R['sizes']])
