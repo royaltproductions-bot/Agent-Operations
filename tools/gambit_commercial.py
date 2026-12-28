@@ -216,6 +216,28 @@ def volume(state, now=None):
             'scope': 'currently open listings observed; not all marketplace postings'}
 
 
+# Helper audit 12-27 #2: page text extracted from tables loses its cell breaks,
+# so an exact-match fact such as "London, UK$150K83 dealsPre-Seed" is "on the
+# page" yet unreadable to a buyer. Such joined-cell facts are dropped.
+_CAMEL_OK = re.compile(r"(?:Tech|Tube|Book|Hub|Bank|Base|Point|Force|Soft|Data|Labs?|"
+                       r"Flow|Desk|Pay|Box|Net|Ops|Kinsey|Donald|Dash|Link|Mind|Care|"
+                       r"Health|Cloud|Shop|Wise|Works?|Script|Mail|Fit|Space|Stack|Ware)\b")
+_LEGIT_CURRENCY = re.compile(r"(?:\bUS|\bA|\bC|\bNZ|\bHK|\bS|\bR)\$")
+
+
+def sample_fact_is_joined(fact):
+    text = str(fact or "")
+    if re.search(r"\d[A-Za-z]{1,2}\d{2,}", text):          # "$150K83"
+        return True
+    for match in re.finditer(r"[A-Za-z]+[$\u20ac\u00a3]", text):  # "UK$150"
+        if not _LEGIT_CURRENCY.search(match.group(0)):
+            return True
+    for match in re.finditer(r"([a-z]{2,})([A-Z][a-z]+)", text):  # "dealsPre"
+        if not _CAMEL_OK.match(match.group(2)):
+            return True
+    return False
+
+
 def verified_samples(rows, evidence):
     """Only literal source-backed sample values survive; never cite snippets."""
     pages = {p.get('url'): p.get('page_text') for p in evidence.get('results', [])
@@ -234,6 +256,8 @@ def verified_samples(rows, evidence):
         if fact_key in seen_facts:
             continue
         if name.casefold() not in body.casefold() or fact not in body:
+            continue
+        if sample_fact_is_joined(fact):
             continue
         result.append(f'{name} | {fact} | {url}')
         seen.add(name.casefold())

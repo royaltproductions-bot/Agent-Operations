@@ -2163,7 +2163,11 @@ def enrich_bid_samples(state, bounty_id, details, record):
             "why the entry fits the buyer's selection criteria (not a page heading, "
             "menu text or a passing mention), and source_url is that page's url. "
             "Prefer the entity's own site or profile over directories and aggregators; "
-            "every entry needs a different fact. No personal email addresses or phone "
+            "every entry needs a different fact. Prefer a fact that states a field "
+            "the buyer listed as required (e.g. stage, check size, affiliation, "
+            "portfolio, location) when the page states it in a readable sentence; "
+            "never copy run-together table cells (e.g. 'UK$150K83 dealsPre-Seed'), "
+            "which are rejected. No personal email addresses or phone "
             "numbers. If the pages do not support real entries, return an empty "
             "list. Never invent. Return strict JSON.",
             {"brief": clean_context(details), "pages": pages},
