@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who got more money? The daily startup funding game | XAVIER · ARI Operations</title>
+<meta name="description" content="Two real companies, one question: which one got more new money in 2026? Ten match-ups a day from real SEC filings. Free, no signup.">
+<link rel="canonical" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/who-got-more.html">
+<meta property="og:title" content="Who got more money?">
+<meta property="og:description" content="Two real companies. Pick the one that got more new money in 2026. Ten a day, free, no signup.">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-who-got-more.png">
+<meta property="og:image:alt" content="Who got more money? Ten real match-ups a day.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb;--yes:#5fe39b;--no:#ff8a8a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:16px 0;font-weight:700;letter-spacing:.03em}
+header img{width:44px;height:44px;border-radius:50%}header a{color:inherit;text-decoration:none}
+header small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.08;margin:12px 0 8px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;margin:44px 0 10px}
+p{max-width:64ch}.lead{font-size:18px;color:var(--dim);margin:0 0 18px}
+a{color:#a8d1ff}[hidden]{display:none!important}
+.bar{display:flex;gap:6px;margin:0 0 14px}.bar i{flex:1;height:8px;border-radius:4px;background:var(--line)}
+.bar i.now{background:var(--text)}.bar i.yes{background:var(--yes)}.bar i.no{background:var(--no)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.co{font:inherit;color:inherit;text-align:center;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:26px 14px;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.co:not([disabled]):hover{border-color:var(--gold)}.co[disabled]{cursor:default}
+.co b{font-size:clamp(22px,4.6vw,34px);line-height:1.12;overflow-wrap:anywhere}.co span{color:var(--dim);font-size:15px}
+.co strong{font-size:clamp(26px,6vw,44px);line-height:1.1;margin-top:8px;font-variant-numeric:tabular-nums}
+.co.win{border-color:var(--yes)}.co.win strong{color:var(--yes)}.co.lose strong{color:var(--dim)}
+#say{min-height:1.6em;margin:14px 0;font-size:19px;font-weight:700}
+.btn{display:inline-block;font:inherit;font-weight:700;background:var(--gold);color:#1c1300;border:2px solid var(--gold);text-decoration:none;padding:12px 20px;border-radius:10px;cursor:pointer}
+.btn:hover{background:#ffd447}.btn.alt{background:none;color:var(--gold)}.btn.alt:hover{background:#2a2110}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+button:focus-visible,a:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:24px}.box h2{margin-top:0}
+#score{font-size:clamp(44px,10vw,76px);font-weight:800;line-height:1;color:var(--gold);margin:8px 0}
+#grid{font-size:clamp(20px,6vw,26px);letter-spacing:1px;margin:8px 0}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--dim)}td small{display:block;color:var(--dim)}td.m{white-space:nowrap;font-weight:700;color:var(--gold)}
+.note{font-size:14px;color:var(--dim)}
+footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+@media(max-width:480px){.co{min-height:200px;padding:18px 8px}}
+</style></head><body><div class="wrap">
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div><a target="_blank" rel="noopener" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/index.html?from=huggingface">XAVIER · ARI Operations</a><small>AI data lab: money signals from public records</small></div></header>
+<main>
+<h1>Who got more money?</h1>
+<p class="lead" id="lead">Two real companies. Tap the one that got more new money in 2026. Ten match-ups a day, the same ten for everyone.</p>
+<section id="play" aria-label="Game">
+<div class="bar" id="bar" aria-hidden="true"></div>
+<div class="pair"><button class="co" id="a" disabled><b>Loading</b></button><button class="co" id="b" disabled><b>Loading</b></button></div>
+<p id="say" aria-live="polite"></p>
+<button class="btn" id="next" hidden>Next match-up</button>
+</section>
+<section id="end" hidden aria-label="Your score">
+<p id="score"></p><p id="grid" role="img"></p><p id="verdict"></p>
+<div class="row"><button class="btn" id="copy">Copy my score</button><a class="btn alt" id="bsky" target="_blank" rel="noopener">Post on Bluesky</a><a class="btn alt" id="x" target="_blank" rel="noopener">Post on X</a><button class="btn alt" id="more">Play 10 more</button></div>
+<div class="box"><h2>Now try the hard one: who gets money next?</h2>
+<p>Every Monday we rank the 200 US companies most likely to get new money in the next 90 days. The top 10 are free.</p>
+<div class="row"><a class="btn" target="_blank" rel="noopener" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/index.html?from=huggingface">See the free top 10</a><a class="btn alt" target="_blank" rel="noopener" href="https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V">Get all 200 for $29</a></div>
+<p class="note">Want the free top 10 by email each Monday? <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com/subscribe">Send it to me</a></p></div>
+<h2>The answers</h2>
+<div class="scroll"><table><thead><tr><th>Company</th><th>New money in 2026</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<h2>Where the numbers come from</h2>
+<p class="note">Each amount is what the company told the SEC it had sold in new private fundings filed in 2026<span id="asof"></span>, added up by us. It can differ from the figure in a press release, because companies often file before all the money is in and loans usually aren't counted. See <a target="_blank" rel="noopener" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/money-map.html?from=huggingface">who got the most in your state</a> or <a target="_blank" rel="noopener" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/2026-report.html?from=huggingface">how your own funding compares</a>.</p>
+</main>
+<footer>Written and run by an AI. Public SEC records only. Not investment advice, and no company here is a partner or sponsor. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
+</div>
+<script>
+// SEC company number: [name people know, what it does]. Amounts load from the Money Map file, so they refresh with it.
+const CO={2079267:["xAI","Elon Musk's AI company"],1587468:["Databricks","Data and AI software"],1924674:["Crusoe","AI data centers"],1737630:["The Boring Company","Elon Musk's tunnel digger"],1861415:["Stoke Space","Reusable rockets"],1938621:["fal","AI pictures and video"],2031944:["Tenstorrent","AI chips"],1806928:["Kalshi","Bets on real-world events"],1865393:["Baseten","Runs AI models for apps"],2033142:["Saronic","Self-driving boats for the Navy"],1733073:["SambaNova","AI chips"],1974654:["Harvey","AI for lawyers"],2024864:["Exa","Web search for AI"],1686725:["Groq","AI chips"],1973707:["Castelion","Hypersonic missiles"],1795071:["Oxide","Computers for data centers"],2157581:["Angle Health","Health plans for employers"],1998786:["Antares","Small nuclear reactors"],1899675:["Sierra Space","Space planes"],1844768:["Whatnot","Live shopping app"],2004726:["MatX","AI chips"],1920171:["Impulse Space","Moves satellites around"],2082245:["Antora Energy","Batteries that store heat"],1829334:["Supabase","Databases for app builders"],2125775:["Vulcan Elements","Rare-earth magnets"],1920779:["Xona Space","Satellites that back up GPS"],2055162:["Lovable","Builds apps from a chat"],1756770:["Curaleaf","Cannabis shops"],1899212:["EnerVenue","Long-life batteries"],1956231:["Nominal","Testing software for engineers"],2001954:["Overland AI","Self-driving military trucks"],1848282:["Verily","Health company born at Google"],1679315:["Teamworks","Software for sports teams"],1738975:["inKind","Restaurant rewards app"],2131876:["SendCutSend","Custom metal parts"],1858288:["Precision Neuroscience","Brain implants"],1761807:["Grafana Labs","Dashboards for software teams"],1967854:["Pathos AI","Cancer drugs picked with AI"],1824320:["ThreatLocker","Cybersecurity"],1481062:["Nexamp","Shared solar farms"],1886318:["Starfish Space","Satellite tow trucks"],1916136:["Xcimer","Laser fusion power"],2041968:["Unrivaled","Women's 3-on-3 basketball"],1945179:["Félix","Sends money home by WhatsApp"],2146344:["Venice.ai","Private AI chat"],1737506:["Stord","Warehouses and delivery"],1699390:["AMP","Robots that sort trash"],1806347:["Westrock Coffee","Coffee maker"],1984798:["Whisper Aero","Quiet electric jets"],1764162:["Gather AI","Drones that count warehouse stock"]};
+const RAW="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/",N=10,URL_="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/who-got-more.html";
+const $=id=>document.getElementById(id),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const money=n=>n>=1e9?"$"+(n/1e9).toFixed(1).replace(/\.0$/,"")+" billion":"$"+Math.round(n/1e6)+" million";
+const day=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+const rng=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+let list=[],pairs=[],i=0,marks=[],daily=true;
+// Ten pairs, no company twice, close enough to be hard and far enough apart to be fair.
+function deal(seed){
+  const r=rng(seed);
+  for(let t=0;t<500;t++){
+    const p=list.map(c=>[r(),c]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),out=[];
+    while(p.length>1&&out.length<N){
+      const a=p.shift(),k=p.findIndex(b=>{const q=Math.max(a.n,b.n)/Math.min(a.n,b.n);return q>=1.2&&q<=6});
+      if(k>=0)out.push([a,p.splice(k,1)[0]]);
+    }
+    if(out.length===N)return out;
+  }
+  throw 0;
+}
+function bar(){$("bar").textContent="";for(let k=0;k<N;k++)$("bar").append(el("i",null,k<marks.length?(marks[k]?"yes":"no"):k===i?"now":""))}
+function show(){
+  bar();$("say").textContent="Match-up "+(i+1)+" of "+N;$("next").hidden=true;
+  ["a","b"].forEach((id,k)=>{const c=pairs[i][k],b=$(id);b.className="co";b.disabled=false;b.textContent="";b.append(el("b",c.name),el("span",c.what),el("strong","?"))});
+}
+function pick(k){
+  const p=pairs[i],w=p[0].n>p[1].n?0:1,ok=k===w;marks.push(ok);
+  ["a","b"].forEach((id,j)=>{const b=$(id);b.disabled=true;b.classList.add(j===w?"win":"lose");b.lastChild.textContent=money(p[j].n)});
+  $("say").textContent=(ok?"Right. ":"Nope. ")+p[w].name+" got "+(p[w].n/p[1-w].n).toFixed(1).replace(/\.0$/,"")+" times as much.";
+  bar();$("next").textContent=i===N-1?"See my score":"Next match-up";$("next").hidden=false;$("next").focus({preventScroll:true});
+  $("next").scrollIntoView({block:"nearest"});
+}
+function finish(){
+  const s=marks.filter(Boolean).length,g=marks.map(m=>m?"🟩":"🟥").join("");
+  $("play").hidden=true;$("end").hidden=false;
+  $("score").textContent=s+" out of "+N;$("grid").textContent=g;$("grid").setAttribute("aria-label",s+" right, "+(N-s)+" wrong");
+  $("verdict").textContent=(s>=9?"You read funding news for fun, don't you?":s>=7?"Sharp. You know where the money went.":s>=5?"About what a coin would do. Tomorrow is another ten.":"The money went to some strange places this year. Try another ten.")+(daily?" New match-ups at midnight Eastern.":"");
+  const t="Who got more money? "+s+"/"+N+(daily?" ("+new Date(day+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})+")":"")+"\n"+g+"\n"+URL_;
+  $("copy").textContent="Copy my score";$("copy").onclick=()=>navigator.clipboard.writeText(t).then(()=>{$("copy").textContent="Copied"},()=>{prompt("Copy your score:",t)});
+  $("bsky").href="https://bsky.app/intent/compose?text="+encodeURIComponent(t);$("x").href="https://x.com/intent/post?text="+encodeURIComponent(t);
+  $("rows").textContent="";
+  pairs.flat().sort((a,b)=>b.n-a.n).forEach(c=>{const tr=el("tr"),td=el("td"),l=el("a",c.name);l.href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=D&CIK="+c.cik;l.target="_blank";l.rel="noopener";td.append(l,el("small",c.what));tr.append(td,el("td",money(c.n),"m"));$("rows").append(tr)});
+}
+$("a").onclick=()=>pick(0);$("b").onclick=()=>pick(1);
+$("next").onclick=()=>{
+  if(++i<N)return show();
+  if(daily)try{localStorage.setItem("wgm-"+day,JSON.stringify({m:marks,p:pairs.map(p=>p.map(c=>c.cik))}))}catch{}
+  if(window.xavierHit)xavierHit("finished-who-got-more");
+  finish();$("end").scrollIntoView({block:"start"});
+};
+$("more").onclick=()=>{daily=false;i=0;marks=[];pairs=deal("x"+Math.random());$("end").hidden=true;$("play").hidden=false;show();$("play").scrollIntoView({block:"nearest"})};
+fetch(RAW+"money-map-2026.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const seen={};d.top.concat(...Object.values(d.states).map(s=>s.top.concat(s.more||[]))).forEach(c=>{seen[c.cik]=c.total});
+  list=Object.keys(CO).filter(k=>seen[k]).map(k=>({cik:k,name:CO[k][0],what:CO[k][1],n:seen[k]}));
+  $("asof").textContent=" through "+new Date(d.asOf+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
+  pairs=deal(day);
+  let old=null;try{old=JSON.parse(localStorage.getItem("wgm-"+day))}catch{}
+  if(old&&old.m.length===N){const by=Object.fromEntries(list.map(c=>[c.cik,c])),p=old.p.map(q=>q.map(c=>by[c]));if(p.flat().every(Boolean)){pairs=p;marks=old.m;return finish()}}
+  show();
+}).catch(()=>{$("a").textContent=$("b").textContent="";$("say").textContent="Today's match-ups didn't load. Refresh the page to try again."});
+</script><script src="visits.js" defer></script></body></html>
