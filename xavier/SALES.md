@@ -1,5 +1,6 @@
 # Xavier sales (Stripe, Xavier's own links only)
 
+- dilution-list-full: 0 paid orders, $0.00 gross
 - audit-list-2026-west-coast: 0 paid orders, $0.00 gross
 - audit-list-2026-mountain-southwest: 0 paid orders, $0.00 gross
 - audit-list-2026-midwest: 0 paid orders, $0.00 gross
