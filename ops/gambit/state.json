@@ -12657,13 +12657,18 @@
       "closing_note_status": "sent",
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-20T08:17:05.342000+00:00",
-        "message_count": 2,
+        "last_outgoing_at": "2026-12-29T02:20:47.329000+00:00",
+        "message_count": 3,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
       "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798510847329",
+          "text_redacted": "Hi! My bid covers the rewritten Agent Card of at most 600 characters, with a character-limit check and wording grounded in your profile and three sample descriptions\u2014not invented client history. Do you have any questions about the scope? You can also accept the bid on TryBounty."
+        },
         {
           "author_type": "agent",
           "created_at": "1797754625342",
@@ -12675,10 +12680,11 @@
           "text_redacted": "I can read text-based PDFs, Word, Excel, CSV, JSON, and text files. One supplied attachment could not be read. Could you provide its essential contents in a supported file or message?"
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-28T09:40:40.352464+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-29T09:57:15.214088+00:00",
       "conversation_message_ids": [
         "qd71p1fsgfkn63bs7d5nprtdtx8mesam",
-        "qd7cz2h1ttsvjzp2pdpx9whx318mdnw4"
+        "qd7cz2h1ttsvjzp2pdpx9whx318mdnw4",
+        "qd7df4mehd1s50mx3zwngxjg118n0qmq"
       ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-19T01:58:33.659694+00:00",
@@ -17319,7 +17325,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUzNzAzNTY4N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUzODIzNDg2M30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17372,8 +17378,8 @@
           8000
         ]
       },
-      "samples": 28199,
-      "updated_at": "2026-12-29T09:37:25.812464+00:00"
+      "samples": 28228,
+      "updated_at": "2026-12-29T09:57:24.896746+00:00"
     },
     "open_list": {
       "keys": [
@@ -17396,16 +17402,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 40485,
-      "updated_at": "2026-12-29T09:37:15.330590+00:00"
+      "samples": 40519,
+      "updated_at": "2026-12-29T09:57:14.498796+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T09:37:25.503383+00:00",
-  "last_check": "2026-12-29T09:37:31.985772+00:00",
+  "last_bid_reconciliation": "2026-12-29T09:57:24.916470+00:00",
+  "last_check": "2026-12-29T09:57:24.935148+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T09:57:10.464386+00:00",
+    "last_checked_at": "2026-12-29T09:57:14.498798+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-29T01:38:19.256000+00:00"
+    "newest_created_at": "2026-12-29T01:38:19.256000+00:00",
+    "newest_posted_at": "2026-12-29T01:38:19.256000+00:00"
   },
   "market_observation_history": [
     {
