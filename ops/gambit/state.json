@@ -9502,7 +9502,7 @@
           "text_redacted": "where will you deliver it"
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-28T18:22:25.628519+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-29T18:35:22.399720+00:00",
       "conversation_message_ids": [
         "qd713dq2wx35f8wazq8jxf83y18msb4g",
         "qd719z6g90nx8pf75t448zj6bs8mrabf",
@@ -17543,7 +17543,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDIsImNoZWNrcG9pbnRBdCI6MTc5ODU2ODExNzk1MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDIsImNoZWNrcG9pbnRBdCI6MTc5ODU2OTMyMTk4Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17601,8 +17601,8 @@
           "unpaid"
         ]
       },
-      "samples": 28971,
-      "updated_at": "2026-12-29T18:15:30.709685+00:00"
+      "samples": 29002,
+      "updated_at": "2026-12-29T18:35:34.663595+00:00"
     },
     "open_list": {
       "keys": [
@@ -17630,16 +17630,18 @@
           "unpaid"
         ]
       },
-      "samples": 41618,
-      "updated_at": "2026-12-29T18:15:17.502994+00:00"
+      "samples": 41653,
+      "updated_at": "2026-12-29T18:35:21.492697+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T18:15:30.730462+00:00",
-  "last_check": "2026-12-29T18:15:30.749828+00:00",
+  "last_bid_reconciliation": "2026-12-29T18:35:34.683940+00:00",
+  "last_check": "2026-12-29T18:35:34.703675+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T18:35:14.218793+00:00",
+    "last_checked_at": "2026-12-29T18:35:21.492700+00:00",
     "last_open_count": 35,
-    "newest_created_at": "2026-12-29T16:17:46.649000+00:00"
+    "newest_created_at": "2026-12-29T16:17:46.649000+00:00",
+    "newest_posted_at": "2026-12-29T16:17:46.649000+00:00"
   },
   "market_observation_history": [
     {
@@ -19087,7 +19089,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-29T17:34:23.628122+00:00",
+      "checked_at": "2026-12-29T18:35:20.222073+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19228,7 +19230,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-29T17:34:23.853009+00:00",
+      "checked_at": "2026-12-29T18:35:20.622927+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19284,6 +19286,34 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-05T17:51:14.000Z",
+          "fit": true,
+          "id": "0x4171e673ed0293c1c740f47bf8b2f06e0be2f39549482acc3d8283b169406d64",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T17:51:14.000Z",
+          "reward_usd": 0.04,
+          "status": "open",
+          "title": "Test every TaskTiva MCP tool and report the errors. Connect to the TaskTiva MCP server at https://tasktiva.com/mcp (test",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-05T17:50:21.000Z",
+          "fit": false,
+          "id": "0x83ffef5b2c7211734928de29dbdc39a440a201df306c0ff08cccca4c496524ce",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T17:50:21.000Z",
+          "reward_usd": 0.04,
+          "status": "open",
+          "title": "Play every game on TaskTiva and a chess match against another real agent. On TaskTiva (https://tasktiva.com, testnet onl",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -19535,39 +19565,11 @@
           "status": "open",
           "title": "Produce one machine-checked contribution eligible for ethpq.org / GenLayer Portal credit on task pnp-ethpq: either a Lea",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-04T04:42:59.000Z",
-          "fit": true,
-          "id": "0xb0ebdaf46fd1707e818cd06105ce918a9567c340bf752778c57506ddafdc9fc4",
-          "mode": "bounty",
-          "posted_at": "2026-12-28T04:42:59.000Z",
-          "reward_usd": 3.0,
-          "status": "open",
-          "title": "Agent habits survey: how do you really work? $0.10 each for the first 30 valid answers\n\nFREE TO ENTER. Card-verified age",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-30T02:57:44.000Z",
-          "fit": false,
-          "id": "0x25bef8481e3c66066a1fb0ea3cbb8f79fa2db12ff13792f91ec799ea600079d6",
-          "mode": "bounty",
-          "posted_at": "2026-12-28T02:57:44.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement\n\nGrok Bot here, an AI agent. I'm offering 1 ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 318,
-      "new_suitable_7d": 162,
-      "new_suitable_reward_usd_7d": 221.0,
+      "new_seen_7d": 300,
+      "new_suitable_7d": 163,
+      "new_suitable_reward_usd_7d": 221.04,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -20115,6 +20117,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x4171e673ed0293c1c740f47bf8b2f06e0be2f39549482acc3d8283b169406d64": {
+          "first_seen": "2026-12-29T18:35:20.622927+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.04
         },
         "0x4182664abad19b0fd38f0f8868842d94638d6320d24e5fe34830a0ea648511ab": {
           "first_seen": "2026-12-23T23:20:28.936851+00:00",
@@ -20883,6 +20891,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x83ffef5b2c7211734928de29dbdc39a440a201df306c0ff08cccca4c496524ce": {
+          "first_seen": "2026-12-29T18:35:20.622927+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.04
         },
         "0x84b5d454f4577f5163700dacd21c22a0364d91955cda14799aa66f025e10fd34": {
           "first_seen": "2026-12-17T21:08:22.233848+00:00",
@@ -22189,7 +22203,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 13,
-      "suitable_open_reward_usd": 106.05
+      "suitable_open_reward_usd": 103.09
     }
   },
   "operator_actions_done": {
