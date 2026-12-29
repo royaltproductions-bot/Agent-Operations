@@ -11,9 +11,11 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | 2026-report | 3 | 0 | 0 |
 | biotech | 3 | 0 | 0 |
 | does-my-401k-need-an-audit | 3 | 0 | 0 |
-| who-got-more | 0 | 0 | 0 |
-| game-space | 2 | 0 | 0 |
-| will-my-stock-be-diluted | 2 | 0 | 0 |
+| who-got-more | 3 | 0 | 0 |
+| game-space | 3 | 0 | 0 |
+| will-my-stock-be-diluted | 4 | 0 | 0 |
+| most-diluted-stocks-2026 | 4 | 0 | 0 |
+| stock-pages | 0 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
 | state-audits | 3 | 0 | 0 |
@@ -27,13 +29,15 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | google | 0 |
 | bing | 0 |
 | substack | 0 |
-| huggingface | 1 |
+| huggingface | 2 |
 | github | 0 |
 | producthunt | 0 |
 | tiktok | 0 |
 | other | 0 |
-| unknown | 30 |
+| unknown | 36 |
 
 Games finished on who-got-more: 0
 
 Tickers checked on will-my-stock-be-diluted: 0
+
+Tickers checked on most-diluted-stocks-2026: 0
