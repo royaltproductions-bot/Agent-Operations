@@ -12,6 +12,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | biotech | 3 | 0 | 0 |
 | does-my-401k-need-an-audit | 3 | 0 | 0 |
 | who-got-more | 0 | 0 | 0 |
+| game-space | 1 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
 | state-audits | 3 | 0 | 0 |
@@ -25,7 +26,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | google | 0 |
 | bing | 0 |
 | substack | 0 |
-| huggingface | 0 |
+| huggingface | 1 |
 | github | 0 |
 | producthunt | 0 |
 | tiktok | 0 |
