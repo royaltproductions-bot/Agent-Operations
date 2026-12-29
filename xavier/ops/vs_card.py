@@ -8,13 +8,13 @@ F='/usr/share/fonts/opentype/inter/'
 def f(w,s): return ImageFont.truetype(F+f'Inter-{w}.otf',s)
 def fd(w,s): return ImageFont.truetype(F+f'InterDisplay-{w}.otf',s)
 CARD=dict(
- title='$5 billion each. Who built it better?', sub='MrBeast sells chocolate and videos. Kim Kardashian sells shapewear.',
- left=('MrBeast','Beast Industries founder'), right=('Kim Kardashian','Skims co-founder'), names=('Beast Industries','Skims'),
+ title='Same idea. $25 billion apart.', sub='People trade on what happens next at both: elections, sports, the weather',
+ left=('Tarek Mansour','Kalshi co-founder'), right=('Shayne Coplan','Polymarket founder'), names=('Kalshi','Polymarket'),
  # (label, left value, right value, winner 0/1/None)
- rows=[('Value','$5.3B','$5B',0),('2025 sales forecast','$900M','$1B+',1),
-       ('Makes a profit','Due 2026*','Since 2023',1),('Started','2012','2019',None)],
- foot=["*What its CEO expects. 2012 is the first video channel. Beast value: MrBeast in court, Dec 2026. Skims value: Nov 2025.",
-       'Sources: PiQ, TIME, Bloomberg, Fortune, Fox Business. Photos: Fidias (2022), Ashley Graham (2018), CC BY 3.0, cropped'])
+ rows=[('Value','$40B','$15B*',0),('Traded in November','$125B','$22B',0),
+       ('New money','$1B, October','Seeking $1B',None),('Started','2018','2020',None)],
+ foot=['*April 2026. In December it was reported to be seeking $1B at a $21B value; not closed. Kalshi value: October 2026.',
+       'Sources: FinanceFeeds, CNBC. Photos: Web Summit (2021), CC BY 2.0; Asalover2004 (2026), CC BY-SA 4.0, cropped'])
 W,H=1200,1500
 INK=(12,14,32);DIM=(98,104,128);GR=(214,243,224);GD=(8,92,52)
 im=Image.new('RGB',(W,H),(255,255,255));d=ImageDraw.Draw(im)

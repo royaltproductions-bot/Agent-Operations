@@ -4,9 +4,9 @@
 
 **Money moves on paper first.** A company that is about to take in new money is about to spend it: on software, agencies, hires and vendors. This forecast points you at the US companies most likely to get fresh money in the next 90 days, so you can be first in line instead of the hundredth email after the press release.
 
-**Every other funding tool tells you which companies already got funded. This one forecasts which companies will get funding next.**
+**Funding lists tell you which companies already got funded. This one forecasts which companies will get funding next.**
 
-As far as we can find, this is the only funding *forecast* on the Apify Store. Funding lists (Crunchbase scrapers, SEC Form D scrapers, "recently funded" lists) all look backward: by the time a raise is public, every vendor, recruiter and investor is already in the founder's inbox. This forecast gives you the companies **before** their next round is filed.
+As far as we can find, this is the only funding *forecast* on the Apify Store. The lists there (Crunchbase scrapers, SEC Form D scrapers, "recently funded" lists) look backward: by the time new funding is public, every vendor, recruiter and investor is already in the founder's inbox. This forecast gives you the companies **before** their next round is filed.
 
 ## What you get
 A ranked list of US-registered companies most likely to file a new SEC Form D (a new private funding round) **in the next 90 days**, updated weekly. For each pick:
@@ -27,8 +27,11 @@ The model learns from 10 years of SEC EDGAR Form D history (2016 onward). We tes
 
 Forecasts are probabilities, not guarantees. Most picks still won't file in any given 90 days; the point is that your list is 10 times richer in companies about to get funding than any list built from past raises.
 
+## Find companies near you, or in your industry
+Put a state in `states` (say `TX`) or an industry in `industries` (say `Biotechnology`) and press Start. You get only the matches from this week's 200, best first, at $0.20 each. Ask for five and you pay for five: $1. The full 200 cost about $40.
+
 ## Who uses this
-- **B2B sales and agencies:** reach companies while they are raising and about to spend.
+- **B2B sales and agencies:** reach companies just before new money arrives and gets spent.
 - **Investors and angels:** spot companies coming back to market before the round is announced.
 - **Recruiters:** fresh money means hiring; get there before the job posts.
 - **Bankers, lawyers, accountants:** offer services to companies about to take in fresh capital.
@@ -39,6 +42,17 @@ Forecasts are probabilities, not guarantees. Most picks still won't file in any 
 - `industries`: e.g. `Biotechnology`, `Technology`, `Health Care`, `Energy`
 - `states`: e.g. `CA`, `NY`, `TX`
 - `minProbability`: e.g. `0.2` for only the strongest signals
+
+## Common questions
+**Can you really predict which startups will get funding next?** Not with certainty, for any single company. But companies that file for funding often tend to do it again, on a rhythm. In tests on data the model had never seen, 16% to 40% of the top 50 filed within 90 days, against about 2% of companies picked at random.
+
+**How is this different from Crunchbase's funding predictions?** Crunchbase predicts rounds too, as part of a paid subscription, with timing windows that start at "within 6 months". This forecast looks 90 days ahead, uses only filings companies make with the SEC, and has no subscription: you pay per company, and each one links to the filings behind it so you can check it yourself.
+
+**What is a Form D?** The notice a US company files with the SEC when it sells shares privately, normally within 15 days of the first sale. It is often the first public trace of new funding, sometimes long before a press release.
+
+**Does it cover companies that never filed one?** No. A company needs at least one past filing to be ranked. First-time fundraisers, and companies that never file, won't appear.
+
+**How do I call it from my own code or CRM?** Use Apify's API, a schedule, or the MCP server. Results come back as JSON, CSV or Excel. The forecast changes once a week, so a weekly run is enough.
 
 ## Data and method
 Public SEC EDGAR data only. No personal data is scraped. Signals: count of past funding rounds, time since the last one, the company's own funding cadence, and recent amendments. Industry and location come from each company's latest Form D. The forecast is rebuilt every week.
