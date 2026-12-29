@@ -6,20 +6,20 @@
 
 **[Check your own stock free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/will-my-stock-be-diluted.html?from=github)**, or get all 200 companies for a one-time $29 on the same page. Prefer to pay by the pick? [Use it on Apify](https://apify.com/ari_profx/stock-dilution-forecast), $0.15 a company.
 
-## Free top 10 (forecast of 2026-12-21, window to 2027-03-21)
+## Free top 10 (forecast of 2026-12-28, window to 2027-03-28)
 
 | # | Company | Ticker | Why |
 | --- | --- | --- | --- |
-| 1 | Matternet, Inc. | MTTN | 8 share-sale prospectuses in 2 years, last 0.3 months ago |
-| 2 | Amass Brands | AMSS | 7 in 2 years, last 1.8 months ago |
-| 3 | Virtuix Holdings Inc. | VTIX | 6 in 2 years, last 5.0 months ago |
-| 4 | AEye, Inc. | LIDR | 8 in 2 years, active S-3 shelf |
-| 5 | New Horizon Aircraft Ltd. | HOVR | 7 in 2 years, active S-3 shelf |
-| 6 | ESS Tech, Inc. | GWHTQ | 6 in 2 years, active S-3 shelf |
-| 7 | VolitionRx Ltd | VNRX | 8 in 2 years, active S-3 shelf |
-| 8 | Empire Petroleum Corp | EP | 7 in 2 years, active S-3 shelf |
-| 9 | Lucid Diagnostics Inc. | LUCD | 8 in 2 years, active S-3 shelf |
-| 10 | CDT Equity Inc. | CDT | 6 in 2 years, active S-3 shelf |
+| 1 | Matternet, Inc. | MTTN | 8 share-sale filings in 2 years, most recently in the last month. |
+| 2 | Amass Brands | AMSS | 7 share-sale filings in 2 years, most recently 2 months ago. |
+| 3 | Virtuix Holdings Inc. | VTIX | 6 share-sale filings in 2 years, most recently 5 months ago. |
+| 4 | AEye, Inc. | LIDR | 8 share-sale filings in 2 years, most recently 3 months ago. Has SEC paperwork in place to sell more. |
+| 5 | ESS Tech, Inc. | GWHTQ | 6 share-sale filings in 2 years, most recently 4 months ago. Has SEC paperwork in place to sell more. |
+| 6 | Volitionrx Ltd | VNRX | 8 share-sale filings in 2 years, most recently 7 months ago. Has SEC paperwork in place to sell more. |
+| 7 | Empire Petroleum Corp | EP | 7 share-sale filings in 2 years, most recently 8 months ago. Has SEC paperwork in place to sell more. |
+| 8 | Lucid Diagnostics Inc. | LUCD | 8 share-sale filings in 2 years, most recently 8 months ago. Has SEC paperwork in place to sell more. |
+| 9 | CDT Equity Inc. | CDT | 6 share-sale filings in 2 years, most recently 9 months ago. Has SEC paperwork in place to sell more. |
+| 10 | Intelligent Bio Solutions Inc. | INBS | 6 share-sale filings in 2 years, most recently 9 months ago. Has SEC paperwork in place to sell more. |
 
 Forecasts, not guarantees, and not advice to buy or sell. Every pick is scored in public when its window closes.
 
@@ -42,3 +42,4 @@ Small-cap traders and short sellers watching for dilution, retail holders who wa
 | Forecast date | Window closes | Picks | Diluted in window | Hit rate |
 | --- | --- | --- | --- | --- |
 | 2026-12-21 | 2027-03-21 | 200 | pending | pending |
+| 2026-12-28 | 2027-03-28 | 200 | pending | pending |
