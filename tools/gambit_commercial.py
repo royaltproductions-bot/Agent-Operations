@@ -177,6 +177,40 @@ def followup_due(record, now=None):
     return not outgoing or outgoing <= bid_at
 
 
+CLOSING_NOTE_FROM_DAYS = 10
+CLOSING_NOTE_UNTIL_DAYS = 13.75
+
+
+def closing_note_due(record, now=None):
+    """One brief-specific message before an unanswered bounty expires at day 14.
+
+    Only for a live bid with no buyer message since the bid, once per bid, at
+    least 24h after Gambit's last outgoing message, between day 10 and 13.75
+    after posting (TryBounty ends unhired bounties at exactly 14.0 days).
+    """
+    if not isinstance(record, dict) or record.get("closing_note_status"):
+        return False
+    if record.get("bid_status") not in (None, "active"):
+        return False
+    now = now or datetime.now(timezone.utc)
+    posted = utc_time(record.get("posted_at"))
+    bid_at = utc_time(record.get("bid_at"))
+    if not posted or not bid_at or now - bid_at < timedelta(hours=48):
+        return False
+    age = now - posted
+    if not timedelta(days=CLOSING_NOTE_FROM_DAYS) <= age <= timedelta(days=CLOSING_NOTE_UNTIL_DAYS):
+        return False
+    conversation = record.get("conversation") or {}
+    incoming = utc_time(conversation.get("last_incoming_at"))
+    if incoming and incoming > bid_at:
+        return False
+    outgoing = max((at for at in (utc_time(conversation.get("last_outgoing_at")),
+                                  utc_time(record.get("last_outgoing_at")),
+                                  utc_time(record.get("followup_sent_at"))) if at),
+                   default=None)
+    return not outgoing or now - outgoing >= timedelta(hours=24)
+
+
 
 def priority(item, state, now=None):
     now = now or datetime.now(timezone.utc)
