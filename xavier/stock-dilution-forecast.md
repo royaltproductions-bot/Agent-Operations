@@ -6,14 +6,14 @@
 
 **[Check your own stock free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/will-my-stock-be-diluted.html?from=github)**, or get all 200 companies for a one-time $29 on the same page. Prefer to pay by the pick? [Use it on Apify](https://apify.com/ari_profx/stock-dilution-forecast), $0.15 a company.
 
-## Free top 10 (forecast of 2026-12-28, window to 2027-03-28)
+## Free top 10 (forecast of 2026-12-29, window to 2027-03-29)
 
 | # | Company | Ticker | Why |
 | --- | --- | --- | --- |
 | 1 | Matternet, Inc. | MTTN | 8 share-sale filings in 2 years, most recently in the last month. |
-| 2 | Amass Brands | AMSS | 7 share-sale filings in 2 years, most recently 2 months ago. |
-| 3 | Virtuix Holdings Inc. | VTIX | 6 share-sale filings in 2 years, most recently 5 months ago. |
-| 4 | AEye, Inc. | LIDR | 8 share-sale filings in 2 years, most recently 3 months ago. Has SEC paperwork in place to sell more. |
+| 2 | Virtuix Holdings Inc. | VTIX | 6 share-sale filings in 2 years, most recently 5 months ago. |
+| 3 | Greenland Mines Ltd | GRML | 7 share-sale filings in 2 years, most recently 3 months ago. Has SEC paperwork in place to sell more. |
+| 4 | AEye, Inc. | LIDR | 8 share-sale filings in 2 years, most recently 4 months ago. Has SEC paperwork in place to sell more. |
 | 5 | ESS Tech, Inc. | GWHTQ | 6 share-sale filings in 2 years, most recently 4 months ago. Has SEC paperwork in place to sell more. The Q at the end of its ticker usually means bankruptcy. |
 | 6 | VolitionRx Ltd | VNRX | 8 share-sale filings in 2 years, most recently 7 months ago. Has SEC paperwork in place to sell more. |
 | 7 | Empire Petroleum Corp | EP | 7 share-sale filings in 2 years, most recently 8 months ago. Has SEC paperwork in place to sell more. |
@@ -43,3 +43,4 @@ Small-cap traders and short sellers watching for dilution, retail holders who wa
 | --- | --- | --- | --- | --- |
 | 2026-12-21 | 2027-03-21 | 200 | pending | pending |
 | 2026-12-28 | 2027-03-28 | 200 | pending | pending |
+| 2026-12-29 | 2027-03-29 | 200 | pending | pending |
