@@ -11730,15 +11730,23 @@
       "budget_cents": 850,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-29T11:37:31.033000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-28T11:40:48.396323+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798544251033",
+          "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-29T11:57:20.081664+00:00",
+      "conversation_message_ids": [
+        "qd7dzd7ac0ffvh4n0y4ath13f58n05z3"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-28T11:25:36.246074+00:00",
       "followup_message_id": "qd7dzd7ac0ffvh4n0y4ath13f58n05z3",
@@ -17347,7 +17355,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODU0NDI0MDk5MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODU0NTQzOTc2NX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17400,8 +17408,8 @@
           8000
         ]
       },
-      "samples": 28373,
-      "updated_at": "2026-12-29T11:37:30.863294+00:00"
+      "samples": 28402,
+      "updated_at": "2026-12-29T11:57:29.610873+00:00"
     },
     "open_list": {
       "keys": [
@@ -17424,16 +17432,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 40723,
-      "updated_at": "2026-12-29T11:37:20.585690+00:00"
+      "samples": 40757,
+      "updated_at": "2026-12-29T11:57:19.371727+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T11:37:30.514294+00:00",
-  "last_check": "2026-12-29T11:37:31.201138+00:00",
+  "last_bid_reconciliation": "2026-12-29T11:57:29.630776+00:00",
+  "last_check": "2026-12-29T11:57:29.649764+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T11:57:15.556082+00:00",
+    "last_checked_at": "2026-12-29T11:57:19.371730+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-29T01:38:19.256000+00:00"
+    "newest_created_at": "2026-12-29T01:38:19.256000+00:00",
+    "newest_posted_at": "2026-12-29T01:38:19.256000+00:00"
   },
   "market_observation_history": [
     {
