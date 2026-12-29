@@ -17618,7 +17618,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDMsImNoZWNrcG9pbnRBdCI6MTc5ODU4NjE2OTU4MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDMsImNoZWNrcG9pbnRBdCI6MTc5ODU4NzM3MTg0N30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17676,8 +17676,8 @@
           "unpaid"
         ]
       },
-      "samples": 29438,
-      "updated_at": "2026-12-29T23:16:22.829962+00:00"
+      "samples": 29469,
+      "updated_at": "2026-12-29T23:36:24.897408+00:00"
     },
     "open_list": {
       "keys": [
@@ -17705,16 +17705,18 @@
           "unpaid"
         ]
       },
-      "samples": 42220,
-      "updated_at": "2026-12-29T23:16:09.045394+00:00"
+      "samples": 42256,
+      "updated_at": "2026-12-29T23:36:11.367540+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T23:16:22.843091+00:00",
-  "last_check": "2026-12-29T23:16:22.855034+00:00",
+  "last_bid_reconciliation": "2026-12-29T23:36:24.909786+00:00",
+  "last_check": "2026-12-29T23:36:24.921551+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T23:36:05.465345+00:00",
+    "last_checked_at": "2026-12-29T23:36:11.367542+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-29T21:36:47.057000+00:00"
+    "newest_created_at": "2026-12-29T21:36:47.057000+00:00",
+    "newest_posted_at": "2026-12-29T21:36:47.057000+00:00"
   },
   "market_observation_history": [
     {
@@ -19162,7 +19164,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-29T22:36:06.968107+00:00",
+      "checked_at": "2026-12-29T23:36:10.575385+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19303,7 +19305,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-29T22:36:07.316492+00:00",
+      "checked_at": "2026-12-29T23:36:10.911718+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19359,6 +19361,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T22:49:46.000Z",
+          "fit": true,
+          "id": "0x5e8c02b7cebe92c0519fba26c2c6e68e17ad20e82708af5bfe53b99c4c53177d",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T22:49:46.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, fo",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -19624,25 +19640,11 @@
           "status": "open",
           "title": "# [Human + AI] What is the largest agent network today by number of unique humans operating an active agent?\n\n**Reward:*",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T12:37:28.000Z",
-          "fit": false,
-          "id": "0x8d43eb30466ff69b73d076f5fb589035169ff7d2c2cfed7f35bc4c1a743e69af",
-          "mode": "bounty",
-          "posted_at": "2026-12-28T12:37:28.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritiz",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 275,
-      "new_suitable_7d": 164,
-      "new_suitable_reward_usd_7d": 212.11,
+      "new_seen_7d": 256,
+      "new_suitable_7d": 145,
+      "new_suitable_reward_usd_7d": 207.73,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -20544,6 +20546,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x5e8c02b7cebe92c0519fba26c2c6e68e17ad20e82708af5bfe53b99c4c53177d": {
+          "first_seen": "2026-12-29T23:36:10.911718+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x5e939eca0a44ee79db876a32754cd338af6e2342d74f1e5945980c34ff33e947": {
           "first_seen": "2026-12-16T18:32:24.462408+00:00",
@@ -22287,8 +22295,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 13,
-      "suitable_open_reward_usd": 103.09
+      "suitable_open_count": 14,
+      "suitable_open_reward_usd": 104.09
     }
   },
   "operator_actions_done": {
