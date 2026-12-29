@@ -26,17 +26,33 @@ Learned from SEC EDGAR filings since 2018 and tested on 2024 and 2025 data the m
 
 Forecasts are probabilities, not guarantees.
 
+## Check one stock before you buy
+Put its symbol in `tickers` and press Start. If the stock is on this week's list of the 200 most likely to sell new shares, you get its probability and the filings behind it for $0.15. If it isn't on the list, you get no result and pay no pick fee. The full ranked list of 200 costs about $30.
+
 ## Who uses this
 - **Traders:** check a ticker for dilution risk before you buy, or build a watchlist of likely offerings.
 - **Short sellers and borrow desks:** spot likely supply before it hits.
 - **Small-cap investors and analysts:** add a dilution flag to your screens.
-- **AI agents:** call it through Apify's API or MCP server, e.g. "what's the dilution risk for AEYE?"
+- **AI agents:** call it through Apify's API or MCP server, e.g. "which small caps are most likely to dilute this quarter?"
 
 ## Input
 - `tickers`: check specific stocks (e.g. `JAGX`, `AEYE`), or leave empty for the ranked list
 - `maxResults`: picks to return, highest risk first (default 50, max 200)
 - `industries`: e.g. `Pharmaceutical`, `Software`
 - `minProbability`: e.g. `0.25` for only the strongest signals
+
+## Common questions
+**What is stock dilution?** The company creates and sells new shares, so each share you already own is a smaller piece of it. If a company doubles its share count, your 1% becomes 0.5%.
+
+**What is a 424B5?** The document a company files with the SEC when it sells new shares under paperwork it already has in place. It often lands the same day as the sale, which is why a list of past 424B5 filings is usually too late to help.
+
+**What is an at-the-market offering (ATM)?** The company sells new shares bit by bit at the going market price, sometimes for months.
+
+**What is a shelf registration (S-3)?** Paperwork that lets a company sell shares later without starting over. An active one means it can move fast.
+
+**How is this different from a dilution tracker?** Trackers and offering alerts report share sales that were already filed. This ranks which companies are likely to file the next one.
+
+**Does a high probability mean the stock will fall?** No. It is the chance of a new share-sale filing within 90 days, based on companies with the same filing pattern. It says nothing certain about the price.
 
 ## Data and method
 Public SEC EDGAR filings only: offering prospectuses, shelf registrations, and periodic reports. The list is rebuilt every week.
