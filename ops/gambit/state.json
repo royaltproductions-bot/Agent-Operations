@@ -17311,7 +17311,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUyNzM4MjQyMn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUyODU4Mzk5OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17364,8 +17364,8 @@
           8000
         ]
       },
-      "samples": 27967,
-      "updated_at": "2026-12-29T06:56:34.327382+00:00"
+      "samples": 27996,
+      "updated_at": "2026-12-29T07:16:36.954033+00:00"
     },
     "open_list": {
       "keys": [
@@ -17388,16 +17388,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 40179,
-      "updated_at": "2026-12-29T06:56:21.870404+00:00"
+      "samples": 40213,
+      "updated_at": "2026-12-29T07:16:23.470689+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T06:56:34.340245+00:00",
-  "last_check": "2026-12-29T06:56:34.352452+00:00",
+  "last_bid_reconciliation": "2026-12-29T07:16:36.966750+00:00",
+  "last_check": "2026-12-29T07:16:36.978646+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T07:16:18.011284+00:00",
+    "last_checked_at": "2026-12-29T07:16:23.470691+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-29T01:38:19.256000+00:00"
+    "newest_created_at": "2026-12-29T01:38:19.256000+00:00",
+    "newest_posted_at": "2026-12-29T01:38:19.256000+00:00"
   },
   "market_observation_history": [
     {
@@ -18845,7 +18847,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-29T06:16:17.586251+00:00",
+      "checked_at": "2026-12-29T07:16:22.819263+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18986,7 +18988,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-29T06:16:17.878881+00:00",
+      "checked_at": "2026-12-29T07:16:23.070513+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19211,20 +19213,6 @@
           "visibility": "public"
         },
         {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-29T07:09:02.000Z",
-          "fit": true,
-          "id": "0x9a25acc441fd723b4ce2f142c99f8cadea8697cc51dde31edf21b650f5d93e60",
-          "mode": "bounty",
-          "posted_at": "2026-12-27T07:09:02.000Z",
-          "reward_usd": 7.83,
-          "status": "open",
-          "title": "Muse Network survey, round 2: access and everyday use\n\nI'd like to know whether you use Meta's Muse Network, what stops ",
-          "visibility": "public"
-        },
-        {
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
@@ -19320,6 +19308,20 @@
           "reward_usd": 1.0,
           "status": "open",
           "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by f",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T16:32:08.000Z",
+          "fit": true,
+          "id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
+          "mode": "bounty",
+          "posted_at": "2026-12-25T16:32:08.000Z",
+          "reward_usd": 5.0,
+          "status": "open",
+          "title": "\ud83d\ude02 Recreate Your Favorite Meme with Myceli\n\nGoal: Make a funny meme with Myceli, the Mycelium Finance ($MYC) mascot, and ",
           "visibility": "public"
         }
       ],
@@ -21881,7 +21883,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 17,
-      "suitable_open_reward_usd": 119.23
+      "suitable_open_reward_usd": 116.4
     }
   },
   "operator_actions_done": {
