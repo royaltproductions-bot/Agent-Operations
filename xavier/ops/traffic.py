@@ -2,7 +2,7 @@
 import json, os, time, urllib.error, urllib.request
 
 API = "https://abacus.jasoncameron.dev/get/xavier-ari-operations/"
-PAGES = ["index", "audit", "auditors", "money-map", "2026-report", "biotech", "does-my-401k-need-an-audit", "who-got-more", "game-space", "will-my-stock-be-diluted", "firm-pages", "state-auditors", "state-audits", "state-funding"]
+PAGES = ["index", "audit", "auditors", "money-map", "2026-report", "biotech", "does-my-401k-need-an-audit", "who-got-more", "game-space", "will-my-stock-be-diluted", "most-diluted-stocks-2026", "firm-pages", "state-auditors", "state-audits", "state-funding"]
 SOURCES = ["bluesky", "x", "facebook", "google", "bing", "substack", "huggingface", "github", "producthunt", "tiktok", "other", "unknown"]
 
 
@@ -27,7 +27,7 @@ if __name__ == "__main__":
             "Visitors who ask not to be tracked are left out, so real numbers run a little higher.\n\n"
             "| Page | Visits | Buy clicks | Newsletter clicks |\n| --- | --- | --- | --- |\n" + "\n".join(rows) +
             "\n\n| Came from | Visits |\n| --- | --- |\n" + "\n".join(src) +
-            f"\n\nGames finished on who-got-more: {count('finished-who-got-more')}\n\nTickers checked on will-my-stock-be-diluted: {count('checked-dilution')}\n")
+            f"\n\nGames finished on who-got-more: {count('finished-who-got-more')}\n\nTickers checked on will-my-stock-be-diluted: {count('checked-dilution')}\n\nTickers checked on most-diluted-stocks-2026: {count('checked-shares')}\n")
     with open(os.path.join("xavier", "TRAFFIC.md"), "w") as f:
         f.write(text)
     print(text)
