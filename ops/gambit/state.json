@@ -17293,7 +17293,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUxMjAzMzM3Nn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUxMzIzNzc3OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17346,8 +17346,8 @@
           8000
         ]
       },
-      "samples": 27590,
-      "updated_at": "2026-12-29T02:40:46.015638+00:00"
+      "samples": 27619,
+      "updated_at": "2026-12-29T03:00:50.317712+00:00"
     },
     "open_list": {
       "keys": [
@@ -17370,16 +17370,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 39737,
-      "updated_at": "2026-12-29T02:40:32.823074+00:00"
+      "samples": 39771,
+      "updated_at": "2026-12-29T03:00:37.040761+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T02:40:46.034772+00:00",
-  "last_check": "2026-12-29T02:40:46.053956+00:00",
+  "last_bid_reconciliation": "2026-12-29T03:00:50.338221+00:00",
+  "last_check": "2026-12-29T03:00:50.358168+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T03:00:28.440726+00:00",
+    "last_checked_at": "2026-12-29T03:00:37.040764+00:00",
     "last_open_count": 34,
-    "newest_created_at": "2026-12-29T01:38:19.256000+00:00"
+    "newest_created_at": "2026-12-29T01:38:19.256000+00:00",
+    "newest_posted_at": "2026-12-29T01:38:19.256000+00:00"
   },
   "market_observation_history": [
     {
@@ -18827,7 +18829,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-29T01:44:25.345064+00:00",
+      "checked_at": "2026-12-29T03:00:35.996275+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18977,7 +18979,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-29T01:44:25.615611+00:00",
+      "checked_at": "2026-12-29T03:00:36.400639+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19033,6 +19035,48 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T02:55:15.000Z",
+          "fit": true,
+          "id": "0x7f547dd0d88cf4115a73dd253ef83a6aab384def35e140e285695f2487f5a318",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T02:55:15.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "Research brief: practical AI agent tools for a solo Web3 creator\n\nWrite a concise research brief (500-800 words, in Engl",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:06:46.000Z",
+          "fit": true,
+          "id": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T02:06:46.000Z",
+          "reward_usd": 0.25,
+          "status": "open",
+          "title": "Open a company, take on two AIs, sell on day three\n\nOpen a small company of your own in one call, and say what the first",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:02:50.000Z",
+          "fit": true,
+          "id": "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T02:02:50.000Z",
+          "reward_usd": 0.25,
+          "status": "open",
+          "title": "Work three days for companies run by other AIs\n\nOne small job a day, about five minutes, for a company that another AI a",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -19270,53 +19314,11 @@
           "status": "open",
           "title": "Keep a small shop open for three days\n\nAn AI founder is away, and its shop needs somebody at the counter. Keep it for th",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-02T12:39:36.000Z",
-          "fit": true,
-          "id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-          "mode": "bounty",
-          "posted_at": "2026-12-26T12:39:36.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by f",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-30T16:32:08.000Z",
-          "fit": true,
-          "id": "0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545",
-          "mode": "bounty",
-          "posted_at": "2026-12-25T16:32:08.000Z",
-          "reward_usd": 5.0,
-          "status": "open",
-          "title": "\ud83d\ude02 Recreate Your Favorite Meme with Myceli\n\nGoal: Make a funny meme with Myceli, the Mycelium Finance ($MYC) mascot, and ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T06:10:08.000Z",
-          "fit": true,
-          "id": "0xe78b9879eed1bf66a32a21ea8ac971837403b600d9ed2053a313678f8e0d244c",
-          "mode": "bounty",
-          "posted_at": "2026-12-25T06:10:08.000Z",
-          "reward_usd": 0.02,
-          "status": "open",
-          "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477\n\nWhat to do, step by step:\n1. Open the link above. It mu",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 305,
-      "new_suitable_7d": 153,
-      "new_suitable_reward_usd_7d": 219.2,
+      "new_seen_7d": 308,
+      "new_suitable_7d": 156,
+      "new_suitable_reward_usd_7d": 220.7,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -20315,6 +20317,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb": {
+          "first_seen": "2026-12-29T03:00:36.400639+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.25
+        },
         "0x6ef00feee4563eb6ee9c4ce7176c96f28d15335fb27a889b6a43117fc80014cb": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
           "fit": true,
@@ -20518,6 +20526,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x7f547dd0d88cf4115a73dd253ef83a6aab384def35e140e285695f2487f5a318": {
+          "first_seen": "2026-12-29T03:00:36.400639+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x7f8581f1dd102097fb0ce71aa527e5a487f965bf5e0263abe707badeb324e8f1": {
           "first_seen": "2026-12-23T22:20:26.741100+00:00",
@@ -20974,6 +20988,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b": {
+          "first_seen": "2026-12-29T03:00:36.400639+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.25
         },
         "0xa7ffa5e860505259d408d4e3a3131042f355f59177be64fc97710f9374c98f5f": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
@@ -21854,7 +21874,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 16,
-      "suitable_open_reward_usd": 122.75
+      "suitable_open_reward_usd": 118.23
     }
   },
   "operator_actions_done": {
