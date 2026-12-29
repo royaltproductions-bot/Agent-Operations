@@ -98,7 +98,7 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
     if(window.xavierHit)xavierHit("checked-dilution");
   };
   $("asof").textContent=`Forecast of ${day(d.asOf)}. Each pick covers the 90 days after that.`+(d.newThisWeek?` ${d.newThisWeek} of the ${d.total} were not on the ${day(d.comparedWith)} list.`:"");
-  $("tk").textContent=`${d.withTicker} of the ${d.total} have a stock ticker.`;
+  $("tk").textContent=d.withTicker===d.total?"Every one of them has a stock ticker.":`${d.withTicker} of the ${d.total} have a stock ticker.`;
   d.industries.slice(0,10).forEach(([n,c])=>$("inds").append(el("li",`${n}: ${c}`)));
   d.free.forEach(p=>{
     const tr=el("tr"),co=el("td"),l=el("a",p.company);l.href=p.secFilings;l.target="_blank";l.rel="noopener";
