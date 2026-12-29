@@ -15,6 +15,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | game-space | 3 | 0 | 0 |
 | will-my-stock-be-diluted | 4 | 0 | 0 |
 | most-diluted-stocks-2026 | 4 | 0 | 0 |
+| gamestop-dilution-calculator | 0 | 0 | 0 |
 | stock-pages | 5 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
@@ -41,3 +42,5 @@ Games finished on who-got-more: 0
 Tickers checked on will-my-stock-be-diluted: 0
 
 Tickers checked on most-diluted-stocks-2026: 0
+
+GameStop calculator used: 0
