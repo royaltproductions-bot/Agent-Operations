@@ -8,6 +8,8 @@ import base64, hashlib, html, json, os, re, sys, time, urllib.error, urllib.requ
 sys.path.insert(0, os.path.dirname(__file__))
 
 UA = {"User-Agent": "Xavier Data Labs " + os.environ.get("SEC_CONTACT_EMAIL", "")}
+# Reports that contradict themselves on the share count, found by reading each top-50 filing on 29 Dec 2026.
+DROP = {1106644, 1868419}  # China Pharma, Cycurion
 PAGE = "xavier/site/most-diluted-stocks-2026.html"
 OUT = "xavier/site/share-counts-2026.json"
 START, END = "CY2025Q4I", "CY2026Q3I"
@@ -51,6 +53,7 @@ def main():
         why[k] = why.get(k, 0) + 1
     for cik, e in b.items():
         s = a.get(cik)
+        if cik in DROP: skip("report contradicts itself"); continue
         if not s or cik not in tick: skip("no start or ticker"); continue
         if s["accn"] != e["accn"]: skip("different reports"); continue
         if s["val"] <= 1000 or e["val"] <= 1000: skip("tiny"); continue
@@ -69,7 +72,9 @@ def main():
     have, year = {r["cik"] for r in rows}, []
     for cik, w1 in wb.items():
         w0, c = wa.get(cik), cover.get(cik)
-        if cik in have or cik not in tick or not w0 or w0["accn"] != w1["accn"] or min(w0["val"], w1["val"]) <= 1000:
+        if cik in DROP or cik in have or cik not in tick or not w0 or w0["accn"] != w1["accn"] or min(w0["val"], w1["val"]) <= 1000:
+            continue
+        if w1["val"] / w0["val"] > 5:  # a jump this big needs the second check that only the main list has
             continue
         if c and not 0.5 <= c["val"] / w1["val"] <= 3 or not c and not 0.4 <= w1["val"] / w0["val"] <= 4:
             continue
@@ -82,7 +87,7 @@ def tidy(name):
     if name.isupper():
         name = re.sub(r"[A-Za-z][A-Za-z']*", lambda m: m[0].capitalize(), name)
         name = re.sub(r"\b(Llc|Plc|Nv|Sa|Ai|Usa|Us|Ii|Iii)\b", lambda m: m[0].upper(), name)
-    return name.replace("Volitionrx", "VolitionRx")
+    return name.replace("Volitionrx", "VolitionRx").replace("Amc ", "AMC ")
 
 
 def build(rows, year):

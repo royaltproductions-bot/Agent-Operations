@@ -42,11 +42,11 @@ form{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
 input{text-transform:uppercase}input::placeholder{text-transform:none;color:#8a7fa3}ul{padding-left:20px;color:var(--dim);columns:2;column-gap:32px}@media(max-width:600px){ul{columns:1}}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.x{color:var(--gold);font-weight:700}.left{color:#ff9a7a}td b{display:block}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:36px 0 0}.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--dim);font-size:15px;line-height:1.4}.stats b{display:block;font-size:38px;line-height:1.1;color:var(--gold);margin-bottom:6px}
-@media(max-width:600px){.stats{grid-template-columns:1fr}th,td{padding:10px 6px;font-size:14px}th{font-size:12px}td small{max-width:92px}}
+@media(max-width:600px){.stats{grid-template-columns:1fr}th,td{padding:10px 4px;font-size:13px}th{font-size:12px}td small{max-width:84px;font-size:12px}.left{display:none}}
 </style></head><body><div class="wrap">
 <header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
 <main>
-<h1>Your stock made more shares this year. How many?</h1>
+<h1>Did your stock make more shares this year?</h1>
 <p class="lead">Every new share makes yours a smaller slice of the company. We compared share counts at the start of 2026 and at the end of September, straight from each company's own SEC report.</p>
 <section class="box" aria-label="Check a ticker">
 <form id="f"><label>Stock ticker<input id="t" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="For example GME" required></label>
@@ -57,8 +57,8 @@ input{text-transform:uppercase}input::placeholder{text-transform:none;color:#8a7
 </section>
 <div class="stats"><div><b data-n="doubled">140</b>companies at least doubled their share count in nine months</div><div><b data-n="tenfold">28</b>have at least ten times as many shares as on January 1</div><div><b data-n="onForecast">14</b>of the 50 below are on this week's list of companies likely to file to sell more</div></div>
 <h2>The 50 biggest jumps of 2026</h2>
-<p>Out of <b data-n="compared">2,140</b> Nasdaq and NYSE companies we could compare. The last number is what's left of a 1% stake for someone who bought nothing more.</p>
-<div class="scroll"><table><thead><tr><th>#</th><th>Stock</th><th class="num">Shares, Dec 31</th><th class="num">Shares, Sep 30</th><th class="num">Now</th><th class="num">1% became</th><th class="why">Check it</th></tr></thead><tbody id="rows">
+<p>Out of <b data-n="compared">2,140</b> Nasdaq and NYSE companies we could compare. A 1% stake in a company at 100x is now a 0.01% stake, unless its owner bought more.</p>
+<div class="scroll"><table><thead><tr><th>#</th><th>Stock</th><th class="num">Shares, Dec 31</th><th class="num">Shares, Sep 30</th><th class="num">Now</th><th class="num left" style="color:var(--dim)">1% became</th><th class="why">Check it</th></tr></thead><tbody id="rows">
 <tr><td>1</td><td><b>CMCT</b><small>Creative Media &amp; Community Trust Corp</small></td><td class="num">26,997</td><td class="num">3,263,803</td><td class="num x">121x</td><td class="num left">0.0083%</td><td class="why"><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/908311/000090831126000113/">SEC filing</a></td></tr>
 <tr><td>2</td><td><b>JTAI</b><small>Jet.AI Inc.</small></td><td class="num">31,413</td><td class="num">3,581,386</td><td class="num x">114x</td><td class="num left">0.0088%</td><td class="why"><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/1861622/000149315226052360/">SEC filing</a></td></tr>
 <tr><td>3</td><td><b>ELAB</b><small>PMGC Holdings Inc.</small></td><td class="num">8,070</td><td class="num">889,586</td><td class="num x">110x</td><td class="num left">0.0091%</td><td class="why"><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/1840563/000121390026119656/">SEC filing</a></td></tr>
@@ -134,7 +134,7 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
     const s=Object.hasOwn(d.stocks,t)&&d.stocks[t];
     if(window.xavierHit)xavierHit("checked-shares");
     if(!s){say(`We can't compare ${t||"that"}.`,"","It may be a fund, a foreign company, new to the market, or its report may not give both dates clearly.");return}
-    const [name,b,c,avg]=s,g=c/b-1,when=avg?`${n(b)} shares on average last summer, ${n(c)} this summer`:`${n(b)} shares at the start of 2026, ${n(c)} at the end of September`;
+    const [name,b,c,avg]=s,g=c/b-1,when=avg?`about ${n(b)} shares on average in the third quarter of 2025, ${n(c)} a year later`:`${n(b)} shares at the start of 2026, ${n(c)} at the end of September`;
     const p=Math.abs(g)*100,size=p<10?p.toFixed(1):n(Math.round(p));
     if(p<0.05)say(`${t}'s share count barely moved.`,"miss",`${name}: ${when}.`);
     else if(g<0)say(`${t} has ${size}% fewer shares.`,"miss",`${name}: ${when}. Your slice got bigger.`);
