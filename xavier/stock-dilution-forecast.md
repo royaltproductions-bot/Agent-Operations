@@ -14,8 +14,8 @@
 | 2 | Amass Brands | AMSS | 7 share-sale filings in 2 years, most recently 2 months ago. |
 | 3 | Virtuix Holdings Inc. | VTIX | 6 share-sale filings in 2 years, most recently 5 months ago. |
 | 4 | AEye, Inc. | LIDR | 8 share-sale filings in 2 years, most recently 3 months ago. Has SEC paperwork in place to sell more. |
-| 5 | ESS Tech, Inc. | GWHTQ | 6 share-sale filings in 2 years, most recently 4 months ago. Has SEC paperwork in place to sell more. |
-| 6 | Volitionrx Ltd | VNRX | 8 share-sale filings in 2 years, most recently 7 months ago. Has SEC paperwork in place to sell more. |
+| 5 | ESS Tech, Inc. | GWHTQ | 6 share-sale filings in 2 years, most recently 4 months ago. Has SEC paperwork in place to sell more. The Q at the end of its ticker usually means bankruptcy. |
+| 6 | VolitionRx Ltd | VNRX | 8 share-sale filings in 2 years, most recently 7 months ago. Has SEC paperwork in place to sell more. |
 | 7 | Empire Petroleum Corp | EP | 7 share-sale filings in 2 years, most recently 8 months ago. Has SEC paperwork in place to sell more. |
 | 8 | Lucid Diagnostics Inc. | LUCD | 8 share-sale filings in 2 years, most recently 8 months ago. Has SEC paperwork in place to sell more. |
 | 9 | CDT Equity Inc. | CDT | 6 share-sale filings in 2 years, most recently 9 months ago. Has SEC paperwork in place to sell more. |
