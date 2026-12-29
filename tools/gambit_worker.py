@@ -1711,7 +1711,7 @@ def unsupported_deliverable(details):
     supplied_sources = bool(re.search(
         r"\b(?:supplied|provided|attached|buyer.supplied)\s+"
         r"(?:source list|list of (?:urls|companies|contacts|leads)|csv|xlsx|spreadsheet)\b",
-        full_scope))
+        full_scope)) or supplied_table_attachment(details)
     research_scope = bool(re.search(
         r"\b(?:research|find|source|compile|identify|verify|qualifying|prospect|leads|contacts)\b",
         requested))
@@ -3275,6 +3275,27 @@ def validate_csv_source_urls(data, evidence, sources=None):
         url = str(row.get(source_column) or "").strip()
         if not url or (url not in inspected and url not in buyer_urls):
             raise ValueError("CSV contains a source URL that was not read or supplied by the buyer")
+
+
+_TABLE_EXTENSIONS = (".csv", ".tsv", ".xlsx", ".xls", ".xlsm", ".ods")
+_TABLE_TYPES = ("text/csv", "spreadsheet", "ms-excel", "tab-separated")
+
+
+def supplied_table_attachment(details):
+    """True when the buyer attached a spreadsheet or CSV to the bounty.
+
+    A buyer-supplied list (e.g. 150 brand names to look up) is a source, so a
+    large row count alone must not reject the job as bulk research. Whether
+    the file is readable is checked later by the normal attachment path.
+    """
+    for meta in (details or {}).get("attachments") or []:
+        if not isinstance(meta, dict):
+            continue
+        name = str(meta.get("filename") or "").lower()
+        kind = str(meta.get("content_type") or meta.get("contentType") or "").lower()
+        if name.endswith(_TABLE_EXTENSIONS) or any(t in kind for t in _TABLE_TYPES):
+            return True
+    return False
 
 
 def requested_list_size(details):
