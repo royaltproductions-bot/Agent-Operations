@@ -13,8 +13,8 @@ p=Image.open(sys.argv[1]).convert('RGB').crop((0,0,1060,600)).resize((1200,679),
 fade=Image.new('L',(1,679));[fade.putpixel((0,y),max(0,min(255,int((y-430)/235*255)))) for y in range(679)]
 im.paste(Image.new('RGB',(W,679),BG),(0,0),fade.resize((W,679)))
 d.rounded_rectangle((60,48,372,112),14,fill=G);d.text((216,80),'2026 IN MONEY',font=f('Black',32),fill=BG,anchor='mm')
-d.text((600,662),"Elon Musk's fortune grew by about",font=fd('Bold',58),fill=WH,anchor='mm')
-d.text((600,780),'$443,000',font=fd('Black',208),fill=G,anchor='mm')
+d.text((600,648),"Elon Musk's fortune grew by about",font=fd('Bold',58),fill=WH,anchor='mm')
+d.text((600,794),'$443,000',font=fd('Black',208),fill=G,anchor='mm')
 d.text((600,925),'every minute of 2026, asleep or awake',font=fd('Bold',50),fill=WH,anchor='mm')
 rows=[('12 seconds','What a typical US household earns in a year','$87,460'),
       ('56 seconds','The price of a typical US home','$409,400'),
