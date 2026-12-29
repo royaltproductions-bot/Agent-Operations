@@ -3421,6 +3421,20 @@
           "first_at": "2026-12-04T22:29:02.208167+00:00"
         }
       },
+      "mx7dedz9sknm8b805btwk6qj7h8n0sca": {
+        "bid_cold_start_cap_applied": {
+          "days": [
+            "2026-12-29"
+          ],
+          "first_at": "2026-12-29T01:39:46.232640+00:00"
+        },
+        "bid_sent": {
+          "days": [
+            "2026-12-29"
+          ],
+          "first_at": "2026-12-29T01:39:46.761836+00:00"
+        }
+      },
       "mx7dh8gghmxf286e92849x6dx98j4qy6": {
         "pass": {
           "days": [
@@ -4610,9 +4624,9 @@
       }
     },
     "model_budget": {
-      "call_count": 172,
+      "call_count": 173,
       "month": "2026-12",
-      "reserved_micro_usd": 5407714
+      "reserved_micro_usd": 5449378
     }
   },
   "bounties": {
@@ -6068,8 +6082,12 @@
       "version": 1
     },
     "mx7dedz9sknm8b805btwk6qj7h8n0sca": {
-      "action": "evaluation_pending",
-      "at": "2026-12-29T01:39:17.813951+00:00",
+      "action": "bid_active",
+      "at": "2026-12-29T01:39:46.761851+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx7dh8gghmxf286e92849x6dx98j4qy6": {
@@ -15545,16 +15563,25 @@
       "submitted_at": "2026-12-04T22:29:03.953959+00:00"
     },
     "mx7dedz9sknm8b805btwk6qj7h8n0sca": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 15000,
+      "bid_at": 1798508386522,
+      "bid_id": "p174fefd46ynkwjqcrh0xkky6n8n08xb",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-29T01:39:46.761578+00:00",
       "budget_cents": 120000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-29T01:39:17.813778+00:00",
       "observed_at": "2026-12-29T01:39:17.813778+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-29T01:38:19.256000+00:00",
+      "posted_budget_cents": 120000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrMw9i4yhMnCgh6wLwNGxZxqCJ9R8OQ3TU9V2RTIkHoGg0og5NwwlejruegghRJAgACDUMs39hFihAG2Uv7j-IjdujEZOQfE7e3FtVfqVVVLwoHjjV6HG7XAOj5m9Q8GYjseXwBJEnezyjHB9nQLeupLPfgV41cEZ-3Hwg9FpVwvXbXyJq7x-ZOLWWcbDdyGyTamOEdwkS3VEBhZ3Bi6pRbCzP-3igP_F2aKqs_ailXn2bGN2QYNF7Pm_E44hwQ-e3MzJ0QSUvBrxx0ZXotff1csgVOiDYLPEr6P3Zv34Q-qcoguADmdJ1EVLw7e2aKEC03d7bkKUoxQmvo8gidLAybFwkwOIqS7OXDRdbMtippL17rO-jz8XicohyscvVzqjQLUdef-MUpelmK7AEv76-8eF0Xr68AKctwovpJhKsM0lWOP_ophlsKlBnNOaLjwGdaiF90Vit-rPVoGtlIUXm7yL5aaVSQg1BTySWSDNXpRxPYDUcsgWlKT95Or1zQ-SkBmEHVaxViLBvbSGRs25g-tgVvlDvv5EHxCIhQU8q8-dKGA9M3n4qjy_Jt7rIoqIDGRzSiMIq6JQi-NGG2aV3GT1ID7EGNwNzIggFsR-thXtFXCXAhlU0jRYREQrktDLKz1H7BEvg4vZirAKlSFeUo6AfBk34YibpFm4bD85eQqZZqbqfDFkfFNQ7gwQhrvFOops-5j86UmG4Wgv1KWmBJcfPkMIatSlK8f-5qRZq3ElDmr3qlm8qik6dXP0qoGxix0M6Q_1597nCyTiPjzqFQW-Xpz6hT49lwXBjRdETt9s6_CAsCH-L6_Io7rk3HxhPNzoP0IclyxU61Uo63ACIvr4yic_Yb5J5JSXmDmR1bFfSAStqfiqJ3lbAl0yQ6cCXQI2HdgeqdLTfs2tMeIXde3g5x9gBqnsDBIUetdY59Xx7Hr4SgesV_k-FQvbKrMjHGqxnEsLdk2HSxzmw7fgJfMKYzXKONxv5FzFXNAZ9pAjKj62UU_GWHjAA5rK_HuByYCHbbOQBTYS40jWcO9ObkDd3NRuw8BfUsGC0MnTeefDht7WVvAdrcIOQ3TSyODD1L4WhXVX_fN8iDNEsT6-CkrZ50V3GqWvxv6nXxR01ACS_Zu4F17wGgRzL845G28wKIwRNlli6bLZm5nW10GCv-pXOq4j9La6QxzDCeT4fcUBqrUDRvNDDspoh5vsmHf6Eq7B_t3gmxd4wHiKhRXAw8BHvnpwwNwjX4yxh155U-tfAn8k=",
+      "proposal_sha256": "5e4c98e45bab477bad799afe3f38fd887ee004679298f661e741c720fe353603",
+      "proposal_text_redacted": "I will deliver one XLSX spreadsheet containing 1,000 unique businesses across the US, UK and continental Europe, including Italy and Greece. Each row will include all requested fields, a relevant publicly posted email, a proposed AI service and a concise pitch tied to the business\u2019s actual activities. I\u2019ll add source URLs so you can check contact details and pitch context, deduplicate by company and domain, and check every row for completeness. Target turnaround: within 30 days after hire. Assumption: no fixed industry or country quotas; relevant public company inboxes are acceptable. Do you have preferred industries or country allocations?\nPreliminary sample: Preliminary spreadsheet structure: Business name | Website | Country | Business type | Public contact email | Email source URL | Proposed AI service | Business-specific pitch angle | Business-context source URL.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 120000,
@@ -15562,7 +15589,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798508300897
-      }
+      },
+      "submitted_at": "2026-12-29T01:39:46.761553+00:00"
     },
     "mx7dh8gghmxf286e92849x6dx98j4qy6": {
       "bid_amount_cents": null,
@@ -15795,7 +15823,7 @@
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-28T01:38:06.820210+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-29T01:39:26.649616+00:00",
       "conversation_message_ids": [
         "qd7a8bsxgt4bqrs9arzsd92ar98mjrxb"
       ],
@@ -17148,7 +17176,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODUwNzQ2NDg4MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzksImNoZWNrcG9pbnRBdCI6MTc5ODUwODM2NjE4OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17201,8 +17229,8 @@
           8000
         ]
       },
-      "samples": 27473,
-      "updated_at": "2026-12-29T01:39:23.418256+00:00"
+      "samples": 27474,
+      "updated_at": "2026-12-29T01:39:26.911691+00:00"
     },
     "open_list": {
       "keys": [
@@ -17225,15 +17253,15 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 39431,
-      "updated_at": "2026-12-29T01:39:22.372933+00:00"
+      "samples": 39465,
+      "updated_at": "2026-12-29T01:39:25.639684+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-29T01:24:36.864142+00:00",
-  "last_check": "2026-12-29T01:24:36.876924+00:00",
+  "last_check": "2026-12-29T01:39:46.775275+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T01:39:19.322541+00:00",
-    "last_checked_at": "2026-12-29T01:39:22.372935+00:00",
+    "last_checked_at": "2026-12-29T01:39:25.639686+00:00",
     "last_open_count": 34,
     "newest_created_at": "2026-12-29T01:38:19.256000+00:00",
     "newest_posted_at": "2026-12-29T01:38:19.256000+00:00"
@@ -21718,18 +21746,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_sent",
-      "at": "2026-12-23T00:05:46.023557+00:00",
-      "bounty_id": "mx7ey0jpqvfycw6ts77g8kp9jn8knq02",
-      "rows": 2
-    },
-    {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-23T00:28:49.270394+00:00",
-      "bounty_id": "mx7fmjfk3kkr274gex3wf1patn8mn84m",
-      "reason": "proposal_excerpt_missing"
-    },
-    {
       "action": "proposal_written_preview_sent",
       "at": "2026-12-23T00:28:51.947579+00:00",
       "bounty_id": "mx7fmjfk3kkr274gex3wf1patn8mn84m"
@@ -22080,6 +22096,21 @@
       "at": "2026-12-28T18:27:25.460641+00:00",
       "bounty_id": "mx78nhdxr8kf1t4prxntpah19n8m2qqw",
       "platform_status": "canceled"
+    },
+    {
+      "action": "bid_cold_start_cap_applied",
+      "at": "2026-12-29T01:39:46.232663+00:00",
+      "bounty_id": "mx7dedz9sknm8b805btwk6qj7h8n0sca",
+      "payout_cents": 15000,
+      "previous_payout_cents": 96000,
+      "version": 1
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-29T01:39:46.761847+00:00",
+      "bounty_id": "mx7dedz9sknm8b805btwk6qj7h8n0sca",
+      "payout_cents": 15000,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
