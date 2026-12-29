@@ -1,0 +1,20 @@
+name: xavier-share-counts
+# Free page data: which US-listed companies grew their share count the most in 2026.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Build
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python xavier/ops/share_counts.py
+      - uses: actions/upload-artifact@v4
+        with: {name: raw, path: share_counts_raw.json}
