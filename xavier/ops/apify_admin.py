@@ -27,7 +27,7 @@ LISTINGS = {
         "categories": ["LEAD_GENERATION", "BUSINESS"],
         "title": "Follow the Money: Next Startups to Get Funding",
         "description": "Follow the money before it lands. The only funding FORECAST on Apify: US companies most likely to get new funding in the next 90 days, from 10 years of SEC filings. Backtested at ~12x a random pick. Updated weekly.",
-        "seoTitle": "Startup Funding Forecast - Companies Likely to Get Funded Next",
+        "seoTitle": "Startup Funding Forecast - Who Gets Money Next",
         "seoDescription": "Find the companies most likely to get new funding in the next 90 days, before it is announced. Forecast from 10 years of SEC filings, backtested at ~12x random.",
         "testInput": {"maxResults": 5},
     },
