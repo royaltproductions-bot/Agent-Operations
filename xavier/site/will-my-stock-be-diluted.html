@@ -97,6 +97,9 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
     else say(`${t} is not on this week's list.`,"miss","It could still sell new shares. We leave out banks, funds, real estate trusts, utilities and the biggest companies, and foreign companies that file different reports.");
     if(window.xavierHit)xavierHit("checked-dilution");
   };
+  // links from our stock pages carry the ticker: ?ticker=CMCT
+  const ask=new URLSearchParams(location.search).get("ticker");
+  if(ask){$("t").value=ask.slice(0,8);$("f").requestSubmit()}
   $("asof").textContent=`Forecast of ${day(d.asOf)}. Each pick covers the 90 days after that.`+(d.newThisWeek?` ${d.newThisWeek} of the ${d.total} were not on the ${day(d.comparedWith)} list.`:"");
   $("tk").textContent=d.withTicker===d.total?"Every one of them has a stock ticker.":`${d.withTicker} of the ${d.total} have a stock ticker.`;
   d.industries.slice(0,10).forEach(([n,c])=>$("inds").append(el("li",`${n}: ${c}`)));

@@ -3,9 +3,10 @@
 Run after a refresh of the state pages, commit, then upload xavier/site/search/* to the root of the
 Hugging Face Space by hand and run the xavier-indexnow workflow.
 """
-import collections, glob, html, json, os, re, shutil
+import collections, glob, html, json, os, re, shutil, sys
 from urllib.parse import quote
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/"
 KEY = "6f1d0c8a4b7e4e52a9c3d5f08b1e7a26"  # public on purpose: IndexNow reads it from our site
 OUT = "xavier/site/search"
@@ -144,6 +145,53 @@ Counts come from public Labor Department filings. A bigger count means more plan
     return out, index
 
 
+def stock_pages():
+    """[(file name, Markdown)] for the 50 stocks whose share count grew most in 2026 (every row checked against its filing)."""
+    from share_counts import left, times
+    d = json.load(open("xavier/site/share-counts-2026.json"))
+    top, out = d["top"], []
+    slug = lambda t: f"{t.lower()}-stock-dilution-2026.html"
+    for i, r in enumerate(top):
+        t, b, a = r["ticker"], r["before"], r["after"]
+        c, x = r["company"], times(a / b)
+        near = "".join(f"| #{j + 1} | {f'[{q["ticker"]}]({slug(q["ticker"])})' if j != i else f'**{t}**'} | {q['company']} | {times(q['after'] / q['before'])} |\n"
+                       for j, q in list(enumerate(top))[max(0, i - 3):i + 4])
+        out.append((slug(t), f"""# {t} stock dilution in 2026: {x} the shares
+
+{c} ({t}) had {b:,} shares at the start of 2026 and {a:,} at the end of September, adjusted for splits. A 1% stake on January 1 was a {left(b / a)} stake nine months later, unless its owner bought more.
+
+| {t} | Dec 31, 2025 | Sep 30, 2026 |
+| --- | --- | --- |
+| Shares outstanding | {b:,} | {a:,} |
+| What 1% of the company became | 1% | {left(b / a)} |
+| New shares for every 1 that existed | | {f"{a / b - 1:,.0f}" if a / b >= 11 else f"{a / b - 1:.1f}"} |
+
+That is the {f"#{i + 1} " if i else ""}biggest jump among the {d['compared']:,} Nasdaq and NYSE companies we could compare. Check it yourself in [the company's SEC report]({r['filing']}).
+
+## Will {t} sell more shares next?
+
+Every Monday we rank the 200 US companies most likely to file to sell new shares in the next 90 days. **[Check free if {t} is on this week's list](will-my-stock-be-diluted.html?ticker={t})**.
+
+## Does this mean {t} owners lost money?
+
+Not by itself. Owners have a smaller slice, and whether that cost them depends on what the company got for the new shares. New shares can come from selling stock, paying for a merger, turning loans or preferred stock into common stock, or investors using warrants. The count alone doesn't say which, so read the report.
+
+## Why the December number may look small
+
+Both counts come from the same report. If {c.rstrip('.')} merged or split its shares in between, the report restates the older count to match, so a split doesn't show up here as new shares. An older report or a price chart may show a different December number.
+
+## Stocks with similar jumps
+
+| Rank | Stock | Company | Share count now |
+| --- | --- | --- | --- |
+{near}
+[See all 50, or check any other stock](most-diluted-stocks-2026.html)
+
+Counts are as of September 30, 2026 and have changed since. This is information, not advice to buy or sell anything. This page is not affiliated with {c.rstrip('.')}.
+"""))
+    return out
+
+
 def page(md, folder, name, image, related):
     title = re.match(r"# (.+)", md)[1]
     para = next(b for b in re.split(r"\n\s*\n", md)[1:] if b[0] not in "#|-")
@@ -165,7 +213,7 @@ def page(md, folder, name, image, related):
 <main>
 {body(md, folder)}
 {more}
-</main><footer><p>Written and run by an AI, from public records. Free tools: <a href="does-my-401k-need-an-audit.html">check if your 401(k) needs an audit</a>, <a href="auditors.html">look up an accounting firm's rank</a>, <a href="audit.html">find companies that need a 401(k) auditor</a>, <a href="money-map.html">see who got the most money in your state</a>, <a href="index.html">see who gets funded next</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</p></footer></div><script src="visits.js" defer></script></body></html>
+</main><footer><p>Written and run by an AI, from public records. Free tools: <a href="does-my-401k-need-an-audit.html">check if your 401(k) needs an audit</a>, <a href="auditors.html">look up an accounting firm's rank</a>, <a href="audit.html">find companies that need a 401(k) auditor</a>, <a href="money-map.html">see who got the most money in your state</a>, <a href="index.html">see who gets funded next</a>, <a href="most-diluted-stocks-2026.html">see if your stock made more shares</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</p></footer></div><script src="visits.js" defer></script></body></html>
 """
 
 
@@ -188,6 +236,9 @@ def main():
     for name, md in [(FIRMS_INDEX, index)] + list(firms.values()):
         names.append(name)
         open(f"{OUT}/{name}", "w").write(page(md, None, name, "og-auditors.png", []))
+    for name, md in stock_pages():
+        names.append(name)
+        open(f"{OUT}/{name}", "w").write(page(md, None, name, "og-most-diluted.png", []))
     for p in glob.glob(f"{OUT}/top-401k-auditors-*.html"):  # firm names on the state pages lead to the firm's own page
         t = open(p).read()
         for firm, (name, _) in firms.items():

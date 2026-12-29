@@ -106,7 +106,7 @@ def build(rows, year):
            "stocks": {t: [tidy(r["company"]), r["before"], r["after"]] + tail for group, tail in ((year, [1]), (rows, [])) for r in group for t in r["all"]}}
     json.dump(doc, open(OUT, "w"), separators=(",", ":"), ensure_ascii=False)
     s, e = open(PAGE).read(), html.escape
-    lines = "".join(f"<tr><td>{i}</td><td><b>{e(r['ticker'])}</b><small>{e(r['company'])}</small></td><td class=\"num\">{r['before']:,}</td><td class=\"num\">{r['after']:,}</td>"
+    lines = "".join(f"<tr><td>{i}</td><td><b><a href=\"{r['ticker'].lower()}-stock-dilution-2026.html\">{e(r['ticker'])}</a></b><small>{e(r['company'])}</small></td><td class=\"num\">{r['before']:,}</td><td class=\"num\">{r['after']:,}</td>"
                     f"<td class=\"num x\">{times(r['after'] / r['before'])}</td><td class=\"num left\">{left(r['before'] / r['after'])}</td><td class=\"why\"><a target=\"_blank\" rel=\"noopener\" href=\"{r['filing']}\">SEC filing</a></td></tr>\n" for i, r in enumerate(doc["top"], 1))
     s = re.sub(r"(<tbody id=\"rows\">).*?(</tbody>)", lambda m: m[1] + "\n" + lines + m[2], s, flags=re.S)
     for k in ("compared", "grew", "doubled", "tenfold", "onForecast"):
