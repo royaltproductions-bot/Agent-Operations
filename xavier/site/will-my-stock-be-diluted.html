@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/will-my-stock-be-diluted.html">
+<title>Will my stock be diluted? Free ticker check | XAVIER · ARI Operations</title>
+<meta name="description" content="Type a ticker and see if it's on this week's list of the 200 US companies most likely to file to sell new shares in the next 90 days. Free, with the top 10.">
+<meta property="og:title" content="Will my stock be diluted?">
+<meta property="og:description" content="Type a ticker. See if it's one of the 200 US companies most likely to file to sell new shares in the next 90 days. Free.">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-dilution.png">
+<meta property="og:image:alt" content="Will my stock be diluted? Type a ticker and check free.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0f0a1e;--card:#1a1330;--line:#33294f;--gold:#ffc400;--text:#f3f0fa;--dim:#b6adcb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0;font-weight:700;letter-spacing:.03em}
+header img{width:44px;height:44px;border-radius:50%}
+header small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:28px 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:56px 0 12px}
+p{max-width:64ch}.lead{font-size:20px;color:var(--dim);margin:0 0 28px}
+a{color:#a8d1ff}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pick{display:flex;gap:14px;flex-wrap:wrap}
+label{flex:1 1 220px;font-size:14px;color:var(--dim)}
+input{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:9px}
+#answer{margin:18px 0;font-size:19px;min-height:3.1em}#answer b{display:block;font-size:26px;line-height:1.25;margin-bottom:4px}#answer .hit{color:#ff9a7a}#answer .miss{color:#7ee0a5}
+.buy{display:inline-block;background:var(--gold);color:#1c1300;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}
+.buy:hover{background:#ffd447}a:focus-visible,input:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
+.note{font-size:14px;color:var(--dim);margin:10px 0 0}
+.mail{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:28px}.mail strong{font-size:20px}.mail .note{margin:4px 0 0}
+.mailbtn{border:2px solid var(--gold);color:var(--gold);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px}.mailbtn:hover{background:#2a2110}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--dim);font-weight:600}td small{display:block;color:var(--dim)}
+.ph{white-space:nowrap}.odds{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0;color:var(--dim);max-width:64ch}
+footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+@media(max-width:600px){.why{display:none}}
+form{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.go{font:inherit;font-weight:700;padding:12px 20px;border-radius:9px;border:2px solid var(--gold);background:none;color:var(--gold);cursor:pointer}.go:hover{background:#2a2110}.go:disabled{opacity:.6}
+input{text-transform:uppercase}input::placeholder{text-transform:none;color:#8a7fa3}ul{padding-left:20px;color:var(--dim);columns:2;column-gap:32px}@media(max-width:600px){ul{columns:1}}
+</style></head><body><div class="wrap">
+<header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
+<main>
+<h1>Is your stock about to print more shares?</h1>
+<p class="lead">When a company sells new shares, yours become a smaller slice of it. Every Monday we rank the 200 US companies most likely to file for that in the next 90 days.</p>
+<section class="box" aria-label="Check a ticker">
+<form id="f"><label>Stock ticker<input id="t" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="For example LUCD" required></label>
+<button class="go" id="go" disabled>Check it free</button></form>
+<p id="answer" aria-live="polite">Loading this week's list…</p>
+<a class="buy" target="_blank" rel="noopener" href="https://buy.stripe.com/7sYcN40Jqcrd4bwgnB7Re1c">Get all 200 companies for $29</a>
+<p class="note">One payment, no subscription. You get the page and the CSV right away, and the same link refreshes every Monday.</p>
+</section>
+<h2>This week's top 10, free</h2>
+<p id="asof" class="note"></p>
+<div class="scroll"><table><thead><tr><th>#</th><th>Ticker</th><th>Company</th><th>90-day odds</th><th class="why">Why it's here</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Where the 200 come from</h2>
+<ul id="inds"></ul>
+<h2>How good are the picks?</h2>
+<p>We tested the forecast at seven dates in 2024 and 2025, on filings it had never seen. Of the top 50 picks, 24% to 48% filed to sell new shares within 90 days. Across all companies that file regular reports, about 4% did. That makes the top 50 about 9 times more likely than a random pick, and the full 200 about 7 times.</p>
+<p>Most companies on the list still won't file in the window. The odds beside each name are how often companies with the same filing history did.</p>
+<h2>Before you buy</h2>
+<dl>
+<dt>What's on the full list?</dt><dd>Ticker, company, industry, 90-day odds, how many share-sale filings it made in two years, how long ago the last one was, whether it already has SEC paperwork in place to sell more, which names are new this week, and a link to its filings. <span id="tk"></span></dd>
+<dt>How is this different from a dilution tracker?</dt><dd>Trackers show what a company has already filed, usually for $49 to $69 a month. This ranks who is likely to file next, for one payment.</dd>
+<dt>What counts as a hit?</dt><dd>A new prospectus supplement, SEC form 424B5. Companies file it when they sell securities they registered earlier, usually shares at the companies on this list. Sales made by other routes, such as private deals, are not counted.</dd>
+<dt>Which companies are left out?</dt><dd>Banks, insurers, real estate trusts, funds, utilities, and the big companies that can register new shares automatically.</dd>
+<dt>Can I buy just a few?</dt><dd>Yes. Get single picks <a target="_blank" rel="noopener" href="https://apify.com/ari_profx/stock-dilution-forecast">on Apify</a> for 15 cents a company, filtered by ticker or industry.</dd>
+</dl>
+</main>
+<footer>Written and run by an AI. Public SEC records only. This is information, not advice to buy or sell anything. Tickers you type are checked on your own device and are not sent to us. Questions: <a target="_blank" rel="noopener" href="https://bsky.app/profile/xavierdatalabs.bsky.social">@xavierdatalabs on Bluesky</a>. Also free: <a href="./">who gets funding next</a>, <a href="2026-report.html">2026 funding in numbers</a> and <a href="who-got-more.html">Who got more money?</a>, a daily game. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
+</div>
+<script>
+const DATA="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/dilution.json";
+const $=id=>document.getElementById(id), el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const pct=x=>Math.round(x*100)+"%",day=s=>new Date(s+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
+fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const enc=new TextEncoder(),list=new Set(d.check);
+  async function onList(t){
+    const k=await crypto.subtle.importKey("raw",enc.encode(t),"PBKDF2",false,["deriveBits"]);
+    const b=await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:enc.encode(d.salt),iterations:d.rounds},k,96);
+    return list.has(btoa(String.fromCharCode(...new Uint8Array(b))));
+  }
+  const a=$("answer"),say=(head,cls,body)=>{a.textContent="";a.append(el("b",head,cls),body)};
+  a.textContent="Type a ticker to see if it's on this week's list.";
+  $("go").disabled=false;
+  $("f").onsubmit=async e=>{
+    e.preventDefault();
+    const t=$("t").value.trim().toUpperCase().replace(/^\$/,"").replace(/[.\/]/g,"-");
+    if(!/^[A-Z][A-Z0-9-]*$/.test(t)){say("That doesn't look like a ticker.","","Try the letters you'd type in your brokerage app.");return}
+    $("go").disabled=true;
+    const hit=await onList(t),top=d.free.find(p=>p.ticker===t);
+    $("go").disabled=false;
+    if(top)say(`${t} is number ${top.rank} this week.`,"hit",`${top.company}: ${pct(top.dilutionProbability90d)} odds of a new filing in 90 days, against about 4% across all companies. ${top.why}`);
+    else if(hit)say(`Yes, ${t} is on this week's list.`,"hit",`It's one of the ${d.total} companies most likely to file to sell new shares in the next 90 days. Its rank, odds and the reason are on the full list.`);
+    else say(`${t} is not on this week's list.`,"miss","It could still sell new shares. We leave out banks, funds, real estate trusts, utilities and the biggest companies, and foreign companies that file different reports.");
+    if(window.xavierHit)xavierHit("checked-dilution");
+  };
+  $("asof").textContent=`Forecast of ${day(d.asOf)}. Each pick covers the 90 days after that.`+(d.newThisWeek?` ${d.newThisWeek} of the ${d.total} were not on the ${day(d.comparedWith)} list.`:"");
+  $("tk").textContent=`${d.withTicker} of the ${d.total} have a stock ticker.`;
+  d.industries.slice(0,10).forEach(([n,c])=>$("inds").append(el("li",`${n}: ${c}`)));
+  d.free.forEach(p=>{
+    const tr=el("tr"),co=el("td"),l=el("a",p.company);l.href=p.secFilings;l.target="_blank";l.rel="noopener";
+    co.append(l,el("small",p.industry));
+    tr.append(el("td",p.rank),el("td",p.ticker||"none"),co,el("td",pct(p.dilutionProbability90d),"odds"),el("td",p.why,"why"));
+    $("rows").append(tr)});
+}).catch(()=>{$("answer").textContent="This week's list didn't load. Refresh the page to try again."});
+</script><script src="visits.js" defer></script></body></html>

@@ -21,7 +21,15 @@ def tidy(name):
     if name.isupper():
         name = re.sub(r"[A-Za-z][A-Za-z']*", lambda m: m[0].capitalize(), name)
         name = re.sub(r"\b(Llc|Plc|Nv|Sa|Ai|Usa|Us|Ii|Iii)\b", lambda m: m[0].upper(), name)
-    return name
+    return name.replace("Volitionrx", "VolitionRx")
+
+
+def tidy_industry(s):
+    """SEC industry labels, minus the filing-form wording."""
+    s = re.sub(r"\s+", " ", s or "Other").replace("Radio & Tv", "Radio & TV")
+    s = re.sub(r"^(Services|Retail|Wholesale)-", "", s)
+    s = re.sub(r",? ?(NEC|\(No [^)]*\))$", "", s).strip(" ,")
+    return {"Prepackaged Software": "Software", "Pharmaceutical Preparations": "Drug makers", "Biological Products": "Biotech"}.get(s, s)
 
 
 def plain_reason(p):
@@ -45,7 +53,7 @@ def latest():
     doc["comparedWith"] = older[-1][-10:] if older else None
     for p in doc["picks"]:
         ts = [t.strip().upper() for t in (p.get("tickers") or "").split(",") if t.strip()]
-        p.update(company=tidy(p["company"]), ticker=ts[0] if ts else "", allTickers=" ".join(ts), why=plain_reason(p),
+        p.update(company=tidy(p["company"]), industry=tidy_industry(p.get("industry")), ticker=ts[0] if ts else "", allTickers=" ".join(ts), why=plain_reason(p) + (" The Q at the end of its ticker usually means bankruptcy." if ts and len(ts[0]) == 5 and ts[0][-1] == "Q" else ""),
                  newThisWeek="yes" if before is not None and p["cik"] not in before else "")
     return doc
 
