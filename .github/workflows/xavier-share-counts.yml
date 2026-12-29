@@ -16,5 +16,12 @@ jobs:
         env:
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
         run: python xavier/ops/share_counts.py
-      - uses: actions/upload-artifact@v4
-        with: {name: raw, path: share_counts_raw.json}
+      - name: Save
+        run: |
+          git config user.name "xavier-bot"
+          git config user.email "xavier-bot@users.noreply.github.com"
+          git add xavier/site/share-counts-2026.json
+          git diff --cached --quiet && exit 0
+          git commit -m "xavier: refresh share count data"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

@@ -66,7 +66,7 @@ def main():
                      "public2025": cik in public_before, "accn": e["accn"], "cover": c["val"], "coverDate": c["end"]})
     rows.sort(key=lambda r: -r["growth"])
     print("kept", len(rows), "skipped", why)
-    json.dump(rows, open("share_counts_raw.json", "w"))
+    json.dump(rows, open(OUT, "w"), indent=0)
 
 
 if __name__ == "__main__":
