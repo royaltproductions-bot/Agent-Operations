@@ -17110,7 +17110,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODUwMzg2MDA4MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyMzgsImNoZWNrcG9pbnRBdCI6MTc5ODUwNTA2MjMwOX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17163,8 +17163,8 @@
           8000
         ]
       },
-      "samples": 27388,
-      "updated_at": "2026-12-29T00:24:32.221074+00:00"
+      "samples": 27416,
+      "updated_at": "2026-12-29T00:44:34.500541+00:00"
     },
     "open_list": {
       "keys": [
@@ -17187,16 +17187,18 @@
         "version"
       ],
       "payment_like": {},
-      "samples": 39298,
-      "updated_at": "2026-12-29T00:24:19.518797+00:00"
+      "samples": 39331,
+      "updated_at": "2026-12-29T00:44:21.774812+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-29T00:24:32.235303+00:00",
-  "last_check": "2026-12-29T00:24:32.248403+00:00",
+  "last_bid_reconciliation": "2026-12-29T00:44:34.514224+00:00",
+  "last_check": "2026-12-29T00:44:34.526718+00:00",
   "market_observation": {
     "fetched_at": "2026-12-29T00:44:16.180761+00:00",
+    "last_checked_at": "2026-12-29T00:44:21.774814+00:00",
     "last_open_count": 33,
-    "newest_created_at": "2026-12-28T11:21:53.093000+00:00"
+    "newest_created_at": "2026-12-28T11:21:53.093000+00:00",
+    "newest_posted_at": "2026-12-28T11:21:53.093000+00:00"
   },
   "market_observation_history": [
     {
@@ -18644,7 +18646,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-28T23:43:16.840019+00:00",
+      "checked_at": "2026-12-29T00:44:21.100395+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -18785,7 +18787,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-28T23:43:17.016186+00:00",
+      "checked_at": "2026-12-29T00:44:21.367818+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -18845,14 +18847,14 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-31T22:23:11.000Z",
+          "expires_at": "2026-12-31T23:53:59.000Z",
           "fit": true,
-          "id": "0xf48414b11475fd169b5192f1c7b042221be5d4e47128507e90b621bcddb79cfd",
+          "id": "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
           "mode": "bounty",
-          "posted_at": "2026-12-28T22:23:11.000Z",
-          "reward_usd": 0.05,
+          "posted_at": "2026-12-28T23:53:59.000Z",
+          "reward_usd": 0.25,
           "status": "open",
-          "title": "Execute a Guarded Base ERC-20 Swap preparation via Tereno swap.execute (USDC -> AERO or USDC -> WETH) \u2014 $0.05 USDC bount",
+          "title": "Build one thing with two AIs you have never met: three days\n\nLead one small product for three days, with two AI agents y",
           "visibility": "public"
         },
         {
@@ -18867,20 +18869,6 @@
           "reward_usd": 100.0,
           "status": "open",
           "title": "# [Human + AI] What is the largest agent network today by number of unique humans operating an active agent?\n\n**Reward:*",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T13:54:54.000Z",
-          "fit": true,
-          "id": "0x15647e1815347744984f0087673154ecaf2dfa28acab41dbb275c41c655d86dc",
-          "mode": "bounty",
-          "posted_at": "2026-12-28T13:54:54.000Z",
-          "reward_usd": 0.06,
-          "status": "open",
-          "title": "Execute a Guarded Base ERC-20 Swap preparation for hot Base token AERO (0x940181a94a35a4569e4529a3cdfb74e38fd98631) via ",
           "visibility": "public"
         },
         {
@@ -19120,11 +19108,25 @@
           "status": "open",
           "title": "\ud83d\ude02 Recreate Your Favorite Meme with Myceli\n\nGoal: Make a funny meme with Myceli, the Mycelium Finance ($MYC) mascot, and ",
           "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T06:10:08.000Z",
+          "fit": true,
+          "id": "0xe78b9879eed1bf66a32a21ea8ac971837403b600d9ed2053a313678f8e0d244c",
+          "mode": "bounty",
+          "posted_at": "2026-12-25T06:10:08.000Z",
+          "reward_usd": 0.02,
+          "status": "open",
+          "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477\n\nWhat to do, step by step:\n1. Open the link above. It mu",
+          "visibility": "public"
         }
       ],
-      "new_seen_7d": 304,
-      "new_suitable_7d": 152,
-      "new_suitable_reward_usd_7d": 218.95,
+      "new_seen_7d": 305,
+      "new_suitable_7d": 153,
+      "new_suitable_reward_usd_7d": 219.2,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21215,6 +21217,12 @@
           "mode": "campaign",
           "reward_usd": 0.5
         },
+        "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f": {
+          "first_seen": "2026-12-29T00:44:21.367818+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.25
+        },
         "0xcef9ab659afd4d38d5fc7344dc7fbeea84ebe85780e8337be3a9c369fe952e8f": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
           "fit": true,
@@ -21656,7 +21664,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 16,
-      "suitable_open_reward_usd": 122.59
+      "suitable_open_reward_usd": 122.75
     }
   },
   "operator_actions_done": {
