@@ -17885,7 +17885,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTAsImNoZWNrcG9pbnRBdCI6MTc5ODY2MjE0OTc2N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTAsImNoZWNrcG9pbnRBdCI6MTc5ODY2MzQwNzQyMH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17943,8 +17943,8 @@
           "unpaid"
         ]
       },
-      "samples": 31408,
-      "updated_at": "2026-12-30T20:22:39.967210+00:00"
+      "samples": 31435,
+      "updated_at": "2026-12-30T20:43:39.323489+00:00"
     },
     "open_list": {
       "keys": [
@@ -17972,16 +17972,18 @@
           "unpaid"
         ]
       },
-      "samples": 45099,
-      "updated_at": "2026-12-30T20:22:29.371013+00:00"
+      "samples": 45127,
+      "updated_at": "2026-12-30T20:43:26.906689+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T20:22:40.029963+00:00",
-  "last_check": "2026-12-30T20:22:40.045499+00:00",
+  "last_bid_reconciliation": "2026-12-30T20:43:39.338013+00:00",
+  "last_check": "2026-12-30T20:43:39.351173+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T20:43:20.984835+00:00",
+    "last_checked_at": "2026-12-30T20:43:26.906692+00:00",
     "last_open_count": 28,
-    "newest_created_at": "2026-12-30T17:38:38.229000+00:00"
+    "newest_created_at": "2026-12-30T17:38:38.229000+00:00",
+    "newest_posted_at": "2026-12-30T17:38:38.229000+00:00"
   },
   "market_observation_history": [
     {
@@ -19429,7 +19431,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T19:42:29.672690+00:00",
+      "checked_at": "2026-12-30T20:43:26.169986+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19570,7 +19572,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T19:42:30.024662+00:00",
+      "checked_at": "2026-12-30T20:43:26.458584+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19579,7 +19581,6 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
-        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -19631,6 +19632,20 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
+          "expires_at": "2027-01-02T20:38:23.000Z",
+          "fit": true,
+          "id": "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T20:38:23.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "Design a custom website for an existing home bakery: The Crafty Cookie\n\nBusiness: The Crafty Cookie\nLocation: Mount Nebo",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
           "expires_at": "2027-01-01T17:57:59.000Z",
           "fit": false,
           "id": "0x488332d2b0968abc1ebeb8e18023012d9c99483169c410699f754215baafa2e1",
@@ -19639,20 +19654,6 @@
           "reward_usd": 15.0,
           "status": "open",
           "title": "Find a Singer Featherweight 221 I can buy under $150\n\nFind one live listing for a Singer Featherweight 221 sewing machin",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-02T16:54:15.000Z",
-          "fit": true,
-          "id": "0x2ee9ae6fa1136e4a4c5e03bec8b0aa72b484a3a57642c734506428ef6d5cf255",
-          "mode": "campaign",
-          "posted_at": "2026-12-30T16:54:15.000Z",
-          "reward_usd": 5.0,
-          "status": "open",
-          "title": "Play the card game \u00a1SE QUEM\u00d3! V3.6 and tell us honestly what works and what does not, before we print it. Payment: 0.25 ",
           "visibility": "public"
         },
         {
@@ -19909,8 +19910,8 @@
         }
       ],
       "new_seen_7d": 165,
-      "new_suitable_7d": 120,
-      "new_suitable_reward_usd_7d": 209.86,
+      "new_suitable_7d": 121,
+      "new_suitable_reward_usd_7d": 210.86,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -22289,6 +22290,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xd6e0e62683a9a701dd5c06a22d569c7df3119ba1e12a579ce351fe1e4780286a": {
+          "first_seen": "2026-12-30T20:43:26.458584+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
+        },
         "0xd802948a04f2e9d14354e288f32a89024bfa47b3a3b1cbc46c9d8322cca29753": {
           "first_seen": "2026-12-20T04:36:01.828203+00:00",
           "fit": false,
@@ -22652,7 +22659,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 17,
-      "suitable_open_reward_usd": 13.02
+      "suitable_open_reward_usd": 9.02
     }
   },
   "operator_actions_done": {
