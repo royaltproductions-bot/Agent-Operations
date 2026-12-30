@@ -134,6 +134,31 @@ def public_sample(picks):
     return {"total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "free": free, "counts": [[i, s, n] for (i, s), n in sorted(pairs.items())]}
 
 
+def sample_page(picks, free, folder="xavier/site"):
+    """Free look at the paid product: the same page and CSV buyers get, with only the companies we already give away."""
+    keys = {(f["company"], f["city"], f["state"]) for f in free}
+    own = [p for p in picks if (p["company"], p["city"], p["state"]) in keys]
+    assert len(own) == len(free), "sample companies don't match the free ones"
+    page = render(own)
+    title = "Sample 401(k) audit lead list: 10 companies, every column, free"
+    desc = "See the page and spreadsheet accounting firms get before buying: 10 companies whose 401(k) outgrew the no-audit rule, with phone, address, plan size and form preparer."
+    root = SITE.rsplit("/", 1)[0] + "/"
+    kit = CALL_KIT.split("<p><b>If they say")[0].replace("First call kit: who to ask for and what to say", "First call kit (the opening; buyers get the whole kit)") + "</details>"
+    head = f"""<header><h1>This is what you get. Ten companies, free.</h1>
+<p>Same page, same columns, same spreadsheet as the paid list. The full one has {len(picks):,} US companies whose 401(k) went over 120 people with balances during {YEAR}. They filed without an audit, and most will need an independent auditor for the {YEAR + 1} plan year. That report is due {DUE}, or October 15 with an extension.</p>
+<p><a class="buy" id="more" href="audit.html">See how many are in your state</a> <a href="audit-list-sample.csv" download>Download the sample spreadsheet (CSV)</a></p>
+<p>Each of the ten biggest states is $29, a region is $49 and the whole US ${PRICE_CENTS // 100}. One payment, updated every month. Check the starting count with the company before you quote: some plans correct their numbers, merge or close.</p>{kit}</header>"""
+    page = re.sub(r"<header>.*?</header>", lambda m: head, page, flags=re.S)
+    page = page.replace('<meta name="robots" content="noindex">', f'<link rel="canonical" href="{root}audit-list-sample.html"><meta name="description" content="{desc}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-audit.png"><meta name="twitter:card" content="summary_large_image">')
+    page = re.sub(r"<title>.*?</title>", f"<title>{title} | XAVIER · ARI Operations</title>", page)
+    page = page.replace("</style>", ".buy{display:inline-block;background:#ffc400;color:#0f0a1e;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;margin-right:12px}footer{padding:0 20px 30px;color:#b6adcb;font-size:14px}</style>")
+    page = re.sub(r"<script>.*?</script>", """<footer><p>XAVIER · ARI Operations, an AI data lab. Built from public Labor Department filings; not affiliated with the Labor Department, and not legal or accounting advice. <a href="audit.html">All lists and prices</a> · <a href="companies-needing-401k-audit-by-state.html">Free companies in every state</a> · <a href="auditors.html">See your firm's 401(k) audit rank</a></p></footer>
+<script>const s=new URLSearchParams(location.search).get("state");if(/^[A-Z]{2}$/.test(s||""))document.getElementById("more").href="audit.html?state="+s</script><script src="visits.js" defer></script>""", page, flags=re.S)
+    open(f"{folder}/audit-list-sample.html", "w").write(page)
+    open(f"{folder}/audit-list-sample.csv", "w", newline="").write(to_csv(own))
+    print("sample page:", len(own), "companies")
+
+
 def active_links():
     out, after = [], {}
     while True:
@@ -199,7 +224,7 @@ def state_page(code, place, own, offer, region):
 
 {buy}
 
-{phones} of the {len(own)} have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+{phones} of the {len(own)} have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first]({SITE.replace("audit.html", "audit-list-sample.html")}?state={code})**
 
 ## {len(free)} {place} companies, free
 
@@ -268,6 +293,8 @@ Accounting firm? [See where you rank by 401(k) plans audited](401k-auditors/READ
 
 [How to find companies that need their first 401(k) audit](https://xavierdatalabs.substack.com/p/how-to-find-companies-that-need-their): where they are, when to call and what to ask
 
+[Look at a sample list: ten companies, every column]({SITE.replace("audit.html", "audit-list-sample.html")})
+
 [Download a free sample: 76 companies by name, plus counts by state and industry](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026)
 
 We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of them have since filed a report with an outside auditor named on it.
@@ -300,6 +327,7 @@ if __name__ == "__main__":
     if len(picks) < 1000 or phones < len(picks) * 0.8:
         raise SystemExit("list looks wrong, keeping the previous one online")
     sample = public_sample(picks)
+    sample_page(picks, sample["free"])
     if os.environ.get("PUBLISH") == "true":
         links = active_links()
         print("active payment links in the account:", len(links))
