@@ -8967,7 +8967,7 @@
     "mx7ef7e837e5jn68sjkxzc8vdn8n1nvw": {
       "first_detected_at": "2026-12-29T16:19:16.001276+00:00",
       "first_unlisted_at": "2026-12-30T16:51:33.309947+00:00",
-      "last_known_status": "submitted",
+      "last_known_status": "completed",
       "last_seen_open_at": "2026-12-29T16:19:16.001278+00:00",
       "version": 1,
       "versions": {
@@ -16837,11 +16837,17 @@
           "from": "claimed",
           "provider": "unknown",
           "to": "submitted"
+        },
+        {
+          "at": "2026-12-30T21:23:40.168817+00:00",
+          "from": "submitted",
+          "provider": "unknown",
+          "to": "completed"
         }
       ],
-      "observed_at": "2026-12-30T21:03:39.495486+00:00",
+      "observed_at": "2026-12-30T21:23:40.168817+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
-      "platform_status": "submitted",
+      "platform_status": "completed",
       "posted_at": "2026-12-29T16:17:46.649000+00:00",
       "posted_budget_cents": 500,
       "posted_time_field": "created_at",
@@ -16855,8 +16861,8 @@
         "budget_cents": 500,
         "created_at": 1798561066649,
         "currency": "usd",
-        "status": "submitted",
-        "updated_at": 1798663572311
+        "status": "completed",
+        "updated_at": 1798665681264
       },
       "submitted_at": "2026-12-29T16:19:37.585227+00:00"
     },
@@ -17891,7 +17897,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTAsImNoZWNrcG9pbnRBdCI6MTc5ODY2NDYwNzUyMn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTAsImNoZWNrcG9pbnRBdCI6MTc5ODY2NTgwODU3OX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17949,8 +17955,8 @@
           "unpaid"
         ]
       },
-      "samples": 31462,
-      "updated_at": "2026-12-30T21:03:39.880777+00:00"
+      "samples": 31489,
+      "updated_at": "2026-12-30T21:23:40.582545+00:00"
     },
     "open_list": {
       "keys": [
@@ -17978,16 +17984,18 @@
           "unpaid"
         ]
       },
-      "samples": 45155,
-      "updated_at": "2026-12-30T21:03:26.945081+00:00"
+      "samples": 45183,
+      "updated_at": "2026-12-30T21:23:28.031200+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T21:03:39.895041+00:00",
-  "last_check": "2026-12-30T21:03:39.908079+00:00",
+  "last_bid_reconciliation": "2026-12-30T21:23:40.597003+00:00",
+  "last_check": "2026-12-30T21:23:40.609995+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T21:23:23.702100+00:00",
+    "last_checked_at": "2026-12-30T21:23:28.031202+00:00",
     "last_open_count": 28,
-    "newest_created_at": "2026-12-30T17:38:38.229000+00:00"
+    "newest_created_at": "2026-12-30T17:38:38.229000+00:00",
+    "newest_posted_at": "2026-12-30T17:38:38.229000+00:00"
   },
   "market_observation_history": [
     {
