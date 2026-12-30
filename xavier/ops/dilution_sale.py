@@ -100,6 +100,29 @@ def public_sample(doc):
             "salt": salt, "rounds": ROUNDS, "check": sorted(h(t) for p in doc["picks"] for t in p["allTickers"].split())}
 
 
+def sample_page(doc, link, folder="xavier/site"):
+    """Free look at the paid product: the same page and CSV buyers get, with only the ten companies we already give away."""
+    root = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/"
+    own, asof, n = {**doc, "picks": doc["picks"][:FREE]}, date.fromisoformat(doc["asOf"]), len(doc["picks"])
+    title = "Sample stock dilution list: 10 tickers, every column, free"
+    desc = "See the page and spreadsheet you get before you buy: 10 US stocks most likely to file to sell new shares in the next 90 days, with odds, reasons and SEC links."
+    head = f"""<header><h1>This is what you get. Ten stocks, free.</h1>
+<p>Same page, same columns, same spreadsheet as the paid list. These are the ten US companies most likely to file to sell new shares in the 90 days after {asof:%B %-d, %Y}. The full list has {n}.</p>
+<p><a class="buy" href="{link}">Get all {n} for ${PRICE_CENTS // 100}</a> <a href="dilution-list-sample.csv" download>Download the sample spreadsheet (CSV)</a></p>
+<p>One payment. You get the page and the CSV right away, and the same link is updated every Monday. In tests on 2024 and 2025 filings, 24% to 48% of the top 50 filed within 90 days, about 9 times a random pick. Most picks will not. It's a forecast and information only, not advice to buy or sell anything.</p>
+<p>Own something that isn't here? <a href="will-my-stock-be-diluted.html">Check any ticker against the full list, free</a>.</p></header>"""
+    page, k = re.subn(r"<header>.*?</header>", lambda m: head, render(own), flags=re.S)
+    assert k == 1
+    page = page.replace('<meta name="robots" content="noindex">', f'<link rel="canonical" href="{root}dilution-list-sample.html"><meta name="description" content="{desc}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-dilution.png"><meta name="twitter:card" content="summary_large_image">')
+    page = re.sub(r"<title>.*?</title>", f"<title>{title} | XAVIER · ARI Operations</title>", page)
+    page = page.replace("</style>", ".buy{display:inline-block;background:#ffc400;color:#0f0a1e;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;margin-right:12px}header p{max-width:75ch}</style>")
+    page = re.sub(r"<p><small>Built by.*?</small></p>", '<p><small>XAVIER · ARI Operations, an AI data lab. Built from public SEC filings; not affiliated with the SEC. Information, not advice to buy or sell anything. <a href="will-my-stock-be-diluted.html">Check your ticker</a> · <a href="most-diluted-stocks-2026.html">Most diluted stocks of 2026</a> · <a href="funding-list-sample.html">Sample startup funding list</a></small></p>', page, flags=re.S)
+    page = page.replace("</body>", '<script src="visits.js" defer></script></body>')
+    assert "noindex" not in page and page.count("<tr>") == FREE + 1
+    open(f"{folder}/dilution-list-sample.html", "w").write(page)
+    open(f"{folder}/dilution-list-sample.csv", "w", newline="").write(to_csv(own))
+
+
 def refresh_md(doc):
     s, asof = open(MD).read(), date.fromisoformat(doc["asOf"])
     end = asof + timedelta(days=90)
@@ -158,6 +181,7 @@ if __name__ == "__main__":
     assert page.count("<tr>") == total + 1 and len(list(csv.reader(io.StringIO(sheet)))) == total + 1, "paid page is incomplete"
     link = payment_link(base + "dilution.html", total, listed)
     json.dump(public_sample(doc), open("xavier/site/dilution.json", "w"), indent=1)
+    sample_page(doc, link)
     refresh_md(doc)
     record_offer("Protect Your Money: full stock dilution list",
                  f"({total} companies, {listed} with a ticker, refreshed weekly): ${PRICE_CENTS // 100} one-time. Buy: {link}")
