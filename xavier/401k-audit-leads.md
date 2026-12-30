@@ -6,6 +6,8 @@ These US companies filed their 2025 401(k) report without an audit, then finishe
 
 Accounting firm? [See where you rank by 401(k) plans audited](401k-auditors/README.md)
 
+[How to find companies that need their first 401(k) audit](https://xavierdatalabs.substack.com/p/how-to-find-companies-that-need-their): where they are, when to call and what to ask
+
 [Download a free sample: 76 companies by name, plus counts by state and industry](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026)
 
 We applied the same rule a year earlier. It flagged 2,135 companies, and 76% of them have since filed a report with an outside auditor named on it.
