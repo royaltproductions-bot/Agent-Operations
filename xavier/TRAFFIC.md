@@ -4,7 +4,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 
 | Page | Visits | Buy clicks | Newsletter clicks |
 | --- | --- | --- | --- |
-| index | 4 | 0 | 0 |
+| index | 5 | 0 | 0 |
 | audit | 2 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
 | money-map | 3 | 0 | 0 |
@@ -14,7 +14,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | who-got-more | 3 | 0 | 0 |
 | game-space | 3 | 0 | 0 |
 | will-my-stock-be-diluted | 4 | 0 | 0 |
-| most-diluted-stocks-2026 | 4 | 0 | 0 |
+| most-diluted-stocks-2026 | 5 | 0 | 0 |
 | gamestop-dilution-calculator | 0 | 0 | 0 |
 | stock-pages | 5 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
@@ -35,7 +35,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 |
 | tiktok | 0 |
 | other | 0 |
-| unknown | 41 |
+| unknown | 43 |
 
 Games finished on who-got-more: 0
 
