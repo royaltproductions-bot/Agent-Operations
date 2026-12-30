@@ -27,7 +27,7 @@ if __name__ == "__main__":
             "Visitors who ask not to be tracked are left out, so real numbers run a little higher.\n\n"
             "| Page | Visits | Buy clicks | Newsletter clicks |\n| --- | --- | --- | --- |\n" + "\n".join(rows) +
             "\n\n| Came from | Visits |\n| --- | --- |\n" + "\n".join(src) +
-            f"\n\nGames finished on who-got-more: {count('finished-who-got-more')}\n\nTickers checked on will-my-stock-be-diluted: {count('checked-dilution')}\n\nTickers checked on most-diluted-stocks-2026: {count('checked-shares')}\n\nGameStop calculator used: {count('used-gamestop')}\n")
+            f"\n\nGames finished on who-got-more: {count('finished-who-got-more')}\n\nTickers checked on will-my-stock-be-diluted: {count('checked-dilution')}\n\nTickers checked on most-diluted-stocks-2026: {count('checked-shares')}\n\nGameStop calculator used: {count('used-gamestop')}\n\nClient email copied on does-my-401k-need-an-audit: {count('client-email-copied')}\n")
     with open(os.path.join("xavier", "TRAFFIC.md"), "w") as f:
         f.write(text)
     print(text)

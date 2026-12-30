@@ -37,6 +37,8 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 #answer{min-height:0;margin:0 0 6px;font-size:clamp(26px,4.5vw,34px);line-height:1.15;font-weight:700;color:var(--gold)}
 #out{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}#out p{margin:0 0 12px}
 .err{color:#ffb4a8}
+pre{margin:0 0 18px;white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+button.buy{border:0;font:inherit;font-weight:700;cursor:pointer}button:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
 .pick{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:end}</style></head><body><div class="wrap">
 <header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
 <main>
@@ -80,7 +82,25 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <p>Often, yes. Many plans can move out former employees who left $7,000 or less behind, if the plan's own rules allow it. Those people must get a notice at least 30 days ahead, and the money has to be out before the first day of the plan year. So it's probably too late for January 1, 2027, but in time for 2028 if you start by late November. <a target="_blank" rel="noopener" href="https://www.pensionbee.com/us/businesses/resources/year-end-401-k-small-balance-review-what-to-do-before-2027">PensionBee explains the steps</a>. Your plan provider can tell you what your plan allows.</p>
 <h3>When is the audit due?</h3>
 <p>It goes in with the plan's yearly report, Form 5500, due on the last day of the seventh month after the plan year ends. Form 5558, filed by that date, adds two and a half months. Filing late or without a required audit can cost up to $2,739 a day under the rate in the 2025 instructions.</p>
-<h2>Are you an accountant?</h2>
+<h2 id="client-email">Accountants: send this to your clients in January</h2>
+<p>The count that decides the 2027 audit is taken on January 1. A client who checks it that week knows before the budget is spent, and you find out who needs you. Change the words however you like.</p>
+<div class="box"><pre id="mail">Subject: One number to check on your 401(k) this week
+
+Hi [name],
+
+How many people had money in your 401(k) on January 1? Please ask your plan provider for that number and send it to me. Count former employees who left their money in the plan, too.
+
+It decides whether your plan needs an outside audit for 2027. If you filed as a small plan last time, the line is more than 120 people. An audit often costs $5,000 to $15,000 or more, so it's better to know now than next summer.
+
+You can check your own number in a minute here, free and with no signup:
+https://ari-operations-xavier-who-gets-funded-next.static.hf.space/does-my-401k-need-an-audit.html
+
+If you are near the line, call me before you file.
+
+[your name]</pre>
+<button class="buy" id="copy" type="button">Copy the email</button> <span class="note" id="copied" role="status"></span></div>
+<p class="note">For plans that run January to December. The 2026 audit depends on the count from January 1, 2026.</p>
+<h2>Looking for new audit clients?</h2>
 <p id="pitch">Thousands of companies just grew past the point where they can skip the audit, and most will need their first auditor for the 2026 plan year.</p>
 <p><a class="buy" id="next" href="audit.html">See who needs an auditor next</a></p>
 <p class="note">Checking your state and ten companies by name is free.</p>
@@ -113,6 +133,10 @@ const run=()=>{
   }
 };
 ["yr","last","n"].forEach(i=>$(i).oninput=run);run();
+$("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText($("mail").textContent);$("copied").textContent="Copied. Paste it into your email.";window.xavierHit&&xavierHit("client-email-copied")}
+  catch{getSelection().selectAllChildren($("mail"));$("copied").textContent="Selected. Press Ctrl+C or Cmd+C to copy."}
+};
 const local=d=>{
   const s=$("st").value,v=d.states[s];$("local").hidden=!v;
   $("more").href="auditors.html"+(v?"?state="+s:"");$("next").href="audit.html"+(v?"?state="+s:"");
