@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "test | list | status"
+        description: "test | list | status | examples"
         required: true
         default: status
       actor:
@@ -27,4 +27,7 @@ jobs:
       - name: Run
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python xavier/ops/apify_admin.py "${{ inputs.command }}" "${{ inputs.actor }}"
+          COMMAND: ${{ inputs.command }}
+          ACTOR: ${{ inputs.actor }}
+        run: |
+          if [ "$COMMAND" = examples ]; then python xavier/ops/apify_examples.py "$ACTOR"; else python xavier/ops/apify_admin.py "$COMMAND" "$ACTOR"; fi
