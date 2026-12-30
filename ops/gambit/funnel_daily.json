@@ -2233,10 +2233,10 @@
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
         "canceled": 9,
-        "claimed": 2,
+        "claimed": 3,
         "completed": 1
       },
-      "seven_day_unique_observed_hired_claimed_completed": 2,
+      "seven_day_unique_observed_hired_claimed_completed": 3,
       "today_transitions": [
         {
           "at": "2026-12-30T15:36:22.977010+00:00",
@@ -2258,6 +2258,13 @@
           "from": "open",
           "provider": "unknown",
           "to": "canceled"
+        },
+        {
+          "at": "2026-12-30T16:51:27.621357+00:00",
+          "bounty_id": "mx7ef7e837e5jn68sjkxzc8vdn8n1nvw",
+          "from": "open",
+          "provider": "unknown",
+          "to": "claimed"
         }
       ],
       "tracked": 204
