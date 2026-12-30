@@ -54,7 +54,14 @@ def tidy(s):
     words = [w if re.sub(r"\W", "", w) in KEEP_UPPER or re.fullmatch(r"(\w\.)+\w?\W*|\W*\w\W+\w\W*", w)
              or (w != "ST." and not re.search("[AEIOUY]", w))
              else w.capitalize() for w in s.split()]
-    return " ".join(w.lower() if i and w in ("And", "Of", "The", "For", "In", "At") else w for i, w in enumerate(words))
+    s = " ".join(w.lower() if i and w in ("And", "Of", "The", "For", "In", "At") else w for i, w in enumerate(words))
+    return neat(s)
+
+
+def neat(s):
+    """5TH Street, BLVD. and 401(K) read as shouting on a list people pay for."""
+    s = re.sub(r"\b(\d+)(ST|ND|RD|TH)\b", lambda m: m[1] + m[2].lower(), s).replace("401(K)", "401(k)")
+    return re.sub(r"\bBLVD\b", "Blvd", s)
 
 
 def phone(v):
@@ -147,7 +154,7 @@ def sample_page(picks, free, folder="xavier/site"):
     head = f"""<header><h1>This is what you get. Ten companies, free.</h1>
 <p>Same page, same columns, same spreadsheet as the paid list. The full one has {len(picks):,} US companies whose 401(k) went over 120 people with balances during {YEAR}. They filed without an audit, and most will need an independent auditor for the {YEAR + 1} plan year. That report is due {DUE}, or October 15 with an extension.</p>
 <p><a class="buy" id="more" href="audit.html">See how many are in your state</a> <a href="audit-list-sample.csv" download>Download the sample spreadsheet (CSV)</a></p>
-<p>Each of the ten biggest states is $29, a region is $49 and the whole US ${PRICE_CENTS // 100}. One payment, updated every month. Check the starting count with the company before you quote: some plans correct their numbers, merge or close.</p>{kit}</header>"""
+<p>Each of the ten biggest states is $29, a region is $49 and the whole US ${PRICE_CENTS // 100}. One payment, updated every month. Check the starting count with the company before you quote: some plans correct their numbers, merge or close. The firm that prepared the form is shown when the filing names one{'' if any(p['form_preparer_firm'] for p in own) else '; these ten do not'}.</p>{kit}</header>"""
     page = re.sub(r"<header>.*?</header>", lambda m: head, page, flags=re.S)
     page = page.replace('<meta name="robots" content="noindex">', f'<link rel="canonical" href="{root}audit-list-sample.html"><meta name="description" content="{desc}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-audit.png"><meta name="twitter:card" content="summary_large_image">')
     page = re.sub(r"<title>.*?</title>", f"<title>{title} | XAVIER · ARI Operations</title>", page)
