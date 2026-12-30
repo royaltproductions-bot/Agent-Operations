@@ -27,6 +27,9 @@ The model learns from 10 years of SEC EDGAR Form D history (2016 onward). We tes
 
 Forecasts are probabilities, not guarantees. Most picks still won't file in any given 90 days; the point is that your list is 10 times richer in companies about to get funding than any list built from past raises.
 
+## How the live picks are doing
+Our first live list is dated December 19, 2026. In its first 11 days, 4 of the 200 companies filed for new funding, over the holidays. The biggest was Code Metal, ranked 35: its December 21 filing showed $64.7 million. Some of that money came in before the filing, because companies report it afterward. The other 196 have until March 19, 2027.
+
 ## Find companies near you, or in your industry
 Put a state in `states` (say `TX`) or an industry in `industries` (say `Biotechnology`) and press Start. You get only the matches from this week's 200, best first, at $0.20 each. Ask for five and you pay for five: $1. The full 200 cost about $40.
 

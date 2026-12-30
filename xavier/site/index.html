@@ -30,6 +30,7 @@ select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;color:v
 .buy{display:inline-block;background:var(--gold);color:#1c1300;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}
 .buy:hover{background:#ffd447}a:focus-visible,select:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}
 .note{font-size:14px;color:var(--dim);margin:10px 0 0}
+.proof{margin:0 0 18px;padding-left:14px;border-left:3px solid var(--gold)}
 .mail{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:28px}.mail strong{font-size:20px}.mail .note{margin:4px 0 0}
 .mailbtn{border:2px solid var(--gold);color:var(--gold);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px}.mailbtn:hover{background:#2a2110}
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
@@ -48,6 +49,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <div class="pick"><label>Industry<select id="ind"><option value="">Every industry</option></select></label>
 <label>State<select id="st"><option value="">Everywhere</option></select></label></div>
 <p id="answer" aria-live="polite">Loading this week's list…</p>
+<p id="proof" class="proof" hidden></p>
 <a class="buy" target="_blank" rel="noopener" href="https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V">Get all 200 companies for $29</a>
 <p class="note">One payment. You get the page and the CSV right away, and the same link refreshes every Monday. <a href="funding-list-sample.html">Look at a sample list first</a>.</p>
 </section>
@@ -97,4 +99,11 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
     tr.append(el("td",p.rank),co,el("td",pct(p.raiseProbability90d),"odds"),el("td",p.why,"why"),el("td",p.phone||"On the full list","ph"));
     $("rows").append(tr)});
 }).catch(()=>{$("answer").textContent="This week's numbers didn't load. Refresh the page to try again."});
+// Results so far, from the oldest funding list. Stays hidden if the file doesn't load.
+fetch(DATA.replace("site/data.json","early-hits.json")).then(r=>r.json()).then(d=>{
+  const l=d.lists.filter(l=>l.form==="D").sort((a,b)=>a.asOf<b.asOf?-1:1)[0],c=l&&[...l.companies].sort((a,b)=>(+b.sold||0)-(+a.sold||0))[0];
+  if(!c||!(+c.sold>=1e6))return;
+  const day=x=>new Date(x+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric"}),a=el("a","See every pick that has filed");a.href="track-record.html";
+  $("proof").append(`We listed ${c.company.replace(/,? Inc\.?$/,"")} on ${day(l.asOf)}. On ${day(c.filed)} its SEC filing showed $${(c.sold/1e6).toFixed(1).replace(/\.0$/,"")} million, some of it taken in earlier. So far ${l.hits} of that list's ${l.picks} companies have filed, in ${l.days} days. `,a,".");
+  $("proof").hidden=false}).catch(()=>{});
 </script><script src="visits.js" defer></script></body></html>
