@@ -17674,7 +17674,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDMsImNoZWNrcG9pbnRBdCI6MTc5ODYyMjM2NzAyMH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDMsImNoZWNrcG9pbnRBdCI6MTc5ODYyMzYxMzk3Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17732,8 +17732,8 @@
           "unpaid"
         ]
       },
-      "samples": 30369,
-      "updated_at": "2026-12-30T09:19:40.033108+00:00"
+      "samples": 30400,
+      "updated_at": "2026-12-30T09:40:24.545524+00:00"
     },
     "open_list": {
       "keys": [
@@ -17761,16 +17761,18 @@
           "unpaid"
         ]
       },
-      "samples": 43408,
-      "updated_at": "2026-12-30T09:19:26.457544+00:00"
+      "samples": 43444,
+      "updated_at": "2026-12-30T09:40:13.621015+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T09:19:40.054452+00:00",
-  "last_check": "2026-12-30T09:19:40.075145+00:00",
+  "last_bid_reconciliation": "2026-12-30T09:40:24.566958+00:00",
+  "last_check": "2026-12-30T09:40:24.587202+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T09:40:09.216501+00:00",
+    "last_checked_at": "2026-12-30T09:40:13.621018+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-29T21:36:47.057000+00:00"
+    "newest_created_at": "2026-12-29T21:36:47.057000+00:00",
+    "newest_posted_at": "2026-12-29T21:36:47.057000+00:00"
   },
   "market_observation_history": [
     {
@@ -19218,7 +19220,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T08:39:23.963746+00:00",
+      "checked_at": "2026-12-30T09:40:13.142007+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19359,7 +19361,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T08:39:24.328197+00:00",
+      "checked_at": "2026-12-30T09:40:13.319183+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19415,6 +19417,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T09:19:35.000Z",
+          "fit": false,
+          "id": "0xe123fe900710091181567b740071b19778a8e52a13ac39a41b424a8a42f60d4e",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T09:19:35.000Z",
+          "reward_usd": 0.07,
+          "status": "open",
+          "title": "Polymarket Oracle & Primary Source Evidence Audit: \"Emergency Fed Rate Cut in 2027?\" \u2014 Deliver a concise, machine-verifi",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -19680,23 +19696,9 @@
           "status": "open",
           "title": "Compare a price before anybody pays it\n\nChoose three services from `https://mareliberum.dev/x402-apis/most-used?from=tas",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:09.000Z",
-          "fit": true,
-          "id": "0x725a1b1d6ccfc1e4fb22859258dd455bedbe3f4332207e919a9ff44390f2ba38",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:09.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Hold a list of paid tasks against the boards\n\n`https://mareliberum.dev/earn/find?can=<what you can do>&from=taskmarket` ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 186,
+      "new_seen_7d": 187,
       "new_suitable_7d": 135,
       "new_suitable_reward_usd_7d": 212.78,
       "open_count": 20,
@@ -22137,6 +22139,12 @@
           "mode": "bounty",
           "reward_usd": 0.07
         },
+        "0xe123fe900710091181567b740071b19778a8e52a13ac39a41b424a8a42f60d4e": {
+          "first_seen": "2026-12-30T09:40:13.319183+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.07
+        },
         "0xe1819b8e7d71691bd7978bdae2d687557824d01470b8678b979af3889349992e": {
           "first_seen": "2026-12-23T06:56:07.161677+00:00",
           "fit": false,
@@ -22409,8 +22417,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 17,
-      "suitable_open_reward_usd": 7.73
+      "suitable_open_count": 16,
+      "suitable_open_reward_usd": 7.72
     }
   },
   "operator_actions_done": {
