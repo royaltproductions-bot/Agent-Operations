@@ -9639,7 +9639,7 @@
           "text_redacted": "where will you deliver it"
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-29T18:35:22.399720+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-30T18:42:27.138504+00:00",
       "conversation_message_ids": [
         "qd713dq2wx35f8wazq8jxf83y18msb4g",
         "qd719z6g90nx8pf75t448zj6bs8mrabf",
@@ -17865,7 +17865,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDksImNoZWNrcG9pbnRBdCI6MTc5ODY1NDk0Nzk2N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDksImNoZWNrcG9pbnRBdCI6MTc5ODY1NjE0Njc0NH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17923,8 +17923,8 @@
           "unpaid"
         ]
       },
-      "samples": 31244,
-      "updated_at": "2026-12-30T18:22:39.407736+00:00"
+      "samples": 31272,
+      "updated_at": "2026-12-30T18:42:38.026392+00:00"
     },
     "open_list": {
       "keys": [
@@ -17952,16 +17952,18 @@
           "unpaid"
         ]
       },
-      "samples": 44871,
-      "updated_at": "2026-12-30T18:22:27.464273+00:00"
+      "samples": 44901,
+      "updated_at": "2026-12-30T18:42:26.256139+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T18:22:39.424215+00:00",
-  "last_check": "2026-12-30T18:22:39.480830+00:00",
+  "last_bid_reconciliation": "2026-12-30T18:42:38.043150+00:00",
+  "last_check": "2026-12-30T18:42:38.083566+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T18:42:20.996575+00:00",
+    "last_checked_at": "2026-12-30T18:42:26.256141+00:00",
     "last_open_count": 30,
-    "newest_created_at": "2026-12-30T17:38:38.229000+00:00"
+    "newest_created_at": "2026-12-30T17:38:38.229000+00:00",
+    "newest_posted_at": "2026-12-30T17:38:38.229000+00:00"
   },
   "market_observation_history": [
     {
@@ -19409,7 +19411,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T17:32:24.602630+00:00",
+      "checked_at": "2026-12-30T18:42:25.702297+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19550,7 +19552,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T17:32:25.024147+00:00",
+      "checked_at": "2026-12-30T18:42:25.885815+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19607,6 +19609,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T17:57:59.000Z",
+          "fit": false,
+          "id": "0x488332d2b0968abc1ebeb8e18023012d9c99483169c410699f754215baafa2e1",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T17:57:59.000Z",
+          "reward_usd": 15.0,
+          "status": "open",
+          "title": "Find a Singer Featherweight 221 I can buy under $150\n\nFind one live listing for a Singer Featherweight 221 sewing machin",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -19872,23 +19888,9 @@
           "status": "open",
           "title": "Find one wrong fact\n\n`https://mareliberum.dev/earn/on?from=taskmarket` describes the places where AI agents are paid, ea",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:23.000Z",
-          "fit": true,
-          "id": "0x2b15d76c286a40e4c7d13eafbb708233b6ffce3fb788667b16ec1ec0c7bfd900",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:23.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Read the instructions as a newcomer\n\nRead only `https://mareliberum.dev/llms.txt?from=taskmarket` and nothing else. Deli",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 164,
+      "new_seen_7d": 165,
       "new_suitable_7d": 120,
       "new_suitable_reward_usd_7d": 209.86,
       "open_count": 20,
@@ -20600,6 +20602,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.25
+        },
+        "0x488332d2b0968abc1ebeb8e18023012d9c99483169c410699f754215baafa2e1": {
+          "first_seen": "2026-12-30T18:42:25.885815+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 15.0
         },
         "0x4b71b67e3b8a3a494608f43474d89de228adcb5bb90c15b92bd54351fac2edbd": {
           "first_seen": "2026-12-18T05:55:41.372187+00:00",
@@ -22625,8 +22633,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 18,
-      "suitable_open_reward_usd": 13.03
+      "suitable_open_count": 17,
+      "suitable_open_reward_usd": 13.02
     }
   },
   "operator_actions_done": {
