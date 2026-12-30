@@ -1,6 +1,6 @@
 # New York companies that now need a 401(k) audit (2026 plan year)
 
-165 New York companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+165 New York companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get all 165 New York companies for $29](https://buy.stripe.com/bJe4gy2Ry62PazU9Zd7Re10)**
 

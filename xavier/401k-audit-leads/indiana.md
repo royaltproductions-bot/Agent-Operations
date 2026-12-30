@@ -1,6 +1,6 @@
 # Indiana companies that now need a 401(k) audit (2026 plan year)
 
-39 Indiana companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+39 Indiana companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get the Midwest list, all 39 Indiana companies included, for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19)**
 

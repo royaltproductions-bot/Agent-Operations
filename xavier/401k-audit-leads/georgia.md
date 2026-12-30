@@ -1,6 +1,6 @@
 # Georgia companies that now need a 401(k) audit (2026 plan year)
 
-83 Georgia companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+83 Georgia companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get all 83 Georgia companies for $29](https://buy.stripe.com/fZu14m2Ryaj55fA5IX7Re13)**
 

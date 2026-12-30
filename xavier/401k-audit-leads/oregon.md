@@ -1,6 +1,6 @@
 # Oregon companies that now need a 401(k) audit (2026 plan year)
 
-33 Oregon companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+33 Oregon companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get the West Coast list, all 33 Oregon companies included, for $49](https://buy.stripe.com/00w28qbo49f18rMgnB7Re1b)**
 

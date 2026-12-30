@@ -1,6 +1,6 @@
 # Maryland companies that now need a 401(k) audit (2026 plan year)
 
-51 Maryland companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+51 Maryland companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get the Northeast list, all 51 Maryland companies included, for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17)**
 

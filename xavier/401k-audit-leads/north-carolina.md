@@ -1,6 +1,6 @@
 # North Carolina companies that now need a 401(k) audit (2026 plan year)
 
-51 North Carolina companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+51 North Carolina companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get the Southeast list, all 51 North Carolina companies included, for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18)**
 

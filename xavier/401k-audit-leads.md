@@ -1,6 +1,6 @@
 # 401(k) audit leads: 2,479 companies that now need a plan auditor
 
-These US companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+These US companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Check your state and industry free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit.html)**
 

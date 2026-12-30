@@ -1,6 +1,6 @@
 # Pennsylvania companies that now need a 401(k) audit (2026 plan year)
 
-107 Pennsylvania companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+107 Pennsylvania companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get all 107 Pennsylvania companies for $29](https://buy.stripe.com/6oUeVcbo4fDp9vQ3AP7Re12)**
 

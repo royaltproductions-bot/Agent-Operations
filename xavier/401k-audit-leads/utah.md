@@ -1,6 +1,6 @@
 # Utah companies that now need a 401(k) audit (2026 plan year)
 
-40 Utah companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due July 31, 2027, or October 15 with an extension.
+40 Utah companies filed their 2025 401(k) report without an audit, then finished the year with more than 120 people holding balances. Most will need an independent auditor for the 2026 plan year. That report is due August 2, 2027, or October 15 with an extension.
 
 **[Get the Mountain and Southwest list, all 40 Utah companies included, for $49](https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a)**
 
