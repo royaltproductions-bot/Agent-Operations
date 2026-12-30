@@ -1243,7 +1243,7 @@ class GambitTests(unittest.TestCase):
         details = {'bounty': {'_id': 'buyer-job', 'status': 'open',
                               'version': 1, 'flow': 'bid',
                               'title': 'Research regional ecommerce brands',
-                              'verification': '100 source-backed records.'}}
+                              'verification': '30 source-backed records.'}}
         incoming = {'_id': 'inbound-1', 'author_type': 'user',
                     'content': {'type': 'text', 'text': 'Who is ARI?'},
                     'created_at': '2026-11-01T12:00:00+00:00'}

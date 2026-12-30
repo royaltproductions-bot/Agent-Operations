@@ -3299,32 +3299,40 @@ def supplied_table_attachment(details):
 
 
 def requested_list_size(details):
-    """Read an explicit minimum list quantity from the buyer's instructions.
+    """Read an explicit list quantity from the buyer's instructions.
 
-    Do not invent a quality threshold. Ambiguous instructions stay with the
-    semantic reviewer rather than being rejected by an unreliable heuristic.
+    Accepts thousands separators ("1,000") and up to four descriptive words
+    between the number and the list noun ("500 US-Based VLSI Design
+    Prospects"). Returns the largest such quantity, or None. Do not invent a
+    quality threshold: ambiguous instructions stay with the semantic reviewer.
     """
     bounty = details.get("bounty") or {}
     task = " ".join(str(bounty.get(name) or "")
                     for name in ("title", "description", "verification"))
-    match = re.search(
-        r"\b(?:find|source|list|identify|compile|provide|deliver|research)\s+"
-        r"(?:at\s+least\s+|a\s+minimum\s+of\s+)?(\d{1,4})\s+"
-        r"(?:(?:qualified|relevant|potential|targeted|local|sales|public)\s+){0,3}"
-        r"(?:leads|contacts|companies|businesses|competitors|candidates|"
-        r"suppliers|agencies|investors|creators|brands)\b", task, re.IGNORECASE)
-    if match:
-        return int(match.group(1))
-    # Acceptance criteria often say "exactly 500 candidate records" or
-    # "at least 20 distinct companies" instead of "find 20 companies".
-    fallback=re.search(
-        r"\b(?:exactly|at\s+least|minimum\s+of|one\s+list\s+containing)?\s*"
-        r"(\d{1,4})\s+"
-        r"(?:(?:distinct|unique|verified|qualified|potential|current|"
-        r"relevant|targeted|professional|seed-stage)\s+){0,4}"
-        r"(?:records|rows|leads|contacts|companies|startups|"
-        r"candidates|prospects|investors|professionals|brands)\b",task,re.I)
-    return int(fallback.group(1)) if fallback else None
+    sizes = []
+    for match in _LIST_SIZE.finditer(task):
+        words = re.findall(r"[A-Za-z][\w&'.-]*", match.group(2) or "")
+        if any(w.lower() in _LIST_SIZE_STOP for w in words):
+            continue
+        number = int(match.group(1).replace(",", ""))
+        if number > 0:
+            sizes.append(number)
+    return max(sizes) if sizes else None
+
+
+_LIST_SIZE_NOUNS = (
+    "leads|contacts|companies|businesses|competitors|candidates|suppliers|"
+    "agencies|investors|creators|brands|records|rows|entries|startups|"
+    "prospects|professionals|firms|organi[sz]ations|accounts|stores|shops|"
+    "restaurants|clinics|practices|influencers|profiles|emails|listings|"
+    "vendors|distributors|manufacturers|retailers|partners|customers|people")
+_LIST_SIZE = re.compile(
+    r"(?<![\d,.$€£])(\d{1,3}(?:,\d{3})+|\d{1,5})(?![\d,]*\d)\+?\s+"
+    r"((?:[A-Za-z][\w&'./-]*\s+){0,4}?)(?:" + _LIST_SIZE_NOUNS + r")\b",
+    re.IGNORECASE)
+_LIST_SIZE_STOP = {"of", "from", "per", "in", "for", "with", "within", "by",
+                   "to", "and", "or", "than", "each", "every", "days", "hours",
+                   "weeks", "minutes", "words", "characters", "pages"}
 
 
 def prepare_multi_deliverables(details, work, sources=None):
