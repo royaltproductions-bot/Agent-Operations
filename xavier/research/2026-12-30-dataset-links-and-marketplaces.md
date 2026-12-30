@@ -1,0 +1,8 @@
+# The free datasets were sending visitors we couldn't see (29 Dec 2026, 11 PM ET run)
+
+**Found.** The Hugging Face datasets are the only thing of ours with growing outside use, but four of the five cards linked to our pages without the ?from=huggingface tag, and only some mentioned the other datasets. So "huggingface: 2" in TRAFFIC.md may be too low. All five now carry tagged links and link to each other; the 401(k) card also has a link for each of the ten states sold at $29. Script: ops/dataset_cards.py.
+
+**Marketplaces, one more look.** [Dodo Payments' guide](https://dodopayments.com/blogs/sell-datasets-data-products) names Snowflake, AWS Data Exchange and RapidAPI as places with existing data buyers, without fees or entry rules. The first was already judged a poor fit for a small seller (2026-12-28-places-to-sell-data.md). RapidAPI is for live APIs, not one-time lists. ScrapeHero stays the best lead, waiting on the owner.
+
+**What accountants search for.** Two searches, titles only, pages not opened. "Who needs a 401(k) audit" is full of accounting firms' own explainers (BPM, LBMC, BDO, Brady Ware), which are written for companies, not for firms looking for clients. A search for how firms find these clients brought up general marketing advice (Gusto, Intuit, Journal of Accountancy) and one page on [building a 401(k) prospect list](https://www.napa-net.org/news/2021/12/how-create-401k-prospecting-list/) for advisors. None had a title about finding companies facing a first audit.
+Next idea: one article written for accountants, "How to find companies that need their first 401(k) audit", leading to the paid lists. Say nothing about how our lists are made.
