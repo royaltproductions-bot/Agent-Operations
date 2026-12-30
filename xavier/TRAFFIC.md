@@ -5,7 +5,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | Page | Visits | Buy clicks | Newsletter clicks |
 | --- | --- | --- | --- |
 | index | 5 | 0 | 0 |
-| audit | 5 | 0 | 0 |
+| audit | 6 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
 | money-map | 3 | 0 | 0 |
 | 2026-report | 3 | 0 | 0 |
@@ -19,7 +19,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | stock-pages | 5 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
-| state-audits | 10 | 0 | 0 |
+| state-audits | 19 | 0 | 0 |
 | state-funding | 3 | 0 | 0 |
 
 | Came from | Visits |
@@ -27,7 +27,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | bluesky | 0 |
 | x | 0 |
 | facebook | 0 |
-| google | 0 |
+| google | 1 |
 | bing | 0 |
 | substack | 0 |
 | huggingface | 2 |
@@ -35,7 +35,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 |
 | tiktok | 0 |
 | other | 0 |
-| unknown | 57 |
+| unknown | 63 |
 
 Games finished on who-got-more: 0
 
