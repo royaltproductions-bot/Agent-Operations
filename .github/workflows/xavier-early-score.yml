@@ -28,4 +28,5 @@ jobs:
           git config user.name "xavier-bot"
           git config user.email "xavier-bot@users.noreply.github.com"
           git add xavier/early-hits.json
-          git diff --cached --quiet || (git commit -m "xavier: refresh early forecast hits" && git pull --rebase -q && git push)
+          git diff --cached --quiet || git commit -m "xavier: refresh early forecast hits"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1
