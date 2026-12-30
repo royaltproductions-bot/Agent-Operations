@@ -64,6 +64,17 @@ def latest_picks():
     return doc
 
 
+def tidy_address(a):
+    """SEC addresses are often all capitals: make them readable, keep state codes, unit letters and ordinals right."""
+    if a != a.upper():
+        return a
+    head, sep, tail = a.rpartition(", ")
+    street, sep2, state = head.rpartition(", ")
+    street = re.sub(r"[A-Za-z][A-Za-z']*", lambda m: m[0].upper() if len(m[0]) == 1 or m[0] in ("NE", "NW", "SE", "SW", "PO", "WL") else m[0].capitalize(), street)
+    street = re.sub(r"(\d)(St|Nd|Rd|Th)\b", lambda m: m[1] + m[2].lower(), street).replace("O'b", "O'B")
+    return street + sep2 + state + sep + tail
+
+
 def add_company_contact(picks):
     """Add each company's public business phone and address from its SEC filer record."""
     contact = os.environ.get("SEC_CONTACT_EMAIL")
@@ -83,7 +94,7 @@ def add_company_contact(picks):
         ok = len(digits) == 10 and digits[0] in "23456789" and len(set(digits)) > 2
         p["phone"] = f"({digits[:3]}) {digits[3:6]}-{digits[6:]}" if ok else ""
         a = (d.get("addresses") or {}).get("business") or {}
-        p["address"] = ", ".join(str(a[k]).strip() for k in ("street1", "street2", "city", "stateOrCountryDescription", "zipCode") if a.get(k))
+        p["address"] = tidy_address(", ".join(str(a[k]).strip() for k in ("street1", "street2", "city", "stateOrCountryDescription", "zipCode") if a.get(k)))
         time.sleep(0.15)
     n = sum(bool(p["phone"]) for p in picks)
     print(f"Company phone numbers: {n} of {len(picks)}; addresses: {sum(bool(p['address']) for p in picks)}")
