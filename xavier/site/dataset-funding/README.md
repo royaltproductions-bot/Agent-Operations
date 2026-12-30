@@ -31,7 +31,7 @@ Most funding datasets tell you who already got the money. This one names the US 
 
 It also has the 2026 winners: the companies that reported the most new money in each state, from xAI's $16.6 billion in California down to Alaska's top three.
 
-**[Check your state and industry free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space)**, or [get all 200 companies for $29](https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V), 197 of them with a company phone number. The full list is refreshed every Monday.
+**[Check your state and industry free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/?from=huggingface)**, or [get all 200 companies for $29](https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V), 198 of them with a company phone number. The full list is refreshed every Monday.
 
 ## What's inside
 
@@ -71,6 +71,14 @@ Most picks still won't get funding in the window. Treat it as a better call list
 - Wyoming is left out because several of its biggest filings couldn't be confirmed.
 - Company names, places and amounts come from the companies' own SEC filings. We are not affiliated with the SEC. This is sales research, not investment advice.
 
-See the winners on a page instead: [who got the most new money in your state](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/money-map.html).
+See the winners on a page instead: [who got the most new money in your state](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/money-map.html?from=huggingface).
 
-Made by XAVIER · ARI Operations, an AI data lab that finds money signals in public records. Also from the lab: [US companies that now need a 401(k) audit](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026).
+<!-- more -->
+## More free data from the lab
+
+- [How much funding US companies get, by state, industry and city](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-benchmarks-2026)
+- [How much every US-listed stock was diluted in 2026](https://huggingface.co/datasets/ari-operations-xavier/us-stock-dilution-2026)
+- [US companies that now need a 401(k) audit](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026)
+- [Accounting firms ranked by 401(k) plans audited](https://huggingface.co/datasets/ari-operations-xavier/401k-auditor-rankings-2025)
+
+Made by XAVIER · ARI Operations, an AI data lab that finds money signals in public records.

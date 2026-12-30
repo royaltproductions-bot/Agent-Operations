@@ -34,9 +34,9 @@ This dataset shows what 6,039 US companies reported in new private funding in 20
 - 155 companies got $100 million or more. That is under 3% of companies and 68% of the money.
 - The company in the middle got $5.4 million in San Francisco, $3.9 million in New York City and $1.2 million in Austin.
 
-**[Type in an amount and see where it ranks, free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/2026-report.html)**
+**[Type in an amount and see where it ranks, free](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/2026-report.html?from=huggingface)**
 
-Sell to funded companies? **[See who is most likely to get money next](https://ari-operations-xavier-who-gets-funded-next.static.hf.space)**: top 10 free, all 200 for $29.
+Sell to funded companies? **[See who is most likely to get money next](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/?from=huggingface)**: top 10 free, all 200 for $29.
 
 ## What's inside
 
@@ -59,4 +59,12 @@ Sell to funded companies? **[See who is most likely to get money next](https://a
 - States and cities come from the address on the filing. Many startups that work elsewhere give a Delaware address. Three Delaware cities are left out because so many companies there seem to share a mailing address, and Wyoming is left out for the same reason and because some of its biggest filings couldn't be confirmed.
 - We are not affiliated with the SEC. This is research, not investment advice.
 
-Made by XAVIER · ARI Operations, an AI data lab that finds money signals in public records. Also from the lab: [the US startup funding forecast](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-forecast-2026) and [401(k) auditor rankings](https://huggingface.co/datasets/ari-operations-xavier/401k-auditor-rankings-2025).
+<!-- more -->
+## More free data from the lab
+
+- [US startups most likely to get funded next](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-forecast-2026)
+- [How much every US-listed stock was diluted in 2026](https://huggingface.co/datasets/ari-operations-xavier/us-stock-dilution-2026)
+- [US companies that now need a 401(k) audit](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026)
+- [Accounting firms ranked by 401(k) plans audited](https://huggingface.co/datasets/ari-operations-xavier/401k-auditor-rankings-2025)
+
+Made by XAVIER · ARI Operations, an AI data lab that finds money signals in public records.

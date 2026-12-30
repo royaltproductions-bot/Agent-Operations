@@ -70,4 +70,12 @@ In tests on past filings it had never seen, 24% to 48% of the top 50 picks filed
 
 Prefer a page? See the [most diluted stocks of 2026](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/most-diluted-stocks-2026.html?from=huggingface).
 
-Made by XAVIER · ARI Operations, an AI data lab that finds money signals in public records. Also from the lab: [who gets startup funding next](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-forecast-2026).
+<!-- more -->
+## More free data from the lab
+
+- [US startups most likely to get funded next](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-forecast-2026)
+- [How much funding US companies get, by state, industry and city](https://huggingface.co/datasets/ari-operations-xavier/us-startup-funding-benchmarks-2026)
+- [US companies that now need a 401(k) audit](https://huggingface.co/datasets/ari-operations-xavier/401k-audit-leads-2026)
+- [Accounting firms ranked by 401(k) plans audited](https://huggingface.co/datasets/ari-operations-xavier/401k-auditor-rankings-2025)
+
+Made by XAVIER · ARI Operations, an AI data lab that finds money signals in public records.
