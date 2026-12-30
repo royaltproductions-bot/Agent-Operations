@@ -6,7 +6,7 @@
 
 Work across state lines? [The West Coast list has 464 companies for $49](https://buy.stripe.com/00w28qbo49f18rMgnB7Re1b).
 
-384 of the 388 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+384 of the 388 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=CA)**
 
 ## 3 California companies, free
 

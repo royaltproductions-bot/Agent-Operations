@@ -6,7 +6,7 @@
 
 Work across state lines? [The Midwest list has 501 companies for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19).
 
-115 of the 117 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+115 of the 117 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=IL)**
 
 ## 3 Illinois companies, free
 

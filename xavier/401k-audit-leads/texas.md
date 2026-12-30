@@ -6,7 +6,7 @@
 
 Work across state lines? [The Mountain and Southwest list has 411 companies for $49](https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a).
 
-191 of the 194 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+191 of the 194 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=TX)**
 
 ## 3 Texas companies, free
 

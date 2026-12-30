@@ -6,7 +6,7 @@
 
 That is 464 companies in CA, WA, OR, AK, HI.
 
-33 of the 33 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+33 of the 33 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=OR)**
 
 ## 3 Oregon companies, free
 

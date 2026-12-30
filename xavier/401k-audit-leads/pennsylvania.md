@@ -6,7 +6,7 @@
 
 Work across state lines? [The Northeast list has 567 companies for $49](https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17).
 
-107 of the 107 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+107 of the 107 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=PA)**
 
 ## 3 Pennsylvania companies, free
 

@@ -6,7 +6,7 @@
 
 That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 
-59 of the 60 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+59 of the 60 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=MI)**
 
 ## 3 Michigan companies, free
 

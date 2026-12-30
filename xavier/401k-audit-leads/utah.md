@@ -6,7 +6,7 @@
 
 That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 
-40 of the 40 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly.
+40 of the 40 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=UT)**
 
 ## 3 Utah companies, free
 
