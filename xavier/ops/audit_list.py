@@ -83,6 +83,16 @@ def build():
     return out
 
 
+CALL_KIT = """<details class="kit"><summary>First call kit: who to ask for and what to say</summary>
+<p><b>Ask for</b> whoever handles the 401(k): usually the HR or benefits manager, or the controller. At a small company it is often the owner.</p>
+<p><b>On the phone:</b> "Hi, this is [name] from [firm], we audit 401(k) plans. Your last public plan report shows [end count] people with balances. Past 120, most plans need an independent audit, and yours was filed without one. Has anyone lined up an auditor for 2026 yet?"</p>
+<p><b>If they say they have not heard of the rule:</b> "It goes by the number of people with a balance on the first day of the plan year. Can you or your plan provider check that number for January 1, 2026? If it is over 120, I can send you a price and a list of what we would need."</p>
+<p><b>If they already have an auditor:</b> "Good, you are ahead of most. May I check back after the report is filed?"</p>
+<p><b>Short email:</b><br>Subject: Your 401(k) may need its first audit<br>Hi [name], [company]'s public plan report shows [end count] people with balances at the end of 2025. Plans that start the year with more than 120 usually need an independent audit, and the 2026 report is due July 31, 2027. We audit 401(k) plans. Would a price and a one-page list of what to gather be useful?</p>
+<p><b>Four questions before you quote:</b> How many people had a balance on January 1, 2026? Who keeps the plan's records? Did the plan merge or change providers in the last two years? Is payroll in one system?</p>
+<p><small>Follow your state board's and the usual calling and email rules when you contact new clients.</small></p></details>"""
+
+
 def render(picks, place=""):
     e = html.escape
     title = f"New 401(k) audits: {place}" if place else NAME
@@ -95,11 +105,11 @@ def render(picks, place=""):
 <meta name="robots" content="noindex"><title>{title}</title>
 <style>body{{font:15px/1.45 system-ui,Arial,sans-serif;margin:0;background:#0f0a1e;color:#eee}}header,main{{padding:20px}}h1{{color:#ffc400;margin:0 0 6px}}
 p{{max-width:75ch}}.s{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;background:#17112b}}td,th{{padding:8px;border-bottom:1px solid #2c2448;vertical-align:top;text-align:left}}
-th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#b6adcb}}select{{font:inherit;padding:8px}}</style></head><body>
+th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#b6adcb}}select{{font:inherit;padding:8px}}.kit{{margin-top:16px;padding:14px;background:#17112b;border-radius:10px;max-width:80ch}}summary{{cursor:pointer;color:#ffc400;font-weight:700}}</style></head><body>
 <header><h1>{title}</h1><p>{len(picks):,} {place or "US"} companies whose 401(k) went over 120 people with balances during {YEAR}. They filed as a small plan with no audit for {YEAR},
 and most will need an independent auditor for the {YEAR + 1} plan year. That report is due July 31, {YEAR + 2}, or October 15 with an extension.</p>
 <p>Check the starting count with the company before you quote: some plans correct their numbers, merge or close. Bookmark this page, it is updated every month.
-<a href="audit.csv">Download the CSV</a></p><label>State <select id="st"><option value="">All</option>{states}</select></label></header>
+<a href="audit.csv">Download the CSV</a></p><label>State <select id="st"><option value="">All</option>{states}</select></label>{CALL_KIT}</header>
 <main class="s"><table><thead><tr><th>Company</th><th>Phone and address</th><th>People with balances, {YEAR}</th><th>Plan assets</th><th>Plan and form preparer</th></tr></thead><tbody>{body}</tbody></table></main>
 <script>document.getElementById("st").onchange=e=>document.querySelectorAll("tbody tr").forEach(r=>r.hidden=e.target.value&&r.dataset.s!==e.target.value)</script>
 </body></html>"""
@@ -135,7 +145,7 @@ def payment_link(links, page_url, n, phones, place="", code="", cents=PRICE_CENT
     offer = f"{OFFER}-{code.lower()}" if code else OFFER
     title = f"New 401(k) audits: {place}" if place else NAME
     desc = (f"{n:,} {place or 'US'} companies whose 401(k) grew past 120 people with balances in {YEAR} while filing without an audit. Most will need an auditor for {YEAR + 1}. "
-            f"Phone numbers for {phones:,} of them, address, plan size and form preparer. Page plus CSV, updated monthly.")
+            f"Phone numbers for {phones:,} of them, address, plan size and form preparer. Page plus CSV, updated monthly, with a first-call script and email.")
     extras = {"invoice_creation[enabled]": "true",
               "invoice_creation[invoice_data][description]": f"{title}. Your access link (bookmark it, it is updated every month): {page_url}",
               "invoice_creation[invoice_data][footer]": "Your list: " + page_url,
