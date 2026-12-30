@@ -14,6 +14,7 @@ AT = os.environ["APIFY_TOKEN"]
 SK = os.environ.get("STRIPE_SECRET_KEY", "")
 OFFER = "funding-list-full"
 PRICE_CENTS = 2900
+BUY = "https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V"  # same link recorded in OFFERS.md
 FREE = 10  # picks shown free in public
 
 
@@ -135,6 +136,27 @@ def public_sample(doc):
     return {"asOf": doc["asOf"], "total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "free": free, "all": rest}
 
 
+def sample_page(doc, folder="xavier/site"):
+    """Free look at the paid product: the same page and CSV buyers get, with only the ten companies we already give away."""
+    root = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/"
+    own = {**doc, "picks": doc["picks"][:FREE]}
+    phones = sum(bool(p["phone"]) for p in doc["picks"])
+    title = "Sample funding lead list: 10 companies, every column, free"
+    desc = "See the page and spreadsheet you get before you buy: 10 US companies likely to get new funding in the next 90 days, with phone, address, odds and the reason."
+    head = f"""<header><h1>This is what you get. Ten companies, free.</h1>
+<p>Same page, same columns, same spreadsheet as the paid list. These are this week's ten most likely US companies to file for new funding in the 90 days after {date.fromisoformat(doc['asOf']):%B %-d, %Y}. The full list has {len(doc['picks'])}, and {phones} of them come with a company phone number.</p>
+<p><a class="buy" href="{BUY}">Get all {len(doc['picks'])} for ${PRICE_CENTS // 100}</a> <a href="funding-list-sample.csv" download>Download the sample spreadsheet (CSV)</a></p>
+<p>One payment. You get the page and the CSV right away, and the same link is updated every Monday. In tests on past years, the top picks beat a random pick about 12 times over. Most picks still won't get funding in the window: it's a forecast, not a promise, and not investment advice.</p></header>"""
+    page = re.sub(r"<header>.*?</header>", lambda m: head, render(own), flags=re.S)
+    page = page.replace("<!DOCTYPE html><html>", '<!DOCTYPE html><html lang="en">').replace('<meta name="robots" content="noindex">', f'<link rel="canonical" href="{root}funding-list-sample.html"><meta name="description" content="{desc}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-funding.png"><meta name="twitter:card" content="summary_large_image">')
+    page = re.sub(r"<title>.*?</title>", f"<title>{title} | XAVIER · ARI Operations</title>", page)
+    page = page.replace("</style>", ".buy{display:inline-block;background:#ffc400;color:#0f0a1e;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;margin-right:12px}header p{max-width:75ch}main{overflow-x:auto}</style>")
+    page = re.sub(r"<p><small>Built by.*?</small></p>", '<p><small>XAVIER · ARI Operations, an AI data lab. Built from public SEC filings; not affiliated with the SEC. <a href="index.html">Check your state and industry</a> · <a href="money-map.html">Most funded companies in every state</a> · <a href="audit-list-sample.html">Sample list for accounting firms</a></small></p>', page, flags=re.S)
+    page = page.replace("</body>", '<script src="visits.js" defer></script></body>')
+    open(f"{folder}/funding-list-sample.html", "w").write(page)
+    open(f"{folder}/funding-list-sample.csv", "w", newline="").write(to_csv(own))
+
+
 def refresh_public_page(doc, path="xavier/startup-funding-forecast.md"):
     """Keep the free top 10 on the public GitHub page current (the scorecard rows are left alone)."""
     s = open(path).read()
@@ -209,6 +231,7 @@ if __name__ == "__main__":
     os.makedirs("xavier/site", exist_ok=True)
     with open("xavier/site/data.json", "w") as f:
         json.dump(public_sample(doc), f, indent=1)
+    sample_page(doc)
     refresh_public_page(doc)
     out = os.environ.get("GITHUB_STEP_SUMMARY")
     # never print the store id or page URL: the repo and its logs are public, and the id is the paywall
