@@ -18,7 +18,7 @@ im = bg(W, H, (6, 10, 40), (3, 4, 22), [(1050, 80, 260, (0, 70, 130)), (80, 560,
 av(im, 50, 30, 64); d.text((130, 62), 'XAVIER · ARI Operations', font=f('Bold', 28), fill=WH, anchor='lm')
 fit(d, (600, 150), f"{D['companies']:,} COMPANIES GOT FUNDED IN 2026", 'Black', 64, 1090, WH)
 for x, n, a, b, c in ((50, s[4]['companies'], 'got $100M or more', 'You read about these', BLUE),
-                      (620, sum(z['companies'] for z in s[:3]), 'got under $25M', 'Hardly anyone calls these', Y)):
+                      (620, sum(z['companies'] for z in s[:3]), 'got under $25M', 'Have you heard of any?', Y)):
     d.rounded_rectangle((x, 220, x + 530, 580), 28, fill=(8, 14, 48), outline=c, width=5)
     fit(d, (x + 265, 330), f'{n:,}', 'Black', 170, 480, c)
     fit(d, (x + 265, 448), a, 'Black', 48, 480, WH)
