@@ -11,14 +11,14 @@ function drawCard() {
   x.fillStyle = CREAM; x.fillRect(0, 0, 1200, 1500);
   x.fillStyle = INK; x.fillRect(0, 0, 1200, 392);
   // cow patches in the header
-  x.fillStyle = '#33261a'; for (const [a, b, w, h, r] of [[80, 40, 170, 90, .4], [1080, 330, 190, 100, -.3], [1010, 30, 130, 60, .2], [160, 370, 160, 60, -.2]]) { x.beginPath(); x.ellipse(a, b, w, h, r, 0, 7); x.fill() }
+  x.save(); x.beginPath(); x.rect(0, 0, 1200, 392); x.clip(); x.fillStyle = '#33261a'; for (const [a, b, w, h, r] of [[80, 40, 170, 90, .4], [1080, 330, 190, 100, -.3], [1010, 30, 130, 60, .2], [160, 370, 160, 60, -.2]]) { x.beginPath(); x.ellipse(a, b, w, h, r, 0, 7); x.fill() } x.restore();
   T('XAVIER · ARI Operations', 60, 50, 700, 28, '#fff'); T('FUNDED IN DECEMBER 2026', 1140, 50, 700, 26, YL, 'right');
   T('COLLARS FOR COWS:', 600, 134, 900, 84, '#fff', 'center', 1080);
   T('$5.3 BILLION', 600, 246, 900, 150, YL, 'center', 1080);
   T('Worth more than a company that makes cruise missiles.', 600, 350, 700, 36, '#fff', 'center', 1080);
   T('COMPANY', 70, 424, 800, 22, DIM); T('JUST GOT', 880, 424, 800, 22, DIM, 'right'); T('NOW WORTH', 1130, 424, 800, 22, DIM, 'right');
   const rows = [['Atom Computing', 'Quantum computers', '$355M', '$5.9B'], ['Halter', 'Solar-powered smart collars for cows', '$255M', '$5.3B'],
-    ['Covenant', 'Cruise missiles', '$500M', '$4B'], ['Antares', 'Small nuclear reactors for army bases', '$465M', '$4B'],
+    ['Covenant', 'Cruise missiles', '$500M', '$4B'], ['Antares', 'Small nuclear reactors for military bases', '$465M', '$4B'],
     ['ZaiNar', 'Finds people and things using Wi-Fi and 5G', '$190M', '$3.5B'], ['TerraFirma', 'Construction robots', '$290M', '$2.9B'],
     ['Teamworks', 'Software for sports teams', '$390M', '$2.1B'], ['Overland AI', 'Military vehicles that drive themselves', '$360M', '$1.5B'],
     ['Irregular', 'Tests AI models for danger', '$200M', '$1.5B']];
