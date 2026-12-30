@@ -3805,6 +3805,14 @@
           "first_at": "2026-11-19T16:37:45.889319+00:00"
         }
       },
+      "mx7e8h5r3jbz22ctv1tqjkc97d8n35f9": {
+        "bid_sent": {
+          "days": [
+            "2026-12-30"
+          ],
+          "first_at": "2026-12-30T17:43:22.495230+00:00"
+        }
+      },
       "mx7eazg0705hr74tyn2k5x56yh8kfvvr": {
         "pass_unsupported": {
           "days": [
@@ -4803,9 +4811,9 @@
       }
     },
     "model_budget": {
-      "call_count": 194,
+      "call_count": 196,
       "month": "2026-12",
-      "reserved_micro_usd": 5896060
+      "reserved_micro_usd": 5977330
     }
   },
   "bounties": {
@@ -6395,8 +6403,12 @@
       "version": 1
     },
     "mx7e8h5r3jbz22ctv1tqjkc97d8n35f9": {
-      "action": "evaluation_pending",
-      "at": "2026-12-30T17:42:17.263935+00:00",
+      "action": "bid_active",
+      "at": "2026-12-30T17:43:22.495245+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx7eazg0705hr74tyn2k5x56yh8kfvvr": {
@@ -16526,16 +16538,28 @@
     },
     "mx7e7ncne2xn41ppq3rwxerjf98jhmpb": {},
     "mx7e8h5r3jbz22ctv1tqjkc97d8n35f9": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 2000,
+      "bid_at": 1798652602270,
+      "bid_id": "p172d9cyap65ar75vyztbgce5n8n2grr",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-30T17:43:22.494551+00:00",
       "budget_cents": 2500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-30T17:42:17.263757+00:00",
       "observed_at": "2026-12-30T17:42:17.263757+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-30T17:38:38.229000+00:00",
+      "posted_budget_cents": 2500,
       "posted_time_field": "created_at",
+      "preview_attachment_id": "ms75t871tzpwv1e255vtb1fqks8n2atv",
+      "preview_sent": true,
+      "preview_version": 1,
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrNUK67jum16zZK3o65kMoy2b5GZbY8kK6D1RpL3_IH2Ekzm44SVvDHDTGXunOJcgThwVYMCb0YNcnIz1FP8DX7cApgBzNjJS1i2VhTj45id9TDOYnxyjcTgxrSoxdafP3MPpIdyy3zOIEtwJJXxlnjQdoaXEqcW5tCCakqRXaHHiyH0aoMGl3z5mGGCx9efGIupGFyDEehgprhEfAwH-G2wVsFmcwN9qzn0oLnzQ7vC4kwToRzSWhVGmOGhhUhh70vW2wGeawnh6M6qFn50CwBVR1ZRh_YNDUXu0NDaB13LZUi8M-hYuytl4fqbYxynfQ6vzYAHKtAyMF939UkTK_dKU7iiBEdT5Vh0zoQ5YzWAK1GK7Xz9RSdXAhlMk11hQXO45m4RvxhVBFJDIhk9P7KS5Y2J6AYvdos_8HtPugZmCZ9VjbgVoEjUGtGyVruzi-HLBxAcerZzMBV16-NohvIRcx4-cLD5DBhdu1e5g25pcFZqJgOAnqtGGJCl0yllFZzlikhtO8joTDb4uYqlR2q5vhpjOXW4j8D9nsqinmW7RJYwXN1_sUJ3-mvj8BISVppOgSDUr_8nrlCGAqs74DTLhXqbFCKNPfGQas5FlNjQuqIb9BESb07oPJEu76_NKV4xYyZTGqwhyrjqYwAm80O3Grz4KlgXYBbGBmctoC4LfPSJx6JTD43n6rzhCF_uNE9AkpRDMYtDAXKosmuM8lnmEeYwHUl5V0-FcqKJHTLVQPMZGyzJxMMODbZz1kk9EbD9oe",
+      "proposal_sha256": "c1affcf2214c331cdfbf4ebbc4fa5955cdb7b46f2710fca33874ce6af6c09e43",
+      "proposal_text_redacted": "I will deliver a PDF with the page structure, finished customer-facing copy, visual direction, and one high-fidelity desktop landing-page mockup, plus a responsive HTML/CSS source ZIP. I\u2019ll develop a cohesive working brand, shade-led shopping section, and clear purchase calls to action, then check desktop/mobile rendering, readability, and claim accuracy. Delivery: within 48 hours after hire. The page will be a design concept, not a live store or checkout.\nA preliminary desktop design screenshot is in this thread.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 2500,
@@ -16543,7 +16567,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798652320732
-      }
+      },
+      "submitted_at": "2026-12-30T17:43:22.494531+00:00"
     },
     "mx7eazg0705hr74tyn2k5x56yh8kfvvr": {
       "bid_amount_cents": null,
@@ -17772,7 +17797,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDYsImNoZWNrcG9pbnRBdCI6MTc5ODY1MTk0NTg3M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDcsImNoZWNrcG9pbnRBdCI6MTc5ODY1MjU0NDkxNH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17830,8 +17855,8 @@
           "unpaid"
         ]
       },
-      "samples": 31154,
-      "updated_at": "2026-12-30T17:42:22.130536+00:00"
+      "samples": 31155,
+      "updated_at": "2026-12-30T17:42:25.292213+00:00"
     },
     "open_list": {
       "keys": [
@@ -17859,15 +17884,15 @@
           "unpaid"
         ]
       },
-      "samples": 44681,
-      "updated_at": "2026-12-30T17:42:21.354873+00:00"
+      "samples": 44714,
+      "updated_at": "2026-12-30T17:42:24.451267+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-30T17:32:37.992230+00:00",
-  "last_check": "2026-12-30T17:32:38.007504+00:00",
+  "last_check": "2026-12-30T17:43:22.509808+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T17:42:18.495607+00:00",
-    "last_checked_at": "2026-12-30T17:42:21.354875+00:00",
+    "last_checked_at": "2026-12-30T17:42:24.451270+00:00",
     "last_open_count": 33,
     "newest_created_at": "2026-12-30T17:38:38.229000+00:00",
     "newest_posted_at": "2026-12-30T17:38:38.229000+00:00"
@@ -22551,12 +22576,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_sent",
-      "at": "2026-12-25T02:18:53.910588+00:00",
-      "bounty_id": "mx715vr2jn08bbe3xmepvxth8n8mprn2",
-      "rows": 2
-    },
-    {
       "action": "pass",
       "at": "2026-12-25T07:34:31.809773+00:00",
       "bounty_id": "mx7c6nm84dxy22rpfq4ft56mw58msqmk",
@@ -22899,6 +22918,13 @@
       "action": "bid_followup_sent",
       "at": "2026-12-30T16:36:48.584529+00:00",
       "bounty_id": "mx7ef7e837e5jn68sjkxzc8vdn8n1nvw"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-30T17:43:22.495240+00:00",
+      "bounty_id": "mx7e8h5r3jbz22ctv1tqjkc97d8n35f9",
+      "payout_cents": 2000,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
