@@ -94,7 +94,7 @@ CALL_KIT = """<details class="kit"><summary>First call kit: who to ask for and w
 <p><b>If they already have an auditor:</b> "Good, you are ahead of most. May I check back after the report is filed?"</p>
 <p><b>Short email:</b><br>Subject: Your 401(k) may need its first audit<br>Hi [name], [company]'s public plan report shows [end count] people with balances at the end of 2025. Plans that start the year with more than 120 usually need an independent audit, and the 2026 report is due {DUE}. We audit 401(k) plans. Would a price and a one-page list of what to gather be useful?</p>
 <p><b>Four questions before you quote:</b> How many people had a balance on January 1, 2026? Who keeps the plan's records? Did the plan merge or change providers in the last two years? Is payroll in one system?</p>
-<p><small>Follow your state board's and the usual calling and email rules when you contact new clients.</small></p></details>"""
+<p><small>Follow your state board's and the usual calling and email rules when you contact new clients.</small></p></details>""".replace("{DUE}", DUE)
 
 
 def render(picks, place=""):
