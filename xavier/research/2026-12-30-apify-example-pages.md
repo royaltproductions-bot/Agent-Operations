@@ -8,6 +8,6 @@
 
 **Done.** Nine examples published by ops/apify_examples.py: six for the funding forecast (biotech, health care, California, New York, Texas, top 25), three for the dilution forecast (top 25, biotech, software). The script skips an example when this week's list has fewer than 5 matches.
 
-**Not done.** No "technology startups" example: the industry filter looks for the word anywhere, so "Technology" also returns Biotechnology. Fix the filter in the Actor first.
+**Not done.** No "technology startups" example: the industry filter looks for the word anywhere, so "Technology" also returns Biotechnology. The filter is fixed in the code and goes live with the Monday 4 Jan rebuild; add the example after that.
 
 **Judge on 12 Jan** by outside users on both Actors (0 today) and by whether these pages turn up in test searches. No users by 26 Jan means no more of them.

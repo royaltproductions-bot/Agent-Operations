@@ -4,6 +4,7 @@ The weekly forecast is computed offline from 10 years of SEC EDGAR filing histor
 into this build as data/forecast.json. Each pick is one billed dataset item.
 """
 import json
+import re
 from pathlib import Path
 
 from apify import Actor
@@ -13,7 +14,8 @@ DATA = Path(__file__).resolve().parent.parent / "data" / "forecast.json"
 
 def _match(pick: dict, inp: dict) -> bool:
     inds = [s.lower() for s in inp.get("industries") or []]
-    if inds and not any(s in (pick.get("industry") or "").lower() for s in inds):
+    # match from the start of a word, so "Technology" does not also return Biotechnology
+    if inds and not any(re.search(r"\b" + re.escape(s), (pick.get("industry") or "").lower()) for s in inds):
         return False
     states = [s.upper() for s in inp.get("states") or []]
     if states and (pick.get("state") or "").upper() not in states:
