@@ -4553,7 +4553,6 @@
       "mx75br31tjq2p4jsyz9e9ptcan8myv3s",
       "mx75w9jcfzf99msjv1rkmqsf758md762",
       "mx76cq96gm54xj7t9vtxr37wns8m9sv7",
-      "mx77ahsydpjwv1vr2vkzpf96qs8n321m",
       "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
       "mx78fjfk05z4kg3tkz29z4baex8m8gs5",
       "mx78p8sgqjc2et9r2k3pg01s458m88b2",
@@ -7519,7 +7518,7 @@
     "mx74v761bbxbkfz2zm1dyezc7h8n0by0": {
       "first_detected_at": "2026-12-29T21:40:56.475058+00:00",
       "first_unlisted_at": "2026-12-30T22:08:29.842284+00:00",
-      "last_known_status": "submitted",
+      "last_known_status": "claimed",
       "last_seen_open_at": "2026-12-29T21:40:56.475060+00:00",
       "version": 1,
       "versions": {
@@ -7841,7 +7840,7 @@
     "mx77ahsydpjwv1vr2vkzpf96qs8n321m": {
       "first_detected_at": "2026-12-30T22:53:27.260145+00:00",
       "first_unlisted_at": "2026-12-30T23:48:37.104991+00:00",
-      "last_known_status": "not_in_open_list",
+      "last_known_status": "claimed",
       "last_seen_open_at": "2026-12-30T22:53:27.260147+00:00",
       "version": 1,
       "versions": {
@@ -12111,11 +12110,17 @@
           "from": "claimed",
           "provider": "unknown",
           "to": "submitted"
+        },
+        {
+          "at": "2026-12-30T23:58:43.627608+00:00",
+          "from": "submitted",
+          "provider": "unknown",
+          "to": "claimed"
         }
       ],
-      "observed_at": "2026-12-30T22:58:39.402885+00:00",
+      "observed_at": "2026-12-30T23:58:43.627608+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
-      "platform_status": "submitted",
+      "platform_status": "claimed",
       "posted_at": "2026-12-29T21:36:47.057000+00:00",
       "posted_budget_cents": 3000,
       "posted_time_field": "created_at",
@@ -12129,8 +12134,8 @@
         "budget_cents": 3000,
         "created_at": 1798580207057,
         "currency": "usd",
-        "status": "submitted",
-        "updated_at": 1798670446033
+        "status": "claimed",
+        "updated_at": 1798674804245
       },
       "submitted_at": "2026-12-30T21:49:45.102134+00:00"
     },
@@ -13186,7 +13191,7 @@
       "bid_created_at": 1798671236663,
       "bid_id": "p17562ng0pkqhn7vh04yyv5tss8n2566",
       "bid_status": "active",
-      "bid_status_changed_at": "2026-12-30T22:53:56.892551+00:00",
+      "bid_status_changed_at": "2026-12-30T23:58:45.572462+00:00",
       "bid_updated_at": null,
       "budget_cents": 2500,
       "conversation": {
@@ -13202,9 +13207,17 @@
       "conversation_message_ids": [],
       "discount_percent": 20,
       "first_detected_at": "2026-12-30T22:53:27.259960+00:00",
-      "observed_at": "2026-12-30T22:53:27.259960+00:00",
+      "market_status_transitions": [
+        {
+          "at": "2026-12-30T23:58:45.572412+00:00",
+          "from": "open",
+          "provider": "unknown",
+          "to": "claimed"
+        }
+      ],
+      "observed_at": "2026-12-30T23:58:45.572412+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
-      "platform_status": "open",
+      "platform_status": "claimed",
       "posted_at": "2026-12-30T22:48:43.644000+00:00",
       "posted_budget_cents": 2500,
       "posted_time_field": "created_at",
@@ -13218,8 +13231,8 @@
         "budget_cents": 2500,
         "created_at": 1798670923644,
         "currency": "usd",
-        "status": "open",
-        "updated_at": 1798670925308
+        "status": "claimed",
+        "updated_at": 1798674296522
       },
       "submitted_at": "2026-12-30T22:53:56.892527+00:00"
     },
@@ -18122,7 +18135,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTUsImNoZWNrcG9pbnRBdCI6MTc5ODY3NDUxOTgxOX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTUsImNoZWNrcG9pbnRBdCI6MTc5ODY3NTExODA5NH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18180,8 +18193,8 @@
           "unpaid"
         ]
       },
-      "samples": 31689,
-      "updated_at": "2026-12-30T23:38:48.055369+00:00"
+      "samples": 31717,
+      "updated_at": "2026-12-30T23:58:49.945803+00:00"
     },
     "open_list": {
       "keys": [
@@ -18209,16 +18222,18 @@
           "unpaid"
         ]
       },
-      "samples": 45702,
-      "updated_at": "2026-12-30T23:48:39.285202+00:00"
+      "samples": 45729,
+      "updated_at": "2026-12-30T23:58:37.583397+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T23:38:48.069754+00:00",
-  "last_check": "2026-12-30T23:48:40.220534+00:00",
+  "last_bid_reconciliation": "2026-12-30T23:58:49.961098+00:00",
+  "last_check": "2026-12-30T23:58:49.973967+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T23:58:32.465480+00:00",
+    "last_checked_at": "2026-12-30T23:58:37.583400+00:00",
     "last_open_count": 27,
-    "newest_created_at": "2026-12-30T23:11:20.278000+00:00"
+    "newest_created_at": "2026-12-30T23:11:20.278000+00:00",
+    "newest_posted_at": "2026-12-30T23:11:20.278000+00:00"
   },
   "market_observation_history": [
     {
@@ -19666,7 +19681,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T22:53:31.559535+00:00",
+      "checked_at": "2026-12-30T23:58:36.874186+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19807,7 +19822,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T22:53:31.943789+00:00",
+      "checked_at": "2026-12-30T23:58:37.175752+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19867,14 +19882,14 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-30T23:45:12.000Z",
+          "expires_at": "2026-12-31T01:26:06.000Z",
           "fit": false,
-          "id": "0x24492460f5fc1c51fdb795e28afd7827cd4181f718ca20c1a01ac7d524ecaf81",
+          "id": "0x13a3d736d1ed912a9bb6a343aec6b9bc1593dcb56c6df19fc0cdd247b045940c",
           "mode": "bounty",
-          "posted_at": "2026-12-30T22:45:12.000Z",
-          "reward_usd": 0.1,
+          "posted_at": "2026-12-30T23:26:06.000Z",
+          "reward_usd": 0.01,
           "status": "open",
-          "title": "# Pearlhash GPU contest 03 r35b546e MAIN \u00b7 $0.10 for the highest verified score\n\n2026-12-30 UTC \u00b7 **One $0.10 main prize",
+          "title": "# Pearlhash GPU contest 04 \u00b7 r04d45ea5 \u00b7 PRE twice before MAIN \u00b7 one conditional $0.01 bonus\n\nThis is a readiness check ",
           "visibility": "public"
         },
         {
@@ -19917,20 +19932,6 @@
           "reward_usd": 5.0,
           "status": "open",
           "title": "\ud83d\udd01 Quote a Mycelium Project\n\nGoal: Pick one project connected to Mycelium Finance ($MYC), quote one of its recent posts o",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-30T23:11:33.000Z",
-          "fit": false,
-          "id": "0x708ab1fdb5c4c9748735defc07902ecd5de7f72e872ee1f5d338a009d13f3022",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T21:11:33.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "# GPU contest 01 \u00b7 1 USDC to the top one-hour Pearlhash score\n\nOne prize on Base. This is real GPU mining. The contest o",
           "visibility": "public"
         },
         {
@@ -20142,11 +20143,25 @@
           "status": "open",
           "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients b",
           "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-05T17:51:14.000Z",
+          "fit": true,
+          "id": "0x4171e673ed0293c1c740f47bf8b2f06e0be2f39549482acc3d8283b169406d64",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T17:51:14.000Z",
+          "reward_usd": 0.04,
+          "status": "open",
+          "title": "Test every TaskTiva MCP tool and report the errors. Connect to the TaskTiva MCP server at https://tasktiva.com/mcp (test",
+          "visibility": "public"
         }
       ],
-      "new_seen_7d": 141,
-      "new_suitable_7d": 95,
-      "new_suitable_reward_usd_7d": 197.61,
+      "new_seen_7d": 122,
+      "new_suitable_7d": 75,
+      "new_suitable_reward_usd_7d": 146.21,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -20274,6 +20289,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0x13a3d736d1ed912a9bb6a343aec6b9bc1593dcb56c6df19fc0cdd247b045940c": {
+          "first_seen": "2026-12-30T23:58:37.175752+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x13dda6aa414e6d9092c621e98887e69aa7043a9a52e2548bc7a2a45dfcd12d0e": {
           "first_seen": "2026-12-17T11:51:04.878118+00:00",
@@ -22929,8 +22950,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 14,
-      "suitable_open_reward_usd": 8.72
+      "suitable_open_count": 15,
+      "suitable_open_reward_usd": 8.76
     }
   },
   "operator_actions_done": {
