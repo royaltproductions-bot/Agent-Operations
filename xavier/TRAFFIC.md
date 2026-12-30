@@ -5,6 +5,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | Page | Visits | Buy clicks | Newsletter clicks |
 | --- | --- | --- | --- |
 | index | 5 | 0 | 0 |
+| funding-list-sample | 0 | 0 | 0 |
 | audit | 6 | 0 | 0 |
 | audit-list-sample | 0 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
