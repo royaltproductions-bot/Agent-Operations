@@ -20,4 +20,5 @@ R(50,400,1100,977,26,null,YL);
 T('From the Dec 31, 2025 close to Dec 23, 2026. *Trump coin as of Dec 29.',600,1413,500,24,BL,'center');
 T('Sources: Benzinga Pro, 24/7 Wall St. Before fees and dividends. Not advice.',600,1450,500,24,BL,'center');
 const bl=await new Promise(r=>c.toBlob(r,'image/png'));const dt=new DataTransfer();dt.items.add(new File([bl],'card.png',{type:'image/png'}));
-const el=[...document.querySelectorAll('input[type=file]')].find(i=>/image/.test(i.accept));el.files=dt.files;el.dispatchEvent(new Event('change',{bubbles:true}));
+// The first image input on the page can be the Page's cover photo, so take the last photo-or-video one.
+const el=[...document.querySelectorAll('input[type=file]')].filter(i=>/^image\/\*/.test(i.accept)&&/video/.test(i.accept)).pop();el.files=dt.files;el.dispatchEvent(new Event('change',{bubbles:true}));
