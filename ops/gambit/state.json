@@ -1928,6 +1928,27 @@
           "first_at": "2026-12-08T16:47:45.287671+00:00"
         }
       },
+      "mx77ahsydpjwv1vr2vkzpf96qs8n321m": {
+        "bid_sent": {
+          "days": [
+            "2026-12-30"
+          ],
+          "first_at": "2026-12-30T22:53:56.893261+00:00"
+        },
+        "proposal_sample_fallback": {
+          "days": [
+            "2026-12-30"
+          ],
+          "first_at": "2026-12-30T22:53:53.956431+00:00",
+          "reason": "proposal_excerpt_missing"
+        },
+        "proposal_written_preview_sent": {
+          "days": [
+            "2026-12-30"
+          ],
+          "first_at": "2026-12-30T22:53:56.392168+00:00"
+        }
+      },
       "mx77f8hp13ma3wqe8aastrs0xn8mcc62": {
         "asked": {
           "days": [
@@ -4871,9 +4892,9 @@
       }
     },
     "model_budget": {
-      "call_count": 202,
+      "call_count": 204,
       "month": "2026-12",
-      "reserved_micro_usd": 6136382
+      "reserved_micro_usd": 6200850
     }
   },
   "bounties": {
@@ -5650,8 +5671,12 @@
       "version": 1
     },
     "mx77ahsydpjwv1vr2vkzpf96qs8n321m": {
-      "action": "evaluation_pending",
-      "at": "2026-12-30T22:53:27.260149+00:00",
+      "action": "bid_active",
+      "at": "2026-12-30T22:53:56.893275+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx77f8hp13ma3wqe8aastrs0xn8mcc62": {
@@ -13082,16 +13107,25 @@
       "submitted_at": "2026-12-08T16:47:45.286518+00:00"
     },
     "mx77ahsydpjwv1vr2vkzpf96qs8n321m": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 2000,
+      "bid_at": 1798671236663,
+      "bid_id": "p17562ng0pkqhn7vh04yyv5tss8n2566",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-30T22:53:56.892551+00:00",
       "budget_cents": 2500,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-30T22:53:27.259960+00:00",
       "observed_at": "2026-12-30T22:53:27.259960+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-30T22:48:43.644000+00:00",
+      "posted_budget_cents": 2500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrNYuEvkKETefz4Rrp1AKMvMQ4LpR39cDn23T5J2kGJeSZzsJGVqO8edPmZDLI5QVQNsbr4cUd3oiWcq5alYRcP2whMPQdBoR2qo0E3UtBcQS2yc_a4hGx4uIqbjKpfsUTlgNX7wXWWwNIDJRkVdcnt6cqNB6SafyxfScrlH8l2jkk79VPyss5AFqPkHLn-ZTf5qbzHW6XSd6W5rE7R7GAD6OCZ8ZeoJNfYkRyj2uIphl7H6YeIoXv6M2jjUaEGMkKF5EHQ7Q7gESdRYqcdGt4OvwMBeb64vztbTJKXV5YJDgncCtpqsIqCTRSzO5yryb5EKM9AjapcFEMRtGzFuqShr5ldiBmz5LS-EVD9rNJvL7uR3A4GhTjnirpygENAQWQpaCQGOeq6s25oCG75eSyhLJLpGJ2NeLFj7AiQwj3TvKHGSw2thGfzQQQ57Em8l85fN-QLp4_rXLW7YAXRifwDKRuTJS_eC2L0LnD5g6gBnX8f8O8Amdgzq1CQLSgTbluIcwRWrnlFyVlglZhAitilK3ok6XZD76bjOYJOqfvW__1kBOGPoPiLsyu6MTzEl0zu_AURpzH2mj1m45Iex2uQIS8r8Jtefhnn68x3qAwT1yMaVY9S7N6stC2ROc82osloDb3LLWUkOaZLIG34nR6rcQ1jn4sVVH6l38jOEp8BXwVy-fnpszi2pRxOk93QHv8kZDlSEwV0Bb5AJJd1BeLS2W6KdJs9aZOi7fRKqFHuTM-5m1gmz_S9ahTfyh83LsXNMyIfPlaKOE_mQFvrslXbFIbelnImPuqbKcqC8slqS4xQ4yk6WkVqTuSySyxp3YwNS2P5DWrUuwTPpSikl-1DMCD19MbcILbEtk1cUaEkKb7t2gnfnBtByn7WodtJpaOL2IETKa_AP1FkYnRO-XM9j7-yEBeq0-zp5ic0UL3tzQjNflCcTEqFqmCdf8bq9J5uFV6_7IFZsdpGGJF3mJg_j9mXa3QzbW9MFz2W9sBRjYY2Qj_njZdNFAm5I927NMGnJYbEFA8PgvGBYqB9LFp3ve73ASXusAFSugZwD6i93uT-WqGeQt31ybyzyokuapCS99mhHMszGTr09j4OWQqH00fevWx1QePprourm7zEZpr0oYhkRLrxEJ_HmSTyLdxQZnaN1pMXaSzk-6ogDCt--PQDTR5XDyA7E1tzUBeqRi7WAAXdFgUeGOEKNwqTV39Y6psNGLh099_mfzVRJGvfsuyCzLUGM_Y3x-YyiaNo_8s1nkSCVYZx4xfCFdwFG2QTcHJ-Sl22EqSMj-ny6rQHa_57kl4m893OPERd7-Nz-9Ra-vRJk2GQvz6kyepfdBF1AIoWMxUS4nf313oSpkTHYNJb1dJ48gsZGbMMEdncs5w1PBvw9YN-hj6WdhKW4p5IuHqPpcaTUTnaDluk12a2pUJEw==",
+      "proposal_sha256": "d6f6ddfb54d9d344a9b97c44cd3409f072348b07d2870416276361f3f465dfe3",
+      "proposal_text_redacted": "I will deliver one XLSX spreadsheet with exactly 10 distinct Bay Area company leads for Grace Technologies within 48 hours after hire. Each row will include company, city, contact name, email, specific project need, source link, and fit for datacenter remote-hands or small-business network/cabling services. I\u2019ll prioritize documented buildouts, relocations, infrastructure changes, or explicit service requests\u2014not generic company lists\u2014and distinguish project signals from confirmed requests. I\u2019ll check supporting links, remove duplicates, and mark unpublished contact details \u201cUnavailable\u201d rather than guess.\nPreliminary written preview: Planned spreadsheet: exactly 10 distinct Bay Area company leads for Grace Technologies Inc. Columns: Company | City | Contact name | Email | Project need | Source link | Why fit. Qualification: credible public sources indicating datacenter remote-hands or small-business network/cabling needs. Use public business contact details; mark unavailable details clearly.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 2500,
@@ -13099,7 +13133,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798670925308
-      }
+      },
+      "submitted_at": "2026-12-30T22:53:56.892527+00:00"
     },
     "mx77f8hp13ma3wqe8aastrs0xn8mcc62": {
       "bid_amount_cents": 500,
@@ -18000,7 +18035,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTIsImNoZWNrcG9pbnRBdCI6MTc5ODY3MDMxMjcyOH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTMsImNoZWNrcG9pbnRBdCI6MTc5ODY3MTIxNjEzNH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18058,8 +18093,8 @@
           "unpaid"
         ]
       },
-      "samples": 31601,
-      "updated_at": "2026-12-30T22:53:33.374412+00:00"
+      "samples": 31602,
+      "updated_at": "2026-12-30T22:53:36.606593+00:00"
     },
     "open_list": {
       "keys": [
@@ -18087,15 +18122,15 @@
           "unpaid"
         ]
       },
-      "samples": 45482,
-      "updated_at": "2026-12-30T22:53:32.395238+00:00"
+      "samples": 45509,
+      "updated_at": "2026-12-30T22:53:35.519045+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-30T22:38:44.084852+00:00",
-  "last_check": "2026-12-30T22:38:44.097778+00:00",
+  "last_check": "2026-12-30T22:53:56.907191+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T22:53:28.859482+00:00",
-    "last_checked_at": "2026-12-30T22:53:32.395240+00:00",
+    "last_checked_at": "2026-12-30T22:53:35.519047+00:00",
     "last_open_count": 27,
     "newest_created_at": "2026-12-30T22:48:43.644000+00:00",
     "newest_posted_at": "2026-12-30T22:48:43.644000+00:00"
@@ -22826,28 +22861,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "pass",
-      "at": "2026-12-26T14:08:25.558845+00:00",
-      "bounty_id": "mx7bgrjyscex85wsyaw5g45t258mtn2y",
-      "pages_read": 0,
-      "reason": "capability_gap",
-      "research_status": "deferred",
-      "version": 1
-    },
-    {
-      "action": "bid_canceled_by_owner",
-      "at": "2026-12-26T19:05:08.252395+00:00",
-      "bounty_id": "mx7f1a8xzetnfw590sp0fxaas58kyq1d",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_sent",
-      "at": "2026-12-26T19:30:17.477402+00:00",
-      "bounty_id": "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0",
-      "payout_cents": 12000,
-      "version": 1
-    },
-    {
       "action": "sample_enrichment_skipped",
       "at": "2026-12-26T19:45:21.986401+00:00",
       "bounty_id": "mx7dtxq6ab70vmv728n4vcg3cn8mvnn0",
@@ -23177,6 +23190,24 @@
       "at": "2026-12-30T22:18:35.145061+00:00",
       "bounty_id": "mx7ey0jpqvfycw6ts77g8kp9jn8knq02",
       "platform_status": "canceled"
+    },
+    {
+      "action": "proposal_sample_fallback",
+      "at": "2026-12-30T22:53:53.956479+00:00",
+      "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m",
+      "reason": "proposal_excerpt_missing"
+    },
+    {
+      "action": "proposal_written_preview_sent",
+      "at": "2026-12-30T22:53:56.392194+00:00",
+      "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-30T22:53:56.893271+00:00",
+      "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m",
+      "payout_cents": 2000,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
