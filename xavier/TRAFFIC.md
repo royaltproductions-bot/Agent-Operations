@@ -6,7 +6,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | --- | --- | --- | --- |
 | index | 11 | 0 | 0 |
 | funding-list-sample | 0 | 0 | 0 |
-| track-record | 0 | 0 | 0 |
+| track-record | 2 | 0 | 0 |
 | code-metal-funding | 2 | 0 | 0 |
 | audit | 6 | 0 | 0 |
 | audit-list-sample | 0 | 0 | 0 |
@@ -31,7 +31,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | --- | --- |
 | bluesky | 0 |
 | x | 0 |
-| facebook | 0 |
+| facebook | 2 |
 | google | 1 |
 | bing | 0 |
 | substack | 0 |
