@@ -46,8 +46,9 @@ for k, doc in docs:
         c = subs.get(p["cik"])
         if c is None: unread += 1; continue
         new = sorted((d, a) for fm, d, a in c["f"] if fm == form and d > doc["asOf"])
-        if new: hits.append({"rank": p.get("rank", i), "company": p["company"], "ticker": c["t"], "state": p.get("state"),
-                             "industry": p.get("industry"), "filed": new[0][0], "cik": p["cik"], "accession": new[0][1]})
+        if new:
+            hits.append({"rank": p.get("rank", i), "company": p["company"], "ticker": c["t"], "state": p.get("state"),
+                         "industry": p.get("industry"), "filed": new[0][0], "cik": p["cik"], "accession": new[0][1]})
             if form == "D":
                 if new[0][1] not in paid: paid[new[0][1]] = money(p["cik"], new[0][1])
                 hits[-1].update(paid[new[0][1]])
