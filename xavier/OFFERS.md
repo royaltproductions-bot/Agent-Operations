@@ -1,7 +1,7 @@
 # Xavier direct offers
 
-- **Protect Your Money: full stock dilution list** (200 companies, 200 with a ticker, refreshed weekly): $29 one-time. Buy: https://buy.stripe.com/7sYcN40Jqcrd4bwgnB7Re1c
 - **New 401(k) audits: full list** (2,479 companies, 2,453 with phone, updated monthly): $99 one-time. Buy: https://buy.stripe.com/4gM5kCak00Iv9vQ4ET7Re0W
 - **New 401(k) audits: one state** $29 one-time each. California (388): https://buy.stripe.com/7sY9AS4ZG9f1gYi6N17Re0X, Texas (194): https://buy.stripe.com/6oU28q8bS0IvfUegnB7Re0Y, Florida (168): https://buy.stripe.com/7sY8wO63K9f1fUe8V97Re0Z, New York (165): https://buy.stripe.com/bJe4gy2Ry62PazU9Zd7Re10, Illinois (117): https://buy.stripe.com/dRm8wO77O2QDazUgnB7Re11, Pennsylvania (107): https://buy.stripe.com/6oUeVcbo4fDp9vQ3AP7Re12, Georgia (83): https://buy.stripe.com/fZu14m2Ryaj55fA5IX7Re13, New Jersey (83): https://buy.stripe.com/6oU6oGeAgezleQafjx7Re14, Massachusetts (77): https://buy.stripe.com/3cI7sK77Obn9bDY1sH7Re15, Virginia (67): https://buy.stripe.com/14A8wO1NugHt4bwdbp7Re16
 - **New 401(k) audits: one region** $49 one-time each. Northeast (567): https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17, Southeast (532): https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18, Midwest (501): https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19, Mountain and Southwest (411): https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a, West Coast (464): https://buy.stripe.com/00w28qbo49f18rMgnB7Re1b
 - **Follow the Money: full list** (200 companies, 198 with company phone, refreshed weekly): $29 one-time. Buy: https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V
+- **Protect Your Money: full stock dilution list** (200 companies, 200 with a ticker, refreshed weekly): $29 one-time. Buy: https://buy.stripe.com/7sYcN40Jqcrd4bwgnB7Re1c
