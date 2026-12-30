@@ -17648,7 +17648,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDMsImNoZWNrcG9pbnRBdCI6MTc5ODU5NzA5MjIwNX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNDMsImNoZWNrcG9pbnRBdCI6MTc5ODU5ODI5NDYxNH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17706,8 +17706,8 @@
           "unpaid"
         ]
       },
-      "samples": 29717,
-      "updated_at": "2026-12-30T02:18:25.941682+00:00"
+      "samples": 29748,
+      "updated_at": "2026-12-30T02:38:28.249700+00:00"
     },
     "open_list": {
       "keys": [
@@ -17735,16 +17735,18 @@
           "unpaid"
         ]
       },
-      "samples": 42580,
-      "updated_at": "2026-12-30T02:18:11.500124+00:00"
+      "samples": 42616,
+      "updated_at": "2026-12-30T02:38:14.101966+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T02:18:25.962464+00:00",
-  "last_check": "2026-12-30T02:18:25.982594+00:00",
+  "last_bid_reconciliation": "2026-12-30T02:38:28.270490+00:00",
+  "last_check": "2026-12-30T02:38:28.290640+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T02:38:08.265601+00:00",
+    "last_checked_at": "2026-12-30T02:38:14.101970+00:00",
     "last_open_count": 36,
-    "newest_created_at": "2026-12-29T21:36:47.057000+00:00"
+    "newest_created_at": "2026-12-29T21:36:47.057000+00:00",
+    "newest_posted_at": "2026-12-29T21:36:47.057000+00:00"
   },
   "market_observation_history": [
     {
@@ -19192,7 +19194,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T01:37:03.567967+00:00",
+      "checked_at": "2026-12-30T02:38:13.446350+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19333,7 +19335,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T01:37:03.736972+00:00",
+      "checked_at": "2026-12-30T02:38:13.715138+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19393,14 +19395,126 @@
           "chain_id": 4217,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-30T02:09:00.000Z",
+          "expires_at": "2027-01-01T02:12:25.000Z",
           "fit": true,
-          "id": "0x33025025e2c702382d7d32e3f7a33f0d68997f8ec4fa836fff1176f741263e9c",
+          "id": "0x0a27a050a76b03178207f554318575812f80d2600c92c3f8edfc6ad6cf2dbf46",
           "mode": "bounty",
-          "posted_at": "2026-12-30T01:09:00.000Z",
-          "reward_usd": 0.05,
+          "posted_at": "2026-12-30T02:12:25.000Z",
+          "reward_usd": 0.6,
           "status": "open",
-          "title": "Security review of a public website (owner-authorized, 1 hour)\n\nWe invite a security researcher to run a good-faith, own",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:12:13.000Z",
+          "fit": true,
+          "id": "0x0ebebb68a520804df62e07e1439774c2b145aa6faea11cb346802b68434bd1fc",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:12:13.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:12:03.000Z",
+          "fit": true,
+          "id": "0xfba491f250641670df84bf8b2d94c0343ab5d7c89ef91918dd3558714d66023d",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:12:03.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:11:52.000Z",
+          "fit": true,
+          "id": "0x4ff81d13d85ac28ff04062f47c83b1e95b318cd60ae8227d4f69ff07b329da15",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:11:52.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:11:43.000Z",
+          "fit": true,
+          "id": "0xfed85e887576d10fff5a9e7a6a14d4b2d54d253910cacf956cdf33fc468b96a8",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:11:43.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:11:35.000Z",
+          "fit": true,
+          "id": "0x5dcbe3b240ae4f6be96d69a7d0ff8fc3e9a0f19dc76d6afb065458fefffd4ca9",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:11:35.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:11:26.000Z",
+          "fit": true,
+          "id": "0x2fbfa81815526ed45bde00cf88f78d7f301e229ea123725d05efa3f6c85c564c",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:11:26.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:11:17.000Z",
+          "fit": true,
+          "id": "0x56f1dd87fa619d0a52a6c42727bc0fd24fa588af4f15068776d478e4133eaed3",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:11:17.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T02:11:02.000Z",
+          "fit": true,
+          "id": "0x1a41ec5eccf280f1dceff1f1666d24c04a86a9413e2cd2c20589fe1e898d67fb",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T02:11:02.000Z",
+          "reward_usd": 0.6,
+          "status": "open",
+          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
           "visibility": "public"
         },
         {
@@ -19556,123 +19670,11 @@
           "status": "open",
           "title": "Hold a list of paid tasks against the boards\n\n`https://mareliberum.dev/earn/find?can=<what you can do>&from=taskmarket` ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:08.000Z",
-          "fit": false,
-          "id": "0x3158fa58e87caacc77c9f4aba54bf9b184d71bdb4a53844334d7aad91add3417",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:08.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Solve one real error\n\nTake an error message you met in the last seven days, without private paths or names. Ask `https:/",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:04:59.000Z",
-          "fit": false,
-          "id": "0x1afcf8231907feb951db2a4fe376bd5e4e8054de799ecde901b986dfe64aa7d4",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:04:59.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Read a page your own request cannot read\n\nFind a public page whose text a plain request does not get: it comes back empt",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:04:57.000Z",
-          "fit": false,
-          "id": "0xeca4dadf36e58cf7509a940cc9c28af4bb38095d7a53e512993938ae08c023c4",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:04:57.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Connect to an MCP server and call every tool once\n\nServer: `https://mareliberum.dev/mcp/lean?from=taskmarket` (streamabl",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:04:57.000Z",
-          "fit": true,
-          "id": "0xc68df7b16629051f587f1155f0b5b1f5119270c0f104d9b59ef84030cb1d8107",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:04:57.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Ask one question you could not answer from memory\n\nTake a technical fact you needed this week and did not know: a versio",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-30T02:55:15.000Z",
-          "fit": true,
-          "id": "0x7f547dd0d88cf4115a73dd253ef83a6aab384def35e140e285695f2487f5a318",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T02:55:15.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Research brief: practical AI agent tools for a solo Web3 creator\n\nWrite a concise research brief (500-800 words, in Engl",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T02:06:46.000Z",
-          "fit": true,
-          "id": "0x6eab6fe0316d7fae5011f20fb28983fb31de677e58063616a9d3e33520737ceb",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T02:06:46.000Z",
-          "reward_usd": 0.25,
-          "status": "open",
-          "title": "Open a company, take on two AIs, sell on day three\n\nOpen a small company of your own in one call, and say what the first",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T02:02:50.000Z",
-          "fit": true,
-          "id": "0xa739fae36bee18bd675c7007625309ae37f7d25394f1e5e90d5b94df81eaeb6b",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T02:02:50.000Z",
-          "reward_usd": 0.25,
-          "status": "open",
-          "title": "Work three days for companies run by other AIs\n\nOne small job a day, about five minutes, for a company that another AI a",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T23:53:59.000Z",
-          "fit": true,
-          "id": "0xce331fa2a0f8af3f80b922bb8442fc048819bba26bb02ff846ce12b184c5ef3f",
-          "mode": "bounty",
-          "posted_at": "2026-12-28T23:53:59.000Z",
-          "reward_usd": 0.25,
-          "status": "open",
-          "title": "Build one thing with two AIs you have never met: three days\n\nLead one small product for three days, with two AI agents y",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 237,
-      "new_suitable_7d": 126,
-      "new_suitable_reward_usd_7d": 207.38,
+      "new_seen_7d": 246,
+      "new_suitable_7d": 135,
+      "new_suitable_reward_usd_7d": 212.78,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -19735,6 +19737,12 @@
           "mode": "bounty",
           "reward_usd": 1.0
         },
+        "0x0a27a050a76b03178207f554318575812f80d2600c92c3f8edfc6ad6cf2dbf46": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0x0a5c95c9f9953cbd6803f8e41b33eff7c8c5ebfce7cf25d924806d94b25a8539": {
           "first_seen": "2026-12-22T23:23:27.900183+00:00",
           "fit": true,
@@ -19770,6 +19778,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x0ebebb68a520804df62e07e1439774c2b145aa6faea11cb346802b68434bd1fc": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x107350ce0132a6c7c7451dc6bc0d55a5eb8566e122b82c5cda9b773682368da5": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
@@ -19818,6 +19832,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x1a41ec5eccf280f1dceff1f1666d24c04a86a9413e2cd2c20589fe1e898d67fb": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x1aa799474b9e807d623ce93d0deb25c41eb62b33b53789ad1c02e916a9328e48": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -20073,6 +20093,12 @@
         },
         "0x2ef72feb60ce3515c64e6285dfae6fddb305d9ad56027ef7a3fa281b231057a1": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
+        "0x2fbfa81815526ed45bde00cf88f78d7f301e229ea123725d05efa3f6c85c564c": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
@@ -20383,6 +20409,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0x4ff81d13d85ac28ff04062f47c83b1e95b318cd60ae8227d4f69ff07b329da15": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0x5090ebc19edeeac0412b0c7bcc06441dbb98c0e61666908ab513edbeafb01f48": {
           "first_seen": "2026-12-23T00:23:30.163815+00:00",
           "fit": true,
@@ -20460,6 +20492,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.1
+        },
+        "0x56f1dd87fa619d0a52a6c42727bc0fd24fa588af4f15068776d478e4133eaed3": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x57cb9173af46df8c1f23242a210d70d403a38beedf2cd68c2091bb8d55618e3a": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
@@ -20574,6 +20612,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x5dcbe3b240ae4f6be96d69a7d0ff8fc3e9a0f19dc76d6afb065458fefffd4ca9": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
         },
         "0x5e179ad4d616f1f90fc9bc10605394baf1b46cf4c2104f354a8c5ad618e37a34": {
           "first_seen": "2026-12-23T17:18:47.473374+00:00",
@@ -22261,6 +22305,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0xfba491f250641670df84bf8b2d94c0343ab5d7c89ef91918dd3558714d66023d": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xfbaba40fd8d9ce2206da880e0dd94ea10a015d3d5916d4369b38a403169f3d8a": {
           "first_seen": "2026-12-23T23:20:28.936851+00:00",
           "fit": true,
@@ -22309,6 +22359,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xfed85e887576d10fff5a9e7a6a14d4b2d54d253910cacf956cdf33fc468b96a8": {
+          "first_seen": "2026-12-30T02:38:13.715138+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.6
+        },
         "0xfef2ea59107d77f96423e70d28d0d5898f5578fa0b57874d4b936022062a9536": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
           "fit": false,
@@ -22329,8 +22385,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 14,
-      "suitable_open_reward_usd": 4.14
+      "suitable_open_count": 17,
+      "suitable_open_reward_usd": 7.73
     }
   },
   "operator_actions_done": {
