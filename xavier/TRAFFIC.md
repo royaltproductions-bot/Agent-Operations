@@ -21,7 +21,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
 | state-audits | 27 | 0 | 0 |
-| state-funding | 12 | 0 | 0 |
+| state-funding | 13 | 0 | 0 |
 
 | Came from | Visits |
 | --- | --- |
