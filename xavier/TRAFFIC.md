@@ -6,6 +6,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | --- | --- | --- | --- |
 | index | 5 | 0 | 0 |
 | audit | 6 | 0 | 0 |
+| audit-list-sample | 0 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
 | money-map | 3 | 0 | 0 |
 | 2026-report | 3 | 0 | 0 |
@@ -19,8 +20,8 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | stock-pages | 5 | 0 | 0 |
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
-| state-audits | 25 | 0 | 0 |
-| state-funding | 8 | 0 | 0 |
+| state-audits | 27 | 0 | 0 |
+| state-funding | 12 | 0 | 0 |
 
 | Came from | Visits |
 | --- | --- |
@@ -35,7 +36,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 |
 | tiktok | 0 |
 | other | 0 |
-| unknown | 75 |
+| unknown | 79 |
 
 Games finished on who-got-more: 0
 
