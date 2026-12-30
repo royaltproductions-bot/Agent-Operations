@@ -2232,7 +2232,7 @@
       "older_than_24h": 189,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 7,
+        "canceled": 8,
         "claimed": 2,
         "completed": 1
       },
@@ -2244,6 +2244,13 @@
           "from": "reviewing",
           "provider": "unknown",
           "to": "completed"
+        },
+        {
+          "at": "2026-12-30T11:50:13.593676+00:00",
+          "bounty_id": "mx7cz4z77prrr0pwyaacrvas0d8m6h9b",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
         }
       ],
       "tracked": 204
