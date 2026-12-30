@@ -36,7 +36,7 @@ Tested on 2024 and 2025 filings the model never saw, at 7 quarterly dates, funds
 Signals from public filings only: how many funding rounds a company has had, how long since its last one, its own usual time between rounds, and whether its offering is still active. Industry and location come from each company's latest Form D. Rebuilt every Monday.
 
 ## Who it's for
-Sales teams and agencies (reach companies about to have new budget), investors and angels (see companies coming back to market early), recruiters (new money means hiring), and service providers to growing companies.
+Sales teams and agencies (reach companies about to have new budget), investors and angels (see companies coming back to market early), recruiters (new money means hiring), and service providers to growing companies. New to this? Read [how to reach a company before its funding makes the news](https://xavierdatalabs.substack.com/p/how-to-reach-a-company-before-its).
 
 ## Scorecard
 | Forecast date | Window closes | Picks | Got funding in window | Hit rate |
