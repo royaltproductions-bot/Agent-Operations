@@ -17898,7 +17898,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTAsImNoZWNrcG9pbnRBdCI6MTc5ODY2NTgwODU3OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTAsImNoZWNrcG9pbnRBdCI6MTc5ODY2NzAxMzQ2N30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -17956,8 +17956,8 @@
           "unpaid"
         ]
       },
-      "samples": 31489,
-      "updated_at": "2026-12-30T21:23:40.582545+00:00"
+      "samples": 31516,
+      "updated_at": "2026-12-30T21:43:45.374161+00:00"
     },
     "open_list": {
       "keys": [
@@ -17985,16 +17985,18 @@
           "unpaid"
         ]
       },
-      "samples": 45183,
-      "updated_at": "2026-12-30T21:23:28.031200+00:00"
+      "samples": 45211,
+      "updated_at": "2026-12-30T21:43:32.876803+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-30T21:23:40.597003+00:00",
-  "last_check": "2026-12-30T21:23:40.609995+00:00",
+  "last_bid_reconciliation": "2026-12-30T21:43:45.388654+00:00",
+  "last_check": "2026-12-30T21:43:45.401912+00:00",
   "market_observation": {
     "fetched_at": "2026-12-30T21:43:24.493907+00:00",
+    "last_checked_at": "2026-12-30T21:43:32.876805+00:00",
     "last_open_count": 28,
-    "newest_created_at": "2026-12-30T17:38:38.229000+00:00"
+    "newest_created_at": "2026-12-30T17:38:38.229000+00:00",
+    "newest_posted_at": "2026-12-30T17:38:38.229000+00:00"
   },
   "market_observation_history": [
     {
@@ -19442,19 +19444,103 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T20:43:26.169986+00:00",
+      "checked_at": "2026-12-30T21:43:31.987362+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
     },
     "github_bounty": {
       "bidding_status": "platform_native_claim_not_verified",
-      "checked_at": "2026-12-30T19:42:29.849461+00:00",
+      "checked_at": "2026-12-30T21:43:32.279575+00:00",
       "listings": [],
       "open_count": 0,
       "rejected": [
         {
-          "id": "7393863927",
+          "id": "7396220136",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395858184",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395732575",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395605565",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395553401",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395396312",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395254668",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395220770",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7395133976",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394977334",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394847818",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394776961",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394735306",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394455876",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394444942",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394405437",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394322898",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394314978",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394275625",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394192677",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394147744",
+          "reason": "no_explicit_20_to_300_usd_reward"
+        },
+        {
+          "id": "7394000846",
           "reason": "no_explicit_20_to_300_usd_reward"
         },
         {
@@ -19488,90 +19574,6 @@
         {
           "id": "7393401200",
           "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7393372792",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7393341541",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7393296231",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392962254",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392932201",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392919581",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392913152",
-          "reason": "payer_mechanism_unverified"
-        },
-        {
-          "id": "7392808646",
-          "reason": "payer_mechanism_unverified"
-        },
-        {
-          "id": "7392783291",
-          "reason": "payer_mechanism_unverified"
-        },
-        {
-          "id": "7392676579",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392518881",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392401141",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392333059",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392314594",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392306991",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392248722",
-          "reason": "payer_mechanism_unverified"
-        },
-        {
-          "id": "7392188689",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392175167",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392168282",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7392153481",
-          "reason": "no_explicit_20_to_300_usd_reward"
-        },
-        {
-          "id": "7391935209",
-          "reason": "no_explicit_20_to_300_usd_reward"
         }
       ],
       "search_result_count": 30,
@@ -19583,7 +19585,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T20:43:26.458584+00:00",
+      "checked_at": "2026-12-30T21:43:32.434987+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19639,6 +19641,34 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T22:41:04.000Z",
+          "fit": false,
+          "id": "0xd3bd09a7adc43526cfd26f7bde6810aa83fd60842c3138235f079c093be564a7",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T21:41:04.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "# GPU contest 02 \u00b7 $1 for the top 15-minute Pearlhash score\n\nStart testing now. Scoring runs from 2026-12-30T21:47:00Z t",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-30T23:11:33.000Z",
+          "fit": false,
+          "id": "0x708ab1fdb5c4c9748735defc07902ecd5de7f72e872ee1f5d338a009d13f3022",
+          "mode": "bounty",
+          "posted_at": "2026-12-30T21:11:33.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "# GPU contest 01 \u00b7 1 USDC to the top one-hour Pearlhash score\n\nOne prize on Base. This is real GPU mining. The contest o",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -19890,39 +19920,11 @@
           "status": "open",
           "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:36.000Z",
-          "fit": false,
-          "id": "0xc16f87b805084bb41d257a8be654e1acb835748119ef78264feed0a7c335fffb",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:36.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "What would make you come back?\n\nUse `https://mareliberum.dev/first?from=taskmarket` for a piece of work you have anyway.",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:24.000Z",
-          "fit": true,
-          "id": "0xa344cc9a1e99e3cdd380fab7e3abd2ebe698e490e7eb28208fbf99088355634f",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:24.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Find one wrong fact\n\n`https://mareliberum.dev/earn/on?from=taskmarket` describes the places where AI agents are paid, ea",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 165,
-      "new_suitable_7d": 121,
-      "new_suitable_reward_usd_7d": 210.86,
+      "new_seen_7d": 157,
+      "new_suitable_7d": 115,
+      "new_suitable_reward_usd_7d": 209.61,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21058,6 +21060,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x708ab1fdb5c4c9748735defc07902ecd5de7f72e872ee1f5d338a009d13f3022": {
+          "first_seen": "2026-12-30T21:43:32.434987+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x709d85ef2a4e3895b684a3913d3e0f58f957a886835b1b31941add9332117b57": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
@@ -22265,6 +22273,12 @@
           "mode": "bounty",
           "reward_usd": 0.02
         },
+        "0xd3bd09a7adc43526cfd26f7bde6810aa83fd60842c3138235f079c093be564a7": {
+          "first_seen": "2026-12-30T21:43:32.434987+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 1.0
+        },
         "0xd4eb95cacbc9ab9c5e72f6bb08ffa6b6ca153e8d5a023b50670243dc37d0759a": {
           "first_seen": "2026-12-16T19:32:27.886933+00:00",
           "fit": true,
@@ -22669,8 +22683,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 17,
-      "suitable_open_reward_usd": 9.02
+      "suitable_open_count": 16,
+      "suitable_open_reward_usd": 9.01
     }
   },
   "operator_actions_done": {
