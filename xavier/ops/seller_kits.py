@@ -56,6 +56,28 @@ def kit_block(company="[company]"):
             f'<details class="kit"><summary>First call kit: who to ask for and what to say, by what you sell</summary><p>{e(RULES)}</p>{parts}</details>')
 
 
+# Just-funded companies that said the team is growing: (amount, company, what it does, who it's adding, source).
+# Hand-checked 31 Dec 2026, notes in research/2026-12-31-who-is-hiring-with-new-money.md. Replace them each month.
+HIRING_WHEN = "December 15 to 23, 2026"
+HIRING = [
+ ("$180M", "All Purpose", "Teams of AI agents", "Research and deployment teams", "https://www.financialcontent.com/article/gnwcq-2026-12-15-all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence"),
+ ("$55M", "Aurascape", "AI security", "Sales, partner and customer teams", "https://www.thesaasnews.com/news/aurascape-raises-55m-series-b/"),
+ ("$40M loan", "Foundry Robotics", "Robot-run factory", "About 100 people in 2027", "https://www.citybiz.co/article/950860/foundry-robotics-secures-40-million-from-erebor-bank-to-expand-autonomous-manufacturing/"),
+ ("$35M", "Kira", "AI for schools", "Sales and customer teams", "https://pulse2.com/kira-raises-35-million-series-b-funding/"),
+ ("$25M", "Converge", "Cyber insurance", "Engineers and data scientists", "https://www.reinsurancene.ws/converge-raises-25m-in-series-b-funding-round/"),
+ ("$15.3M", "Strydent", "Underwater drones", "A bigger team to start production", "https://pulse2.com/strydent-raises-15-3-million-seed-for-portable-autonomous-underwater-vehicles/"),
+ ("$13M", "Ajax", "Time tracking for law firms", "Sales, onboarding, engineers", "https://www.lawnext.com/2026/12/ajax-raises-13-million-led-by-fika-ventures-with-14-customers-among-its-investors.html"),
+]
+
+
+def hiring_block():
+    e = html.escape
+    rows = "".join(f'<tr><td class="odds">{e(m)}</td><td><b>{e(c)}</b><small>{e(d)}</small></td><td>{e(a)}</td><td><a target="_blank" rel="noopener" href="{e(u)}">Source</a></td></tr>' for m, c, d, a, u in HIRING)
+    return (f'<h2 id="hiring">Just got money, and adding people</h2>\n<p>These {len(HIRING)} announced new money {HIRING_WHEN}, and each said the team is growing. '
+            "They aren't picks from our list, and by now other sellers have seen the news too. Use the scripts above to call them today, then use our list to reach the next ones sooner.</p>\n"
+            f'<div class="scroll"><table><thead><tr><th>Money</th><th>Company</th><th>Adding</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>\n')
+
+
 def build_page(folder="xavier/site"):
     css = re.search(r"<style>(.*?)</style>", open(f"{folder}/index.html").read(), re.S)[1]
     title = "What to say to a startup before it gets funded: free call script and email"
@@ -97,7 +119,7 @@ button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px s
 <section class="box next" aria-label="Get the full list"><p><strong id="more">Those are 10 of the 200 companies on this week's list.</strong><br>The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. These scripts come with it.</p>
 <a class="buy" target="_blank" rel="noopener" href="{BUY}">Get all 200 companies for $29</a>
 <p class="note">One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, or <a href="index.html">count the companies in your state</a>.</p></section>
-<h2>Why call before the funding is news?</h2>
+{hiring_block()}<h2>Why call before the funding is news?</h2>
 <p>Because the hiring has already started. <a target="_blank" rel="noopener" href="https://pin.com/blog/how-to-get-clients-staffing-agency">Pin, a recruiting software company</a>, looked at rounds announced from 2018 to mid-2024. In the three months before the news, companies were already starting more people a month than they had 7 to 12 months before it: 45% more ahead of a seed round, 26% more ahead of a Series A and 15% more ahead of a Series B. New people need laptops, payroll, insurance and somewhere to sit.</p>
 <h2>One rule before you call</h2>
 <p>{html.escape(RULES)}</p>
