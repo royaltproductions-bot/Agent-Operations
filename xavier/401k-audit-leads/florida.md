@@ -8,6 +8,8 @@ Work across state lines? [The Southeast list has 532 companies for $49](https://
 
 166 of the 168 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=FL)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Florida companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ Work across state lines? [The Southeast list has 532 companies for $49](https://
 | Aeronix, Inc. | Melbourne | Manufacturing | 113 to 144 | (321) 984-1671 |
 | Hunton Brady Architects, P.A. | Orlando | Professional services | 113 to 122 | (407) 839-0886 |
 | Welbro Building Corporation | Maitland | Construction | 92 to 141 | (407) 475-0800 |
+
+**[Get all 168 Florida companies for $29](https://buy.stripe.com/7sY8wO63K9f1fUe8V97Re0Z)**
 
 ## By industry
 

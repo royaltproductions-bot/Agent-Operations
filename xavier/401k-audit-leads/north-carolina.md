@@ -8,6 +8,8 @@ That is 532 companies in FL, GA, VA, NC, TN, SC, LA, AL, KY, MS, AR, WV.
 
 51 of the 51 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=NC)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 North Carolina companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 532 companies in FL, GA, VA, NC, TN, SC, LA, AL, KY, MS, AR, WV.
 | Johnston, Allison & Hord, P.A. | Charlotte | Professional services | 116 to 123 | (704) 332-1181 |
 | Carolina Internal Medicine Associates, PA | Asheville | Health care | 84 to 121 | (828) 271-9943 |
 | Providence Bank | Rocky Mount | Finance and insurance | 103 to 125 | (252) 443-9477 |
+
+**[Get the Southeast list, all 51 North Carolina companies included, for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18)**
 
 ## By industry
 

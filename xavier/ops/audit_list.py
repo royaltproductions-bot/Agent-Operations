@@ -233,11 +233,15 @@ def state_page(code, place, own, offer, region):
 
 {phones} of the {len(own)} have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first]({SITE.replace("audit.html", "audit-list-sample.html")}?state={code})**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## {len(free)} {place} companies, free
 
 | Company | City | Industry | People with balances, {YEAR} | Phone |
 | --- | --- | --- | --- | --- |
 {names}
+{buy.split(chr(10))[0]}
+
 ## By industry
 
 | Industry | Companies |

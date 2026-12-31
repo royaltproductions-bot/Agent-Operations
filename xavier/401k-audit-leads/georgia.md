@@ -8,6 +8,8 @@ Work across state lines? [The Southeast list has 532 companies for $49](https://
 
 83 of the 83 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=GA)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Georgia companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ Work across state lines? [The Southeast list has 532 companies for $49](https://
 | Inglett & Stubbs, LLC | Mableton | Construction | 116 to 128 | (404) 817-2328 |
 | Coker Group Holdings, LLC | Alpharetta | Professional services | 108 to 155 | (678) 832-2000 |
 | Vascular Surgical Associates, P.C. | Marietta | Health care | 115 to 201 | (770) 423-0595 |
+
+**[Get all 83 Georgia companies for $29](https://buy.stripe.com/fZu14m2Ryaj55fA5IX7Re13)**
 
 ## By industry
 

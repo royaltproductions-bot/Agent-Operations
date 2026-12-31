@@ -8,6 +8,8 @@ That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 
 30 of the 31 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=IA)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Iowa companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 | Search Network, LTD. | West Des Moines | Business support services | 112 to 125 | (515) 223-1153 |
 | Schumacher Elevator Company | Denver | Manufacturing | 120 to 123 | (319) 406-1203 |
 | Flynn/wright, Inc. | Des Moines | Professional services | 116 to 124 | (515) 243-2845 |
+
+**[Get the Midwest list, all 31 Iowa companies included, for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19)**
 
 ## By industry
 

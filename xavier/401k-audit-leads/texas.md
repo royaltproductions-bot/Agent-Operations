@@ -8,6 +8,8 @@ Work across state lines? [The Mountain and Southwest list has 411 companies for 
 
 191 of the 194 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=TX)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Texas companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ Work across state lines? [The Mountain and Southwest list has 411 companies for 
 | Systemware Inc | Addison | Professional services | 120 to 123 | (972) 239-0200 |
 | Bta Oil Producers, LLC | Midland | Mining and energy | 120 to 131 | (432) 682-3753 |
 | Andrews Myers P.C. | Houston | Professional services | 114 to 121 | (713) 850-4200 |
+
+**[Get all 194 Texas companies for $29](https://buy.stripe.com/6oU28q8bS0IvfUegnB7Re0Y)**
 
 ## By industry
 

@@ -8,6 +8,8 @@ That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 
 58 of the 58 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=CO)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Colorado companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 | BNP Associates, Inc. | Denver | Professional services | 116 to 121 | (720) 374-4930 |
 | Wellspring Worldwide Inc. | Arvada | Professional services | 93 to 223 | (312) 820-1140 |
 | Validus Energy Services LLC | Denver | Business support services | 116 to 193 | (720) 795-7562 |
+
+**[Get the Mountain and Southwest list, all 58 Colorado companies included, for $49](https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a)**
 
 ## By industry
 

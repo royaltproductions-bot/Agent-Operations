@@ -8,6 +8,8 @@ That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 
 40 of the 40 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=UT)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Utah companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 | Bowen, Collins & Associates, Inc. | Draper | Professional services | 113 to 128 | (801) 495-2224 |
 | Morris Murdock Travel 401(K) Plan | Salt Lake City | Business support services | 104 to 136 | (801) 487-9731 |
 | Peak Ent Associates LLC | Provo | Health care | 112 to 126 | (801) 852-9601 |
+
+**[Get the Mountain and Southwest list, all 40 Utah companies included, for $49](https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a)**
 
 ## By industry
 

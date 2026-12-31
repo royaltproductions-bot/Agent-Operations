@@ -8,6 +8,8 @@ That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 
 39 of the 39 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=IN)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Indiana companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 | Wenzel Metal Spinning, Inc. | Fremont | Manufacturing | 119 to 122 | (260) 495-9898 |
 | Andretti Autosport | Indianapolis | Arts and recreation | 109 to 122 | (317) 872-2700 |
 | Marine Equipment Solutions | Berne | Manufacturing | 110 to 182 | (260) 422-8767 |
+
+**[Get the Midwest list, all 39 Indiana companies included, for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19)**
 
 ## By industry
 

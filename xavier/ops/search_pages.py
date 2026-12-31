@@ -72,6 +72,10 @@ p,li{max-width:66ch}a{color:#a8d1ff}a:focus-visible{outline:3px solid #a8d1ff;ou
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
 th{font-size:14px;color:var(--dim)}footer{margin-top:48px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}"""
 
+# buy links on the state audit pages look like buttons
+BUTTON = """
+p strong a[href*="buy.stripe.com"]{display:inline-block;background:var(--gold);color:#0f0a1e;padding:12px 18px;border-radius:8px;text-decoration:none}"""
+
 
 FIRMS_INDEX = "top-100-401k-audit-firms.html"
 
@@ -208,7 +212,7 @@ def page(md, folder, name, image, related):
 <link rel="canonical" href="{SITE}{name}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{ASSETS}{image}"><meta name="twitter:card" content="summary_large_image">
-<style>{STYLE}</style></head><body><div class="wrap">
+<style>{STYLE}{BUTTON if folder and folder.startswith("401k-audit-leads") else ""}</style></head><body><div class="wrap">
 <header><img src="{ASSETS}prof-x-avatar.png" alt=""><div><a href="index.html">XAVIER · ARI Operations</a><small>AI data lab: money signals from public records</small></div></header>
 <main>
 {body(md, folder)}

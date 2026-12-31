@@ -8,6 +8,8 @@ That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 
 53 of the 53 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=AZ)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Arizona companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 411 companies in TX, CO, AZ, UT, NV, OK, ID, NM, MT, WY.
 | Associated Retina Consultants, LTD. | Phoenix | Professional services | 98 to 138 | (602) 242-4928 |
 | Astreax Inc | Tempe | Professional services | 89 to 129 | (303) 250-3635 |
 | GT Medical Technologies, Inc. | Tempe | Health care | 118 to 133 | (480) 326-6936 |
+
+**[Get the Mountain and Southwest list, all 53 Arizona companies included, for $49](https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a)**
 
 ## By industry
 

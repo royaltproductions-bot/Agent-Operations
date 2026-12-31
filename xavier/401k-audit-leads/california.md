@@ -8,6 +8,8 @@ Work across state lines? [The West Coast list has 464 companies for $49](https:/
 
 384 of the 388 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=CA)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 California companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ Work across state lines? [The West Coast list has 464 companies for $49](https:/
 | Accel Management Company Inc. | Palo Alto | Professional services | 118 to 128 | (650) 330-4248 |
 | Buehler Engineering, Inc. | Sacramento | Professional services | 120 to 153 | (916) 443-0303 |
 | Gantry, Inc. | San Francisco | Finance and insurance | 116 to 123 | (415) 956-7600 |
+
+**[Get all 388 California companies for $29](https://buy.stripe.com/7sY9AS4ZG9f1gYi6N17Re0X)**
 
 ## By industry
 

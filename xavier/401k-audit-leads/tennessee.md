@@ -8,6 +8,8 @@ That is 532 companies in FL, GA, VA, NC, TN, SC, LA, AL, KY, MS, AR, WV.
 
 40 of the 40 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=TN)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Tennessee companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 532 companies in FL, GA, VA, NC, TN, SC, LA, AL, KY, MS, AR, WV.
 | Vista Radiology, P.C. | Knoxville | Health care | 105 to 122 | (865) 595-4100 |
 | Cardiovascular Anesthesiologists, P C. | Nashville | Health care | 108 to 132 | (615) 385-3704 |
 | Tennessee Ear, Nose & Throat Consultants, P.C. | Knoxville | Health care | 109 to 122 | (865) 693-6065 |
+
+**[Get the Southeast list, all 40 Tennessee companies included, for $49](https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18)**
 
 ## By industry
 

@@ -8,6 +8,8 @@ That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 
 64 of the 66 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=MN)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Minnesota companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 501 companies in IL, MN, OH, MI, MO, IN, WI, IA, KS, NE, ND, SD.
 | Bassford Remele, A Professional Association | Minneapolis | Professional services | 116 to 125 | (612) 333-3000 |
 | Ear, Nose & Throat Specialtycare of Minnesota, P.A. | ST Louis Park | Health care | 120 to 131 | (952) 444-6219 |
 | Evolving Solutions, Inc. | Hamel | Professional services | 114 to 128 | (612) 860-3388 |
+
+**[Get the Midwest list, all 66 Minnesota companies included, for $49](https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19)**
 
 ## By industry
 

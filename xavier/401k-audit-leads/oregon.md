@@ -8,6 +8,8 @@ That is 464 companies in CA, WA, OR, AK, HI.
 
 33 of the 33 have a business phone number. You also get address, industry, plan size, plan name and the firm that prepared the form, as a page and a CSV, updated monthly. **[Look at a free sample list first](https://ari-operations-xavier-who-gets-funded-next.static.hf.space/audit-list-sample.html?state=OR)**
 
+**One new client pays for the list many times over.** A 401(k) audit typically costs $5,000 to $15,000 or more, [according to Gusto](https://gusto.com/resources/glossary/401k-plan-audit). Every list comes with a first call kit: who to ask for, a phone script, a short email, and four questions to settle before you quote.
+
 ## 3 Oregon companies, free
 
 | Company | City | Industry | People with balances, 2025 | Phone |
@@ -15,6 +17,8 @@ That is 464 companies in CA, WA, OR, AK, HI.
 | Sather Byerly & Holloway, LLP | Portland | Professional services | 96 to 132 | (503) 225-5858 |
 | Hughes Fire Equipment Inc. | Springfield | Retail | 106 to 127 | (541) 747-0072 |
 | Zink Media, LLC | Beaverton | Professional services | 113 to 125 | (503) 597-6340 |
+
+**[Get the West Coast list, all 33 Oregon companies included, for $49](https://buy.stripe.com/00w28qbo49f18rMgnB7Re1b)**
 
 ## By industry
 
