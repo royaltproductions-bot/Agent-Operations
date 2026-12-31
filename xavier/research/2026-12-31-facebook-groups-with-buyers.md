@@ -22,7 +22,7 @@ Limits: busy groups with no rules are full of other people's ads, so members may
 
 1. **US Recruitment and Staffing Agency Owners** (31 Dec, daytime): `2026-12-31-what-to-say.png`, link `sell-to-startups.html?sell=recruiting&from=facebook`.
    > Recruiters: by the time a startup's funding is in the news, everyone is calling. Here's a call opener, an email and ten companies to try it on, free. What's the first question you ask a new client?
-2. **Texas - CPAs** (1 Jan): `2026-12-31-texas-first-401k-audits.png` (ops/state_audit_card.js), link `companies-needing-401k-audit-texas.html?from=facebook`.
+2. **Texas - CPAs** (POSTED 31 Dec, 1 PM ET, as a photo post): `2026-12-31-texas-first-401k-audits.png` (ops/state_audit_card.js), link `companies-needing-401k-audit-texas.html?from=facebook`.
    > 194 Texas companies filed their last 401(k) report without an audit, then grew past 120 people in the plan. Most will need an auditor for 2026. Three are free with phone numbers, and the full Texas list is $29. Anyone here taking on new 401(k) audits this year?
 3. **Certified Public Accountants (CPA)** (2 Jan): `2026-12-30-first-401k-audit.png`, link `audit.html?from=facebook`.
 4. **7 Figure Marketing Agency Owners** (Monday 4 Jan, their promotion day): the what-to-say card, link `sell-to-startups.html?sell=agency&from=facebook`.
