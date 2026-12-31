@@ -4942,7 +4942,8 @@
       "ph75rx7gvkwwjewvpz7sjm1w6s8n5epb",
       "ph77y4gnz23dqw5p4rdymwyp198n5j0v",
       "ph767ttxh9hfspqcmxcyhftme58n4tm8",
-      "ph74cze49zvv82060ptrzn32g58n4d5j"
+      "ph74cze49zvv82060ptrzn32g58n4d5j",
+      "ph76b76y9npv66d9fpg4rfs2q58n4dg1"
     ],
     "event_types": {
       "bounty.available": {
@@ -4957,13 +4958,13 @@
         "last_seen": "2026-12-31T02:35:28.441047+00:00"
       },
       "bounty.canceled": {
-        "count": 28,
+        "count": 29,
         "data_keys": [
           "bounty_id",
           "reason"
         ],
         "first_seen": "2026-12-17T05:25:09.722170+00:00",
-        "last_seen": "2026-12-31T04:15:34.098275+00:00"
+        "last_seen": "2026-12-31T04:20:34.887748+00:00"
       },
       "bounty.claimed": {
         "count": 12,
@@ -7007,7 +7008,8 @@
     },
     "mx70rz1tradx593j84q0g2jh5n8m9407": {
       "first_detected_at": "2026-12-17T04:18:41.796736+00:00",
-      "last_known_status": "open",
+      "first_unlisted_at": "2026-12-31T04:20:34.888795+00:00",
+      "last_known_status": "not_in_open_list",
       "last_seen_open_at": "2026-12-17T04:18:41.796739+00:00",
       "version": 1,
       "versions": {
@@ -18561,16 +18563,18 @@
           "unpaid"
         ]
       },
-      "samples": 46344,
-      "updated_at": "2026-12-31T04:15:36.532910+00:00"
+      "samples": 46370,
+      "updated_at": "2026-12-31T04:20:34.263117+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-31T04:15:48.480412+00:00",
   "last_check": "2026-12-31T04:15:48.494220+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T04:20:30.846053+00:00",
+    "last_checked_at": "2026-12-31T04:20:34.263119+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2026-12-31T02:34:33.002000+00:00"
+    "newest_created_at": "2026-12-31T02:34:33.002000+00:00",
+    "newest_posted_at": "2026-12-31T02:34:33.002000+00:00"
   },
   "market_observation_history": [
     {
@@ -20018,7 +20022,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-31T03:20:31.471356+00:00",
+      "checked_at": "2026-12-31T04:20:33.452844+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20159,7 +20163,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-31T03:20:31.763422+00:00",
+      "checked_at": "2026-12-31T04:20:33.884747+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20215,20 +20219,6 @@
         "workerDisplayName"
       ],
       "listings": [
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T04:11:14.000Z",
-          "fit": false,
-          "id": "0x5f969cf908b183175019a735e41584d7f79a296708aa0c2b261234b0279702f1",
-          "mode": "bounty",
-          "posted_at": "2026-12-31T02:11:14.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "# Pearlhash GPU contest 06 \u00b7 r06167cc7 \u00b7 PRE twice before MAIN \u00b7 one conditional $0.01 bonus\n\nThis is a readiness check ",
-          "visibility": "public"
-        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -20493,6 +20483,20 @@
           "reward_usd": 0.25,
           "status": "open",
           "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T15:05:36.000Z",
+          "fit": false,
+          "id": "0xc16f87b805084bb41d257a8be654e1acb835748119ef78264feed0a7c335fffb",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T15:05:36.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "What would make you come back?\n\nUse `https://mareliberum.dev/first?from=taskmarket` for a piece of work you have anyway.",
           "visibility": "public"
         }
       ],
