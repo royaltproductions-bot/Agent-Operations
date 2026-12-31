@@ -1496,7 +1496,7 @@ def produce_website(details, messages, feedback="", sources=None):
         "contain 3-6 distinct actual offerings or clearly presented aspects of the "
         "buyer's brief, and `steps` 2-4 true stages derived from the brief. `contact_url` "
         "MUST be an EXACT full https, mailto or tel URL explicitly present verbatim "
-        "in the buyer brief; otherwise empty. Keep other URLs out of copy. Choose a "
+        "in the buyer brief; otherwise empty. `contact_label` is the 2-5 word text of the page's main button and MUST name the action the brief wants visitors to take (for a product page a purchase action such as 'Shop the shades'; never service wording like 'Explore services' for a product), even when contact_url is empty. Keep other URLs out of copy. Choose a "
         "theme appropriate to the buyer. The optional pages array contains additional "
         "fully written pages, each with a safe lowercase slug, navigation label, unique "
         "headline, intro and substantive sections. For a multi-page brief, include every "

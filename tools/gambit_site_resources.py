@@ -136,8 +136,10 @@ def validate_spec(spec: dict, public_brief: str) -> dict:
                 raw_contact not in public_brief):
             raise ValueError("website_unverified_contact_url")
     data["contact_url"] = raw_contact or "#services"
-    data["contact_label"] = (_line(spec.get("contact_label"), 60) if raw_contact
-                             else "Explore services")
+    # The main button names the action the brief asks for (e.g. "Shop the
+    # shades") even without a contact URL; it then links to the on-page offer.
+    label = str(spec.get("contact_label") or "").strip()
+    data["contact_label"] = _line(label, 60) if label else "Explore services"
     data["contact_enabled"] = bool(raw_contact)
     # Optional linked pages share the homepage design system and assets.
     # Slugs are simple local filenames: never URLs, paths, or remote content.
