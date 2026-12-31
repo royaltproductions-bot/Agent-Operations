@@ -49,3 +49,5 @@ Tickers checked on will-my-stock-be-diluted: 0
 Tickers checked on most-diluted-stocks-2026: 0
 
 GameStop calculator used: 0
+
+Client email copied on does-my-401k-need-an-audit: 0
