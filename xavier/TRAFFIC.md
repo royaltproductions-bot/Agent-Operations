@@ -17,7 +17,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | 2026-report | 0 | 3 | 0 | 0 |
 | biotech | 0 | 3 | 0 | 0 |
 | does-my-401k-need-an-audit | 0 | 5 | 0 | 0 |
-| who-got-more | 0 | 5 | 0 | 0 |
+| who-got-more | 1 | 6 | 0 | 0 |
 | game-space | 0 | 3 | 0 | 0 |
 | will-my-stock-be-diluted | 0 | 4 | 0 | 0 |
 | dilution-list-sample | 1 | 3 | 0 | 0 |
