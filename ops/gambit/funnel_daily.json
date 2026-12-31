@@ -2343,7 +2343,7 @@
       "expired": 1,
       "hired": 0,
       "missing_unconfirmed": 0,
-      "not_hired": 8,
+      "not_hired": 9,
       "passed_by_reason": {
         "bulk_research_without_sources": 1,
         "capability_gap": 1,
@@ -2358,17 +2358,17 @@
       "withdrawn": 0
     },
     "coverage": "Observed unique state records only; missing platform events unknown",
-    "generated_at": "2026-12-31T16:54:10.069067+00:00",
+    "generated_at": "2026-12-31T17:09:18.224093+00:00",
     "market_status": {
       "older_checked_in_last_24h": 133,
       "older_than_24h": 192,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
         "canceled": 19,
-        "claimed": 7,
+        "claimed": 8,
         "completed": 3
       },
-      "seven_day_unique_observed_hired_claimed_completed": 6,
+      "seven_day_unique_observed_hired_claimed_completed": 7,
       "today_transitions": [
         {
           "at": "2026-12-31T02:40:33.804575+00:00",
@@ -2397,6 +2397,13 @@
           "from": "claimed",
           "provider": "unknown",
           "to": "completed"
+        },
+        {
+          "at": "2026-12-31T17:09:16.234330+00:00",
+          "bounty_id": "mx77sq9tqm1m9c9ba11151pdds8n4w5b",
+          "from": "open",
+          "provider": "unknown",
+          "to": "claimed"
         },
         {
           "at": "2026-12-31T04:15:29.026565+00:00",
