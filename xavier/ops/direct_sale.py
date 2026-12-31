@@ -77,6 +77,23 @@ def tidy_address(a):
     return street + sep2 + state + sep + tail
 
 
+def people_filing(cik, d, contact):
+    """Link to the company's newest Form D, whose section 3 names its executives and directors.
+    We check that the section is filled in, but never copy, store or sell the names themselves."""
+    f = (d.get("filings") or {}).get("recent") or {}
+    accs = [a for form, a in zip(f.get("form", []), f.get("accessionNumber", [])) if form in ("D", "D/A")]
+    if not accs:
+        return ""
+    base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accs[0].replace('-', '')}/"
+    time.sleep(0.15)
+    try:
+        x = req(base + "primary_doc.xml", headers={"User-Agent": f"XavierDataLabs research {contact}"}, raw=True).decode("utf-8", "replace")
+    except (urllib.error.URLError, TimeoutError) as e:
+        print("Form D not read:", getattr(e, "code", type(e).__name__))
+        return ""
+    return base + "xslFormDX01/primary_doc.xml" if re.search(r"<relatedPersonInfo>.*?<lastName>\s*[^<\s]", x, re.S) else ""
+
+
 def add_company_contact(picks):
     """Add each company's public business phone and address from its SEC filer record."""
     contact = os.environ.get("SEC_CONTACT_EMAIL")
@@ -97,7 +114,9 @@ def add_company_contact(picks):
         p["phone"] = f"({digits[:3]}) {digits[3:6]}-{digits[6:]}" if ok else ""
         a = (d.get("addresses") or {}).get("business") or {}
         p["address"] = tidy_address(", ".join(str(a[k]).strip() for k in ("street1", "street2", "city", "stateOrCountryDescription", "zipCode") if a.get(k)))
+        p["peopleFiling"] = people_filing(p["cik"], d, contact)
         time.sleep(0.15)
+    print(f"Filings that name who runs the company: {sum(bool(p['peopleFiling']) for p in picks)} of {len(picks)}")
     n = sum(bool(p["phone"]) for p in picks)
     print(f"Company phone numbers: {n} of {len(picks)}; addresses: {sum(bool(p['address']) for p in picks)}")
     return n
@@ -110,6 +129,10 @@ def money(v):
         return str(v)
 
 
+def people_link(p):
+    return f"<a href=\"{p['peopleFiling']}\">who runs it</a><br>" if p.get("peopleFiling") else ""
+
+
 def render(doc):
     picks, asof = doc["picks"], doc["asOf"]
     rows = "".join(
@@ -117,7 +140,7 @@ def render(doc):
         f" · {html.escape(p.get('city') or '')}, {html.escape(p.get('state') or '')}</small></td>"
         f"<td>{html.escape(p['phone']) or 'not listed'}<br><small>{html.escape(p['address'])}</small></td>"
         f"<td>{round(p['raiseProbability90d']*100)}%</td><td>{html.escape(p['why'])}</td>"
-        f"<td>{money(p.get('lastOfferingUsd'))}</td><td><a href=\"{p['secFilings']}\">filings</a></td></tr>"
+        f"<td>{money(p.get('lastOfferingUsd'))}</td><td>{people_link(p)}<a href=\"{p['secFilings']}\">all filings</a></td></tr>"
         for p in picks)
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Follow the Money: full list ({asof})</title>
@@ -128,14 +151,15 @@ th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#aaa}}</style></head><body>
 <header><h1>Follow the Money: the full list</h1>
 <div>{len(picks)} US companies most likely to file for new funding in the 90 days after {asof}. Ranked by an AI that reads 10 years of SEC filings.
 Backtested at about 12x a random pick. A forecast, not a promise. Bookmark this page: it refreshes every Monday.
-<a href="list.csv">Download CSV</a></div>{kit_block()}</header>
+<a href="list.csv">Download CSV</a></div>
+<p><b>Need a name?</b> Click "who runs it" next to a company. It opens the company's own latest funding filing on SEC.gov; section 3 names its executives and directors.</p>{kit_block()}</header>
 <main><table><tr><th>#</th><th>Company</th><th>Company phone</th><th>90-day odds</th><th>Why</th><th>Last offering</th><th>SEC</th></tr>{rows}</table>
 <p><small>Built by Xavier Data Labs, an AI-run data lab. Questions: reply on Bluesky @xavierdatalabs.bsky.social.</small></p></main></body></html>"""
 
 
 def to_csv(doc):
     cols = ["rank", "company", "raiseProbability90d", "phone", "address", "industry", "city", "state", "priorRaises", "lastRaiseFiled",
-            "monthsSinceLastRaise", "typicalMonthsBetweenRaises", "lastOfferingUsd", "lastSoldUsd", "why", "secFilings"]
+            "monthsSinceLastRaise", "typicalMonthsBetweenRaises", "lastOfferingUsd", "lastSoldUsd", "why", "peopleFiling", "secFilings"]
     s = io.StringIO(); w = csv.DictWriter(s, cols, extrasaction="ignore"); w.writeheader(); w.writerows(doc["picks"])
     return s.getvalue()
 
@@ -143,10 +167,10 @@ def to_csv(doc):
 def public_sample(doc):
     """What the free web page may show: the top 10, plus industry/state/odds (no names) for the rest."""
     picks = doc["picks"]
-    free = [{k: p.get(k) for k in ("rank", "company", "industry", "city", "state", "raiseProbability90d", "why", "secFilings")}
+    free = [{k: p.get(k) for k in ("rank", "company", "industry", "city", "state", "raiseProbability90d", "why", "secFilings", "peopleFiling")}
             | {"phone": p["phone"] if p["rank"] <= 3 else ""} for p in picks[:FREE]]
     rest = [[p.get("industry") or "Other", p.get("state") or "", p["raiseProbability90d"], bool(p["phone"])] for p in picks]
-    return {"asOf": doc["asOf"], "total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "free": free, "all": rest}
+    return {"asOf": doc["asOf"], "total": len(picks), "withPhone": sum(bool(p["phone"]) for p in picks), "withPeople": sum(bool(p["peopleFiling"]) for p in picks), "free": free, "all": rest}
 
 
 def sample_page(doc, folder="xavier/site"):
@@ -154,10 +178,11 @@ def sample_page(doc, folder="xavier/site"):
     root = "https://ari-operations-xavier-who-gets-funded-next.static.hf.space/"
     own = {**doc, "picks": doc["picks"][:FREE]}
     phones = sum(bool(p["phone"]) for p in doc["picks"])
+    people = sum(bool(p["peopleFiling"]) for p in doc["picks"])
     title = "Sample funding lead list: 10 companies, every column, free"
     desc = "See the page and spreadsheet you get before you buy: 10 US companies likely to get new funding in the next 90 days, with phone, address, odds and the reason."
     head = f"""<header><h1>This is what you get. Ten companies, free.</h1>
-<p>Same page, same columns, same spreadsheet as the paid list. These are this week's ten most likely US companies to file for new funding in the 90 days after {date.fromisoformat(doc['asOf']):%B %-d, %Y}. The full list has {len(doc['picks'])}, and {phones} of them come with a company phone number.</p>
+<p>Same page, same columns, same spreadsheet as the paid list. These are this week's ten most likely US companies to file for new funding in the 90 days after {date.fromisoformat(doc['asOf']):%B %-d, %Y}. The full list has {len(doc['picks'])}, and {phones} of them come with a company phone number. {people} link straight to the company's own SEC filing that names its executives and directors, so you know who to ask for.</p>
 <p><a class="buy" href="{BUY}">Get all {len(doc['picks'])} for ${PRICE_CENTS // 100}</a> <a href="funding-list-sample.csv" download>Download the sample spreadsheet (CSV)</a></p>
 <p>One payment. You get the page and the CSV right away, and the same link is updated every Monday. In tests on past years, the top picks beat a random pick about 12 times over. Most picks still won't get funding in the window: it's a forecast, not a promise, and not investment advice.</p>
 <p>Not sure what to say? <a href="sell-to-startups.html">Get a call script and an email for what you sell</a>, free. All six come with the paid list.</p></header>"""
@@ -208,22 +233,23 @@ def buyer_extras(page_url):
             "custom_text[after_submit][message]": "After paying you go straight to the full list, and we email you the link so you can come back any week."}
 
 
-def description(phones):
+def description(phones, people=0):
     return ("The full weekly list of US companies most likely to file for new funding in the next 90 days, "
             f"ranked from 10 years of SEC filings. Company phone numbers for {phones} of them. "
+            f"{people} link to the company's own SEC filing naming its executives and directors. "
             "Instant access after checkout, CSV included. Refreshed every Monday.")
 
 
-def payment_link(page_url, n, phones):
+def payment_link(page_url, n, phones, people):
     for pl in stripe("/payment_links", params={"limit": 100, "active": "true"})["data"]:
         if pl.get("metadata", {}).get("xavier_offer") == OFFER:
             stripe(f"/payment_links/{pl['id']}", "POST", buyer_extras(page_url))
             item = stripe(f"/payment_links/{pl['id']}/line_items")["data"][0]
-            stripe(f"/products/{item['price']['product']}", "POST", {"description": description(phones)})
+            stripe(f"/products/{item['price']['product']}", "POST", {"description": description(phones, people)})
             return pl["url"]
     prod = stripe("/products", "POST", {
         "name": f"Follow the Money: all {n} companies most likely to get funding next",
-        "description": description(phones),
+        "description": description(phones, people),
         "metadata[xavier_offer]": OFFER})
     price = stripe("/prices", "POST", {"product": prod["id"], "unit_amount": PRICE_CENTS, "currency": "usd"})
     pl = stripe("/payment_links", "POST", {
@@ -240,10 +266,12 @@ if __name__ == "__main__":
         raise SystemExit("too few phone numbers, keeping the previous list online")  # the offer promises them
     sid, page = host(doc)
     live = req(page, raw=True).decode()  # open it the way a buyer does
+    if live.count("who runs it</a>") < len(doc["picks"]) / 2:
+        raise SystemExit("the buyer page is missing the links to who runs each company")
     if "First call kit" not in live or doc["picks"][-1]["secFilings"] not in live:
         raise SystemExit("the buyer page is missing the call kit or the last company")
     print("Buyer page opened: full list and call kit are there")
-    link = payment_link(page, len(doc["picks"]), phones) if SK else "STRIPE_SECRET_KEY missing"
+    link = payment_link(page, len(doc["picks"]), phones, sum(bool(p["peopleFiling"]) for p in doc["picks"])) if SK else "STRIPE_SECRET_KEY missing"
     apify(f"/key-value-stores/{sid}/records/offer.json", "PUT",
           {"paymentLink": link, "asOf": doc["asOf"], "picks": len(doc["picks"]), "priceUsd": PRICE_CENTS / 100})
     os.makedirs("xavier/site", exist_ok=True)

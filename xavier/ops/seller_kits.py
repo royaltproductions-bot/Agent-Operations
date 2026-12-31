@@ -114,7 +114,8 @@ function show(){{
   $("mail").textContent="Subject: "+f(k.subject)+"\\n\\n"+f(k.email);$("done").textContent="";
   $("about").textContent="";
   if(c){{const a=document.createElement("a");a.href=c.secFilings;a.target="_blank";a.rel="noopener";a.textContent="SEC filings";
-    $("about").append(`${{[c.industry,c.city,c.state].filter(x=>x&&x!=="Other").join(", ")}}. Odds of new funding in 90 days: ${{Math.round(c.raiseProbability90d*100)}}%. Phone: ${{c.phone||"on the full list"}}. `,a)}}
+    const n=c.peopleFiling?document.createElement("a"):null;if(n){{n.href=c.peopleFiling;n.target="_blank";n.rel="noopener";n.textContent="Find a name to ask for (section 3 of its latest SEC filing)"}}
+    $("about").append(`${{[c.industry,c.city,c.state].filter(x=>x&&x!=="Other").join(", ")}}. Odds of new funding in 90 days: ${{Math.round(c.raiseProbability90d*100)}}%. Phone: ${{c.phone||"on the full list"}}. `,...(n?[n," · "]:[]),a)}}
 }}
 $("sell").onchange=$("co").onchange=show;show();
 $("copy").onclick=async()=>{{
