@@ -4982,11 +4982,12 @@
       "ph74cze49zvv82060ptrzn32g58n4d5j",
       "ph76b76y9npv66d9fpg4rfs2q58n4dg1",
       "ph79fzjab9gs1wm0hjaqz61qdh8n477f",
-      "ph70fv6ec53qbh5k1s8kt2722s8n55mm"
+      "ph70fv6ec53qbh5k1s8kt2722s8n55mm",
+      "ph77t81nscdg1596fzkg0zf8sn8n5c6w"
     ],
     "event_types": {
       "bounty.available": {
-        "count": 166,
+        "count": 167,
         "data_keys": [
           "bounty_id",
           "bounty_version",
@@ -4994,7 +4995,7 @@
           "title"
         ],
         "first_seen": "2026-11-08T20:41:15.070418+00:00",
-        "last_seen": "2026-12-31T07:26:18.097733+00:00"
+        "last_seen": "2026-12-31T13:57:54.628638+00:00"
       },
       "bounty.canceled": {
         "count": 30,
@@ -8975,7 +8976,12 @@
       "last_known_status": "open",
       "last_seen_open_at": "2026-12-31T13:57:49.705451+00:00",
       "version": 2,
-      "versions": {}
+      "versions": {
+        "2": {
+          "captured_at": "2026-12-31T13:57:54.932080+00:00",
+          "encrypted_brief": "gAAAAABrNl9im3r_bQEueEwlvsGZlI7aiKarXUAYCKTw-dSGrk3ckXz4AgZBnLGgvV95rKwA8agx5z0KIWL7nJzthcf5_1rBr3ZFiHrT9JD5jZOEKmduWxjO3bwiKbA6B125bwNTjQdQ97LDeSDlY_pFyxC91czXw6Hh5_e4H13MDbAeeky-WAmnjwEfv6tLRtJYSVdBD2sO0SMTRxgJL3gKJIIBJ0Hv2y1W7TGXBkb-iyY3reyJ8x1j2c4k91zkAERl3MSEudA9nHd7mF7kGktNv0keUJ_HSA-2rg4Da_fTNNdz54RqVWG9fo1mp5NjZFstoPwpJn0U93TrK_bW7as6THqZoU9X4jryXJWH4JwgX9noS3OsfB65XcP7D1rDQRPugOMhFwVHgsI22aNfGtaULiULfuO5qFfOMnq7CByBxe2O89Z5nqtuB93DTRP0Fyu3I2ayOhbQKVQD_90nTIkdZfCuVzHYkMzN150sJXea7s1erv9j8_rUH06IERbx2t38Z8MCeLbFpNK-4wraruODpm0ZF-T0rDXLTqVe5AcJt4bNpL6UomWqrnCDvrNIsDMIApzt0_OXLAIA4hJVal_4jqlsvV1c1INZRqmO7jiTlrAcoKBqtxPdRgtFuiNhBhLrH4QmBaA5A269c3EMpk2dp_jonEVEFA0rKJ6TGC-Z7OLEs08rW1GGyhVMnmQRE1CXqX3TEOFjWC1qAQfBJ7vrCTdDPo3noTeKIHDsXeYrUjtOm_W5h8XDY0QrxoaFvXEq3u94dOqkZFilsNGGjzrcpurz7eI0mG0ig6Oc4Hw3ADbnQt-L5h_7L4GmQe4OWvpARHiphjmABo657-Ohv_MzTXR18cZq77zAww0sSx8e0imCh95U0EBapx7TD0KIbLVTj-HESh-HXcC-TJrk_oYjahLxoqWBf8wvtVIcG-nq1c9xGWqtx16zbKtV8RVKD7HBlj8d4pEs_fM52HAtTrSXh7Gjvoou38ybreoJN8-5fgwxTM0REuYk0DzAIwFcwJDX9teNWLQBDIRKqa9QiSWIOYvNWcOxuA=="
+        }
+      }
     },
     "mx7cj1mxckqh88ghw14wc3v4mx8j2xnk": {
       "first_detected_at": "2026-11-13T01:09:21.707919+00:00",
@@ -18705,8 +18711,8 @@
           "unpaid"
         ]
       },
-      "samples": 32862,
-      "updated_at": "2026-12-31T13:38:03.082933+00:00"
+      "samples": 32863,
+      "updated_at": "2026-12-31T13:57:54.931798+00:00"
     },
     "open_list": {
       "keys": [
@@ -18734,16 +18740,18 @@
           "unpaid"
         ]
       },
-      "samples": 47323,
-      "updated_at": "2026-12-31T13:37:54.123927+00:00"
+      "samples": 47349,
+      "updated_at": "2026-12-31T13:57:54.187862+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-31T13:38:03.107617+00:00",
   "last_check": "2026-12-31T13:38:03.129159+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T13:57:50.896885+00:00",
+    "last_checked_at": "2026-12-31T13:57:54.187865+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2026-12-31T13:54:26.541000+00:00"
+    "newest_created_at": "2026-12-31T13:54:26.541000+00:00",
+    "newest_posted_at": "2026-12-31T13:54:26.541000+00:00"
   },
   "market_observation_history": [
     {
@@ -20191,7 +20199,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-31T12:42:07.414399+00:00",
+      "checked_at": "2026-12-31T13:57:53.562785+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20332,7 +20340,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-31T12:42:07.698039+00:00",
+      "checked_at": "2026-12-31T13:57:53.795681+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20341,6 +20349,7 @@
         "auctionType",
         "awardCount",
         "bidDeadline",
+        "campaignCard",
         "capabilities",
         "chainId",
         "claimedAt",
@@ -20392,14 +20401,14 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-31T15:23:24.000Z",
-          "fit": true,
-          "id": "0x8cc703d9bfb5f3a89345cad8759a85012b8adbbe6c055c635c48999f32f01bdb",
-          "mode": "bounty",
-          "posted_at": "2026-12-31T12:23:24.000Z",
-          "reward_usd": 0.07,
+          "expires_at": "2027-01-07T13:30:53.000Z",
+          "fit": false,
+          "id": "0xed4c2dee43fd3c60464ba302ec6c5f9b7ca6995450b443ffb8ad808d3d7973f0",
+          "mode": "campaign",
+          "posted_at": "2026-12-31T13:30:53.000Z",
+          "reward_usd": 2.5,
           "status": "open",
-          "title": "Audit PredictAsiaX's hottest live market (creator-oracle-410afce0, $6,835+ vol, 46/54 odds, closes Dec 31 15:00 UTC): 'W",
+          "title": "Title: Register a did:moltrust agent with a credential and use it on two different UTC days (0.05 USDC per valid entry)\n",
           "visibility": "public"
         },
         {
@@ -20669,7 +20678,7 @@
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 105,
+      "new_seen_7d": 106,
       "new_suitable_7d": 61,
       "new_suitable_reward_usd_7d": 164.39,
       "open_count": 20,
@@ -23308,6 +23317,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0xed4c2dee43fd3c60464ba302ec6c5f9b7ca6995450b443ffb8ad808d3d7973f0": {
+          "first_seen": "2026-12-31T13:57:53.795681+00:00",
+          "fit": false,
+          "mode": "campaign",
+          "reward_usd": 2.5
+        },
         "0xedeec7aef398a9b97bd9bbef3d5720181462c61fb420f543bea6fd33f14727b9": {
           "first_seen": "2026-12-24T08:22:21.938653+00:00",
           "fit": false,
@@ -23502,8 +23517,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 17,
-      "suitable_open_reward_usd": 39.01
+      "suitable_open_count": 16,
+      "suitable_open_reward_usd": 38.94
     }
   },
   "operator_actions_done": {
