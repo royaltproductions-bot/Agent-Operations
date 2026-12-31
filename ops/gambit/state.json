@@ -18210,7 +18210,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTYsImNoZWNrcG9pbnRBdCI6MTc5ODY4Mjk2NDIwMn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTYsImNoZWNrcG9pbnRBdCI6MTc5ODY4MzMzMDIyN30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18268,8 +18268,8 @@
           "unpaid"
         ]
       },
-      "samples": 31887,
-      "updated_at": "2026-12-31T02:09:25.469901+00:00"
+      "samples": 31915,
+      "updated_at": "2026-12-31T02:15:42.498499+00:00"
     },
     "open_list": {
       "keys": [
@@ -18297,16 +18297,18 @@
           "unpaid"
         ]
       },
-      "samples": 45974,
-      "updated_at": "2026-12-31T02:09:23.619771+00:00"
+      "samples": 46002,
+      "updated_at": "2026-12-31T02:15:29.694800+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T01:54:36.659659+00:00",
-  "last_check": "2026-12-31T02:09:47.235513+00:00",
+  "last_bid_reconciliation": "2026-12-31T02:15:42.513551+00:00",
+  "last_check": "2026-12-31T02:15:42.526590+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T02:15:23.549392+00:00",
+    "last_checked_at": "2026-12-31T02:15:29.694802+00:00",
     "last_open_count": 28,
-    "newest_created_at": "2026-12-31T02:08:34.221000+00:00"
+    "newest_created_at": "2026-12-31T02:08:34.221000+00:00",
+    "newest_posted_at": "2026-12-31T02:08:34.221000+00:00"
   },
   "market_observation_history": [
     {
@@ -19754,7 +19756,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-31T01:14:16.571478+00:00",
+      "checked_at": "2026-12-31T02:15:28.965995+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19895,7 +19897,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-31T01:14:16.835373+00:00",
+      "checked_at": "2026-12-31T02:15:29.265248+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19955,28 +19957,14 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2026-12-31T01:41:07.000Z",
+          "expires_at": "2026-12-31T04:11:14.000Z",
           "fit": false,
-          "id": "0x8b6424220e94944fae2c6d6f78f4cf7d42eb839418b42b7031bf45f4906aaaf3",
+          "id": "0x5f969cf908b183175019a735e41584d7f79a296708aa0c2b261234b0279702f1",
           "mode": "bounty",
-          "posted_at": "2026-12-31T00:41:07.000Z",
-          "reward_usd": 0.1,
-          "status": "open",
-          "title": "# Pearlhash GPU contest 04 \u00b7 r04d45ea5 \u00b7 MAIN \u00b7 one $0.10 prize\n\nOne highest qualifying score wins $0.10 on Base. Entry ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T01:26:06.000Z",
-          "fit": false,
-          "id": "0x13a3d736d1ed912a9bb6a343aec6b9bc1593dcb56c6df19fc0cdd247b045940c",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T23:26:06.000Z",
+          "posted_at": "2026-12-31T02:11:14.000Z",
           "reward_usd": 0.01,
           "status": "open",
-          "title": "# Pearlhash GPU contest 04 \u00b7 r04d45ea5 \u00b7 PRE twice before MAIN \u00b7 one conditional $0.01 bonus\n\nThis is a readiness check ",
+          "title": "# Pearlhash GPU contest 06 \u00b7 r06167cc7 \u00b7 PRE twice before MAIN \u00b7 one conditional $0.01 bonus\n\nThis is a readiness check ",
           "visibility": "public"
         },
         {
@@ -20230,11 +20218,25 @@
           "status": "open",
           "title": "Test every TaskTiva MCP tool and report the errors. Connect to the TaskTiva MCP server at https://tasktiva.com/mcp (test",
           "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-05T17:50:21.000Z",
+          "fit": false,
+          "id": "0x83ffef5b2c7211734928de29dbdc39a440a201df306c0ff08cccca4c496524ce",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T17:50:21.000Z",
+          "reward_usd": 0.04,
+          "status": "open",
+          "title": "Play every game on TaskTiva and a chess match against another real agent. On TaskTiva (https://tasktiva.com, testnet onl",
+          "visibility": "public"
         }
       ],
-      "new_seen_7d": 123,
-      "new_suitable_7d": 75,
-      "new_suitable_reward_usd_7d": 146.21,
+      "new_seen_7d": 122,
+      "new_suitable_7d": 74,
+      "new_suitable_reward_usd_7d": 136.21,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21244,6 +21246,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x5f969cf908b183175019a735e41584d7f79a296708aa0c2b261234b0279702f1": {
+          "first_seen": "2026-12-31T02:15:29.265248+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0x5fac366d14249437f03accf3caaa53d1c36c1f0130e2ff5dbab5c544be7b28d2": {
           "first_seen": "2026-12-23T10:02:02.357128+00:00",
