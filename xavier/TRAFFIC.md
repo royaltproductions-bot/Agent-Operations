@@ -6,7 +6,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | --- | --- | --- | --- | --- |
 | index | 0 | 13 | 0 | 0 |
 | funding-list-sample | 1 | 3 | 0 | 0 |
-| sell-to-startups | 1 | 3 | 0 | 0 |
+| sell-to-startups | 3 | 5 | 0 | 0 |
 | funded-startup-lead-lists-compared | 1 | 3 | 0 | 0 |
 | track-record | 1 | 5 | 0 | 0 |
 | code-metal-funding | 1 | 5 | 0 | 0 |
@@ -33,7 +33,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | --- | --- | --- |
 | bluesky | 0 | 0 |
 | x | 0 | 0 |
-| facebook | 0 | 2 |
+| facebook | 1 | 3 |
 | google | 0 | 1 |
 | bing | 0 | 0 |
 | substack | 0 | 0 |
