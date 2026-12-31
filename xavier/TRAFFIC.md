@@ -6,6 +6,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | --- | --- | --- | --- |
 | index | 13 | 0 | 0 |
 | funding-list-sample | 0 | 0 | 0 |
+| sell-to-startups | 0 | 0 | 0 |
 | track-record | 2 | 0 | 0 |
 | code-metal-funding | 2 | 0 | 0 |
 | audit | 6 | 0 | 0 |
@@ -40,7 +41,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 |
 | tiktok | 0 |
 | other | 0 |
-| unknown | 89 |
+| unknown | 95 |
 
 Games finished on who-got-more: 0
 
@@ -51,3 +52,5 @@ Tickers checked on most-diluted-stocks-2026: 0
 GameStop calculator used: 0
 
 Client email copied on does-my-401k-need-an-audit: 0
+
+Sales email copied on sell-to-startups: 0
