@@ -72,9 +72,10 @@ p,li{max-width:66ch}a{color:#a8d1ff}a:focus-visible{outline:3px solid #a8d1ff;ou
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
 th{font-size:14px;color:var(--dim)}footer{margin-top:48px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}"""
 
-# buy links on the state audit pages look like buttons
+# buy links on the state audit pages look like buttons, and on phones the company table drops the industry so the phone number fits
 BUTTON = """
-p strong a[href*="buy.stripe.com"]{display:inline-block;background:var(--gold);color:#0f0a1e;padding:12px 18px;border-radius:8px;text-decoration:none}"""
+p strong a[href*="buy.stripe.com"]{display:inline-block;background:var(--gold);color:#0f0a1e;padding:12px 18px;border-radius:8px;text-decoration:none}
+@media(max-width:600px){th,td{padding:10px 5px 10px 0;font-size:13px}th{font-size:12px}table:has(th:nth-child(5)) :is(th,td):nth-child(3){display:none}table:has(th:nth-child(5)) td:last-child{white-space:nowrap}}"""
 
 
 FIRMS_INDEX = "top-100-401k-audit-firms.html"
