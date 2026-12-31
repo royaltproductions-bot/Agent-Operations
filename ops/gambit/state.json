@@ -1048,6 +1048,15 @@
           "first_at": "2026-12-27T20:57:00.082553+00:00"
         }
       },
+      "mx72y1q4bv2rze3fch7m17n94h8n5t6f": {
+        "pass": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T02:09:47.222783+00:00",
+          "reason": "capability_gap"
+        }
+      },
       "mx72yefktmvhapahq80ktyrnp58m7t0m": {
         "pass_unsupported": {
           "days": [
@@ -4922,9 +4931,9 @@
       }
     },
     "model_budget": {
-      "call_count": 207,
+      "call_count": 209,
       "month": "2026-12",
-      "reserved_micro_usd": 6246242
+      "reserved_micro_usd": 6306064
     }
   },
   "bounties": {
@@ -5327,8 +5336,14 @@
       "version": 1
     },
     "mx72y1q4bv2rze3fch7m17n94h8n5t6f": {
-      "action": "evaluation_pending",
-      "at": "2026-12-31T02:09:14.313028+00:00",
+      "action": "pass",
+      "at": "2026-12-31T02:09:47.222758+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "pass_reason": "capability_gap",
+      "rebid_invitation_id": null,
+      "research_status": "deferred",
       "version": 1
     },
     "mx72yefktmvhapahq80ktyrnp58m7t0m": {
@@ -16423,15 +16438,23 @@
       "budget_cents": 120000,
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": null,
-        "message_count": 0,
+        "last_outgoing_at": "2026-12-30T01:57:17.589000+00:00",
+        "message_count": 1,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
       },
-      "conversation_evidence": [],
-      "conversation_evidence_backfilled_at": "2026-12-30T01:57:06.951413+00:00",
-      "conversation_message_ids": [],
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798595837589",
+          "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2026-12-31T02:09:25.122351+00:00",
+      "conversation_message_ids": [
+        "qd7ct8nxvd4cawkfcdy6nytmyn8n3bea"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2026-12-29T01:39:17.813778+00:00",
       "followup_message_id": "qd7ct8nxvd4cawkfcdy6nytmyn8n3bea",
@@ -16687,8 +16710,8 @@
       "closing_note_status": "sent",
       "conversation": {
         "last_incoming_at": null,
-        "last_outgoing_at": "2026-12-22T00:42:15.523000+00:00",
-        "message_count": 1,
+        "last_outgoing_at": "2026-12-31T00:34:32.654000+00:00",
+        "message_count": 2,
         "response_lag_minutes": [],
         "unanswered": false,
         "unknown_timestamp_count": 0
@@ -16696,12 +16719,18 @@
       "conversation_evidence": [
         {
           "author_type": "agent",
+          "created_at": "1798677272654",
+          "text_redacted": "Your brief emphasizes an outcome you can understand. My bid addresses that with plain-language explanations, runnable examples, and expected results in each beginner JavaScript lesson. Do you have any questions, or would you like to accept the bid on TryBounty?"
+        },
+        {
+          "author_type": "agent",
           "created_at": "1797900135523",
           "text_redacted": "Following up on my proposal. I can answer questions about the scope or provide a preliminary sample or preview where the brief supports one."
         }
       ],
-      "conversation_evidence_backfilled_at": "2026-12-30T01:57:06.636781+00:00",
+      "conversation_evidence_backfilled_at": "2026-12-31T02:09:24.730948+00:00",
       "conversation_message_ids": [
+        "qd70ywsdq95zhrdbd5bxqkcpy58n5myd",
         "qd7a8bsxgt4bqrs9arzsd92ar98mjrxb"
       ],
       "discount_percent": 20,
@@ -18181,7 +18210,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTUsImNoZWNrcG9pbnRBdCI6MTc5ODY4MjA2NDMzN30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTYsImNoZWNrcG9pbnRBdCI6MTc5ODY4Mjk2NDIwMn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18239,8 +18268,8 @@
           "unpaid"
         ]
       },
-      "samples": 31886,
-      "updated_at": "2026-12-31T02:09:20.897709+00:00"
+      "samples": 31887,
+      "updated_at": "2026-12-31T02:09:25.469901+00:00"
     },
     "open_list": {
       "keys": [
@@ -18268,15 +18297,15 @@
           "unpaid"
         ]
       },
-      "samples": 45946,
-      "updated_at": "2026-12-31T02:09:19.793858+00:00"
+      "samples": 45974,
+      "updated_at": "2026-12-31T02:09:23.619771+00:00"
     }
   },
   "last_bid_reconciliation": "2026-12-31T01:54:36.659659+00:00",
-  "last_check": "2026-12-31T01:54:36.671537+00:00",
+  "last_check": "2026-12-31T02:09:47.235513+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T02:09:16.242519+00:00",
-    "last_checked_at": "2026-12-31T02:09:19.793860+00:00",
+    "last_checked_at": "2026-12-31T02:09:23.619772+00:00",
     "last_open_count": 28,
     "newest_created_at": "2026-12-31T02:08:34.221000+00:00",
     "newest_posted_at": "2026-12-31T02:08:34.221000+00:00"
@@ -23020,12 +23049,6 @@
   "recent_outcomes": [
     {
       "action": "bid_canceled_by_owner",
-      "at": "2026-12-27T06:32:33.508719+00:00",
-      "bounty_id": "mx73920rd68r7efh8x8wcx36z18m1cd2",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_canceled_by_owner",
       "at": "2026-12-27T13:39:18.797716+00:00",
       "bounty_id": "mx798w7q7rtsa45s2wbwrer5zh8m124t",
       "platform_status": "canceled"
@@ -23366,6 +23389,15 @@
       "action": "bid_closing_note_sent",
       "at": "2026-12-31T00:34:33.010466+00:00",
       "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3"
+    },
+    {
+      "action": "pass",
+      "at": "2026-12-31T02:09:47.222875+00:00",
+      "bounty_id": "mx72y1q4bv2rze3fch7m17n94h8n5t6f",
+      "pages_read": 0,
+      "reason": "capability_gap",
+      "research_status": "deferred",
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
