@@ -28,3 +28,12 @@ Limits: busy groups with no rules are full of other people's ads, so members may
 4. **7 Figure Marketing Agency Owners** (Monday 4 Jan, their promotion day): the what-to-say card, link `sell-to-startups.html?sell=agency&from=facebook`.
 
 Judge on 9 Jan by "facebook" visits and buy clicks in TRAFFIC.md. If four buyer groups bring nothing, stop group posting.
+
+## Added 31 Dec, 5 PM ET run: more accountant groups
+
+Searched Facebook for Florida, California and New York accountant groups. No state group worth posting in showed up: the only local ones were Metro Jacksonville (134 members) and a Florida one with 7. Many of the big accountant groups are for the UK, the Philippines or people looking for work.
+
+- **[CPAs & Accountants Helping Small Business Owners](https://www.facebook.com/groups/1043562064382224)**: 10.2K members, 2,124 posts last month, run by a US accounting firm, no rules listed, and its description says it is also "to network and gain leads". **Page joined, nothing posted yet.** Use the first-audit card with `audit.html?from=facebook` on 3 Jan, a day after the Certified Public Accountants (CPA) group.
+- [Accountant Connect](https://www.facebook.com/groups/843308270851021) (41.7K): skipped. Its rules say no spamming, for educational content and networking, and it is based in Calgary.
+
+Texas accountants post at 5:10 PM ET: 29 views from 16 people, 2 engagements. Recruiter group post: 10 views from 6 people.
