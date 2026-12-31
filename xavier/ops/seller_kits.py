@@ -74,7 +74,7 @@ def hiring_block():
     e = html.escape
     rows = "".join(f'<tr><td class="odds">{e(m)}</td><td><b>{e(c)}</b><small>{e(d)}</small></td><td>{e(a)}</td><td><a target="_blank" rel="noopener" href="{e(u)}">Source</a></td></tr>' for m, c, d, a, u in HIRING)
     return (f'<h2 id="hiring">Just got money, and adding people</h2>\n<p>These {len(HIRING)} announced new money {HIRING_WHEN}, and each said the team is growing. '
-            "They aren't picks from our list, and by now other sellers have seen the news too. Use the scripts above to call them today, then use our list to reach the next ones sooner.</p>\n"
+            "They aren't picks from our list, and by now other sellers have seen the news too. This news is public, so you can bring it up when you call. For the companies that come next, use our list and get there sooner.</p>\n"
             f'<div class="scroll"><table><thead><tr><th>Money</th><th>Company</th><th>Adding</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>\n')
 
 
