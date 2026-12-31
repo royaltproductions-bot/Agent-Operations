@@ -18615,7 +18615,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjYsImNoZWNrcG9pbnRBdCI6MTc5ODcxNjEyNDY4NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjYsImNoZWNrcG9pbnRBdCI6MTc5ODcxNzMyNDk5MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18673,8 +18673,8 @@
           "unpaid"
         ]
       },
-      "samples": 32694,
-      "updated_at": "2026-12-31T11:22:14.568037+00:00"
+      "samples": 32718,
+      "updated_at": "2026-12-31T11:42:14.124612+00:00"
     },
     "open_list": {
       "keys": [
@@ -18702,16 +18702,18 @@
           "unpaid"
         ]
       },
-      "samples": 47148,
-      "updated_at": "2026-12-31T11:22:04.208875+00:00"
+      "samples": 47173,
+      "updated_at": "2026-12-31T11:42:04.558653+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T11:22:14.582194+00:00",
-  "last_check": "2026-12-31T11:22:14.594842+00:00",
+  "last_bid_reconciliation": "2026-12-31T11:42:14.137713+00:00",
+  "last_check": "2026-12-31T11:42:14.149215+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T11:41:59.240305+00:00",
+    "last_checked_at": "2026-12-31T11:42:04.558654+00:00",
     "last_open_count": 25,
-    "newest_created_at": "2026-12-31T07:24:36.359000+00:00"
+    "newest_created_at": "2026-12-31T07:24:36.359000+00:00",
+    "newest_posted_at": "2026-12-31T07:24:36.359000+00:00"
   },
   "market_observation_history": [
     {
@@ -20159,7 +20161,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-31T10:37:00.056563+00:00",
+      "checked_at": "2026-12-31T11:42:03.846511+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20300,7 +20302,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-31T10:37:00.359907+00:00",
+      "checked_at": "2026-12-31T11:42:04.163688+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20410,20 +20412,6 @@
           "reward_usd": 1.0,
           "status": "open",
           "title": "Design a custom website for an existing home bakery: The Crafty Cookie\n\nBusiness: The Crafty Cookie\nLocation: Mount Nebo",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T11:14:38.000Z",
-          "fit": true,
-          "id": "0x72cbc05985e41b89dacab8e95f87cb8b366ea3ac0fe568b23f782ccd2ac535ca",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T11:14:38.000Z",
-          "reward_usd": 0.07,
-          "status": "open",
-          "title": "PredictAsiaX Market & Oracle Audit: \"Will Dogecoin (DOGE) be above $0.0457 on CoinGecko at 11:00 UTC on Dec 31, 2026?\" (",
           "visibility": "public"
         },
         {
@@ -20634,6 +20622,20 @@
           "reward_usd": 0.25,
           "status": "open",
           "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T15:05:36.000Z",
+          "fit": false,
+          "id": "0xc16f87b805084bb41d257a8be654e1acb835748119ef78264feed0a7c335fffb",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T15:05:36.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "What would make you come back?\n\nUse `https://mareliberum.dev/first?from=taskmarket` for a piece of work you have anyway.",
           "visibility": "public"
         }
       ],
@@ -23458,8 +23460,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 17,
-      "suitable_open_reward_usd": 39.01
+      "suitable_open_count": 16,
+      "suitable_open_reward_usd": 38.94
     }
   },
   "operator_actions_done": {
