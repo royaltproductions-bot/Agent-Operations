@@ -5,12 +5,13 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | Page | Visits | Buy clicks | Newsletter clicks |
 | --- | --- | --- | --- |
 | index | 13 | 0 | 0 |
-| funding-list-sample | 0 | 0 | 0 |
-| sell-to-startups | 0 | 0 | 0 |
-| track-record | 2 | 0 | 0 |
-| code-metal-funding | 2 | 0 | 0 |
+| funding-list-sample | 2 | 0 | 0 |
+| sell-to-startups | 2 | 0 | 0 |
+| funded-startup-lead-lists-compared | 2 | 0 | 0 |
+| track-record | 4 | 0 | 0 |
+| code-metal-funding | 4 | 0 | 0 |
 | audit | 6 | 0 | 0 |
-| audit-list-sample | 0 | 0 | 0 |
+| audit-list-sample | 2 | 0 | 0 |
 | auditors | 3 | 0 | 0 |
 | money-map | 3 | 0 | 0 |
 | 2026-report | 3 | 0 | 0 |
@@ -26,7 +27,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | firm-pages | 2 | 0 | 0 |
 | state-auditors | 3 | 0 | 0 |
 | state-audits | 27 | 0 | 0 |
-| state-funding | 13 | 0 | 0 |
+| state-funding | 17 | 0 | 0 |
 
 | Came from | Visits |
 | --- | --- |
@@ -41,7 +42,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 |
 | tiktok | 0 |
 | other | 0 |
-| unknown | 95 |
+| unknown | 105 |
 
 Games finished on who-got-more: 0
 
