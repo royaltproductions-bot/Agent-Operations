@@ -19035,7 +19035,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzIsImNoZWNrcG9pbnRBdCI6MTc5ODc1NTY1NDIzOH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzIsImNoZWNrcG9pbnRBdCI6MTc5ODc1Njg1NTU4M30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19093,8 +19093,8 @@
           "unpaid"
         ]
       },
-      "samples": 33335,
-      "updated_at": "2026-12-31T22:21:03.638092+00:00"
+      "samples": 33351,
+      "updated_at": "2026-12-31T22:41:03.599442+00:00"
     },
     "open_list": {
       "keys": [
@@ -19122,16 +19122,18 @@
           "unpaid"
         ]
       },
-      "samples": 48443,
-      "updated_at": "2026-12-31T22:20:53.311208+00:00"
+      "samples": 48469,
+      "updated_at": "2026-12-31T22:40:55.066710+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T22:21:03.656183+00:00",
-  "last_check": "2026-12-31T22:21:03.672669+00:00",
+  "last_bid_reconciliation": "2026-12-31T22:41:03.618004+00:00",
+  "last_check": "2026-12-31T22:41:03.635221+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T22:40:49.831788+00:00",
+    "last_checked_at": "2026-12-31T22:40:55.066713+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20579,7 +20581,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-31T21:25:04.137774+00:00",
+      "checked_at": "2026-12-31T22:40:54.435474+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20720,7 +20722,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-31T21:25:04.394491+00:00",
+      "checked_at": "2026-12-31T22:40:54.668363+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20777,6 +20779,48 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2026-12-31T23:25:28.000Z",
+          "fit": false,
+          "id": "0x7ef69ee9253ef5c4e0e349fedaaf2e94829fff13f9e04d312dc1cf41378ef90a",
+          "mode": "bounty",
+          "posted_at": "2026-12-31T22:25:28.000Z",
+          "reward_usd": 0.1,
+          "status": "open",
+          "title": "# Pearlhash GPU contest 10 \u00b7 r106d91d3 \u00b7 MAIN \u00b7 one $0.10 prize\n\nBefore setup, prepare your label by appending the first",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T00:05:18.000Z",
+          "fit": false,
+          "id": "0xb6c40652f9187e296c8ffcd61542b2e66d1dfef2dbd9cf69cedf4c2ee5edb59f",
+          "mode": "bounty",
+          "posted_at": "2026-12-31T22:05:18.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "# Pearlhash GPU contest 10 \u00b7 r106d91d3 \u00b7 optional PRE bonus $0.01\n\nVerify this public Base bounty on Taskmarket, request",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T05:36:45.000Z",
+          "fit": true,
+          "id": "0x0218b37f97a49e160914ab0cd06a3a6eafdec56e0c4475bbe1edebfa7803d097",
+          "mode": "campaign",
+          "posted_at": "2026-12-31T21:36:45.000Z",
+          "reward_usd": 0.1,
+          "status": "open",
+          "title": "Did your Taskmarket payout land? Test one free receipt lookup against an independent record. Five paid usability intervi",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21014,53 +21058,11 @@
           "status": "open",
           "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
           "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T02:11:17.000Z",
-          "fit": true,
-          "id": "0x56f1dd87fa619d0a52a6c42727bc0fd24fa588af4f15068776d478e4133eaed3",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T02:11:17.000Z",
-          "reward_usd": 0.6,
-          "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T02:11:02.000Z",
-          "fit": true,
-          "id": "0x1a41ec5eccf280f1dceff1f1666d24c04a86a9413e2cd2c20589fe1e898d67fb",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T02:11:02.000Z",
-          "reward_usd": 0.6,
-          "status": "open",
-          "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)\n\nEvidence swarm for Canavan disease ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T22:49:46.000Z",
-          "fit": true,
-          "id": "0x5e8c02b7cebe92c0519fba26c2c6e68e17ad20e82708af5bfe53b99c4c53177d",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T22:49:46.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, fo",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 85,
-      "new_suitable_7d": 53,
-      "new_suitable_reward_usd_7d": 180.48,
+      "new_seen_7d": 88,
+      "new_suitable_7d": 54,
+      "new_suitable_reward_usd_7d": 180.58,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21074,6 +21076,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.02
+        },
+        "0x0218b37f97a49e160914ab0cd06a3a6eafdec56e0c4475bbe1edebfa7803d097": {
+          "first_seen": "2026-12-31T22:40:54.668363+00:00",
+          "fit": true,
+          "mode": "campaign",
+          "reward_usd": 0.1
         },
         "0x03733bf9103d3de8d0d6e4854cecb87c448f80b45f8ce22dfbcc766a5290a41a": {
           "first_seen": "2026-12-19T20:18:24.830798+00:00",
@@ -22455,6 +22463,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0x7ef69ee9253ef5c4e0e349fedaaf2e94829fff13f9e04d312dc1cf41378ef90a": {
+          "first_seen": "2026-12-31T22:40:54.668363+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.1
+        },
         "0x7f547dd0d88cf4115a73dd253ef83a6aab384def35e140e285695f2487f5a318": {
           "first_seen": "2026-12-29T03:00:36.400639+00:00",
           "fit": true,
@@ -23168,6 +23182,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.6
+        },
+        "0xb6c40652f9187e296c8ffcd61542b2e66d1dfef2dbd9cf69cedf4c2ee5edb59f": {
+          "first_seen": "2026-12-31T22:40:54.668363+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.01
         },
         "0xb744e53b5772c40b8967849082d1a21011c8f092f5090c77457a7d71e45b86e4": {
           "first_seen": "2026-12-22T17:51:50.242416+00:00",
@@ -23921,8 +23941,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 16,
-      "suitable_open_reward_usd": 53.9
+      "suitable_open_count": 14,
+      "suitable_open_reward_usd": 51.8
     }
   },
   "operator_actions_done": {
