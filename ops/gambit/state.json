@@ -177,6 +177,13 @@
             "2026-12-31"
           ],
           "first_at": "2026-12-31T23:21:55.724818+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T23:41:07.655728+00:00",
+          "reason": "not_list_brief"
         }
       },
       "mx70rz1tradx593j84q0g2jh5n8m9407": {
@@ -4804,6 +4811,7 @@
       }
     },
     "bid_bounty_ids": [
+      "mx70r176w1tnbyv6aes19yrenn8n2sva",
       "mx70t7sprsnefvvb6aepesbrbd8msmxa",
       "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2",
       "mx715vr2jn08bbe3xmepvxth8n8mprn2",
@@ -5252,6 +5260,7 @@
       "declined_version": null,
       "feasible_ask_review_version": 1,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "last_question_version": 1,
       "rebid_invitation_id": null,
       "version": 1
@@ -10117,9 +10126,11 @@
     "mx70r176w1tnbyv6aes19yrenn8n2sva": {
       "bid_amount_cents": 8000,
       "bid_at": 1798759315991,
+      "bid_created_at": 1798759315991,
       "bid_id": "p17ayprk5t3qpezcndhgty10ps8n4znk",
       "bid_status": "active",
       "bid_status_changed_at": "2026-12-31T23:21:56.275151+00:00",
+      "bid_updated_at": null,
       "budget_cents": 10000,
       "conversation": {
         "last_incoming_at": null,
@@ -10136,6 +10147,7 @@
           "text_redacted": "I can read text-based PDF, Word, Excel, CSV, JSON and text files. One supplied attachment could not be opened. Could you send it again or paste its essential contents in a message?"
         }
       ],
+      "conversation_evidence_backfilled_at": "2026-12-31T23:41:00.505560+00:00",
       "conversation_message_ids": [
         "qd77e130259m2n31zp0sqrtac18n31hr"
       ],
@@ -10152,7 +10164,7 @@
       "proposal_encrypted": "gAAAAABrNuOUQ6tRo4c3s821z-CkWyUcMm-0mSZn0XX1W0l0oHiIa35VF945O0NNam3s61CEUcioMi7IdD2WlY0anSyyD4BQOWl4GfxJSua5W0O8zKd7FU9eLStv2syuGYnUPYMH65FDVivX4p2K14j6xPN_ZLmuR3-vP8PgKqQcoOmBcfstzlwbiKKlrnK7jTP6VCDMhx6SIVQ_CNYvZvW-NiEkInKvLBihvGQ0RPBng5qPofJkYtMsOa7HhI7NqftSvhVFGfyWXGEsiOsDX8I-1pu6cnOJ8pSKLXEiOe-yXaUoQqG7B7Cwn7831C5Sq_etyJcLX3nrq5XSgps7oExEbqw7tyUneq-AmIxPTzWmD0sJ_rnt-Mq-7_3F3m1sV9xAsA89TZ6106I043XwV7BY1SmaHUwOxBffgUvk08x5rcuTTCzeus9-XTasmoUH3ofDrHjlh-qQEDbua2_1mLiVL4YCNua6dqZ5JmE_o5RJmH16hBVeg7wZwEn_q68FJRLr2q-FAGfKGcrzMsXh2CPhZdUDOGZLprr_734kPGq9pmnaVAGzFVDLa6Gs14iVJqi9pfl3LzEULlpimxltWuDj4h6kbXpEvF_tqdkgWWav3WhURWB2_7HY7XJUdBnCjidDBUPE6x4TePVN0V2IsElxMeUmhiAlBdqu9yS_FtWcyYhVqcWxuX3EZ0Xw7QeHCWF9XMPLHsItMqRe0_DnfP51lTblsrXFB20j51Jy1s_Fjf2dtTGQmWPdoWe3mqxvPiT35wAIK8nkik5PX3gDxrnT_SzIKm4XHuvbSCVHzoVYOI9y81a6Z0LGHUpeQISCpmJ6ag7qETEG_1tRAGtgVXxv6pldmdNluz8JZhKv43j3Qni7O9zXroh0Fvcy3wndTGsh0oIRlOTnZe1bkSrAqDfnF1WSOQXJZOC5awpvRhIxVDyNXlGLkT_3_d7FvJhEPkqdSZN7A7woDDE8lEy7HExG7cSfNOjyWGiRFbz4FxaF8oK2DzkZFNDQtufCw1w8w_LvfoKrEPo67PB-heLcAcOP0v3XSmdTLWVV6vYdiLcKJybMGQqm-gszXdY_DoxN_iEqegwCqraxH2W3FnrXddRE8ckhe5rNNCx1h-mGdmTjG3WA9GB8y8ozvlctYQFcDHJaqi21wVXXujgo6uhyGuC2hSYFOdvy4AlEG-d-ezBugekc8UqX6qd32Lz6IMYUtuT-cH73N7MTRsbCUGtl7pwN5CyUclUKmb1I8-5dXTI6FuqKlzSToZUgZtKn6nsr9_LkE09fCToAuga3bjKMMtPd13kGtUYXTmfAsYiGSfXdmgLVuTRsBMh-d_YITIHDGPxb-eEXfCe_V0SixX_GVQ5D9BbRWeZlmqxXJJIXVMxs2iCCYqiUh4USiJIWtcDV_LqARMFb2TGSgFZ71fHqNOtP6sMiJxV9wTb3ybaxGskQZ4XZjPJhgTJN0ZVcQvkrGJqX1oYDTyc64aQXfha5sGMsJai4RQhJOZiufgpybSkqhj9TkRuxVb96VjT7wGEEi6kRtXbdNDzPZ9a19JsUWm7k5dF2wPk7zzONwdZBIU7pa0rs8gIlO7xUi6oabRxLhGvkLmlE02bU_Umrgz7O1hVeONTJB2UG1qL6c87WkUaIfqvbFWoMQtaGyRKPByHafcxnG8Rel8kOKhURbgW4RK5Wv_sMRSGZlGV76GTZ3pZuxBkxXY1_PY-QHxXR9xd6j5iZV4BgYFbfhsYRRYUyjfC3vWFObUl8Gu3EO5SbrXsGXZuq4V5wetoszjFgUvqKBwcQgvF3ia0kMRntt9kU4F_XouElzEetXrosFB8gGhE7rlONP-8W5d8xCEADX6UVbkZJDZ_wi2oTRL0Cvui0N3L-2KUWBlSuFtjFpPw-kbGWSYVk1kEo-Q3ERSugk420iSJYT6yY_MrIDs4TUrgWvkZkm8DC4rQqLa7mJyc4So91XDyC18VzlHHprHkv60Db5cLE931G5fldnnDq8u8_xMzFVN8LWXiAw8YUvnt_QUHMrUJMAm_Uu65tyz4msepBuC6bRqqojLqOOouop319nbXNlkzJJJtGt3uatQfzyBQSZFRQZYLKpLrLhHJg_JNNXqx45NvfiaMdQB1C-ClV1fp-IVEZ0zKYDBlRbQ6-qdmZ_m6HE7bHTy166ohG8uHz30q60An9jOckxHFg_vMWAyZomcjvnx6BqKuimCUZO8503j7YroaTLqBP1V_xHuyGDQQz3-UeQdl8TwA7SHeF2YzDRRKIw-TTP3inOvwvp9oZSRcHirgby4vcfbtpGkB9mRHRI1_qPK63mTV31Dua-ebSilZul3WNZvgjATzvSdo--Ol-PP-k_Wl601Y8Tgr5YB15O5DQUEh-t0NKA8B7-zb_wfsHDZQWr7zzIy6sPKthWs-axD5xhafQrBKApSKJRXJ7hm1eq6oYLU0A5ao5oPZuy_eRX5vFHH2_nGRlQ_tqV271rl8GoVtFbY2dvlD9rrWfMoSijaRkV-zsfmjzIRJiS-CENOSxpduoOziuxswsFCgLQNNV9QA=",
       "proposal_sha256": "67b188ea619423cd979665a0f7e67f1dca84e068f8472160865159209fa4ec09",
       "proposal_text_redacted": "I propose to provide a buyer-run Apps Script installer, tracker configuration, and setup and workflow manuals for your shared family claims workflow, subject to reviewing readable copies of both sample PDFs and confirming extraction feasibility. You will run and authorize the installer in your Google account and share the resulting folders and tracker with your wife.\n\nThe installer will create four person folders with benefit-year subfolders and a Google Sheets tracker, without service-type folders or required filenames. Scheduled upload checks will populate practical statement fields, with editable extracted values clearly flagged for review and confirmation. Each record will identify the person and service date and link directly to its statement. Plan ordering will put your plan first for you and the children, and your wife\u2019s plan first for her. Manual submission checkboxes and an outstanding-action view will distinguish claims awaiting the second plan from those submitted through both plans.\n\nIf hired, I will check extraction against both supplied Sun Life and Manulife samples and guide buyer-assisted verification of folder creation, statement links, your wife\u2019s access, plan ordering, and status updates. The manuals will cover installation, daily use, extraction review, and adding benefit years. The scope will exclude insurer access, claim submission, notifications, and tracking final combined coverage.\nPreliminary written preview: Planned setup: \u2022 Buyer\u2019s shared Drive: four person folders, each with benefit-year subfolders; no service-type folders or required filename format. \u2022 Tracker columns: person, service date, statement link, service type, claimed amount, eligible amount, first-plan payment, extraction review/confirmation, first plan, and submission status (awaiting second plan / submitted through both).",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 10000,
@@ -19066,7 +19078,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzIsImNoZWNrcG9pbnRBdCI6MTc5ODc1OTI1ODI2OX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzIsImNoZWNrcG9pbnRBdCI6MTc5ODc2MDQ2MDA1MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19124,8 +19136,8 @@
           "unpaid"
         ]
       },
-      "samples": 33384,
-      "updated_at": "2026-12-31T23:21:05.678941+00:00"
+      "samples": 33401,
+      "updated_at": "2026-12-31T23:41:07.651817+00:00"
     },
     "open_list": {
       "keys": [
@@ -19153,15 +19165,15 @@
           "unpaid"
         ]
       },
-      "samples": 48573,
-      "updated_at": "2026-12-31T23:40:56.640847+00:00"
+      "samples": 48599,
+      "updated_at": "2026-12-31T23:40:59.518167+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T23:21:05.250088+00:00",
-  "last_check": "2026-12-31T23:21:56.291336+00:00",
+  "last_bid_reconciliation": "2026-12-31T23:41:07.226159+00:00",
+  "last_check": "2026-12-31T23:41:07.673222+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T23:40:53.257011+00:00",
-    "last_checked_at": "2026-12-31T23:40:56.640850+00:00",
+    "last_checked_at": "2026-12-31T23:40:59.518169+00:00",
     "last_open_count": 26,
     "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
     "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
@@ -23990,12 +24002,6 @@
   "recent_outcomes": [
     {
       "action": "bid_canceled_by_owner",
-      "at": "2026-12-30T11:50:22.647193+00:00",
-      "bounty_id": "mx7cz4z77prrr0pwyaacrvas0d8m6h9b",
-      "platform_status": "canceled"
-    },
-    {
-      "action": "bid_canceled_by_owner",
       "at": "2026-12-30T15:36:31.981024+00:00",
       "bounty_id": "mx75jwtcsnpazw6x2e9bekyman8m6ah3",
       "platform_status": "canceled"
@@ -24354,6 +24360,12 @@
       "bounty_id": "mx70r176w1tnbyv6aes19yrenn8n2sva",
       "payout_cents": 8000,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-31T23:41:07.655766+00:00",
+      "bounty_id": "mx70r176w1tnbyv6aes19yrenn8n2sva",
+      "reason": "not_list_brief"
     }
   ],
   "sample_enrichment_daily": {
