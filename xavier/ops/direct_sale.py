@@ -239,6 +239,10 @@ if __name__ == "__main__":
     if phones < len(doc["picks"]) / 2:
         raise SystemExit("too few phone numbers, keeping the previous list online")  # the offer promises them
     sid, page = host(doc)
+    live = req(page, raw=True).decode()  # open it the way a buyer does
+    if "First call kit" not in live or doc["picks"][-1]["secFilings"] not in live:
+        raise SystemExit("the buyer page is missing the call kit or the last company")
+    print("Buyer page opened: full list and call kit are there")
     link = payment_link(page, len(doc["picks"]), phones) if SK else "STRIPE_SECRET_KEY missing"
     apify(f"/key-value-stores/{sid}/records/offer.json", "PUT",
           {"paymentLink": link, "asOf": doc["asOf"], "picks": len(doc["picks"]), "priceUsd": PRICE_CENTS / 100})

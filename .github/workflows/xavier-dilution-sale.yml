@@ -31,5 +31,5 @@ jobs:
           git add xavier/OFFERS.md xavier/site/dilution.json xavier/site/dilution-list-sample.html xavier/site/dilution-list-sample.csv xavier/stock-dilution-forecast.md
           git diff --cached --quiet && exit 0
           git commit -m "xavier: refresh dilution list offer and free sample"
-          for try in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          for try in 1 2 3; do for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1 && exit 0; sleep 5; done
           exit 1
