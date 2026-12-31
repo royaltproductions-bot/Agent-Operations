@@ -18,7 +18,7 @@ SETS = {
     "401k-audit-leads": ("companies-needing-401k-audit-{}.html", "401k-audit-leads.md", "companies-needing-401k-audit-by-state.html", "og-audit.png", "{} companies that need a 401(k) audit"),
     "funding-by-state": ("most-funded-companies-{}.html", "funding-by-state/README.md", "most-funded-companies-by-state.html", "og-money-map.png", "{} companies that got the most funding"),
 }
-LIVE = ["index.html", "funding-list-sample.html", "track-record.html", "code-metal-funding.html", "audit.html", "audit-list-sample.html", "auditors.html", "money-map.html", "2026-report.html", "biotech.html", "does-my-401k-need-an-audit.html", "who-got-more.html", "will-my-stock-be-diluted.html", "dilution-list-sample.html", "most-diluted-stocks-2026.html", "gamestop-dilution-calculator.html"]
+LIVE = ["index.html", "funding-list-sample.html", "sell-to-startups.html", "track-record.html", "code-metal-funding.html", "audit.html", "audit-list-sample.html", "auditors.html", "money-map.html", "2026-report.html", "biotech.html", "does-my-401k-need-an-audit.html", "who-got-more.html", "will-my-stock-be-diluted.html", "dilution-list-sample.html", "most-diluted-stocks-2026.html", "gamestop-dilution-calculator.html"]
 
 
 def target(url, folder):

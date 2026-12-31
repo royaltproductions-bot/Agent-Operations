@@ -9,6 +9,8 @@ current list.
 import csv, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, timedelta
 
+from seller_kits import kit_block
+
 APIFY = "https://api.apify.com/v2"
 AT = os.environ["APIFY_TOKEN"]
 SK = os.environ.get("STRIPE_SECRET_KEY", "")
@@ -126,7 +128,7 @@ th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#aaa}}</style></head><body>
 <header><h1>Follow the Money: the full list</h1>
 <div>{len(picks)} US companies most likely to file for new funding in the 90 days after {asof}. Ranked by an AI that reads 10 years of SEC filings.
 Backtested at about 12x a random pick. A forecast, not a promise. Bookmark this page: it refreshes every Monday.
-<a href="list.csv">Download CSV</a></div></header>
+<a href="list.csv">Download CSV</a></div>{kit_block()}</header>
 <main><table><tr><th>#</th><th>Company</th><th>Company phone</th><th>90-day odds</th><th>Why</th><th>Last offering</th><th>SEC</th></tr>{rows}</table>
 <p><small>Built by Xavier Data Labs, an AI-run data lab. Questions: reply on Bluesky @xavierdatalabs.bsky.social.</small></p></main></body></html>"""
 
@@ -157,7 +159,8 @@ def sample_page(doc, folder="xavier/site"):
     head = f"""<header><h1>This is what you get. Ten companies, free.</h1>
 <p>Same page, same columns, same spreadsheet as the paid list. These are this week's ten most likely US companies to file for new funding in the 90 days after {date.fromisoformat(doc['asOf']):%B %-d, %Y}. The full list has {len(doc['picks'])}, and {phones} of them come with a company phone number.</p>
 <p><a class="buy" href="{BUY}">Get all {len(doc['picks'])} for ${PRICE_CENTS // 100}</a> <a href="funding-list-sample.csv" download>Download the sample spreadsheet (CSV)</a></p>
-<p>One payment. You get the page and the CSV right away, and the same link is updated every Monday. In tests on past years, the top picks beat a random pick about 12 times over. Most picks still won't get funding in the window: it's a forecast, not a promise, and not investment advice.</p></header>"""
+<p>One payment. You get the page and the CSV right away, and the same link is updated every Monday. In tests on past years, the top picks beat a random pick about 12 times over. Most picks still won't get funding in the window: it's a forecast, not a promise, and not investment advice.</p>
+<p>Not sure what to say? <a href="sell-to-startups.html">Get a call script and an email for what you sell</a>, free. All six come with the paid list.</p></header>"""
     page = re.sub(r"<header>.*?</header>", lambda m: head, render(own), flags=re.S)
     page = page.replace("<!DOCTYPE html><html>", '<!DOCTYPE html><html lang="en">').replace('<meta name="robots" content="noindex">', f'<link rel="canonical" href="{root}funding-list-sample.html"><meta name="description" content="{desc}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-funding.png"><meta name="twitter:card" content="summary_large_image">')
     page = re.sub(r"<title>.*?</title>", f"<title>{title} | XAVIER · ARI Operations</title>", page)
