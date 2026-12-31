@@ -3213,6 +3213,12 @@
             "2026-12-31"
           ],
           "first_at": "2026-12-31T02:31:20.643427+00:00"
+        },
+        "duplicate_clarification_suppressed": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T08:37:26.403169+00:00"
         }
       },
       "mx7bwchk6c2c3dfv4sa64f7xws8mgn7z": {
@@ -5025,9 +5031,9 @@
       }
     },
     "model_budget": {
-      "call_count": 218,
+      "call_count": 222,
       "month": "2026-12",
-      "reserved_micro_usd": 6625218
+      "reserved_micro_usd": 6783314
     }
   },
   "bounties": {
@@ -6373,6 +6379,8 @@
       "at": "2026-12-31T02:31:21.035585+00:00",
       "declined_at": null,
       "declined_version": null,
+      "feasible_ask_review_version": 1,
+      "last_asked_review_at": "2026-12-31T08:36:35.024861+00:00",
       "last_declined_bid": null,
       "last_question_version": 1,
       "rebid_invitation_id": null,
@@ -15878,9 +15886,27 @@
       "bid_at": null,
       "bid_id": null,
       "budget_cents": 80000,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2026-12-31T02:31:20.861000+00:00",
+        "message_count": 1,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798684280861",
+          "text_redacted": "Do you already have a prospect-data API subscription, authorized email accounts/provider, and a deployment environment available through secure access? If so, which services, and would you accept an initial operational version using those integrations, with mailbox authentication and gradual sending limits rather than completed reputation warm-up, within the eight-hour window?"
+        }
+      ],
+      "conversation_message_ids": [
+        "qd75r4vkjhj4mz3d3vrt71etj58n4pwb"
+      ],
       "first_detected_at": "2026-12-31T02:30:22.955139+00:00",
       "observed_at": "2026-12-31T02:30:22.955139+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2026-12-31T02:27:37.079000+00:00",
       "posted_time_field": "created_at",
@@ -18571,7 +18597,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjUsImNoZWNrcG9pbnRBdCI6MTc5ODcwNDk4NjkwMH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjUsImNoZWNrcG9pbnRBdCI6MTc5ODcwNjE4NTIxM30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18629,8 +18655,8 @@
           "unpaid"
         ]
       },
-      "samples": 32442,
-      "updated_at": "2026-12-31T08:16:36.379084+00:00"
+      "samples": 32468,
+      "updated_at": "2026-12-31T08:36:35.024539+00:00"
     },
     "open_list": {
       "keys": [
@@ -18658,15 +18684,15 @@
           "unpaid"
         ]
       },
-      "samples": 46838,
-      "updated_at": "2026-12-31T08:36:21.958554+00:00"
+      "samples": 46864,
+      "updated_at": "2026-12-31T08:36:24.673627+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T08:16:36.395904+00:00",
-  "last_check": "2026-12-31T08:16:36.409320+00:00",
+  "last_bid_reconciliation": "2026-12-31T08:36:34.698733+00:00",
+  "last_check": "2026-12-31T08:37:26.415019+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T08:36:18.478804+00:00",
-    "last_checked_at": "2026-12-31T08:36:21.958556+00:00",
+    "last_checked_at": "2026-12-31T08:36:24.673628+00:00",
     "last_open_count": 26,
     "newest_created_at": "2026-12-31T07:24:36.359000+00:00",
     "newest_posted_at": "2026-12-31T07:24:36.359000+00:00"
@@ -23433,19 +23459,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_sent",
-      "at": "2026-12-29T01:39:46.761847+00:00",
-      "bounty_id": "mx7dedz9sknm8b805btwk6qj7h8n0sca",
-      "payout_cents": 15000,
-      "version": 1
-    },
-    {
-      "action": "sample_enrichment_skipped",
-      "at": "2026-12-29T02:04:42.204537+00:00",
-      "bounty_id": "mx7dedz9sknm8b805btwk6qj7h8n0sca",
-      "reason": "not_list_brief"
-    },
-    {
       "action": "bid_closing_note_sent",
       "at": "2026-12-29T02:20:47.499642+00:00",
       "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62"
@@ -23783,6 +23796,17 @@
       "bounty_id": "mx75z6n9x1apbxa1ma5fj2366h8n5p8j",
       "reason": "video_production",
       "version": 1
+    },
+    {
+      "action": "decision_disagreement_resolved",
+      "at": "2026-12-31T08:37:26.403162+00:00",
+      "bounty_id": "mx7bpwmrjwtc4vvk7zbq7y1e518n58zk",
+      "version": 1
+    },
+    {
+      "action": "duplicate_clarification_suppressed",
+      "at": "2026-12-31T08:37:26.403173+00:00",
+      "bounty_id": "mx7bpwmrjwtc4vvk7zbq7y1e518n58zk"
     }
   ],
   "sample_enrichment_daily": {
