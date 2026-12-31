@@ -2,7 +2,7 @@
 import json, os, time, urllib.error, urllib.request
 
 API = "https://abacus.jasoncameron.dev/get/xavier-ari-operations/"
-PAGES = ["index", "funding-list-sample", "sell-to-startups", "track-record", "code-metal-funding", "audit", "audit-list-sample", "auditors", "money-map", "2026-report", "biotech", "does-my-401k-need-an-audit", "who-got-more", "game-space", "will-my-stock-be-diluted", "dilution-list-sample", "most-diluted-stocks-2026", "gamestop-dilution-calculator", "stock-pages", "firm-pages", "state-auditors", "state-audits", "state-funding"]
+PAGES = ["index", "funding-list-sample", "sell-to-startups", "funded-startup-lead-lists-compared", "track-record", "code-metal-funding", "audit", "audit-list-sample", "auditors", "money-map", "2026-report", "biotech", "does-my-401k-need-an-audit", "who-got-more", "game-space", "will-my-stock-be-diluted", "dilution-list-sample", "most-diluted-stocks-2026", "gamestop-dilution-calculator", "stock-pages", "firm-pages", "state-auditors", "state-audits", "state-funding"]
 SOURCES = ["bluesky", "x", "facebook", "google", "bing", "substack", "huggingface", "github", "producthunt", "tiktok", "other", "unknown"]
 
 
