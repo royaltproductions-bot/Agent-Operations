@@ -2260,6 +2260,13 @@
             "2026-12-31"
           ],
           "first_at": "2026-12-31T15:54:28.436394+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T16:19:15.156747+00:00",
+          "reason": "not_list_brief"
         }
       },
       "mx77vd78skjp3yyz9dgengq3nh8k8sc4": {
@@ -6041,6 +6048,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -14138,7 +14146,7 @@
       "proposal_encrypted": "gAAAAABrNnq0XPAqSnWq3ckGxE5rDunrmfmCjC5H1mptA0ehIGzxfM1h3t2aMjZp2CUFqV6Y_PlhMw9uXgg_GMJtKcnwgxBWdtUFLwnuyyI-ALdT9tHf7EwPj5R-jYj0sNP_1IKIkD0BjqafMEpv8RUq3ntZ0NZ4ZcIfopdRkng4xbolZeSVKBHSkHsiQDxrhP9PQwQ9B9stK-dzL6kCMexk_m7NPbe9pDFWs4YgxV6cK7mTeRzUq0i-fogrXumxyY7gb-sDQXGpQdkmdvOoJbzmkkla51vZYFQkAzKzuNMNGDD_QyVQL6MjFZsKaXUc89_L4XBkGjcw_HZYEsw1GYRhh_WVsqqvoJtNHXBwb35L50QEJGSEY9LzF3bDneCJhWmRS5dDEKThsNFnNWB5UE-Xhpm-MQ2w-4Pg18NPEUoPjKbvUkAiUEFhOWIkU5PhTBoTt6yj94g8PozAMRmoZRwXBhhuC4GPPoq5qrTL620UrIz6UShiX-_UJNvs2WPE-Bkc9ADzMbz5Uv2xhF2E3VYqv3uxn7t7Ny5Xl51uOwWguoivJ4Hsc8rCoe7mAhAmRyuzB3FsapFMJwDl5VSh1a6AJb2S2W9ViNpWZ6UCjI5ovyu24ZzfYk0JvcdBs84NjX0v4nW2onVQR00O626xyd7nHIs4z2WANkp0z2F-9Ae-zt-Wyia94OcCx3Y_ToRn5FpXH1wmpehNEhEtaOUW-7Thdaiz5_CQ6c-Pm4KgwkpJf3y9wtxVZZiGgxCD32Dahcgvj1QOKfZAkUEAvYHiU7jwdLWxwprPu9sg13cSj5ey6L7YXJMyf1Acut5uKbTJzs6weYgUCVSDnTCUFwdfG8KIpxoZ7tzVrLZcOaRglKZ6VB6-hFSHTaG1xR6L53ujiYyWE3UfKPkOAYprQ5wvWy9AZB32tGtn-sTj15YCGgMsO1QEpBeC2hUFJOm2RwoNmFU3FMHPSmnPUwlXdYrB3tSajHgylE7SIkBgvEbMW37c6jHOfnsbUuAj4PjjHGVGYfo4aeF_YNaWOXzH9KzEOFoSS7DCWg242lwL5fhg6cWHX40MIqJs7dfai-sdp6btS_OzlZdMXKYgjqqkClG50KL-pCPPdVIQ8w==",
       "proposal_sha256": "216ba0a0b31426720646e9e9f9c479043d8bef5688053d6fdacd8134b6054e3f",
       "proposal_text_redacted": "I will deliver runnable Python source in a ZIP, setup/run instructions, and a sample opportunities CSV. The tool will check configurable public travel/points sources daily by default, flag candidate manufactured-spend discussions, deduplicate results, and retain source URLs and discovery timestamps. Target turnaround is within four hours after hire. Checks will cover scheduling, duplicate handling, CSV validity, and extraction from captured accessible public pages; the instructions will distinguish those tests from live-fetch verification. Assumption: keyword-based candidates for your review, not guaranteed profitable opportunities. Is that interpretation right?\nPreliminary sample: Preliminary CSV structure: discovered_at_utc,source_name,title,url,matched_terms,excerpt",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 6500,
@@ -18912,7 +18920,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjksImNoZWNrcG9pbnRBdCI6MTc5ODczMjc0NTY3N30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjksImNoZWNrcG9pbnRBdCI6MTc5ODczMzk0NzE4Nn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18970,8 +18978,8 @@
           "unpaid"
         ]
       },
-      "samples": 33004,
-      "updated_at": "2026-12-31T15:59:15.152008+00:00"
+      "samples": 33022,
+      "updated_at": "2026-12-31T16:19:15.154915+00:00"
     },
     "open_list": {
       "keys": [
@@ -18999,15 +19007,15 @@
           "unpaid"
         ]
       },
-      "samples": 47695,
-      "updated_at": "2026-12-31T16:19:03.366462+00:00"
+      "samples": 47723,
+      "updated_at": "2026-12-31T16:19:06.676322+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T15:59:14.834561+00:00",
-  "last_check": "2026-12-31T15:59:15.169831+00:00",
+  "last_bid_reconciliation": "2026-12-31T16:19:14.768144+00:00",
+  "last_check": "2026-12-31T16:19:15.173391+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T16:18:59.943613+00:00",
-    "last_checked_at": "2026-12-31T16:19:03.366464+00:00",
+    "last_checked_at": "2026-12-31T16:19:06.676324+00:00",
     "last_open_count": 28,
     "newest_created_at": "2026-12-31T15:56:17.696000+00:00",
     "newest_posted_at": "2026-12-31T15:56:17.696000+00:00"
@@ -23793,12 +23801,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-29T15:39:40.249926+00:00",
-      "bounty_id": "mx7cxmn9wa1gmzyt56z2d7qnqx8n01kv",
-      "reason": "proposal_excerpt_missing"
-    },
-    {
       "action": "proposal_written_preview_sent",
       "at": "2026-12-29T15:39:43.317590+00:00",
       "bounty_id": "mx7cxmn9wa1gmzyt56z2d7qnqx8n01kv"
@@ -24156,6 +24158,12 @@
       "bounty_id": "mx7e4jfgmx1f5g1y6ttq0fvxhd8n4bh1",
       "reason": "software_project_not_supported",
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2026-12-31T16:19:15.156783+00:00",
+      "bounty_id": "mx77sq9tqm1m9c9ba11151pdds8n4w5b",
+      "reason": "not_list_brief"
     }
   ],
   "sample_enrichment_daily": {
