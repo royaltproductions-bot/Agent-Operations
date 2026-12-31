@@ -2354,7 +2354,7 @@
       "withdrawn": 0
     },
     "coverage": "Observed unique state records only; missing platform events unknown",
-    "generated_at": "2026-12-31T05:16:32.076246+00:00",
+    "generated_at": "2026-12-31T05:20:50.470150+00:00",
     "market_status": {
       "older_checked_in_last_24h": 134,
       "older_than_24h": 192,
@@ -2362,7 +2362,7 @@
       "seven_day_status_transitions": {
         "canceled": 17,
         "claimed": 7,
-        "completed": 2
+        "completed": 3
       },
       "seven_day_unique_observed_hired_claimed_completed": 6,
       "today_transitions": [
@@ -2379,6 +2379,13 @@
           "from": "open",
           "provider": "unknown",
           "to": "canceled"
+        },
+        {
+          "at": "2026-12-31T05:20:47.238164+00:00",
+          "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m",
+          "from": "claimed",
+          "provider": "unknown",
+          "to": "completed"
         },
         {
           "at": "2026-12-31T04:15:29.026565+00:00",
