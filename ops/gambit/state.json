@@ -18143,7 +18143,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTUsImNoZWNrcG9pbnRBdCI6MTc5ODY3ODQ1NTcxMn0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNTUsImNoZWNrcG9pbnRBdCI6MTc5ODY3OTY1Nzk3NH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18201,8 +18201,8 @@
           "unpaid"
         ]
       },
-      "samples": 31801,
-      "updated_at": "2026-12-31T00:54:27.499566+00:00"
+      "samples": 31829,
+      "updated_at": "2026-12-31T01:14:30.029749+00:00"
     },
     "open_list": {
       "keys": [
@@ -18230,16 +18230,18 @@
           "unpaid"
         ]
       },
-      "samples": 45837,
-      "updated_at": "2026-12-31T00:54:15.096235+00:00"
+      "samples": 45864,
+      "updated_at": "2026-12-31T01:14:17.266053+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T00:54:27.512959+00:00",
-  "last_check": "2026-12-31T00:54:27.524563+00:00",
+  "last_bid_reconciliation": "2026-12-31T01:14:30.042072+00:00",
+  "last_check": "2026-12-31T01:14:30.056964+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T01:14:11.840971+00:00",
+    "last_checked_at": "2026-12-31T01:14:17.266056+00:00",
     "last_open_count": 27,
-    "newest_created_at": "2026-12-30T23:11:20.278000+00:00"
+    "newest_created_at": "2026-12-30T23:11:20.278000+00:00",
+    "newest_posted_at": "2026-12-30T23:11:20.278000+00:00"
   },
   "market_observation_history": [
     {
@@ -19687,7 +19689,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-30T23:58:36.874186+00:00",
+      "checked_at": "2026-12-31T01:14:16.571478+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -19828,7 +19830,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-30T23:58:37.175752+00:00",
+      "checked_at": "2026-12-31T01:14:16.835373+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -19888,6 +19890,20 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
+          "expires_at": "2026-12-31T01:41:07.000Z",
+          "fit": false,
+          "id": "0x8b6424220e94944fae2c6d6f78f4cf7d42eb839418b42b7031bf45f4906aaaf3",
+          "mode": "bounty",
+          "posted_at": "2026-12-31T00:41:07.000Z",
+          "reward_usd": 0.1,
+          "status": "open",
+          "title": "# Pearlhash GPU contest 04 \u00b7 r04d45ea5 \u00b7 MAIN \u00b7 one $0.10 prize\n\nOne highest qualifying score wins $0.10 on Base. Entry ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
           "expires_at": "2026-12-31T01:26:06.000Z",
           "fit": false,
           "id": "0x13a3d736d1ed912a9bb6a343aec6b9bc1593dcb56c6df19fc0cdd247b045940c",
@@ -19896,20 +19912,6 @@
           "reward_usd": 0.01,
           "status": "open",
           "title": "# Pearlhash GPU contest 04 \u00b7 r04d45ea5 \u00b7 PRE twice before MAIN \u00b7 one conditional $0.01 bonus\n\nThis is a readiness check ",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2026-12-31T00:15:03.000Z",
-          "fit": false,
-          "id": "0x592b960e593402d9874d00cf3ac3431b92bbbec7abc0f66567cffa1b6cb53aef",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T22:15:03.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "# Pearlhash GPU contest 03 r35b546e PRE \u00b7 $0.01 return bonus\n\n2026-12-30 UTC \u00b7 **No mining for PRE.** This optional regi",
           "visibility": "public"
         },
         {
@@ -20165,7 +20167,7 @@
           "visibility": "public"
         }
       ],
-      "new_seen_7d": 122,
+      "new_seen_7d": 123,
       "new_suitable_7d": 75,
       "new_suitable_reward_usd_7d": 146.21,
       "open_count": 20,
@@ -21687,6 +21689,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x8b6424220e94944fae2c6d6f78f4cf7d42eb839418b42b7031bf45f4906aaaf3": {
+          "first_seen": "2026-12-31T01:14:16.835373+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.1
         },
         "0x8bba109ea6293426af833aa74febbce2dbb4839c4b4369f72530b91ac0bd9824": {
           "first_seen": "2026-12-24T08:22:21.938653+00:00",
