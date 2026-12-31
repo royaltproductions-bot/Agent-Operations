@@ -531,6 +531,9 @@ def summarize(state, now=None):
                 and on_date(bid_at))
             for status in ('declined', 'withdrawn', 'missing_unconfirmed'):
                 values[status] += int(row.get('bid_status') == status and on_date(row.get('bid_status_changed_at')))
+            for status in ('expired', 'owner_closed', 'agent_unclaimed', 'not_hired'):
+                if row.get('outcome') == status and on_date(row.get('outcome_at')):
+                    values[status] = values.get(status, 0) + 1
             for status in ('hired', 'delivered', 'accepted'):
                 fallback = entry.get('at') if action == {'hired':'claimed','delivered':'submitted','accepted':'accepted'}[status] else None
                 values[status] += int(on_date(row.get(status + '_at') or fallback))

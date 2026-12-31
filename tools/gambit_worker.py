@@ -3439,6 +3439,22 @@ def platform_active_bid_ids(state=None):
     return found
 
 
+_CANCELLATION_REASONS = {"expired", "owner_closed", "agent_unclaimed"}
+
+
+def record_platform_outcome_fields(state, bounty_id, bounty):
+    """Store TryBounty's own outcome codes (operational codes only, no text)."""
+    if not isinstance(bounty, dict):
+        return
+    row = state.setdefault("commercial", {}).setdefault(bounty_id, {})
+    reason = bounty.get("cancellation_reason")
+    if isinstance(reason, str) and reason in _CANCELLATION_REASONS:
+        row["cancellation_reason"] = reason
+    for field in ("not_hired", "unclaimed_buyer"):
+        if isinstance(bounty.get(field), bool):
+            row[field] = bounty[field]
+
+
 def reconcile_active_bids(opened, state, *, skip_ids=(), persist=None):
     """Reconcile platform bids with owner guardrails first and durable progress.
 
@@ -3470,6 +3486,7 @@ def reconcile_active_bids(opened, state, *, skip_ids=(), persist=None):
         current = details.get("bounty") or {}
         platform_status = str(current.get("status") or "")
         status = str(bid.get("status") or "missing")
+        record_platform_outcome_fields(state, bounty_id, current)
 
         if platform_status in {"canceled", "closed"}:
             commercial_row = state.setdefault("commercial", {}).setdefault(bounty_id, {})
@@ -3486,9 +3503,30 @@ def reconcile_active_bids(opened, state, *, skip_ids=(), persist=None):
                 "platform_status": platform_status,
                 "canceled_at": canceled_iso,
                 "at": canceled_iso}
+            reason = commercial_row.get("cancellation_reason")
+            if reason:
+                state["bounties"][bounty_id]["cancellation_reason"] = reason
+                commercial_row.setdefault("outcome", reason)
+                commercial_row.setdefault("outcome_at", canceled_iso)
             if previous.get("action") != "bid_canceled_by_owner":
                 note(state, "bid_canceled_by_owner", bounty_id,
-                     platform_status=platform_status)
+                     platform_status=platform_status,
+                     **({"reason": reason} if reason else {}))
+            if persist:
+                persist(state)
+            continue
+
+        if current.get("not_hired") is True:
+            commercial_row = state.setdefault("commercial", {}).setdefault(bounty_id, {})
+            commercial_row.setdefault("outcome", "not_hired")
+            commercial_row.setdefault("outcome_at", timestamp())
+            state["bounties"][bounty_id] = {
+                **previous, "version": current.get("version"),
+                "action": "bid_not_hired", "platform_status": platform_status,
+                "at": previous.get("at") if previous.get("action") == "bid_not_hired"
+                else timestamp()}
+            if previous.get("action") != "bid_not_hired":
+                note(state, "bid_not_hired", bounty_id, platform_status=platform_status)
             if persist:
                 persist(state)
             continue
