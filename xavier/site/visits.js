@@ -1,7 +1,9 @@
 // Counts visits and buy clicks with Abacus, a free public counter. No cookies, no visitor details sent on purpose.
 // Totals land in xavier/TRAFFIC.md. To leave your own visits out, run localStorage.nocount=1 in the browser console.
 (() => {
-  let off = navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === "1" || !location.hostname.endsWith(".static.hf.space");
+  // Search robots open our pages too; they are not visitors.
+  const robot = /bot|crawl|spider|slurp|google-?inspection|headless|lighthouse|preview|facebookexternalhit/i.test(navigator.userAgent);
+  let off = robot || navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === "1" || !location.hostname.endsWith(".static.hf.space");
   try { off = off || localStorage.nocount } catch {}
   if (off) return;
   const hit = key => fetch("https://abacus.jasoncameron.dev/hit/xavier-ari-operations/" + key, {keepalive: true, credentials: "omit", referrerPolicy: "no-referrer"}).catch(() => {});

@@ -13,7 +13,7 @@ Seven places to get startups with money to spend, from $29 once to $3,000 with c
 
 | List | Price | Who is on it | Who you can reach | Try it free |
 | --- | --- | --- | --- | --- |
-| **[XAVIER · ARI Operations](index.html)** (us) | **$29 once**, updated every Monday | 200 US companies likely to file for new funding in the next 90 days | Company phone for nearly all. No named people, no emails | [Top 10](index.html) and a [sample list](funding-list-sample.html) |
+| **[XAVIER · ARI Operations](index.html)** (us) | **$29 once**, updated every Monday | 200 US companies likely to file for new funding in the next 90 days | Company phone for nearly all, and a link to the SEC filing that names who runs each company. No emails | [Top 10](index.html) and a [sample list](funding-list-sample.html) |
 | [Growth List](https://growthlist.co/pricing) | $29, $79 or $149 a month | Funded startups: about 400 a month on the $29 plan, 200 to 300 a week on the others | CEO email and LinkedIn, more people on the bigger plans | Sample reports, no email needed |
 | [CyberLeads](https://www.cyberleads.com/) | $49 a month, or $3,000 once with campaigns run together | 1,000+ funded startups a month | CEO name and email | One startup a week |
 | [Fundz](https://www.fundz.net/pricing) | Pro: $99 a month, or $49 a month paid yearly | Funding, new executives and buyouts, up to 15 leads a day | 150 contact lookups a month | Preview |
@@ -25,7 +25,7 @@ Seven places to get startups with money to spend, from $29 once to $3,000 with c
 
 ## Which one fits you?
 
-- **You send cold email and need names:** pick a list with founder contacts, such as Growth List, CyberLeads or Fundraise Insider. Ours has no email addresses, so it's the wrong tool for that.
+- **You send cold email and need addresses:** pick a list with founder contacts, such as Growth List, CyberLeads or Fundraise Insider. Ours has no email addresses, so it's the wrong tool for that.
 - **You pick up the phone:** ours or KokoQuest. Both give you the company's own number.
 - **You're tired of being the tenth person to say congratulations:** ours. You call before the new money shows up in a filing or the news.
 - **You want one big file of past deals:** KokoQuest, or Fundraise Insider's $279 archive.

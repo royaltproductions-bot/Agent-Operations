@@ -65,7 +65,7 @@ footer{margin:64px 0 40px;padding-top:20px;border-top:1px solid var(--line);font
 <h2>Before you buy</h2>
 <dl>
 <dt>What's on the full list?</dt><dd>Company name, city and state, industry, 90-day odds, the reason it ranks, its last offering, a link to its SEC filings, business address, and a company phone number for <span id="ph">most of them</span>.</dd>
-<dt>Who do I ask for?</dt><dd>Almost every company<span id="ppl"></span> links to its own latest funding filing on SEC.gov, where section 3 names its executives and directors. One click and you have a name. Emails aren't included.</dd>
+<dt>Who do I ask for?</dt><dd><span id="ppl">Almost every company</span> links to its own latest funding filing on SEC.gov, where section 3 names its executives and directors. One click and you have a name. Emails aren't included.</dd>
 <dt>Whose phone number is it?</dt><dd>The company's own business line from its public SEC record. There are no personal numbers or personal emails.</dd>
 <dt>Who uses it?</dt><dd>People who sell to growing companies: agencies, software sales teams, recruiters, accountants, insurance brokers and office suppliers. Selling to labs? See the <a href="biotech.html">biotech and health care picks</a>. New to this? Read <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com/p/how-to-reach-a-company-before-its">how to reach a company before its funding makes the news</a>.</dd>
 <dt>How is this different from other startup lead lists?</dt><dd>Most sell companies that already got their funding, often by the month. Ours ranks who is likely next, for one $29 payment. You get a phone number and a link to the filing that names who runs the company, but no emails. <a href="funded-startup-lead-lists-compared.html">Compare seven lists and their prices</a>.</dd>
@@ -95,7 +95,7 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   show();
   $("asof").textContent=`Forecast of ${new Date(d.asOf+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}. Each pick covers the 90 days after that.`;
   $("ph").textContent=`${d.withPhone} of the ${d.total}`;
-  if(d.withPeople)$("ppl").textContent=d.withPeople<d.total?` (${d.withPeople} of ${d.total})`:"";
+  if(d.withPeople)$("ppl").textContent=d.withPeople<d.total?`Almost every company (${d.withPeople} of ${d.total})`:"Every company";
   d.free.forEach(p=>{
     const tr=el("tr"),co=el("td"),l=el("a",p.company);l.href=p.secFilings;l.target="_blank";l.rel="noopener";
     co.append(l,el("small",[p.industry,p.city,p.state].filter(Boolean).join(", ")));

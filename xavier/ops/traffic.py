@@ -21,12 +21,16 @@ def count(key, tries=3):
 
 
 if __name__ == "__main__":
-    rows = [f"| {p} | {count('page-' + p)} | {count('buy-' + p)} | {count('email-' + p)} |" for p in PAGES]
-    src = [f"| {s} | {count('from-' + s)} |" for s in SOURCES]
+    base = json.load(open("xavier/ops/traffic_base.json"))  # totals on 31 Dec 2026, when search robots stopped being counted
+    def visits(kind, name):
+        n = count(kind + name)
+        return f"{n - base.get(name, 0)} | {n}"
+    rows = [f"| {p} | {visits('page-', p)} | {count('buy-' + p)} | {count('email-' + p)} |" for p in PAGES]
+    src = [f"| {s} | {visits('from-', s)} |" for s in SOURCES]
     text = ("# Visits to our free and sales pages\n\nTotals since counting began on 27 Dec 2026. A buy click opens the checkout; it is not a sale. "
-            "Visitors who ask not to be tracked are left out, so real numbers run a little higher.\n\n"
-            "| Page | Visits | Buy clicks | Newsletter clicks |\n| --- | --- | --- | --- |\n" + "\n".join(rows) +
-            "\n\n| Came from | Visits |\n| --- | --- |\n" + "\n".join(src) +
+            "Visitors who ask not to be tracked are left out, so real numbers run a little higher. Known search robots are left out since 31 Dec 2026; before that they were counted, so judge pages by the first column.\n\n"
+            "| Page | Visits since 31 Dec | All visits | Buy clicks | Newsletter clicks |\n| --- | --- | --- | --- | --- |\n" + "\n".join(rows) +
+            "\n\n| Came from | Visits since 31 Dec | All visits |\n| --- | --- | --- |\n" + "\n".join(src) +
             f"\n\nGames finished on who-got-more: {count('finished-who-got-more')}\n\nTickers checked on will-my-stock-be-diluted: {count('checked-dilution')}\n\nTickers checked on most-diluted-stocks-2026: {count('checked-shares')}\n\nGameStop calculator used: {count('used-gamestop')}\n\nClient email copied on does-my-401k-need-an-audit: {count('client-email-copied')}\n\nSales email copied on sell-to-startups: {count('sell-email-copied')}\n")
     with open(os.path.join("xavier", "TRAFFIC.md"), "w") as f:
         f.write(text)
