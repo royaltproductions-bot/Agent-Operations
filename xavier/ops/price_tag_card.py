@@ -10,7 +10,7 @@ fd=lambda w,s: ImageFont.truetype(F+f'InterDisplay-{w}.otf',s)
 ROWS=[('Baseten','Runs AI for other companies','$5B','Jan','$30B*','Dec',6.0),
 ('Exa','Web search built for AI agents','$2.2B','May','$7B','Dec',7/2.2),
 ('Cognition','Makes Devin, the AI coder','$26B','May','$78B','Dec',3.0),
-('Nominal','Tests rockets, drones and cars','$1B','Mar','$3B','Nov',3.0),
+('Nominal','Software for testing machines','$1B','Mar','$3B','Nov',3.0),
 ('Temporal','Keeps AI agents from crashing','$5B','Feb','$12.6B','Sep',12.55/5),
 ('Mach Industries','Military drones and weapons','$1.8B','Jun','$3.7B','Sep',3.7/1.8),
 ('Ramp','Company cards and expenses','$44B','Jun','$78B','Dec',78/44)]
