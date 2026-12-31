@@ -21,7 +21,7 @@ KITS = [
   "subject": "{co}'s cover, before someone asks for it",
   "email": "Hi [first name],\n\nCompanies with outside investors often get asked for proof of directors and officers cover, sometimes days before papers are signed. SEC records show {co} has filed for funding before, so you may have been through that once.\n\nI can read your current policies and tell you what's missing. If nothing is, I'll say so.\n\nWho handles insurance at {co}?\n\n[your name]\n[firm, license number, phone]"},
  {"id": "recruiting", "label": "Recruiting", "ask": "The founder, or the head of the team most likely to hire. At a bigger company, the head of people.",
-  "why": "A lot of new funding gets spent on people. Once the job ads are up, you're one of many recruiters calling.",
+  "why": "Hiring picks up before the news does. In a December 2026 study by Pin, startups getting their Series A round were already starting 26% more people a month in the three months before it was announced.",
   "call": "Hi, this is [name] from [firm]. We find [role] for [industry] companies. If {co} could hire one more person tomorrow, who would it be?",
   "subject": "The hire {co} keeps putting off",
   "email": "Hi [first name],\n\nMost small teams have one role they'd fill tomorrow if they could. What's yours at {co}?\n\nI place [role] at [industry] companies, most recently [example]. I can send you two real profiles so you can see the level and the salary range before you decide anything.\n\nWorth a look?\n\n[your name]\n[firm, phone]"},
@@ -70,7 +70,8 @@ def build_page(folder="xavier/site"):
 <link rel="canonical" href="{ROOT}sell-to-startups.html">
 <meta property="og:title" content="What do you say to a company that's about to have money?">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-funding.png">
+<meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-sell-to-startups.png">
+<meta property="og:image:alt" content="What do you say to a startup that is about to have money? Get your opening line, free.">
 <meta name="twitter:card" content="summary_large_image">
 <style>{css}
 .out{{margin-top:22px;border-top:1px solid var(--line);padding-top:6px}}.out h3{{margin:18px 0 4px;font-size:16px;color:var(--gold)}}.out p{{margin:0}}
@@ -96,6 +97,8 @@ button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px s
 <section class="box next" aria-label="Get the full list"><p><strong id="more">Those are 10 of the 200 companies on this week's list.</strong><br>The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. These scripts come with it.</p>
 <a class="buy" target="_blank" rel="noopener" href="{BUY}">Get all 200 companies for $29</a>
 <p class="note">One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, or <a href="index.html">count the companies in your state</a>.</p></section>
+<h2>Why call before the funding is news?</h2>
+<p>Because the hiring has already started. <a target="_blank" rel="noopener" href="https://pin.com/blog/how-to-get-clients-staffing-agency">Pin, a recruiting software company</a>, looked at rounds announced from 2018 to mid-2024. In the three months before the news, companies were already starting more people a month than they had 7 to 12 months before it: 45% more ahead of a seed round, 26% more ahead of a Series A and 15% more ahead of a Series B. New people need laptops, payroll, insurance and somewhere to sit.</p>
 <h2>One rule before you call</h2>
 <p>{html.escape(RULES)}</p>
 <h2>Where the companies come from</h2>
