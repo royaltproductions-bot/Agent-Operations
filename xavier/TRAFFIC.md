@@ -4,7 +4,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 
 | Page | Visits since 31 Dec | All visits | Buy clicks | Newsletter clicks |
 | --- | --- | --- | --- | --- |
-| index | 0 | 13 | 0 | 0 |
+| index | 1 | 14 | 0 | 0 |
 | funding-list-sample | 1 | 3 | 0 | 0 |
 | sell-to-startups | 3 | 5 | 0 | 0 |
 | funded-startup-lead-lists-compared | 1 | 3 | 0 | 0 |
@@ -25,15 +25,15 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | gamestop-dilution-calculator | 0 | 3 | 0 | 0 |
 | stock-pages | 0 | 5 | 0 | 0 |
 | firm-pages | 0 | 2 | 0 | 0 |
-| state-auditors | 0 | 3 | 0 | 0 |
-| state-audits | 1 | 32 | 0 | 0 |
+| state-auditors | 1 | 4 | 0 | 0 |
+| state-audits | 5 | 36 | 0 | 0 |
 | state-funding | 0 | 17 | 0 | 0 |
 
 | Came from | Visits since 31 Dec | All visits |
 | --- | --- | --- |
 | bluesky | 0 | 0 |
 | x | 0 | 0 |
-| facebook | 1 | 3 |
+| facebook | 2 | 4 |
 | google | 0 | 1 |
 | bing | 0 | 0 |
 | substack | 0 | 0 |
@@ -42,7 +42,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 | 0 |
 | tiktok | 0 | 0 |
 | other | 0 | 0 |
-| unknown | 4 | 115 |
+| unknown | 5 | 116 |
 
 Games finished on who-got-more: 0
 
