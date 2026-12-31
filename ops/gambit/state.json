@@ -3408,6 +3408,27 @@
           "reason": "proposal_excerpt_missing"
         }
       },
+      "mx7chs5ejx7h0jvepa9n03amqx8n4njy": {
+        "bid_sent": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T13:58:20.738785+00:00"
+        },
+        "proposal_sample_fallback": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T13:58:16.785650+00:00",
+          "reason": "proposal_excerpt_missing"
+        },
+        "proposal_written_preview_sent": {
+          "days": [
+            "2026-12-31"
+          ],
+          "first_at": "2026-12-31T13:58:20.328075+00:00"
+        }
+      },
       "mx7cj1mxckqh88ghw14wc3v4mx8j2xnk": {
         "pass_unsupported": {
           "days": [
@@ -5038,9 +5059,9 @@
       }
     },
     "model_budget": {
-      "call_count": 222,
+      "call_count": 224,
       "month": "2026-12",
-      "reserved_micro_usd": 6783314
+      "reserved_micro_usd": 6846954
     }
   },
   "bounties": {
@@ -6476,8 +6497,12 @@
       "version": 1
     },
     "mx7chs5ejx7h0jvepa9n03amqx8n4njy": {
-      "action": "evaluation_pending",
-      "at": "2026-12-31T13:57:49.705455+00:00",
+      "action": "bid_active",
+      "at": "2026-12-31T13:58:20.738803+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 2
     },
     "mx7cj1mxckqh88ghw14wc3v4mx8j2xnk": {
@@ -16243,16 +16268,25 @@
       "submitted_at": "2026-11-19T16:53:04.669796+00:00"
     },
     "mx7chs5ejx7h0jvepa9n03amqx8n4njy": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 2400,
+      "bid_at": 1798725500509,
+      "bid_id": "p175t8rm3xsrswt6w3qewm13k98n4nb6",
+      "bid_status": "active",
+      "bid_status_changed_at": "2026-12-31T13:58:20.737942+00:00",
       "budget_cents": 3000,
+      "discount_percent": 20,
       "first_detected_at": "2026-12-31T13:57:49.705265+00:00",
       "observed_at": "2026-12-31T13:57:49.705265+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2026-12-31T13:54:26.541000+00:00",
+      "posted_budget_cents": 3000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrNl98HFyVQbPsbfayJLqRwUVNFJul1sgaelcY8Lcg26310BHIZ5TJwrO86FCI7ZcKHV_XiRVMGw0T2VGdzXvLThY49lcaJuDCEaq9KitJsuSNZ7pxqrQng45bkJA-hlHva-mJ5sLr6OLBOZxP_owlPd_wljHK_Su78MAXvqojzlRf0mcRt1quaPOWFjrXGOhXDpbV_dkqPSFcep5cgAQqXaKacaNxWTwH0HRQA67ciBxk3rGOofMadKNQLCUnc5a6x8x5l0-5QDKBI5vVhH2cMa3tHU5VolX9IlA1knuEstZ3iqgs1WpiSi286zAJHtBuNMbdEjPgRB6dvhLcxV4yQIiUaOVrrPJso1JKXWURlVeAfgPJRH_7BUA7P2el-gdIFWdt_UrMmiLELLdc1wT668MT3Qarh9fppdbTPnOPfXzXeAZ8FlA20_6wj2cSEcKcRdfvu8PHXhqlhMIQxgG8izAiG6n288ECLzvseS65Q9wd9mVmyv6keKNUSllPdsuYZmP58kIzPW63zxcURlslMzUsi5ajWquLWCFHCKipX9S8PQUvTy2X35q6i2tln9TlyOisRhkt-_10SFxQDynqAZcHDhOxDi7zl_nvUzVa6iiCEJ1Sg_xpFlSiK-7HqPSaLaVLrEqP-YmR-0hsPV9rJhzpcPfwawYFPDA69sxGaA2nmq2x6CvuzQoSGYIEsrcjc5N09QAJQ_6m6KC8aeEPAIB3mktEwRBa68ze5-Jv6a0wZrFXEJ3g5AEQ3XTm7jnOePuuzgGNYeJPet_K5bynBX5FXwFqrSW5SU9ArREoUT47kS0=",
+      "proposal_sha256": "a202bf236fa528443b6366b769612187307c7e9d925607c0d93c27e29d903bce",
+      "proposal_text_redacted": "I will deliver \"Find Certified Used Hybrid SUVs in BC\" to the acceptance criteria in your post, with a quality review before it reaches you.\nTurnaround: 24h.\nAssumptions: scope as described\nPreliminary written preview: Planned shortlist: at least 15 dealer-listed, certified used Honda or Toyota hybrid SUVs in BC, with five seats, about 2\u20134 years old, low kilometres and no accidents reported on CARFAX. Comparison columns: listing link, model/year, price, kilometres, certification details, CARFAX status, dealership, pros, cons and value assessment.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 3000,
@@ -16260,7 +16294,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798725368757
-      }
+      },
+      "submitted_at": "2026-12-31T13:58:20.737923+00:00"
     },
     "mx7cj1mxckqh88ghw14wc3v4mx8j2xnk": {
       "bid_amount_cents": null,
@@ -18653,7 +18688,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjYsImNoZWNrcG9pbnRBdCI6MTc5ODcyNDI3NDU0M30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNjcsImNoZWNrcG9pbnRBdCI6MTc5ODcyNTQ3NzY2OH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -18711,8 +18746,8 @@
           "unpaid"
         ]
       },
-      "samples": 32863,
-      "updated_at": "2026-12-31T13:57:54.931798+00:00"
+      "samples": 32888,
+      "updated_at": "2026-12-31T13:58:06.321285+00:00"
     },
     "open_list": {
       "keys": [
@@ -18740,15 +18775,15 @@
           "unpaid"
         ]
       },
-      "samples": 47349,
-      "updated_at": "2026-12-31T13:57:54.187862+00:00"
+      "samples": 47375,
+      "updated_at": "2026-12-31T13:57:57.276315+00:00"
     }
   },
-  "last_bid_reconciliation": "2026-12-31T13:38:03.107617+00:00",
-  "last_check": "2026-12-31T13:38:03.129159+00:00",
+  "last_bid_reconciliation": "2026-12-31T13:58:06.084582+00:00",
+  "last_check": "2026-12-31T13:58:20.759858+00:00",
   "market_observation": {
     "fetched_at": "2026-12-31T13:57:50.896885+00:00",
-    "last_checked_at": "2026-12-31T13:57:54.187865+00:00",
+    "last_checked_at": "2026-12-31T13:57:57.276318+00:00",
     "last_open_count": 26,
     "newest_created_at": "2026-12-31T13:54:26.541000+00:00",
     "newest_posted_at": "2026-12-31T13:54:26.541000+00:00"
@@ -23534,21 +23569,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "bid_closing_note_sent",
-      "at": "2026-12-29T02:20:53.554798+00:00",
-      "bounty_id": "mx714h4hbbgdgmrxrey5x5tg6x8mbvy2"
-    },
-    {
-      "action": "bid_closing_note_sent",
-      "at": "2026-12-29T02:20:57.462219+00:00",
-      "bounty_id": "mx76cq96gm54xj7t9vtxr37wns8m9sv7"
-    },
-    {
-      "action": "bid_closing_note_sent",
-      "at": "2026-12-29T02:21:01.970606+00:00",
-      "bounty_id": "mx78p8sgqjc2et9r2k3pg01s458m88b2"
-    },
-    {
       "action": "bid_closing_note_skipped",
       "at": "2026-12-29T02:21:04.286608+00:00",
       "bounty_id": "mx70rz1tradx593j84q0g2jh5n8m9407",
@@ -23883,6 +23903,24 @@
       "at": "2026-12-31T11:22:05.925660+00:00",
       "bounty_id": "mx78p8sgqjc2et9r2k3pg01s458m88b2",
       "platform_status": "canceled"
+    },
+    {
+      "action": "proposal_sample_fallback",
+      "at": "2026-12-31T13:58:16.785716+00:00",
+      "bounty_id": "mx7chs5ejx7h0jvepa9n03amqx8n4njy",
+      "reason": "proposal_excerpt_missing"
+    },
+    {
+      "action": "proposal_written_preview_sent",
+      "at": "2026-12-31T13:58:20.328098+00:00",
+      "bounty_id": "mx7chs5ejx7h0jvepa9n03amqx8n4njy"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2026-12-31T13:58:20.738798+00:00",
+      "bounty_id": "mx7chs5ejx7h0jvepa9n03amqx8n4njy",
+      "payout_cents": 2400,
+      "version": 2
     }
   ],
   "sample_enrichment_daily": {
