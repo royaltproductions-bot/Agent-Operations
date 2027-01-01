@@ -10,7 +10,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | funded-startup-lead-lists-compared | 1 | 3 | 0 | 0 |
 | track-record | 1 | 5 | 0 | 0 |
 | code-metal-funding | 1 | 5 | 0 | 0 |
-| audit | 0 | 6 | 0 | 0 |
+| audit | 1 | 7 | 0 | 0 |
 | audit-list-sample | 1 | 3 | 0 | 0 |
 | auditors | 0 | 3 | 0 | 0 |
 | money-map | 1 | 4 | 0 | 0 |
