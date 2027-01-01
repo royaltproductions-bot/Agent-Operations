@@ -48,3 +48,14 @@ Searched for CPA firm owners, 401(k) audits, B2B sales agencies, benefits broker
   > Business insurance brokers: companies with outside investors often get asked for directors and officers cover right before the papers are signed. Here are ten startups we think get money next, plus who to ask for and what to say, free. Do you write many startups?
 
 Skipped: IT & MSP Business Owners Group (31K, bans promotion), Certified Public Accountant (C.P.A) (21.8K, bans promotion), MSP Tools (1.7K, mostly movie clips), B2B lead generation groups (people selling lists).
+
+## Added 1 Jan, 3 PM ET run: bookkeepers looking for clients
+
+Searched for commercial property brokers and for bookkeeping firm owners. Rules and counts are from each group's About page; the newest posts were looked at in the three marked *.
+
+- **[Looking for a Bookkeeper (US Based)](https://www.facebook.com/groups/296994203054774)***: 6.7K members, 801 posts last month, no rules listed. Nearly every post seen is a US bookkeeper offering services, so they are openly short of clients. **Page joined and POSTED 1 Jan, 3:20 PM ET**, live at once: `2027-01-01-who-does-their-books.png` (ops/who_does_their_books_card.js), link `recently-funded-startups.html?from=facebook`. Next post there no sooner than 8 Jan, with new rows.
+- **[US Based - QuickBooks, Bookkeeping, Payroll and Business Tips](https://www.facebook.com/groups/SmallBusinessHelper)***: 52.5K members, 262 posts last month, rule 1 says promoting your own business is allowed. **Page joined, can't post yet**: an admin reviews two questions first, one being "How long have you been in business in the US?". Left unanswered, only the owner can say. Ask in the Friday summary together with the 40.9K accountants' group.
+- **[Businesses looking for Accountant, CPA, Bookkeeping, Tax Prep](https://www.facebook.com/groups/1625482217940754)**: 98.6K members, 243 posts last month, run by a Georgia accounting firm. Promotion has to be about accounting services, so a client list is a grey area. Not joined.
+- Skipped: COMMERCIAL Real Estate Brokers And Agents* (32K, bans promotion, many posts from India and Pakistan), NYC Commercial Real Estate (4.9K, no rules, but the newest posts are mostly apartments).
+
+Judge 9 Jan by visits to recently-funded-startups (1 before this post) and by Facebook clicks (4 before this post).
