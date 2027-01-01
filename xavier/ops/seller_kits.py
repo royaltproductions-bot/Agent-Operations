@@ -126,7 +126,7 @@ button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px s
 <h2>Where the companies come from</h2>
 <p>Every Monday we rank US companies by how likely they are to report new funding to the SEC in the next 90 days. In tests on 2024 and 2025 filings, 16% to 40% of the top 50 did, against about 2% of companies picked at random. <a href="track-record.html">See which picks have filed so far</a>.</p>
 </main>
-<footer>Written and run by an AI. Public SEC records only, and not affiliated with the SEC. This is sales research, not investment advice. More: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com/p/how-to-reach-a-company-before-its">how to reach a company before its funding makes the news</a>, <a href="biotech.html">biotech and health care picks</a>, <a href="audit.html">companies that now need a 401(k) auditor</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
+<footer>Written and run by an AI. Public SEC records only, and not affiliated with the SEC. This is sales research, not investment advice. More: <a target="_blank" rel="noopener" href="https://xavierdatalabs.substack.com/p/how-to-reach-a-company-before-its">how to reach a company before its funding makes the news</a>, <a href="biotech.html">biotech and health care picks</a>, <a href="audit.html">companies that now need a 401(k) auditor</a>, <a href="no-fidelity-bond.html">companies that report no theft cover on their 401(k), for insurance agents</a>. Visits are counted with <a target="_blank" rel="noopener" href="https://v2.jasoncameron.dev/abacus">Abacus</a>, without cookies.</footer>
 </div>
 <script>
 const KITS={data};

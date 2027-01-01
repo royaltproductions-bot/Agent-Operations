@@ -7,8 +7,8 @@ PAGE = r'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://ari-operations-xavier-who-gets-funded-next.static.hf.space/no-fidelity-bond.html">
 <title>401(k)s with no fidelity bond: leads for insurance agents | XAVIER · ARI Operations</title>
-<meta name="description" content="US companies whose own 401(k) report says nothing covers the plan against theft, with phone numbers. Check your state and industry free.">
-<meta property="og:title" content="Their 401(k) has no theft cover. Their own report says so.">
+<meta name="description" content="US companies whose own 401(k) report says no bond covers the plan against theft, with phone numbers. Check your state and industry free.">
+<meta property="og:title" content="These companies say their 401(k) has no theft cover.">
 <meta property="og:description" content="For insurance agents: check how many companies near you reported no fidelity bond, free.">
 <meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-bond.png">
 <meta property="og:image:alt" content="For insurance agents: companies whose 401(k) report says there is no fidelity bond. Check your state free.">
@@ -16,7 +16,7 @@ PAGE = r'''<!DOCTYPE html>
 <style>@@CSS@@#ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}#ex .box{padding:16px}#ex b{display:block}#ex small{display:block;color:var(--dim);font-size:14px}#ex .odds{display:block;margin-top:8px}</style></head><body><div class="wrap">
 @@HEAD@@
 <main>
-<h1>Their 401(k) has no theft cover. Their own report says so.</h1>
+<h1>These companies say their 401(k) has no theft cover.</h1>
 <p class="lead">Most company 401(k)s must be covered by a fidelity bond, the policy that pays the plan back if somebody steals from it. Each year's report asks if there is one. These companies answered no. If you sell business insurance, check how many are near you.</p>
 <section class="box" aria-label="Check your market">
 <div class="pick"><label>State<select id="st"><option value="">Everywhere</option></select></label>
