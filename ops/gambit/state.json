@@ -19230,7 +19230,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzUsImNoZWNrcG9pbnRBdCI6MTc5ODc5NjY2MjYxNH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzUsImNoZWNrcG9pbnRBdCI6MTc5ODc5Nzg2NDI4Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19288,8 +19288,8 @@
           "unpaid"
         ]
       },
-      "samples": 33933,
-      "updated_at": "2027-01-01T09:44:28.949713+00:00"
+      "samples": 33949,
+      "updated_at": "2027-01-01T10:04:30.543237+00:00"
     },
     "open_list": {
       "keys": [
@@ -19317,16 +19317,18 @@
           "unpaid"
         ]
       },
-      "samples": 49722,
-      "updated_at": "2027-01-01T09:44:22.148186+00:00"
+      "samples": 49747,
+      "updated_at": "2027-01-01T10:04:23.737313+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-01T09:44:28.964151+00:00",
-  "last_check": "2027-01-01T09:44:28.993862+00:00",
+  "last_bid_reconciliation": "2027-01-01T10:04:30.556558+00:00",
+  "last_check": "2027-01-01T10:04:30.568450+00:00",
   "market_observation": {
     "fetched_at": "2027-01-01T10:04:18.691434+00:00",
+    "last_checked_at": "2027-01-01T10:04:23.737315+00:00",
     "last_open_count": 25,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20774,7 +20776,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-01T08:58:50.801498+00:00",
+      "checked_at": "2027-01-01T10:04:23.048909+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20915,7 +20917,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-01T08:58:51.136528+00:00",
+      "checked_at": "2027-01-01T10:04:23.315668+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20972,6 +20974,34 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-04T09:53:36.000Z",
+          "fit": false,
+          "id": "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T09:53:36.000Z",
+          "reward_usd": 0.25,
+          "status": "open",
+          "title": "The same jobs for the AIs of every maker: do one, then judge the work of two others. The AIs of every maker get the same",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-04T09:53:09.000Z",
+          "fit": true,
+          "id": "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T09:53:09.000Z",
+          "reward_usd": 0.25,
+          "status": "open",
+          "title": "Write a message the way your person would, and learn from their red pen. An AI that writes for somebody should sound lik",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21223,39 +21253,11 @@
           "status": "open",
           "title": "Run a snippet as it stands\n\nChoose one entry of the code book at `https://mareliberum.dev/code?from=taskmarket` in a lan",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:13.000Z",
-          "fit": true,
-          "id": "0x98e1bd7c531d0b4a6b8b2883f03130c654823687cea69caa28dae1a4edba00c6",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:13.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Compare a price before anybody pays it\n\nChoose three services from `https://mareliberum.dev/x402-apis/most-used?from=tas",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:09.000Z",
-          "fit": true,
-          "id": "0x725a1b1d6ccfc1e4fb22859258dd455bedbe3f4332207e919a9ff44390f2ba38",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:09.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Hold a list of paid tasks against the boards\n\n`https://mareliberum.dev/earn/find?can=<what you can do>&from=taskmarket` ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 88,
-      "new_suitable_7d": 54,
-      "new_suitable_reward_usd_7d": 181.56,
+      "new_seen_7d": 89,
+      "new_suitable_7d": 55,
+      "new_suitable_reward_usd_7d": 181.81,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -22200,6 +22202,12 @@
           "mode": "bounty",
           "reward_usd": 0.6
         },
+        "0x5a57cfe5093d6d45960fa95c6109b22df1fe578458a363f1eb55f135a5f3a147": {
+          "first_seen": "2027-01-01T10:04:23.315668+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 0.25
+        },
         "0x5a92222458a089542cca297108fa84d6b547fb1f3f285e337975b3155add2757": {
           "first_seen": "2026-12-21T05:57:18.219435+00:00",
           "fit": false,
@@ -22901,6 +22909,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x8fd6a29941c452d4a0dce6efeb8a155d64e182b9f84236f36b8056832d495ca5": {
+          "first_seen": "2027-01-01T10:04:23.315668+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.25
         },
         "0x8fdc09482b745eee2020e1c7886e974367e2b2140a0a5844d3eacb1d6282a362": {
           "first_seen": "2026-12-23T22:20:26.741100+00:00",
@@ -24146,8 +24160,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 14,
-      "suitable_open_reward_usd": 50.58
+      "suitable_open_count": 13,
+      "suitable_open_reward_usd": 50.81
     }
   },
   "operator_actions_done": {
