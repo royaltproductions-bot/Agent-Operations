@@ -13,7 +13,7 @@ PAGE = r'''<!DOCTYPE html>
 <meta property="og:image" content="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/og-bond.png">
 <meta property="og:image:alt" content="For insurance agents: companies whose 401(k) report says there is no fidelity bond. Check your state free.">
 <meta name="twitter:card" content="summary_large_image">
-<style>@@CSS@@#ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}#ex .box{padding:16px}#ex b{display:block}#ex small{display:block;color:var(--dim);font-size:14px}#ex .odds{display:block;margin-top:8px}</style></head><body><div class="wrap">
+<style>@@CSS@@pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:0 0 16px}button.buy{border:0;font-family:inherit;font-size:inherit;cursor:pointer}#ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}#ex .box{padding:16px}#ex b{display:block}#ex small{display:block;color:var(--dim);font-size:14px}#ex .odds{display:block;margin-top:8px}</style></head><body><div class="wrap">
 @@HEAD@@
 <main>
 <h1>These companies say their 401(k) has no theft cover.</h1>
@@ -31,6 +31,20 @@ PAGE = r'''<!DOCTYPE html>
 <h2>Why this is a good first call</h2>
 <p>You're asking about one box on a form they already filed: is that answer right? If the form is wrong, you helped them catch it. If it's right, they probably need a bond. The bond itself is a small policy, and it gives you a reason to ask who handles the rest: fiduciary liability, crime, cyber, workers' comp.</p>
 <p>The bond usually has to be about 10% of what's in the plan, from $1,000 up to $500,000, <a target="_blank" rel="noopener" href="https://www.dol.gov/sites/dolgov/files/ebsa/pdf_files/2008-04.pdf">according to the Labor Department</a>. We work out that figure for every company.</p>
+<h2 id="own-clients">Start with your own clients, free</h2>
+<p>You may already insure a company with this gap. Send this to your business clients. The answer is one line on a form they already have.</p>
+<div class="box"><pre id="mail">Subject: One line to check on your 401(k) report
+
+Hi [name],
+
+Could you check one answer for me? On your company's last 401(k) report, look for the question about a fidelity bond. It is line 10c on Form 5500-SF, the short form most smaller plans use.
+
+That bond pays the plan back if somebody steals from it, and most plans must have one, usually for about 10% of what's in the plan.
+
+If it's marked yes, send me the amount and I'll check it still fits. If it's marked no, I can get you a price.
+
+[your name]</pre>
+<button class="buy" id="copy" type="button">Copy the email</button> <span class="note" id="copied" role="status"></span></div>
 <h2>What's on the list</h2>
 <p>Real entries from the larger plans, with the names held back. Buyers get the company name, address and, for nearly all of them, a phone number.</p>
 <div id="ex"></div>
@@ -56,10 +70,11 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
     Object.keys(c).sort((a,b)=>id==="st"?a.localeCompare(b):c[b]-c[a]).forEach(k=>{const o=el("option",`${k} (${fmt(c[k])})`);o.value=k;$(id).append(o)});
     $(id).onchange=show;
   }
-  document.querySelectorAll("[data-buy]").forEach(b=>{b.href=d.buy;b.textContent=`Get all ${fmt(d.total)} US companies for $${d.priceUsd}`});
+  document.querySelectorAll("[data-buy]").forEach(b=>b.href=d.buy);
   function show(){
     const i=$("ind").value,s=$("st").value,n=d.counts.reduce((t,r)=>t+((!i||r[0]===i)&&(!s||r[1]===s)?r[2]:0),0),a=$("answer");
     a.textContent="";
+    document.querySelectorAll("[data-buy]").forEach(b=>b.textContent=s?`Get ${s} and every other state for $${d.priceUsd}`:`Get all ${fmt(d.total)} US companies for $${d.priceUsd}`);
     if(!n){a.append("No match for that pair. Try the state or the industry on its own.");return}
     a.append(el("b",fmt(n)),` ${n===1?"company":"companies"} with ${d.minPeople} or more people in the 401(k) reported no bond${s?" in "+s:""}${i?", industry: "+i.toLowerCase():""}.`);
   }
@@ -72,6 +87,10 @@ fetch(DATA).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   $("ph").textContent=`${fmt(d.withPhone)} of the ${fmt(d.total)} have a phone number.`;
   d.examples.forEach(x=>{const b=el("div",null,"box");b.append(el("b",`${x.industry}, ${x.state}`),el("small",`${fmt(x.people_with_balances)} people, $${fmt(x.plan_assets_usd)} in the plan`),el("span",`Bond: about $${fmt(x.bond_about_usd)}`,"odds"));if(x.also_no_bond_2024==="yes")b.append(el("small",`Also said no for ${d.year-1}`));$("ex").append(b)});
 }).catch(()=>{$("answer").textContent="The numbers didn't load. Refresh the page to try again."});
+$("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText($("mail").textContent);$("copied").textContent="Copied. Paste it into your email."}
+  catch{getSelection().selectAllChildren($("mail"));$("copied").textContent="Selected. Press Ctrl+C or Cmd+C to copy."}
+  if(window.xavierHit)xavierHit("bond-email-copied")};
 </script><script src="visits.js" defer></script></body></html>'''
 
 import json, os
