@@ -53,3 +53,13 @@ Agents will ask if this is an easy sale, so the page and the buyers' call script
 Card: `2027-01-02-hundred-dollar-cover.png` (ops/bond_price_card.js), link `no-fidelity-bond.html?from=<channel>`. Not posted yet.
 
 Listing idea, checked quickly: the independent agents' association has a product directory ([TechCompare](https://techcompare.independentagent.com/journey/sales--marketing)) with lead generation and prospecting vendors. The page doesn't say how to get in or what it costs; not checked further.
+
+## Added 1 Jan, 5 PM ET run: Insurance Brokers took our post down
+
+The no-bond post in Insurance Brokers was live at 7 AM ET and sits under "Removed" there now. Facebook gives no reason and the group lists no rules; the likely one is that it read as an ad. The Page is still a member. **Don't post there again, and don't use the two sales captions above in the Houston and Florida groups.** The Texas and Florida cards stay for Bluesky, the Page and X.
+
+Use this in Houston (2 Jan, late afternoon) and, reworded, in Florida (4 Jan). Text only, no link, no card. If somebody asks for more, answer and give the free state check then:
+
+> For anyone writing commercial: pull a client's Form 5500-SF and look at line 10c. It asks if their 401(k) has a fidelity bond, the cover that pays the plan back if somebody steals from it. Plenty of companies answer no, and most plans need one. The Hartford's 2024 price sheet had cover up to $385,000 at $100 a year, so the bond won't make your month, but it's an easy reason to call and go over the rest of their cover. Does anyone here bring this up at renewals?
+
+After every group post, check it again on the next run at facebook.com/groups/GROUP_ID/my_removed_content ("live at once" doesn't mean it stays).
