@@ -100,7 +100,7 @@ def read_filing(job):
     g = lambda t, s=x: (re.search(f"<{t}>(.*?)</{t}>", s, re.S) or [None, ""])[1].strip()
     p = g("primaryIssuer")
     return dict(cik=int(g("cik", p) or cik), name=html.unescape(g("entityName", p)), city=html.unescape(g("city", p)),
-                state=g("stateOrCountry", p), industry=html.unescape(g("industryGroupType")),
+                state=g("stateOrCountry", p), phone=html.unescape(g("issuerPhoneNumber", p)), industry=html.unescape(g("industryGroupType")),
                 pooled="isPooledInvestmentFundType>true" in x, merger=g("isBusinessCombinationTransaction") == "true",
                 sold=num(g("totalAmountSold")), sale=day(g("value", g("dateOfFirstSale"))), swap=bool(SWAP.search(html.unescape(x))), acc=acc)
 
@@ -200,4 +200,5 @@ def main():
         print(i, c["company"], c["state"], f"${c['total']/1e6:,.0f}M", c["filings"], c["industry"])
 
 
-main()
+if __name__ == "__main__":
+    main()

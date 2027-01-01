@@ -1,0 +1,32 @@
+name: xavier-fresh-money
+# Free page data: companies that told the SEC in the last 7 days they got funding. Every weekday morning.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 10 * * 2-6"   # after the SEC's nightly index for each weekday
+permissions:
+  contents: write
+concurrency:
+  group: xavier-fresh-money
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Build
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python xavier/ops/fresh_money.py
+      - name: Save
+        run: |
+          git config user.name "xavier-bot"
+          git config user.email "xavier-bot@users.noreply.github.com"
+          git add xavier/site/fresh-money.json
+          git diff --cached --quiet && exit 0
+          git commit -m "xavier: refresh this week's new money"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
