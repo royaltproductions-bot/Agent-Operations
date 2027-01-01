@@ -9,6 +9,8 @@ from datetime import date, timedelta
 sys.path[:0] = ["xavier/ops", "xavier/forecasts"]
 from money_map import FUNDY, LINE, NON_OP, OTHER, SKIP, UA, US, get, read_filing
 
+# One-off deal vehicles set up by a sponsor, not companies anyone can sell to
+VEHICLE = re.compile(r"\b(ASSETCO|TOPCO|BLOCKER|ACQUISITION|ESCROW)\b|\b\d+,? (?:LLC|INC|LP)\b")
 OUT = "xavier/site/fresh-money.json"
 DAYS, LEAST = 7, 250_000
 
@@ -41,7 +43,7 @@ def main():
         up = r["name"].upper()
         k = (re.split(r"\W+", up)[0], r["state"], r["sold"])  # sister companies filing the same deal
         if (r["state"] not in US or r["pooled"] or r["merger"] or r["swap"] or r["sold"] < LEAST or not r["industry"]
-                or r["industry"] in NON_OP or "nsurance" in r["industry"] or r["cik"] in SKIP or FUNDY.search(up) or OTHER.search(up)
+                or r["industry"] in NON_OP or "nsurance" in r["industry"] or r["cik"] in SKIP or FUNDY.search(up) or OTHER.search(up) or VEHICLE.search(up)
                 or k in seen or (r["sale"] and r["sale"] < today - timedelta(days=120))):
             continue
         seen.add(k)
