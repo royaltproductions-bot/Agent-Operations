@@ -9,9 +9,10 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | sell-to-startups | 3 | 5 | 0 | 0 |
 | funded-startup-lead-lists-compared | 1 | 3 | 0 | 0 |
 | track-record | 1 | 5 | 0 | 0 |
-| code-metal-funding | 1 | 5 | 0 | 0 |
+| code-metal-funding | 2 | 6 | 0 | 0 |
 | audit | 1 | 7 | 0 | 0 |
 | audit-list-sample | 1 | 3 | 0 | 0 |
+| no-fidelity-bond | 0 | 0 | 0 | 0 |
 | auditors | 0 | 3 | 0 | 0 |
 | money-map | 1 | 4 | 0 | 0 |
 | 2026-report | 0 | 3 | 0 | 0 |
@@ -26,7 +27,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | stock-pages | 0 | 5 | 0 | 0 |
 | firm-pages | 0 | 2 | 0 | 0 |
 | state-auditors | 1 | 4 | 0 | 0 |
-| state-audits | 5 | 36 | 0 | 0 |
+| state-audits | 6 | 37 | 0 | 0 |
 | state-funding | 0 | 17 | 0 | 0 |
 
 | Came from | Visits since 31 Dec | All visits |
@@ -42,7 +43,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 | 0 |
 | tiktok | 0 | 0 |
 | other | 0 | 0 |
-| unknown | 5 | 116 |
+| unknown | 7 | 118 |
 
 Games finished on who-got-more: 0
 
