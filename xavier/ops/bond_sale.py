@@ -62,6 +62,7 @@ KIT = """<details class="kit"><summary>First call kit: who to ask for and what t
 <p><b>If they say they have one:</b> "Good. Then the form may just be marked wrong, and whoever prepares it can fix that. Is the bond still about 10% of what's in the plan?"</p>
 <p><b>If they don't know:</b> "It may be inside your crime or business policy, if the plan is named on it. Send me the page and I'll look."</p>
 <p><b>If they don't have one:</b> "I can get you a price. I need the plan's legal name, its total assets and how many people handle the money."</p>
+<p><b>If they ask what it costs:</b> Give your own carrier's price. For scale, The Hartford's November 2024 sheet lists $100 a year, or $270 for three years, for bonds up to $385,000 in most states.</p>
 <p><b>Short email:</b><br>Subject: The bond question on your 401(k) report<br>Hi [name], your 2025 401(k) report says the plan isn't covered by a fidelity bond. Most plans need one for about 10% of plan assets. It could be a wrong box on the form, or it could be a gap. Want me to check, and send a price if you need it?</p>
 <p><b>Then ask about the rest:</b> fiduciary liability, crime, cyber and workers' comp. The bond itself is a small policy.</p>
 <p><small>Ask, don't accuse: some companies marked the wrong box, and a few plans are exempt. Follow your state's licensing rules and the usual calling and email rules.</small></p></details>"""

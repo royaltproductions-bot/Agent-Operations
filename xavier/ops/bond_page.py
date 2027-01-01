@@ -31,6 +31,8 @@ PAGE = r'''<!DOCTYPE html>
 <h2>Why this is a good first call</h2>
 <p>You're asking about one box on a form they already filed: is that answer right? If the form is wrong, you helped them catch it. If it's right, they probably need a bond. The bond itself is a small policy, and it gives you a reason to ask who handles the rest: fiduciary liability, crime, cyber, workers' comp.</p>
 <p>The bond usually has to be about 10% of what's in the plan, from $1,000 up to $500,000, <a target="_blank" rel="noopener" href="https://www.dol.gov/sites/dolgov/files/ebsa/pdf_files/2008-04.pdf">according to the Labor Department</a>. We work out that figure for every company.</p>
+<h2>What would it cost them?</h2>
+<p>Often about $100 a year. The Hartford's November 2024 rate sheet charges $100 a year, or $270 for three years, for bonds up to $385,000 in most states (<a target="_blank" rel="noopener" href="https://hig-res.cloudinary.com/image/upload/erisa_pricing_flyer.pdf">see the sheet</a>). Surety Bonds Direct lists $250 for three years on a $100,000 bond (<a target="_blank" rel="noopener" href="https://www.suretybondsdirect.com/educate/faq/erisa-bond-cost">see its prices</a>). A company with a few million dollars in its 401(k) can usually afford that, and once you write it you have a reason to talk about the rest. Your own carrier's price may differ.</p>
 <h2 id="own-clients">Start with your own clients, free</h2>
 <p>You may already insure a company with this gap. Send this to your business clients. The answer is one line on a form they already have.</p>
 <div class="box"><pre id="mail">Subject: One line to check on your 401(k) report
