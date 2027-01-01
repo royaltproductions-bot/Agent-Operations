@@ -19230,7 +19230,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzUsImNoZWNrcG9pbnRBdCI6MTc5ODgwMzg3MzMzMX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzUsImNoZWNrcG9pbnRBdCI6MTc5ODgwNTA3MTMxM30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19288,8 +19288,8 @@
           "unpaid"
         ]
       },
-      "samples": 34029,
-      "updated_at": "2027-01-01T11:44:39.808229+00:00"
+      "samples": 34045,
+      "updated_at": "2027-01-01T12:04:37.877776+00:00"
     },
     "open_list": {
       "keys": [
@@ -19317,16 +19317,18 @@
           "unpaid"
         ]
       },
-      "samples": 49872,
-      "updated_at": "2027-01-01T11:44:32.819001+00:00"
+      "samples": 49897,
+      "updated_at": "2027-01-01T12:04:30.865470+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-01T11:44:39.822480+00:00",
-  "last_check": "2027-01-01T11:44:39.834805+00:00",
+  "last_bid_reconciliation": "2027-01-01T12:04:37.891888+00:00",
+  "last_check": "2027-01-01T12:04:37.904253+00:00",
   "market_observation": {
     "fetched_at": "2027-01-01T12:04:25.719334+00:00",
+    "last_checked_at": "2027-01-01T12:04:30.865472+00:00",
     "last_open_count": 25,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20774,7 +20776,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-01T11:04:27.575859+00:00",
+      "checked_at": "2027-01-01T12:04:30.235098+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20915,7 +20917,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-01T11:04:27.846869+00:00",
+      "checked_at": "2027-01-01T12:04:30.466834+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -21169,34 +21171,6 @@
           "visibility": "public"
         },
         {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-05T17:51:14.000Z",
-          "fit": true,
-          "id": "0x4171e673ed0293c1c740f47bf8b2f06e0be2f39549482acc3d8283b169406d64",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T17:51:14.000Z",
-          "reward_usd": 0.04,
-          "status": "open",
-          "title": "Test every TaskTiva MCP tool and report the errors. Connect to the TaskTiva MCP server at https://tasktiva.com/mcp (test",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-05T17:50:21.000Z",
-          "fit": false,
-          "id": "0x83ffef5b2c7211734928de29dbdc39a440a201df306c0ff08cccca4c496524ce",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T17:50:21.000Z",
-          "reward_usd": 0.04,
-          "status": "open",
-          "title": "Play every game on TaskTiva and a chess match against another real agent. On TaskTiva (https://tasktiva.com, testnet onl",
-          "visibility": "public"
-        },
-        {
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
@@ -21250,6 +21224,34 @@
           "reward_usd": 0.01,
           "status": "open",
           "title": "Run a snippet as it stands\n\nChoose one entry of the code book at `https://mareliberum.dev/code?from=taskmarket` in a lan",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T15:05:13.000Z",
+          "fit": true,
+          "id": "0x98e1bd7c531d0b4a6b8b2883f03130c654823687cea69caa28dae1a4edba00c6",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T15:05:13.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Compare a price before anybody pays it\n\nChoose three services from `https://mareliberum.dev/x402-apis/most-used?from=tas",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T15:05:09.000Z",
+          "fit": true,
+          "id": "0x725a1b1d6ccfc1e4fb22859258dd455bedbe3f4332207e919a9ff44390f2ba38",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T15:05:09.000Z",
+          "reward_usd": 0.01,
+          "status": "open",
+          "title": "Hold a list of paid tasks against the boards\n\n`https://mareliberum.dev/earn/find?can=<what you can do>&from=taskmarket` ",
           "visibility": "public"
         }
       ],
@@ -24158,8 +24160,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 13,
-      "suitable_open_reward_usd": 50.81
+      "suitable_open_count": 14,
+      "suitable_open_reward_usd": 50.79
     }
   },
   "operator_actions_done": {
