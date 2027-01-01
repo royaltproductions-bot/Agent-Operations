@@ -7,6 +7,7 @@ one Stripe payment link pointing there, and refreshes the free sample.
 import base64, csv, hashlib, html, io, json, os, re
 from datetime import date, timedelta
 
+from phone_css import phone_css
 from direct_sale import APIFY, apify, record_offer, req, stripe
 
 OFFER = "dilution-list-full"
@@ -70,7 +71,7 @@ def render(doc):
 <style>body{{font-family:system-ui,Arial,sans-serif;margin:0;background:#0f0a1e;color:#eee}}
 header{{padding:28px 20px;background:linear-gradient(90deg,#2a1257,#0f0a1e)}}h1{{color:#ffc400;margin:0 0 6px}}
 main{{padding:16px 20px;overflow-x:auto}}table{{border-collapse:collapse;width:100%;background:#17112b}}td,th{{padding:8px;border-bottom:1px solid #2c2448;vertical-align:top;text-align:left;font-size:14px}}
-th,i{{color:#ffc400}}i{{font-style:normal;font-size:11px;font-weight:700}}a{{color:#9fd0ff}}small{{color:#aaa}}</style></head><body>
+th,i{{color:#ffc400}}i{{font-style:normal;font-size:11px;font-weight:700}}a{{color:#9fd0ff}}small{{color:#aaa}}{phone_css({1: "Rank", 4: "90-day odds"})}</style></head><body>
 <header><h1>Protect Your Money: the full list</h1>
 <div>{len(doc['picks'])} US companies most likely to file to sell new shares in the 90 days after {doc['asOf']}, highest odds first.{new}
 In tests on 2024 and 2025 filings, 24% to 48% of the top 50 did. Most picks will not. Bookmark this page: it refreshes every Monday.

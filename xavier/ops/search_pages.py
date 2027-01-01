@@ -70,12 +70,17 @@ header a{color:inherit;text-decoration:none}header small{display:block;color:var
 h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:24px 0 16px;text-wrap:balance}h2{font-size:24px;margin:44px 0 12px}
 p,li{max-width:66ch}a{color:#a8d1ff}a:focus-visible{outline:3px solid #a8d1ff;outline-offset:2px}p strong a{color:var(--gold)}
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
-th{font-size:14px;color:var(--dim)}footer{margin-top:48px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}"""
+th{font-size:14px;color:var(--dim)}footer{margin-top:48px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+@media(max-width:600px){th,td{padding:10px 6px 10px 0;font-size:14px;overflow-wrap:break-word}th{font-size:12px}}"""
 
 # buy links on the state audit pages look like buttons, and on phones the company table drops the industry so the phone number fits
 BUTTON = """
 p strong a[href*="buy.stripe.com"]{display:inline-block;background:var(--gold);color:#0f0a1e;padding:12px 18px;border-radius:8px;text-decoration:none}
 @media(max-width:600px){th,td{padding:10px 5px 10px 0;font-size:13px}th{font-size:12px}table:has(th:nth-child(5)) :is(th,td):nth-child(3){display:none}table:has(th:nth-child(5)) td:last-child{white-space:nowrap}}"""
+
+# on phones the state funding tables drop the industry (the state index drops the company count) and the auditor tables drop the share, so the number people came for fits
+PHONE = {"funding-by-state": "\n@media(max-width:600px){table:has(th:nth-child(5)) :is(th,td):nth-child(4){display:none}table:has(th:nth-child(5)) td:last-child{white-space:nowrap}table:has(th:nth-child(4):last-child) :is(th,td):nth-child(3){display:none}}",
+         "401k-auditors": "\n@media(max-width:600px){table:has(th:nth-child(4)) :is(th,td):nth-child(4){display:none}}"}
 
 
 FIRMS_INDEX = "top-100-401k-audit-firms.html"
@@ -213,7 +218,7 @@ def page(md, folder, name, image, related):
 <link rel="canonical" href="{SITE}{name}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{ASSETS}{image}"><meta name="twitter:card" content="summary_large_image">
-<style>{STYLE}{BUTTON if folder and folder.startswith("401k-audit-leads") else ""}</style></head><body><div class="wrap">
+<style>{STYLE}{BUTTON if (folder or image) in ("401k-audit-leads", "og-audit.png") else PHONE.get(folder, "")}</style></head><body><div class="wrap">
 <header><img src="{ASSETS}prof-x-avatar.png" alt=""><div><a href="index.html">XAVIER · ARI Operations</a><small>AI data lab: money signals from public records</small></div></header>
 <main>
 {body(md, folder)}

@@ -9,6 +9,7 @@ current list.
 import csv, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, timedelta
 
+from phone_css import phone_css
 from seller_kits import kit_block
 
 APIFY = "https://api.apify.com/v2"
@@ -147,7 +148,7 @@ def render(doc):
 <style>body{{font-family:system-ui,Arial,sans-serif;margin:0;background:#0f0a1e;color:#eee}}
 header{{padding:28px 20px;background:linear-gradient(90deg,#2a1257,#0f0a1e)}}h1{{color:#ffc400;margin:0 0 6px}}
 main{{padding:16px 20px}}table{{border-collapse:collapse;width:100%;background:#17112b}}td,th{{padding:8px;border-bottom:1px solid #2c2448;vertical-align:top;text-align:left;font-size:14px}}
-th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#aaa}}</style></head><body>
+th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#aaa}}{phone_css({1: "Rank", 4: "90-day odds", 6: "Last offering"})}</style></head><body>
 <header><h1>Follow the Money: the full list</h1>
 <div>{len(picks)} US companies most likely to file for new funding in the 90 days after {asof}. Ranked by an AI that reads 10 years of SEC filings.
 Backtested at about 12x a random pick. A forecast, not a promise. Bookmark this page: it refreshes every Monday.

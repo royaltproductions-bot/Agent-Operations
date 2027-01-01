@@ -11,6 +11,7 @@ from collections import Counter
 
 sys.path[:0] = ["xavier/ops", "xavier/forecasts"]
 from audit_backtest import num, rows
+from phone_css import phone_css
 from direct_sale import APIFY, apify, record_offer, req, stripe
 
 OFFER, NAME = "audit-list-2026", "New 401(k) audits: full list"
@@ -116,7 +117,7 @@ def render(picks, place=""):
 <meta name="robots" content="noindex"><title>{title}</title>
 <style>body{{font:15px/1.45 system-ui,Arial,sans-serif;margin:0;background:#0f0a1e;color:#eee}}header,main{{padding:20px}}h1{{color:#ffc400;margin:0 0 6px}}
 p{{max-width:75ch}}.s{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;background:#17112b}}td,th{{padding:8px;border-bottom:1px solid #2c2448;vertical-align:top;text-align:left}}
-th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#b6adcb}}select{{font:inherit;padding:8px}}.kit{{margin-top:16px;padding:14px;background:#17112b;border-radius:10px;max-width:80ch}}summary{{cursor:pointer;color:#ffc400;font-weight:700}}</style></head><body>
+th{{color:#ffc400}}a{{color:#9fd0ff}}small{{color:#b6adcb}}select{{font:inherit;padding:8px}}.kit{{margin-top:16px;padding:14px;background:#17112b;border-radius:10px;max-width:80ch}}summary{{cursor:pointer;color:#ffc400;font-weight:700}}{phone_css({3: "People with balances", 4: "Plan assets", 5: "Plan"})}</style></head><body>
 <header><h1>{title}</h1><p>{len(picks):,} {place or "US"} companies whose 401(k) went over 120 people with balances during {YEAR}. They filed as a small plan with no audit for {YEAR},
 and most will need an independent auditor for the {YEAR + 1} plan year. That report is due {DUE}, or October 15 with an extension.</p>
 <p>Check the starting count with the company before you quote: some plans correct their numbers, merge or close. Bookmark this page, it is updated every month.

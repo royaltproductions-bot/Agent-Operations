@@ -3,6 +3,7 @@ Run from the repo root: python3 xavier/ops/compare_page.py, then upload the page
 Prices read 31 Dec 2026 on each seller's own page (research/2026-12-31-compare-funding-lists.md). Recheck them monthly and change CHECKED."""
 import sys
 sys.path.insert(0, "xavier/ops")
+from phone_css import phone_css
 from search_pages import page
 CHECKED = "December 31, 2026"
 NAME = "funded-startup-lead-lists-compared.html"
@@ -45,4 +46,5 @@ One payment. The page and the spreadsheet open right away, and the same link is 
 
 We run one of the seven, so read it with that in mind. We went by each seller's own page and didn't buy or test the other lists. Prices and offers change, so check the seller's page before you pay. We're not affiliated with any of them and get nothing if you buy from them. Spotted a mistake? Tell us [on Bluesky](https://bsky.app/profile/xavierdatalabs.bsky.social).
 """
-open(f"xavier/site/{NAME}", "w").write(page(MD, None, NAME, "og-funding.png", []))
+open(f"xavier/site/{NAME}", "w").write(page(MD, None, NAME, "og-funding.png", []).replace(
+    "</style>", phone_css({2: "Price", 3: "Who is on it", 4: "Who you can reach", 5: "Try it free"}) + "</style>"))
