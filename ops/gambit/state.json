@@ -19078,7 +19078,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzIsImNoZWNrcG9pbnRBdCI6MTc5ODc2Mjg2MTM3MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzIsImNoZWNrcG9pbnRBdCI6MTc5ODc2NDA2Mzc0MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19136,8 +19136,8 @@
           "unpaid"
         ]
       },
-      "samples": 33435,
-      "updated_at": "2027-01-01T00:21:08.706284+00:00"
+      "samples": 33452,
+      "updated_at": "2027-01-01T00:41:11.046003+00:00"
     },
     "open_list": {
       "keys": [
@@ -19165,16 +19165,18 @@
           "unpaid"
         ]
       },
-      "samples": 48651,
-      "updated_at": "2027-01-01T00:21:00.908328+00:00"
+      "samples": 48677,
+      "updated_at": "2027-01-01T00:41:03.204576+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-01T00:21:08.724521+00:00",
-  "last_check": "2027-01-01T00:21:08.741314+00:00",
+  "last_bid_reconciliation": "2027-01-01T00:41:11.065551+00:00",
+  "last_check": "2027-01-01T00:41:11.081754+00:00",
   "market_observation": {
     "fetched_at": "2027-01-01T00:40:57.725499+00:00",
+    "last_checked_at": "2027-01-01T00:41:03.204579+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20622,7 +20624,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2026-12-31T23:40:55.907950+00:00",
+      "checked_at": "2027-01-01T00:41:02.423186+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20763,7 +20765,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2026-12-31T23:40:56.238350+00:00",
+      "checked_at": "2027-01-01T00:41:02.667535+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20820,20 +20822,6 @@
         "workerDisplayName"
       ],
       "listings": [
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T00:05:18.000Z",
-          "fit": false,
-          "id": "0xb6c40652f9187e296c8ffcd61542b2e66d1dfef2dbd9cf69cedf4c2ee5edb59f",
-          "mode": "bounty",
-          "posted_at": "2026-12-31T22:05:18.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "# Pearlhash GPU contest 10 \u00b7 r106d91d3 \u00b7 optional PRE bonus $0.01\n\nVerify this public Base bounty on Taskmarket, request",
-          "visibility": "public"
-        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21098,6 +21086,20 @@
           "reward_usd": 1.0,
           "status": "open",
           "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, fo",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-05T18:45:18.000Z",
+          "fit": true,
+          "id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
+          "mode": "bounty",
+          "posted_at": "2026-12-29T18:45:18.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients b",
           "visibility": "public"
         }
       ],
@@ -23982,8 +23984,8 @@
         }
       },
       "status": "observed_public",
-      "suitable_open_count": 16,
-      "suitable_open_reward_usd": 53.9
+      "suitable_open_count": 17,
+      "suitable_open_reward_usd": 54.9
     }
   },
   "operator_actions_done": {
