@@ -37,3 +37,14 @@ Searched Facebook for Florida, California and New York accountant groups. No sta
 - [Accountant Connect](https://www.facebook.com/groups/843308270851021) (41.7K): skipped. Its rules say no spamming, for educational content and networking, and it is based in Calgary.
 
 Texas accountants post at 5:10 PM ET: 29 views from 16 people, 2 engagements. Recruiter group post: 10 views from 6 people.
+
+## Added 31 Dec, 11 PM ET run: two more buyer groups
+
+Searched for CPA firm owners, 401(k) audits, B2B sales agencies, benefits brokers and IT service firms. Rules and counts are from each group's About page, and the newest posts were looked at.
+
+- **[Accounting and Bookkeeping, CPA California | Orange County | Dallas, Texas](https://www.facebook.com/groups/accountingandbookkeepingunitedstatesofamerica)**: 2.8K members, 209 posts last month, no rules listed, US accountants and tax preparers posting offers. **Page joined.** Post Tuesday 5 Jan, before the 6 Jan refresh changes the counts: `2027-01-05-california-first-401k-audits.png`, link `companies-needing-401k-audit-california.html?from=facebook`.
+  > 388 California companies filed their last 401(k) report without an audit, then grew past 120 people in the plan. Most will need an auditor for 2026. Three are free with phone numbers, and the full California list is $29. Anyone here taking on new 401(k) audits this year?
+- **[Insurance Brokers](https://www.facebook.com/groups/165962604206122)**: 7.8K members, 483 posts last month, no rules listed, US agencies and wholesalers posting offers (commercial lines and workers' comp among them). **Page joined.** Post 1 Jan, daytime (the card shows this week's ten, so it goes stale Monday): `2027-01-01-call-these-10-first-insurance.png`, link `sell-to-startups.html?sell=insurance&from=facebook`.
+  > Business insurance brokers: companies with outside investors often get asked for directors and officers cover right before the papers are signed. Here are ten startups we think get money next, plus who to ask for and what to say, free. Do you write many startups?
+
+Skipped: IT & MSP Business Owners Group (31K, bans promotion), Certified Public Accountant (C.P.A) (21.8K, bans promotion), MSP Tools (1.7K, mostly movie clips), B2B lead generation groups (people selling lists).

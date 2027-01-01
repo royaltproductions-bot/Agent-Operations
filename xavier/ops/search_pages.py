@@ -73,10 +73,10 @@ p,li{max-width:66ch}a{color:#a8d1ff}a:focus-visible{outline:3px solid #a8d1ff;ou
 th{font-size:14px;color:var(--dim)}footer{margin-top:48px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
 @media(max-width:600px){th,td{padding:10px 6px 10px 0;font-size:14px;overflow-wrap:break-word}th{font-size:12px}}"""
 
-# buy links on the state audit pages look like buttons, and on phones the company table drops the industry so the phone number fits
+# buy links on the state audit pages look like buttons, and on phones each company becomes a block with its phone number in gold
 BUTTON = """
 p strong a[href*="buy.stripe.com"]{display:inline-block;background:var(--gold);color:#0f0a1e;padding:12px 18px;border-radius:8px;text-decoration:none}
-@media(max-width:600px){th,td{padding:10px 5px 10px 0;font-size:13px}th{font-size:12px}table:has(th:nth-child(5)) :is(th,td):nth-child(3){display:none}table:has(th:nth-child(5)) td:last-child{white-space:nowrap}}"""
+@media(max-width:600px){th,td{padding:10px 5px 10px 0;font-size:13px}th{font-size:12px}table:has(th:nth-child(5)),table:has(th:nth-child(5)) :is(tbody,tr,td){display:block}table:has(th:nth-child(5)) thead{display:none}table:has(th:nth-child(5)) tr{padding:12px 0;border-bottom:1px solid var(--line)}table:has(th:nth-child(5)) td{padding:1px 0;border:0;font-size:15px}table:has(th:nth-child(5)) td:first-child{font-weight:700}table:has(th:nth-child(5)) td:nth-child(4)::before{content:"People with balances, 2025: ";color:var(--dim)}table:has(th:nth-child(5)) td:last-child{color:var(--gold);font-weight:700}}"""
 
 # on phones the state funding tables drop the industry (the state index drops the company count) and the auditor tables drop the share, so the number people came for fits
 PHONE = {"funding-by-state": "\n@media(max-width:600px){table:has(th:nth-child(5)) :is(th,td):nth-child(4){display:none}table:has(th:nth-child(5)) td:last-child{white-space:nowrap}table:has(th:nth-child(4):last-child) :is(th,td):nth-child(3){display:none}}",
