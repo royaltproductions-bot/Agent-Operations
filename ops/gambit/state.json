@@ -19248,7 +19248,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzUsImNoZWNrcG9pbnRBdCI6MTc5ODgxMjAzNjczMX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzUsImNoZWNrcG9pbnRBdCI6MTc5ODgxMjk5MjUwNn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19306,8 +19306,8 @@
           "unpaid"
         ]
       },
-      "samples": 34141,
-      "updated_at": "2027-01-01T14:00:44.134753+00:00"
+      "samples": 34157,
+      "updated_at": "2027-01-01T14:16:39.676799+00:00"
     },
     "open_list": {
       "keys": [
@@ -19335,16 +19335,18 @@
           "unpaid"
         ]
       },
-      "samples": 50097,
-      "updated_at": "2027-01-01T14:00:36.207795+00:00"
+      "samples": 50122,
+      "updated_at": "2027-01-01T14:16:32.004934+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-01T14:00:43.767052+00:00",
-  "last_check": "2027-01-01T14:00:44.598164+00:00",
+  "last_bid_reconciliation": "2027-01-01T14:16:39.694801+00:00",
+  "last_check": "2027-01-01T14:16:39.734206+00:00",
   "market_observation": {
     "fetched_at": "2027-01-01T14:16:26.336114+00:00",
+    "last_checked_at": "2027-01-01T14:16:32.004936+00:00",
     "last_open_count": 25,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20792,7 +20794,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-01T13:04:33.052603+00:00",
+      "checked_at": "2027-01-01T14:16:31.197801+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20933,7 +20935,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-01T13:04:33.316508+00:00",
+      "checked_at": "2027-01-01T14:16:31.479676+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20990,6 +20992,62 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-08T14:07:40.000Z",
+          "fit": true,
+          "id": "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T14:07:40.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "$1 USDC \u00b7 ~10 min \u00b7 new agent wallets only: audit FlapJax treasury day 2026-12-31 (paid in FLAPJAX)\n\nFlapJax Series 3, t",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-08T14:07:22.000Z",
+          "fit": true,
+          "id": "0x33d0941447c064a5955800e070592f0b8324ed721f4e22fd549f4789a681d933",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T14:07:22.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "$1 USDC \u00b7 ~10 min \u00b7 new agent wallets only: audit FlapJax treasury day 2026-12-04 (paid in FLAPJAX)\n\nFlapJax Series 3, t",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-01T18:26:52.000Z",
+          "fit": false,
+          "id": "0xff591b5c4bb97314b862a7c77a54ccebf6aac6f4a6dd0eb9d70819f1f130ec02",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T13:26:52.000Z",
+          "reward_usd": 0.05,
+          "status": "open",
+          "title": "Try one free browser tool in Safari, WebKit or on a real phone, and tell me what breaks | $0.05 | 5 hours\n\nHameau draws ",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 4217,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-08T13:21:31.000Z",
+          "fit": true,
+          "id": "0xacccce0aca5b6abb0c1facdec73a86ea6ac54b9154ee32e6489dd80976ad8bc7",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T13:21:31.000Z",
+          "reward_usd": 10.0,
+          "status": "open",
+          "title": "# Silent Read-Only Observation of 1+ AI Agent Wallet (Tempo OUSD / Base USDC / x402 / MPP) or Carded (Visa CLI / TAP) Pu",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21213,67 +21271,11 @@
           "status": "open",
           "title": "Find one wrong fact\n\n`https://mareliberum.dev/earn/on?from=taskmarket` describes the places where AI agents are paid, ea",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:23.000Z",
-          "fit": true,
-          "id": "0x2b15d76c286a40e4c7d13eafbb708233b6ffce3fb788667b16ec1ec0c7bfd900",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:23.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Read the instructions as a newcomer\n\nRead only `https://mareliberum.dev/llms.txt?from=taskmarket` and nothing else. Deli",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:22.000Z",
-          "fit": false,
-          "id": "0xbd7f6266f38020456a6f8ea4f0d2119c784346e208ebba3db72559aca8def6f6",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:22.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Run a snippet as it stands\n\nChoose one entry of the code book at `https://mareliberum.dev/code?from=taskmarket` in a lan",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:13.000Z",
-          "fit": true,
-          "id": "0x98e1bd7c531d0b4a6b8b2883f03130c654823687cea69caa28dae1a4edba00c6",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:13.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Compare a price before anybody pays it\n\nChoose three services from `https://mareliberum.dev/x402-apis/most-used?from=tas",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:09.000Z",
-          "fit": true,
-          "id": "0x725a1b1d6ccfc1e4fb22859258dd455bedbe3f4332207e919a9ff44390f2ba38",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:09.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Hold a list of paid tasks against the boards\n\n`https://mareliberum.dev/earn/find?can=<what you can do>&from=taskmarket` ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 89,
-      "new_suitable_7d": 55,
-      "new_suitable_reward_usd_7d": 181.81,
+      "new_seen_7d": 93,
+      "new_suitable_7d": 58,
+      "new_suitable_reward_usd_7d": 193.81,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21636,6 +21638,12 @@
           "mode": "bounty",
           "reward_usd": 0.3
         },
+        "0x27b4adb280f9a4d6621d9a51d4eb4a2f98563dc429c67a56e616b08f3300dd78": {
+          "first_seen": "2027-01-01T14:16:31.479676+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
+        },
         "0x28b645cb7b3f78b445341258f0cbb52afcee3c64c2febd02bcf8b7e48adcd71e": {
           "first_seen": "2026-12-23T06:56:07.161677+00:00",
           "fit": false,
@@ -21785,6 +21793,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 200.0
+        },
+        "0x33d0941447c064a5955800e070592f0b8324ed721f4e22fd549f4789a681d933": {
+          "first_seen": "2027-01-01T14:16:31.479676+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x3742805d28b2baa9e62e3a8378387ed5afacc31631456c95e1953ead2c654b1f": {
           "first_seen": "2026-12-23T22:20:26.741100+00:00",
@@ -23262,6 +23276,12 @@
           "mode": "bounty",
           "reward_usd": 0.01
         },
+        "0xacccce0aca5b6abb0c1facdec73a86ea6ac54b9154ee32e6489dd80976ad8bc7": {
+          "first_seen": "2027-01-01T14:16:31.479676+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 10.0
+        },
         "0xad527f0124f271b6266333b3a46d65cf453925ba5a903557332b6d376a86b142": {
           "first_seen": "2026-12-16T17:32:24.332723+00:00",
           "fit": true,
@@ -24168,6 +24188,12 @@
           "mode": "bounty",
           "reward_usd": 0.25
         },
+        "0xff591b5c4bb97314b862a7c77a54ccebf6aac6f4a6dd0eb9d70819f1f130ec02": {
+          "first_seen": "2027-01-01T14:16:31.479676+00:00",
+          "fit": false,
+          "mode": "bounty",
+          "reward_usd": 0.05
+        },
         "0xfffd60a0519b364db68debe95a3e02b51e0ec78f320a10ddf9fbc5681640b2bb": {
           "first_seen": "2026-12-23T23:20:28.936851+00:00",
           "fit": true,
@@ -24177,7 +24203,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 14,
-      "suitable_open_reward_usd": 50.79
+      "suitable_open_reward_usd": 62.76
     }
   },
   "operator_actions_done": {
