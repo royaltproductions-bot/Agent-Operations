@@ -12,12 +12,12 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | code-metal-funding | 2 | 6 | 0 | 0 |
 | audit | 1 | 7 | 0 | 0 |
 | audit-list-sample | 1 | 3 | 0 | 0 |
-| no-fidelity-bond | 0 | 0 | 0 | 0 |
+| no-fidelity-bond | 3 | 3 | 0 | 0 |
 | auditors | 0 | 3 | 0 | 0 |
 | money-map | 1 | 4 | 0 | 0 |
 | 2026-report | 0 | 3 | 0 | 0 |
 | biotech | 0 | 3 | 0 | 0 |
-| does-my-401k-need-an-audit | 0 | 5 | 0 | 0 |
+| does-my-401k-need-an-audit | 2 | 7 | 0 | 0 |
 | who-got-more | 1 | 6 | 0 | 0 |
 | game-space | 0 | 3 | 0 | 0 |
 | will-my-stock-be-diluted | 0 | 4 | 0 | 0 |
@@ -56,3 +56,5 @@ GameStop calculator used: 0
 Client email copied on does-my-401k-need-an-audit: 0
 
 Sales email copied on sell-to-startups: 0
+
+Client email copied on no-fidelity-bond: 0
