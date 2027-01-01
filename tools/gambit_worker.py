@@ -296,9 +296,15 @@ class AttachmentRedirect(urllib.request.HTTPRedirectHandler):
                                       headers={"User-Agent": "AriOperations-Gambit/1.0"})
 
 
+def attachment_ref(meta):
+    """TryBounty documents bounty attachments as fileUploadId (helper 12-31 #1)."""
+    return str(meta.get("fileUploadId") or meta.get("file_upload_id") or
+               meta.get("id") or meta.get("attachment_id") or "")
+
+
 def read_text_attachment(meta, hint_text=""):
     """Read bounded text and common business documents from a signed attachment."""
-    attachment_id = str(meta.get("id") or meta.get("attachment_id") or "")
+    attachment_id = attachment_ref(meta)
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", attachment_id):
         raise ValueError("attachment_id_unavailable")
     filename = str(meta.get("filename") or meta.get("name") or "")[:100]
@@ -363,8 +369,9 @@ def unreadable_attachment_question(unreadable):
 
 def text_sources(details, messages=None):
     """Extract bounded reference text; never store buyer content in state."""
-    files = list(details.get("attachments") or [])
     bounty = details.get("bounty") or {}
+    files = list(details.get("attachments") or [])
+    files += [m for m in bounty.get("attachments") or [] if isinstance(m, dict)]
     hint_text = " ".join(str(bounty.get(field) or "") for field in
                          ("title", "description", "verification"))
     hint_text += " " + " ".join(
@@ -379,7 +386,7 @@ def text_sources(details, messages=None):
     sources, unreadable, seen = [], [], set()
     remaining = MAX_SOURCE_CHARS
     for meta in files:
-        attachment_id = str(meta.get("id") or meta.get("attachment_id") or "")
+        attachment_id = attachment_ref(meta)
         if attachment_id and attachment_id in seen:
             continue
         seen.add(attachment_id)
