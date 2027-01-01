@@ -41,3 +41,15 @@ Six Facebook group searches (California, New York, Florida, surety bonds, agency
 - Not checked: Insurance Brokers, the 3K one (groups/1772123063014283), and Property Casualty Insurance Brokers/Financial Advisors/Real Estate Agents (1.4K).
 
 **New card for Bluesky, the Page or X:** `2027-01-03-states-no-theft-cover.png` ranks the eight states with the most of these companies. Link `no-fidelity-bond.html?from=<channel>`. Both cards come from ops/state_bond_card.js: set PICK to TX, FL or US.
+
+## Added 1 Jan, 9 AM ET run: what the bond costs the client
+
+Agents will ask if this is an easy sale, so the page and the buyers' call script now carry real prices.
+- [The Hartford's November 2024 sheet](https://hig-res.cloudinary.com/image/upload/erisa_pricing_flyer.pdf): $100 a year or $270 for three years up to $385,000; $114 or $308 at $500,000. Not Hawaii or Washington, which are priced separately.
+- [Surety Bonds Direct](https://www.suretybondsdirect.com/educate/faq/erisa-bond-cost): three years for $250 at $100,000, $450 at $500,000.
+- [Old Republic Surety in IA Magazine](https://www.iamagazine.com/?p=23584) (June 2024) tells independent agents a $200,000 bond runs $100 a year and calls these bonds a natural add-on.
+- No source gave the agent's commission. On a $100 policy it has to be small, so sell this as a door opener, never as income from the bond itself.
+
+Card: `2027-01-02-hundred-dollar-cover.png` (ops/bond_price_card.js), link `no-fidelity-bond.html?from=<channel>`. Not posted yet.
+
+Listing idea, checked quickly: the independent agents' association has a product directory ([TechCompare](https://techcompare.independentagent.com/journey/sales--marketing)) with lead generation and prospecting vendors. The page doesn't say how to get in or what it costs; not checked further.
