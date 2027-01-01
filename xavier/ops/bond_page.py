@@ -31,7 +31,7 @@ PAGE = r'''<!DOCTYPE html>
 <p>You're asking about one box on a form they already filed: is that answer right? If the form is wrong, you helped them catch it. If it's right, they probably need a bond. The bond itself is a small policy, and it gives you a reason to ask who handles the rest: fiduciary liability, crime, cyber, workers' comp.</p>
 <p>The bond usually has to be about 10% of what's in the plan, from $1,000 up to $500,000, <a target="_blank" rel="noopener" href="https://www.dol.gov/sites/dolgov/files/ebsa/pdf_files/2008-04.pdf">according to the Labor Department</a>. We work out that figure for every company.</p>
 <h2>What's on the list</h2>
-<p>Real entries with the names held back. Buyers get the company name, address and, for nearly all of them, a phone number.</p>
+<p>Real entries from the larger plans, with the names held back. Buyers get the company name, address and, for nearly all of them, a phone number.</p>
 <div id="ex"></div>
 <p class="again"><a class="buy" data-buy target="_blank" rel="noopener" href="@@BUY@@">Get the full US list for $49</a> <a href="#st" id="pick">Check another state</a></p>
 <h2>Before you buy</h2>
