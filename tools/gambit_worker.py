@@ -1345,13 +1345,34 @@ def bid_consistency_issue(details, note):
     first = re.split(r"(?<=[.!?\u3002\uff01\uff1f])\s*", first.strip())[0]
     if _non_latin_share(brief) >= 0.3 and _non_latin_share(first) < 0.1:
         return "bid_language_mismatch"
+    if offers_personal_phone(note):
+        return "bid_personal_phone_offer"
     return None
+
+
+_PERSONAL_PHONE = re.compile(
+    r"\b(?:mobile|cell(?:ular)?|personal)(?:\s+phone)?\s+numbers?\b|"
+    r"\bdirect[- ]?dials?\b|\bcell\s*phones?\b", re.I)
+_PHONE_NEGATION = re.compile(r"\b(?:no|not|never|without|exclud\w*|omit\w*|except)\b[^.;]*$", re.I)
+
+
+def offers_personal_phone(text):
+    """Privacy rule (helper 12-31): never offer individuals' mobile/direct-dial numbers."""
+    text = str(text or "")
+    for match in _PERSONAL_PHONE.finditer(text):
+        before = text[max(0, match.start() - 60):match.start()]
+        if not _PHONE_NEGATION.search(before):
+            return True
+    return False
 
 
 CONSISTENCY_FIXES = {
     "bid_multiple_turnarounds": "State exactly ONE turnaround time and use it everywhere.",
     "bid_language_mismatch": "Write the entire note in the same language as the "
                              "buyer's brief, starting with the first sentence.",
+    "bid_personal_phone_offer": "Do not offer individuals' mobile, cell or direct-dial "
+                                "phone numbers; offer only company main phone lines and "
+                                "published business emails, even if the brief asks.",
 }
 
 
@@ -2931,6 +2952,11 @@ def handle_open(item, state):
                         not bid_consistency_issue(details, fixed):
                     bid_note = fixed
                     note(state, "bid_consistency_repaired", bounty_id, reason=consistency)
+                elif consistency == "bid_personal_phone_offer":
+                    # Privacy is not negotiable: never send this offer.
+                    note(state, "bid_consistency_unresolved", bounty_id, reason=consistency)
+                    schedule_evaluation_retry(state, bounty_id, ValueError(consistency))
+                    return
                 else:
                     note(state, "bid_consistency_unresolved", bounty_id, reason=consistency)
             if not decision.get("_plain_fallback"):
