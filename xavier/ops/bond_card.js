@@ -10,7 +10,7 @@ T('XAVIER · ARI Operations',60,62,700,30,'#fff');T('FOR INSURANCE AGENTS',1140,
 T('10,703 companies',60,172,900,116,'#3cf08c');T('say their 401(k) has no theft cover.',60,272,800,60,'#fff');
 T('Most plans must have it. It is called a fidelity bond, and the yearly report asks.',60,338,500,30,'#aab9dc');
 S.forEach(([n,v],i)=>{const Y=392+i*100;R(60,Y,1080,86,16,'#14244c');R(60,Y,1080*v/1580*.62,86,16,'#1f4a86');T(n,92,Y+44,700,38,'#fff');T(v.toLocaleString('en-US'),1108,Y+44,800,44,'#ffce28','right')});
-R(60,1210,1080,104,20,'#3cf08c');T('26% of the ones that said no a year earlier now say they have one.',600,1263,800,34,'#081430','center',1020);
+R(60,1210,1080,104,20,'#3cf08c');T('The Labor Department once wrote to 1,200 plans that said no. 43% bought a bond.',600,1263,800,34,'#081430','center',1020);
 T('Who do they call? Check your state free.',600,1362,700,38,'#fff','center');
-T('Companies with 25+ savers, 2025 plan reports, US Labor Department. Some may have marked the wrong box.',600,1440,500,24,'#aab9dc','center');
+T('Companies with 25+ savers, 2025 plan reports, US Labor Department. Some may have marked the wrong box. 43%: early count, 2013 plans.',600,1440,500,24,'#aab9dc','center');
 return c}

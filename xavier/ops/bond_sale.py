@@ -58,6 +58,7 @@ def build():
 KIT = """<details class="kit"><summary>First call kit: who to ask for and what to say</summary>
 <p><b>Ask for</b> whoever handles the 401(k): the HR or office manager, the controller, or the owner at a small company.</p>
 <p><b>On the phone:</b> "Hi, this is [name] from [agency]. I'm calling about your 401(k). Your 2025 plan report has the fidelity bond question marked no. That's the coverage that pays the plan back if somebody steals from it, and most plans are required to have it. Do you know if that answer is right?"</p>
+<p><b>If they ask why it matters:</b> "The Labor Department has checked that answer before. It wrote to 1,200 plans that had marked no for 2013, and asked each to show a bond or get one."</p>
 <p><b>If they say they have one:</b> "Good. Then the form may just be marked wrong, and whoever prepares it can fix that. Is the bond still about 10% of what's in the plan?"</p>
 <p><b>If they don't know:</b> "It may be inside your crime or business policy, if the plan is named on it. Send me the page and I'll look."</p>
 <p><b>If they don't have one:</b> "I can get you a price. I need the plan's legal name, its total assets and how many people handle the money."</p>
