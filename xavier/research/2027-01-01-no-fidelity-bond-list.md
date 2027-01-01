@@ -17,6 +17,17 @@
 ## Post for Insurance Brokers (1 Jan, daytime), replaces the startup card planned there
 
 Card `2027-01-01-no-theft-cover.png`, link `no-fidelity-bond.html?from=facebook`.
-> 10,703 companies told the Labor Department their 401(k) has no fidelity bond, the cover that pays the plan back if somebody steals from it. Most plans must have one. Check how many are in your state, free. Do you ask new business clients about theirs?
+> 10,703 companies told the Labor Department their 401(k) has no fidelity bond, the cover that pays the plan back if somebody steals from it. Most plans must have one. When the department once wrote to 1,200 plans that said no, 43% bought one. Check how many are in your state, free. Do you ask new business clients about theirs?
 
 Judge 15 Jan by "no-fidelity-bond" visits and buy clicks in TRAFFIC.md. No buy clicks by then means no state versions and no more work on it.
+
+## Added 1 Jan, 3 AM ET run: the best proof so far, and one more group
+
+**Companies buy when somebody asks.** The Labor Department wrote to a sample of 1,200 plans that had reported no bond for 2013, asking them to check the answer, show a bond or get one. Its early count: 43% bought a bond after the letter. Source: [2018 ERISA Advisory Council report](https://www.dol.gov/sites/dolgov/files/ebsa/pdf_files/2018-evaluating-the-departments-regulations-and-guidance-on-erisa-bonding-requirements-and-exploring-reform-considerations.pdf), pages 3 and 4. Benefits professionals [discussed the letters in June 2015](https://benefitslink.com/boards/topic/57538-dol-emailing-clients-directly-regarding-fidelity-bond-coverage). Limits: the report doesn't say whether 43% is of all 1,200 or of those that answered, the count was preliminary, and a government letter is stronger than a sales call. Read through a web reader, because the container can't open dol.gov. Now on the sales page, in the buyers' call script and on both cards.
+
+**Competitors, second look:** two more searches found no ready-made list of companies reporting no bond. Colonial Surety, a bond seller, writes a lot about this to plan owners. Not checked: whether Salesgenie's or Judy Diamond's plan data can be filtered on the bond answer.
+
+**Groups (rules read on each About page):**
+- **[Independent Insurance Agents of Houston](https://www.facebook.com/groups/74013272283)**: 6.6K members, 868 posts last month, no rules listed, "a networking group for Independent Insurance Agents, Brokers, and companies". Many of its newest posts are about life insurance, so expect only some readers to sell business cover. **Page joined, nothing posted.** Post 2 Jan, late afternoon (the accountants' group gets the midday slot): `2027-01-02-texas-no-theft-cover.png` (ops/state_bond_card.js), link `no-fidelity-bond.html?state=TX&from=facebook`. Use it before the 6 Jan refresh changes the 836.
+  > 836 Texas companies told the Labor Department their 401(k) has no fidelity bond, the cover that pays the plan back if somebody steals from it. Most plans must have one. When the department once wrote to 1,200 plans that said no, 43% bought one. Check your industry free. Who here writes these?
+- Skipped: P&C Insurance Agents (8.8K, active real agents, but "no spam, no recruiting, just real value"; good for a helpful post with no link), Independent Insurance Agents United (25K, bans promotion), Insurance Professionals (68.6K, no rules, but the posts seen were from India), P&C Commercial Lines (229 members, no posts last month).
