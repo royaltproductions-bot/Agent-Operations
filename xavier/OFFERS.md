@@ -5,3 +5,4 @@
 - **New 401(k) audits: one region** $49 one-time each. Northeast (567): https://buy.stripe.com/3cIfZgbo4bn9eQa4ET7Re17, Southeast (532): https://buy.stripe.com/6oU14m1Nu76T5fA8V97Re18, Midwest (501): https://buy.stripe.com/3cIcN40Jq0Iv9vQc7l7Re19, Mountain and Southwest (411): https://buy.stripe.com/aFa7sK2Rybn937seft7Re1a, West Coast (464): https://buy.stripe.com/00w28qbo49f18rMgnB7Re1b
 - **Follow the Money: full list** (200 companies, 198 with company phone, refreshed weekly): $29 one-time. Buy: https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V
 - **Protect Your Money: full stock dilution list** (200 companies, 200 with a ticker, refreshed weekly): $29 one-time. Buy: https://buy.stripe.com/7sYcN40Jqcrd4bwgnB7Re1c
+- **401(k)s with no fidelity bond: full US list** (10,703 companies, 10,617 with phone, updated monthly): $49 one-time. Buy: https://buy.stripe.com/fZu7sK1NugHt4bweft7Re1d
