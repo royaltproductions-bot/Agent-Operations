@@ -26,6 +26,7 @@ jobs:
           PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
         run: python xavier/ops/bond_sale.py
       - name: Record offer and counts
+        if: github.event_name == 'schedule' || inputs.publish
         run: |
           git config user.name "xavier-bot"
           git config user.email "xavier-bot@users.noreply.github.com"

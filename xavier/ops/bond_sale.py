@@ -138,9 +138,9 @@ if __name__ == "__main__":
     rows_ = [p for p in picks if p["phone"]]
     # example rows carry no names: these companies reported a gap, so only buyers see who they are
     seen, examples = set(), []
-    for p in rows_:
-        if p["state"] not in seen and 40 <= p["people_with_balances"] and len(examples) < 8:
-            seen.add(p["state"]); examples.append({k: p[k] for k in ("industry", "state", "people_with_balances", "plan_assets_usd", "bond_about_usd", "also_no_bond_2024")})
+    for p in rows_[::7]:  # ordinary sizes, each from a different state and industry
+        if not {p["state"], p["industry"]} & seen and 400_000 <= p["plan_assets_usd"] <= 4_000_000 and p["industry"] not in ("Not listed", "Other services") and len(examples) < 8:
+            seen |= {p["state"], p["industry"]}; examples.append({k: p[k] for k in ("industry", "state", "people_with_balances", "plan_assets_usd", "bond_about_usd", "also_no_bond_2024")})
     site = {"year": YEAR, "minPeople": MIN_PEOPLE, "priceUsd": PRICE_CENTS // 100, "total": len(picks), "withPhone": phones, "proof": proof,
             "twoYears": sum(p["also_no_bond_2024"] == "yes" for p in picks), "assets": sum(p["plan_assets_usd"] for p in picks),
             "examples": examples, "counts": [[i, s, n] for (i, s), n in sorted(counts.items())]}
