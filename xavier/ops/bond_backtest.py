@@ -6,7 +6,7 @@ import os, sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-sys.path[:0] = ["xavier/ops"]
+sys.path[:0] = ["xavier/ops", "xavier/forecasts"]
 from audit_backtest import num, rows
 
 
