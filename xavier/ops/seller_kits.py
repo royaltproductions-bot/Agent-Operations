@@ -118,7 +118,7 @@ button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px s
 </div></section>
 <section class="box next" aria-label="Get the full list"><p><strong id="more">Those are 10 of the 200 companies on this week's list.</strong><br>The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. These scripts come with it.</p>
 <a class="buy" target="_blank" rel="noopener" href="{BUY}">Get all 200 companies for $29</a>
-<p class="note">One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, or <a href="index.html">count the companies in your state</a>.</p></section>
+<p class="note">One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, call <a href="recently-funded-startups.html">companies that just got money</a> for free, or <a href="index.html">count the companies in your state</a>.</p></section>
 {hiring_block()}<h2>Why call before the funding is news?</h2>
 <p>Because the hiring has already started. <a target="_blank" rel="noopener" href="https://pin.com/blog/how-to-get-clients-staffing-agency">Pin, a recruiting software company</a>, looked at rounds announced from 2018 to mid-2024. In the three months before the news, companies were already starting more people a month than they had 7 to 12 months before it: 45% more ahead of a seed round, 26% more ahead of a Series A and 15% more ahead of a Series B. New people need laptops, payroll, insurance and somewhere to sit.</p>
 <h2>One rule before you call</h2>
