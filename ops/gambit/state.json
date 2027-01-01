@@ -7795,7 +7795,8 @@
     },
     "mx7329ztw9yg2ex06hwfm84ags8n7z2k": {
       "first_detected_at": "2027-01-01T03:32:34.181298+00:00",
-      "last_known_status": "open",
+      "first_unlisted_at": "2027-01-01T03:57:40.297763+00:00",
+      "last_known_status": "not_in_open_list",
       "last_seen_open_at": "2027-01-01T03:32:34.181301+00:00",
       "version": 1,
       "versions": {
@@ -19292,16 +19293,18 @@
           "unpaid"
         ]
       },
-      "samples": 49128,
-      "updated_at": "2027-01-01T03:37:39.378822+00:00"
+      "samples": 49154,
+      "updated_at": "2027-01-01T03:57:39.831829+00:00"
     }
   },
   "last_bid_reconciliation": "2027-01-01T03:37:45.959680+00:00",
   "last_check": "2027-01-01T03:37:45.980201+00:00",
   "market_observation": {
     "fetched_at": "2027-01-01T03:57:36.441270+00:00",
+    "last_checked_at": "2027-01-01T03:57:39.831832+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20749,7 +20752,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-01T02:42:36.438479+00:00",
+      "checked_at": "2027-01-01T03:57:39.230160+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20890,7 +20893,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-01T02:42:36.678216+00:00",
+      "checked_at": "2027-01-01T03:57:39.465733+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -20947,6 +20950,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-08T02:48:16.000Z",
+          "fit": true,
+          "id": "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be",
+          "mode": "bounty",
+          "posted_at": "2027-01-01T02:48:16.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "$1 USDC \u00b7 ~10 min \u00b7 new agent wallets only: audit FlapJax treasury day 2026-12-22\n\nFlapJax Series 3, task Q128 (first-ti",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21212,25 +21229,11 @@
           "status": "open",
           "title": "Compare a price before anybody pays it\n\nChoose three services from `https://mareliberum.dev/x402-apis/most-used?from=tas",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T15:05:09.000Z",
-          "fit": true,
-          "id": "0x725a1b1d6ccfc1e4fb22859258dd455bedbe3f4332207e919a9ff44390f2ba38",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T15:05:09.000Z",
-          "reward_usd": 0.01,
-          "status": "open",
-          "title": "Hold a list of paid tasks against the boards\n\n`https://mareliberum.dev/earn/find?can=<what you can do>&from=taskmarket` ",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 89,
-      "new_suitable_7d": 54,
-      "new_suitable_reward_usd_7d": 180.58,
+      "new_seen_7d": 90,
+      "new_suitable_7d": 55,
+      "new_suitable_reward_usd_7d": 181.58,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -22330,6 +22333,12 @@
           "fit": true,
           "mode": "campaign",
           "reward_usd": 40.0
+        },
+        "0x667a364970a607288ea9e20eaefd605004c6146bb4381c35d2e6b784d85866be": {
+          "first_seen": "2027-01-01T03:57:39.465733+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 1.0
         },
         "0x66bada2f5deaff886d0079432c3295b36e0aa12790d7db5cc949d96948c86d8a": {
           "first_seen": "2026-12-24T08:22:21.938653+00:00",
@@ -24116,7 +24125,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 13,
-      "suitable_open_reward_usd": 49.58
+      "suitable_open_reward_usd": 50.57
     }
   },
   "operator_actions_done": {
