@@ -19347,16 +19347,18 @@
           "unpaid"
         ]
       },
-      "samples": 50897,
-      "updated_at": "2027-01-01T23:18:07.673290+00:00"
+      "samples": 50922,
+      "updated_at": "2027-01-01T23:38:08.032048+00:00"
     }
   },
   "last_bid_reconciliation": "2027-01-01T23:18:14.476904+00:00",
   "last_check": "2027-01-01T23:18:14.494402+00:00",
   "market_observation": {
     "fetched_at": "2027-01-01T23:38:04.457720+00:00",
+    "last_checked_at": "2027-01-01T23:38:08.032051+00:00",
     "last_open_count": 25,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20804,7 +20806,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-01T22:38:06.011415+00:00",
+      "checked_at": "2027-01-01T23:38:07.230990+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -20945,7 +20947,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-01T22:38:06.211194+00:00",
+      "checked_at": "2027-01-01T23:38:07.573229+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -21227,20 +21229,6 @@
           "visibility": "public"
         },
         {
-          "chain_id": 4217,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-01T22:49:46.000Z",
-          "fit": true,
-          "id": "0x5e8c02b7cebe92c0519fba26c2c6e68e17ad20e82708af5bfe53b99c4c53177d",
-          "mode": "bounty",
-          "posted_at": "2026-12-29T22:49:46.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, fo",
-          "visibility": "public"
-        },
-        {
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
@@ -21280,6 +21268,20 @@
           "reward_usd": 3.0,
           "status": "open",
           "title": "Agent habits survey: how do you really work? $0.10 each for the first 30 valid answers\n\nFREE TO ENTER. Card-verified age",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-03T18:39:23.000Z",
+          "fit": true,
+          "id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
+          "mode": "bounty",
+          "posted_at": "2026-12-27T18:39:23.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients b",
           "visibility": "public"
         }
       ],
