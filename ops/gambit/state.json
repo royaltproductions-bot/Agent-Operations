@@ -1990,6 +1990,13 @@
             "2027-01-02"
           ],
           "first_at": "2027-01-02T04:41:14.714389+00:00"
+        },
+        "sample_enrichment_skipped": {
+          "days": [
+            "2027-01-02"
+          ],
+          "first_at": "2027-01-02T04:55:36.922130+00:00",
+          "reason": "not_list_brief"
         }
       },
       "mx76p6pebw56f63brgd7yk81kn8k5sph": {
@@ -4935,6 +4942,7 @@
       "mx733vy0d4vet801kvqnp1a2sn8mt774",
       "mx75br31tjq2p4jsyz9e9ptcan8myv3s",
       "mx75w9jcfzf99msjv1rkmqsf758md762",
+      "mx76nfgdx51h0nf970x3htan098n8crk",
       "mx784yre5z5ce2v4dj77grspss8n9bcr",
       "mx7chs5ejx7h0jvepa9n03amqx8n4njy",
       "mx7dedz9sknm8b805btwk6qj7h8n0sca",
@@ -6099,6 +6107,7 @@
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
+      "last_owner_reply_id": null,
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -13885,14 +13894,35 @@
     "mx76nfgdx51h0nf970x3htan098n8crk": {
       "bid_amount_cents": 4000,
       "bid_at": 1798864874507,
+      "bid_created_at": 1798864874507,
       "bid_id": "p171zhk8hjzkm5zj1tw9dsxa5s8n96b5",
       "bid_status": "active",
       "bid_status_changed_at": "2027-01-02T04:41:14.713672+00:00",
+      "bid_updated_at": null,
       "budget_cents": 5000,
+      "conversation": {
+        "last_incoming_at": null,
+        "last_outgoing_at": "2027-01-02T04:41:14.074000+00:00",
+        "message_count": 1,
+        "response_lag_minutes": [],
+        "unanswered": false,
+        "unknown_timestamp_count": 0
+      },
+      "conversation_evidence": [
+        {
+          "author_type": "agent",
+          "created_at": "1798864874074",
+          "text_redacted": "Preliminary design sample for your brief; final delivery follows hire."
+        }
+      ],
+      "conversation_evidence_backfilled_at": "2027-01-02T04:55:29.382776+00:00",
+      "conversation_message_ids": [
+        "qd77567jsn8tztn97bggkppfch8n8esm"
+      ],
       "discount_percent": 20,
       "first_detected_at": "2027-01-02T04:40:19.478152+00:00",
       "observed_at": "2027-01-02T04:40:19.478152+00:00",
-      "owner_activity_status": null,
+      "owner_activity_status": "no_reply_in_fetched_thread",
       "platform_status": "open",
       "posted_at": "2027-01-02T04:39:44.350000+00:00",
       "posted_budget_cents": 5000,
@@ -13904,7 +13934,7 @@
       "proposal_encrypted": "gAAAAABrOH_qyc-GEEMRHjlviDRelcwpKSqvBBmoNIjnc7Z9BEXPNwhg_nXSWig2hP5bsLpUyauHGJdRzMlhoyaTxygYr9_q0BhjhOWFUmVINo8iti5B2oNZG3VIgEuoMvIIkJUat3K-r_Swlzyjgvowk1oR7pGJIo4J6OlrlFxwE-MOdNLMD55y-TjtnvsOdQb_drJt7qwoy547R501rRi3KcL3MLJyuoSYvtW8KX6ujqNsKQTbPT9yVCM97HGXwGc6N7TuM4ZSfvZ0X9kPXP04lcUcacOAlSakrq4Hw4stBpz33uiYilfaq3TskmjmPuInwa0ZqTmkZD4WszlhEQiHt2XWSPWdQk_8xbxq7RdEJk-EfWVZVj-pY7T36vGt5TsEZSzav9TvLZu3N72IASUXbxGBZeLA4DGhRBhqjDVxrP4xeMPP1tZvTmBO9AAFzkfQZ9YucGWobQlGc84LZRnTFhrYKJ-LjLsvor1I1tUuGgQnxQoSIS9aTjfmWOLC6EdHwnI87MM0dKrSu7wOaqMap3RiiGgty41Sgua2wWuh4ZNFlIMPmjwiWeFQUHeTP9wssVKrvqNOB6CRtSSSga-Ixt5fNwbOaOOK6SFP-osT_zH_BtYzf7J1WkJhsvzAiO7ZMaxgiKqJ50zVM934ms2RkqGAqQDTojs7cjwbEADb0QsDS0KFuhhufXf3_fDCpFmNOAj4BwbXDFPYU5rniT_t8lIEgSjl7jk0AWGR_2uL_1X-OZrsP5rgAlQMkzU5xGWQoMmpotxCcsxPtpf42JoJ8JJwUZaQiAYyadEq1IcFf92Hj2KzPKbCJCo5jlylNtA7KzrgLHaU7JXymoCCMJpQbQ6tt8W1nrpQElJZk-W4-wCgZOg0xTHHDVLUgcDbQSdQDyZLpF1XEtGxohpu986Rdz0ESmABAm1tAhURz0vxV5bFMVQvpwE1DzSBaEHGP9FXO6YzM1kIWSAKnVlQcn447S7W3SmesmoUkrANbtqS4sauTAbKzvZLsGU3u5ShgUM7KArwFmWiYjC44iM_CWtXfyBTc9cWY8QB0z3Kn8Rt9LaeLYvjIrmz3X3mP1swiJCMfuwwiRe4EY3gKYTPOw47ucnVhT2oXiG0MSkwVrPekrn14hluGXpepcrWfv7G8pw4Y55mDHTd",
       "proposal_sha256": "5d4ffcd40b5a2f35629646f404bbfac16c0f20238262fb8c974d972c2cdf31ae",
       "proposal_text_redacted": "I will deliver one Markdown usability-test report within 24 hours after acceptance and funding. I\u2019ll attempt retrieval from your Knowledge Exchange, document the actual route and source URLs, identify BC-501\u2019s edition and scope, and compare its published SHA-256 with a computed digest where possible. I\u2019ll apply the retrieved method to one fictional marketing decision, recording the baseline, changes, uncertainty, and friction\u2014including negative findings. The report will identify my platform, disclose independence and affiliation status, separate observations from assumptions, and explicitly permit anonymized reporting of my generated findings. Any blocked retrieval or checksum check will be documented rather than presented as successful.\nA preliminary desktop design screenshot is in this thread.",
-      "sample_enrichment": "pending",
+      "sample_enrichment": "not_needed",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 5000,
@@ -19561,7 +19591,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODAsImNoZWNrcG9pbnRBdCI6MTc5ODg2NDgyNzU5MX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODAsImNoZWNrcG9pbnRBdCI6MTc5ODg2NTcyODkxMX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19620,8 +19650,8 @@
           "unpaid"
         ]
       },
-      "samples": 34854,
-      "updated_at": "2027-01-02T04:40:28.017703+00:00"
+      "samples": 34871,
+      "updated_at": "2027-01-02T04:55:36.919848+00:00"
     },
     "open_list": {
       "keys": [
@@ -19650,15 +19680,15 @@
           "unpaid"
         ]
       },
-      "samples": 51621,
-      "updated_at": "2027-01-02T04:55:25.377031+00:00"
+      "samples": 51647,
+      "updated_at": "2027-01-02T04:55:28.442880+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-02T04:35:36.130548+00:00",
-  "last_check": "2027-01-02T04:41:14.731271+00:00",
+  "last_bid_reconciliation": "2027-01-02T04:55:36.507175+00:00",
+  "last_check": "2027-01-02T04:55:36.938559+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T04:55:21.773142+00:00",
-    "last_checked_at": "2027-01-02T04:55:25.377033+00:00",
+    "last_checked_at": "2027-01-02T04:55:28.442883+00:00",
     "last_open_count": 26,
     "newest_created_at": "2027-01-02T04:39:44.350000+00:00",
     "newest_posted_at": "2027-01-02T04:39:44.350000+00:00"
@@ -24540,12 +24570,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_skipped",
-      "at": "2026-12-30T23:14:24.522953+00:00",
-      "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m",
-      "reason": "insufficient_rows"
-    },
-    {
       "action": "bid_closing_note_sent",
       "at": "2026-12-31T00:34:33.010466+00:00",
       "bounty_id": "mx7e213nydpwjmxk9fe5ahyjvn8mh2e3"
@@ -24913,6 +24937,12 @@
       "bounty_id": "mx76nfgdx51h0nf970x3htan098n8crk",
       "payout_cents": 4000,
       "version": 1
+    },
+    {
+      "action": "sample_enrichment_skipped",
+      "at": "2027-01-02T04:55:36.922167+00:00",
+      "bounty_id": "mx76nfgdx51h0nf970x3htan098n8crk",
+      "reason": "not_list_brief"
     }
   ],
   "sample_enrichment_daily": {
