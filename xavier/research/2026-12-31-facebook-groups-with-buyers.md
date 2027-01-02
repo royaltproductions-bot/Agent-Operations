@@ -59,3 +59,10 @@ Searched for commercial property brokers and for bookkeeping firm owners. Rules 
 - Skipped: COMMERCIAL Real Estate Brokers And Agents* (32K, bans promotion, many posts from India and Pakistan), NYC Commercial Real Estate (4.9K, no rules, but the newest posts are mostly apartments).
 
 Judge 9 Jan by visits to recently-funded-startups (1 before this post) and by Facebook clicks (4 before this post).
+
+## Changed 1 Jan, 11 PM ET run: the 2 Jan post for Certified Public Accountants (CPA)
+
+Use the new fee numbers instead of the first-audit sales card. Card `2027-01-02-401k-audit-cost.png` (ops/audit_cost_card.js), link `401k-audit-cost.html?from=facebook`.
+> What does a 401(k) audit really cost? Plans with 100 to 149 savers typically paid about $13,000 in 2025, and plans with 5,000 or more about $34,700. That's from fees plans reported to the Labor Department. You can look up your state and plan size free: [link]. Higher or lower than you expected?
+
+Don't ask members what they charge (see research/2027-01-02-what-a-401k-audit-costs.md). Bookkeepers group: that post was still Pending at 11 PM ET on 1 Jan.
