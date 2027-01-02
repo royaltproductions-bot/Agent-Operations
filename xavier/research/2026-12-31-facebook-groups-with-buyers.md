@@ -53,7 +53,7 @@ Skipped: IT & MSP Business Owners Group (31K, bans promotion), Certified Public 
 
 Searched for commercial property brokers and for bookkeeping firm owners. Rules and counts are from each group's About page; the newest posts were looked at in the three marked *.
 
-- **[Looking for a Bookkeeper (US Based)](https://www.facebook.com/groups/296994203054774)***: 6.7K members, 801 posts last month, no rules listed. Nearly every post seen is a US bookkeeper offering services, so they are openly short of clients. **Page joined and POSTED 1 Jan, 3:20 PM ET**, live at once: `2027-01-01-who-does-their-books.png` (ops/who_does_their_books_card.js), link `recently-funded-startups.html?from=facebook`. Next post there no sooner than 8 Jan, with new rows.
+- **[Looking for a Bookkeeper (US Based)](https://www.facebook.com/groups/296994203054774)***: 6.7K members, 801 posts last month, no rules listed. Nearly every post seen is a US bookkeeper offering services, so they are openly short of clients. **Page joined and POSTED 1 Jan, 3:20 PM ET**, still waiting for an admin on 2 Jan, 9:30 AM ET: `2027-01-01-who-does-their-books.png` (ops/who_does_their_books_card.js), link `recently-funded-startups.html?from=facebook`. Next post there no sooner than 8 Jan, with new rows.
 - **[US Based - QuickBooks, Bookkeeping, Payroll and Business Tips](https://www.facebook.com/groups/SmallBusinessHelper)***: 52.5K members, 262 posts last month, rule 1 says promoting your own business is allowed. **Page joined, can't post yet**: an admin reviews two questions first, one being "How long have you been in business in the US?". Left unanswered, only the owner can say. Ask in the Friday summary together with the 40.9K accountants' group.
 - **[Businesses looking for Accountant, CPA, Bookkeeping, Tax Prep](https://www.facebook.com/groups/1625482217940754)**: 98.6K members, 243 posts last month, run by a Georgia accounting firm. Promotion has to be about accounting services, so a client list is a grey area. Not joined.
 - Skipped: COMMERCIAL Real Estate Brokers And Agents* (32K, bans promotion, many posts from India and Pakistan), NYC Commercial Real Estate (4.9K, no rules, but the newest posts are mostly apartments).
@@ -66,3 +66,7 @@ Use the new fee numbers instead of the first-audit sales card. Card `2027-01-02-
 > What does a 401(k) audit really cost? Plans with 100 to 149 savers typically paid about $13,000 in 2025, and plans with 5,000 or more about $34,700. That's from fees plans reported to the Labor Department. You can look up your state and plan size free: [link]. Higher or lower than you expected?
 
 Don't ask members what they charge (see research/2027-01-02-what-a-401k-audit-costs.md). Bookkeepers group: that post was still Pending at 11 PM ET on 1 Jan.
+
+## 2 Jan, 9:30 AM ET: posted in Certified Public Accountants (CPA)
+
+The fee caption went in as a link post. It is waiting for an admin (Pending 1, Published 0). Check facebook.com/groups/2220662942/my_posted_content.
