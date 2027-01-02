@@ -118,6 +118,14 @@
           "reason": "software_deployment"
         }
       },
+      "mx70gjwrb82egqfyeafa47w7g98n802c": {
+        "bid_sent": {
+          "days": [
+            "2027-01-02"
+          ],
+          "first_at": "2027-01-02T02:15:41.410400+00:00"
+        }
+      },
       "mx70q2b3n56fgnqvyjam89ygjx8mg7g6": {
         "evaluation_retry_scheduled": {
           "days": [
@@ -5264,9 +5272,9 @@
       }
     },
     "model_budget": {
-      "call_count": 8,
+      "call_count": 9,
       "month": "2027-01",
-      "reserved_micro_usd": 265422
+      "reserved_micro_usd": 307166
     }
   },
   "bounties": {
@@ -5309,8 +5317,12 @@
       "version": 1
     },
     "mx70gjwrb82egqfyeafa47w7g98n802c": {
-      "action": "evaluation_pending",
-      "at": "2027-01-02T02:15:11.869942+00:00",
+      "action": "bid_active",
+      "at": "2027-01-02T02:15:41.410416+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx70q2b3n56fgnqvyjam89ygjx8mg7g6": {
@@ -10240,16 +10252,25 @@
       }
     },
     "mx70gjwrb82egqfyeafa47w7g98n802c": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 2800,
+      "bid_at": 1798856141199,
+      "bid_id": "p17f0m3hy3mhcqqpzptjcqy54n8n9e6z",
+      "bid_status": "active",
+      "bid_status_changed_at": "2027-01-02T02:15:41.409671+00:00",
       "budget_cents": 3500,
+      "discount_percent": 20,
       "first_detected_at": "2027-01-02T02:15:11.869751+00:00",
       "observed_at": "2027-01-02T02:15:11.869751+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2027-01-02T02:09:39.343000+00:00",
+      "posted_budget_cents": 3500,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrOF3NdYI_LP35xZawuiLVppWIs4wX61AVpHRRbYnCQVkO1dEJToY9ulgJiVCnKLhLJ9ubvfhIerdbsiS9e4M3TAIWtb6r0HMD7Vy2rq5z0TlTNcVbhbZ40Q3O69cZR9ugyUegy3LYemYPRsY-AhmoD-JvNPodK_erjWmgbG8Ob2OAaEhuA2hj_3SazU6n183CXjC25o4WJoo7m0W7X7cNMLLs97hOvaLO1WkhqnRYFIGyob00Y-AExDDt_XQlL-ATPq2QyQvDOfl3A6ZxvkrXh_MK66EVPRR_wpQ-ht4oyLncQUGUapijVTFhnFgADNB97RkziSujMuw7koM2sMnK8dyWWYPyOIH1EdZWgZFd3dS3bsJrXqhxeGvkn7hZaKNUaSjRYH-v-c-Xns3rfWgRDu9CLjKCJ925WSa39Qtrb-QTXGDy8uVAxDRIht1PyFt9HwHPe18djejpRdfH-y7zLjlfM2Fwu2S3Ma4P-l8uKiiXbgv37YhhUAsuwUHsYXofCe04_9ak9CkpMiO8OUT-DLRNO2BY_gZaTrsBrBnurNrx6BYjFA9iKmjN4qqZOlUodIQqylNRK1gpAwubZm1GM8_a4xdiwYxavzpirSZbLxzwh9QUezKiczHHHCix-xESMFtSprPIWAd7Ddygcv_L84C36kdQ4sBkoZFx2tvt7vMXdOk2u7-2ybv9V94qjVo1LQiA-CuAVqESPzTOp3fkVhaWudofFC4SIK-E8m6OOTDi6U2Zs7cfJn8CMYAM_xKMw6eG2M8gyWlK3QtWf0wpWQ_JiCugj5DINdx4qPQBJk7mYt-G1ez7Ym4lWJ93KrzHQwJPCAD6gKFsJMvIWbeb922hbrIqrYvnrRQpNPIayN-1roXMpC9xLf_7UZREYcLMa-kjt6V85F2H6WmeBLVHr7cbPwxzIlz9nb7VB8DghigJhho1adPQ_Fq-7eFLU81K0XU8eCaAgx_D2XJ0jWR8MmSFx62x1d29m9Ya18-95d0rI9RU5E4rKokw_ok6Zcv0Cz37p1rf3DLRwgPwjo7bfnYtfAgDttakgo3Ij_AM3oMfoh4anwwFx4144TWuxQLgyB7xT6iTWWE_dfA6gmdDTMLkj_aB84bIdaKKo_qsc0DHt9d-x7BkKgnpOtrDtQWyi15O9WBvGcwYGFTVwwBiO88HAiQNALUhQKEPy4P22wLeLEO4zVJh8Cy9AAM9kTFm0m-GafzQACBrPVoX1eNYoJyBt1i2P5Fzt1atAx-P-GI9NVKoENS3wA4c4oUHsI-hFROdZNxZiQSrFK5Tr2y5fg2Dj3Y3jbw_yEeiHR1LRQrAaObVJRudsjhn7x1rxVzVVMiS",
+      "proposal_sha256": "ae11b5a64848260bf1db354377694df4453981ecf9a9ea697c6d73c8d7827da4",
+      "proposal_text_redacted": "I will deliver a PDF launch playbook plus an editable DOCX within 24 hours after hire: one researched niche, clear audience and positioning, a focused 12-video plan, channel name/tagline, first-video title, thumbnail concept, and a production-ready 6\u20138-minute script with narration and visual cues. I\u2019ll compare practical niche candidates, cite public sources, and model a plausible route toward \u20ac1,000/month with explicit revenue assumptions\u2014not a guarantee. Quality checks will cover faceless production feasibility, content focus, monetization arithmetic, and alignment between the first video\u2019s promise and script.\nPreliminary sample: Preliminary launch framework: Each video should solve one specific viewer problem through narration and screen-based visuals, without an on-camera presenter. The \u20ac1,000/month target will be modeled using stated traffic and revenue assumptions, separating advertising from other plausible income sources.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 3500,
@@ -10257,7 +10278,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798855781024
-      }
+      },
+      "submitted_at": "2027-01-02T02:15:41.409652+00:00"
     },
     "mx70q2b3n56fgnqvyjam89ygjx8mg7g6": {
       "bid_amount_cents": null,
@@ -19337,7 +19359,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzYsImNoZWNrcG9pbnRBdCI6MTc5ODg1NTE2MjY5NX0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzcsImNoZWNrcG9pbnRBdCI6MTc5ODg1NjEyMDQ1MX0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19395,8 +19417,8 @@
           "unpaid"
         ]
       },
-      "samples": 34720,
-      "updated_at": "2027-01-02T02:15:17.808050+00:00"
+      "samples": 34736,
+      "updated_at": "2027-01-02T02:15:27.791649+00:00"
     },
     "open_list": {
       "keys": [
@@ -19424,15 +19446,15 @@
           "unpaid"
         ]
       },
-      "samples": 51170,
-      "updated_at": "2027-01-02T02:15:16.831038+00:00"
+      "samples": 51195,
+      "updated_at": "2027-01-02T02:15:19.969182+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-02T01:59:29.726855+00:00",
-  "last_check": "2027-01-02T01:59:29.740389+00:00",
+  "last_bid_reconciliation": "2027-01-02T02:15:27.514951+00:00",
+  "last_check": "2027-01-02T02:15:41.653819+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T02:15:13.805284+00:00",
-    "last_checked_at": "2027-01-02T02:15:16.831040+00:00",
+    "last_checked_at": "2027-01-02T02:15:19.969184+00:00",
     "last_open_count": 25,
     "newest_created_at": "2027-01-02T02:09:39.343000+00:00",
     "newest_posted_at": "2027-01-02T02:09:39.343000+00:00"
@@ -24314,12 +24336,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "sample_enrichment_skipped",
-      "at": "2026-12-30T22:04:47.643850+00:00",
-      "bounty_id": "mx74v761bbxbkfz2zm1dyezc7h8n0by0",
-      "reason": "insufficient_rows"
-    },
-    {
       "action": "bid_canceled_by_owner",
       "at": "2026-12-30T22:18:35.145061+00:00",
       "bounty_id": "mx7ey0jpqvfycw6ts77g8kp9jn8knq02",
@@ -24685,6 +24701,13 @@
       "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
       "platform_status": "canceled",
       "reason": "expired"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2027-01-02T02:15:41.410411+00:00",
+      "bounty_id": "mx70gjwrb82egqfyeafa47w7g98n802c",
+      "payout_cents": 2800,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
