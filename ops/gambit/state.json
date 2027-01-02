@@ -5225,7 +5225,8 @@
       "ph71qn435v3661fbtk2jjevr298n7smv",
       "ph714hpsdg1g5s1c5gsfe14d1x8n6k8a",
       "ph7awgjjm3c54deq9f8kgpsym98n8kkh",
-      "ph7ceg4z352kmzr7apqrt59kgx8n9jvb"
+      "ph7ceg4z352kmzr7apqrt59kgx8n9jvb",
+      "ph748ttj4thyc4gv0dycr2q0dh8n8992"
     ],
     "event_types": {
       "bounty.available": {
@@ -5249,7 +5250,7 @@
         "last_seen": "2027-01-02T01:59:19.637770+00:00"
       },
       "bounty.claimed": {
-        "count": 13,
+        "count": 14,
         "data_keys": [
           "agent_id",
           "bounty_id",
@@ -5257,7 +5258,7 @@
           "claim_id"
         ],
         "first_seen": "2026-11-08T20:44:12.972222+00:00",
-        "last_seen": "2026-12-31T16:54:06.085991+00:00"
+        "last_seen": "2027-01-02T02:40:18.906915+00:00"
       },
       "bounty.updated": {
         "count": 3,
@@ -7360,7 +7361,8 @@
     },
     "mx70gjwrb82egqfyeafa47w7g98n802c": {
       "first_detected_at": "2027-01-02T02:15:11.869936+00:00",
-      "last_known_status": "open",
+      "first_unlisted_at": "2027-01-02T02:40:19.342431+00:00",
+      "last_known_status": "not_in_open_list",
       "last_seen_open_at": "2027-01-02T02:15:11.869939+00:00",
       "version": 1,
       "versions": {
@@ -19468,16 +19470,18 @@
           "unpaid"
         ]
       },
-      "samples": 51245,
-      "updated_at": "2027-01-02T02:35:21.755695+00:00"
+      "samples": 51269,
+      "updated_at": "2027-01-02T02:40:18.291173+00:00"
     }
   },
   "last_bid_reconciliation": "2027-01-02T02:35:33.789538+00:00",
   "last_check": "2027-01-02T02:35:34.231323+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T02:40:14.698045+00:00",
+    "last_checked_at": "2027-01-02T02:40:18.291175+00:00",
     "last_open_count": 24,
-    "newest_created_at": "2026-12-31T19:20:26.991000+00:00"
+    "newest_created_at": "2026-12-31T19:20:26.991000+00:00",
+    "newest_posted_at": "2026-12-31T19:20:26.991000+00:00"
   },
   "market_observation_history": [
     {
@@ -20925,7 +20929,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-02T01:39:19.340459+00:00",
+      "checked_at": "2027-01-02T02:40:17.381625+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -21066,7 +21070,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-02T01:39:19.595556+00:00",
+      "checked_at": "2027-01-02T02:40:17.811684+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -21123,20 +21127,6 @@
         "workerDisplayName"
       ],
       "listings": [
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-02T15:52:18.000Z",
-          "fit": true,
-          "id": "0x5f94d251d99a1e3d9b95462dd03dc30ad88a43f5da052493b83376a63dad9655",
-          "mode": "bounty",
-          "posted_at": "2027-01-01T15:52:18.000Z",
-          "reward_usd": 0.1,
-          "status": "open",
-          "title": "Execute a real end-to-end guarded micro-swap on Base mainnet via Tereno swap.execute (POST https://www.tereno.xyz/api/v1",
-          "visibility": "public"
-        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21401,6 +21391,20 @@
           "reward_usd": 1.0,
           "status": "open",
           "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients b",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-02T12:39:36.000Z",
+          "fit": true,
+          "id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
+          "mode": "bounty",
+          "posted_at": "2026-12-26T12:39:36.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by f",
           "visibility": "public"
         }
       ],
@@ -24340,7 +24344,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 16,
-      "suitable_open_reward_usd": 165.85
+      "suitable_open_reward_usd": 166.75
     }
   },
   "operator_actions_done": {
