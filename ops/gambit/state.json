@@ -2497,6 +2497,14 @@
           "first_at": "2026-12-06T15:55:54.265358+00:00"
         }
       },
+      "mx784yre5z5ce2v4dj77grspss8n9bcr": {
+        "bid_sent": {
+          "days": [
+            "2027-01-02"
+          ],
+          "first_at": "2027-01-02T02:50:37.693562+00:00"
+        }
+      },
       "mx787r74ze7mjymgvp7d4fa5qd8mgb1m": {
         "pass_unsupported": {
           "days": [
@@ -5282,9 +5290,9 @@
       }
     },
     "model_budget": {
-      "call_count": 9,
+      "call_count": 10,
       "month": "2027-01",
-      "reserved_micro_usd": 307166
+      "reserved_micro_usd": 349174
     }
   },
   "bounties": {
@@ -6282,8 +6290,12 @@
       "version": 1
     },
     "mx784yre5z5ce2v4dj77grspss8n9bcr": {
-      "action": "evaluation_pending",
-      "at": "2027-01-02T02:50:13.834060+00:00",
+      "action": "bid_active",
+      "at": "2027-01-02T02:50:37.693576+00:00",
+      "declined_at": null,
+      "declined_version": null,
+      "last_declined_bid": null,
+      "rebid_invitation_id": null,
       "version": 1
     },
     "mx787r74ze7mjymgvp7d4fa5qd8mgb1m": {
@@ -14858,16 +14870,25 @@
       "submitted_at": "2026-12-06T15:55:54.264377+00:00"
     },
     "mx784yre5z5ce2v4dj77grspss8n9bcr": {
-      "bid_amount_cents": null,
-      "bid_at": null,
-      "bid_id": null,
+      "bid_amount_cents": 4000,
+      "bid_at": 1798858237453,
+      "bid_id": "p170ysr3r68hkpk76x4g263vzs8n9pmh",
+      "bid_status": "active",
+      "bid_status_changed_at": "2027-01-02T02:50:37.692868+00:00",
       "budget_cents": 5000,
+      "discount_percent": 20,
       "first_detected_at": "2027-01-02T02:50:13.833890+00:00",
       "observed_at": "2027-01-02T02:50:13.833890+00:00",
       "owner_activity_status": null,
       "platform_status": "open",
       "posted_at": "2027-01-02T02:46:05.918000+00:00",
+      "posted_budget_cents": 5000,
       "posted_time_field": "created_at",
+      "pricing_mode": "introductory_first_five",
+      "proposal_encrypted": "gAAAAABrOGX92LIwLQmWE0jjyQcKX9UH3ILDlvvND5IaOcggOaaVleLcfbe_VAF3mxXNOjfT_XzC4lSwFjzVs2ZSF64wFlUGlHod7Rni5VQ-6nOQdNt4ONj5yyno6uX4bRB8CtpPi2ZOfobzpKwz3gFZ91mc6f5c0DXJ0o0h4TDipTTqQUzBomet2vDJVLSPzjFzl1co5mZR66m8FzU6sqjTIKLwc7OI5QQz7BHWIRgZd5A94zUIa_-XJI9UQTNkBqO8PsLUDuZV5YjQp91Sp3w9nsZJjwjeZgT-46XB4o84Thv_R5XMyKzcgNy8FvXhAWvkOP6yoIFf_Vn_sy0DPZafmBNMO3CjV9IXew9ZmBE0WIKEDODrfc9NDckh-R0rb8htyMDFPgqnMGRtzs9BdLo2WcE79tlC5dCQHlOYyml2MUyQwfAU_jma6kl7WdgfWkspkC1j4YPjAguVtL0IgPmBiX6kazV6Grw-nE8Vky9rTNT78iALjj3Bho_MDOhCGMpPRSjDCdUf6WKolYxJtF38RtqdXlwVQTYEfhxkrbmJhZNsF7-kPumoz9V-vASDgcKsX4GxHj69CGqb4T5A-hMzMGTit1__eWUDCAy5TviZjFwMrNrw-ag9i4df45vu5IcjMGNiY9qJCz8YxWl0QOYIScInc3xnuVkUU6rgTqyXmdjsncgf4MIvIoxgP9MixkWURqmKVLuX1tiaHAP5yuo3TCdZmmxAYJ6GyHOqsRepvjW8gF-FWHnH2chKkC4J2_dUo2NoLPzIj8KAeE3WTy5BYoC8vaNFEzyiNfs6Mwj6AM2IEU_8VEyyciw89KWdRJ0VP4BIlz38673v0By2q2TS06LibBi-vQO-DB4Ou3KYxPrNUjooVj6nDeZjd2fT3bRbiKvSkbfp7KXByXiQT8vhYauuT98nTpCK8ur5EOlfE9kPOhJFqci0ROfL_EY57yZBSyRPjDZA556dxuksP7vJkEsxVsiveeuZ2Wqwv6UtIznP99OjR-r4rOnKY6Eob9tAkH57WQGolFgwMH31eDMw-abDlkrBopsmDlYehKhf9rvJzUcsv0Npi0UHiLyHOHWSdGt1YJaIur1aHAoiTjFyKTB3-oVZxM3RAkAFmu0Z_rx1NDEcbFA-qOMAj7-YFYxWPQjebxGkgsWe_K6PZGbAu59LEtl3dCXYCLOIMHzbUf_3XFqEh4CqVcTqrur96Q8E6GouIu_0rn-CFy46SX0xM71JMXg_YZx9YyTGYicGZI2j6-5qR3N_z6TgnEq7ag_ldyMLKbz5o_9Hcf-EHswM1rxO1iQQ48M1X0oWyjFyKIBJtOQ9lWFj8q2z96QqySYMO9TguDfbSb7nXQU2BcEDslK3y_dVUV3AIfU9ZcQaseTLbv55V7WMgrpgY9wPVOHXVb_DWXpYtdNXh5BndiKUBzro266ltw==",
+      "proposal_sha256": "6cf81453e1440fe6f41cd4faa757c7c2c926ab00fe881b762b4da6790e0b503b",
+      "proposal_text_redacted": "I will deliver a PDF launch plan and XLSX test tracker within 48 hours after hire: four researched Etsy digital-product niches, eight product concepts with listing titles, descriptions, tags and thumbnail briefs, plus a practical shop-setup checklist. The plan will compare niches using matched organic listings, observable Etsy metrics and clear continue/revise/stop rules. I\u2019ll include sourced tool costs, separate Etsy fees from optional spending, and model the orders needed for your non-binding \u20ac1,500/month target. You can check the recommendations against linked sources, editable calculations and ready-to-use listing copy.\nPreliminary sample: Preliminary test outline: Launch two listings per niche with comparable pricing, presentation quality and organic promotion effort. Review visits, favorites and orders weekly; compare conversion only after sufficient visits, and extend low-traffic tests rather than declaring a winner prematurely. Treat \u20ac1,500/month as a scenario to model, not a promised outcome.",
+      "sample_enrichment": "pending",
       "sample_listing": false,
       "source_fields": {
         "budget_cents": 5000,
@@ -14875,7 +14896,8 @@
         "currency": "usd",
         "status": "open",
         "updated_at": 1798857967575
-      }
+      },
+      "submitted_at": "2027-01-02T02:50:37.692848+00:00"
     },
     "mx787r74ze7mjymgvp7d4fa5qd8mgb1m": {
       "bid_amount_cents": null,
@@ -19421,7 +19443,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzgsImNoZWNrcG9pbnRBdCI6MTc5ODg1NzYyMjA1OH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyNzksImNoZWNrcG9pbnRBdCI6MTc5ODg1ODIyMjEwMH0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19479,8 +19501,8 @@
           "unpaid"
         ]
       },
-      "samples": 34753,
-      "updated_at": "2027-01-02T02:50:19.380374+00:00"
+      "samples": 34754,
+      "updated_at": "2027-01-02T02:50:22.494985+00:00"
     },
     "open_list": {
       "keys": [
@@ -19508,15 +19530,15 @@
           "unpaid"
         ]
       },
-      "samples": 51318,
-      "updated_at": "2027-01-02T02:50:18.435816+00:00"
+      "samples": 51343,
+      "updated_at": "2027-01-02T02:50:21.569443+00:00"
     }
   },
   "last_bid_reconciliation": "2027-01-02T02:35:33.789538+00:00",
-  "last_check": "2027-01-02T02:40:22.817033+00:00",
+  "last_check": "2027-01-02T02:50:37.710604+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T02:50:15.455815+00:00",
-    "last_checked_at": "2027-01-02T02:50:18.435818+00:00",
+    "last_checked_at": "2027-01-02T02:50:21.569445+00:00",
     "last_open_count": 25,
     "newest_created_at": "2027-01-02T02:46:05.918000+00:00",
     "newest_posted_at": "2027-01-02T02:46:05.918000+00:00"
@@ -24398,12 +24420,6 @@
   },
   "recent_outcomes": [
     {
-      "action": "proposal_sample_fallback",
-      "at": "2026-12-30T22:53:53.956479+00:00",
-      "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m",
-      "reason": "proposal_excerpt_missing"
-    },
-    {
       "action": "proposal_written_preview_sent",
       "at": "2026-12-30T22:53:56.392194+00:00",
       "bounty_id": "mx77ahsydpjwv1vr2vkzpf96qs8n321m"
@@ -24770,6 +24786,13 @@
       "at": "2027-01-02T02:35:34.214641+00:00",
       "bounty_id": "mx70gjwrb82egqfyeafa47w7g98n802c",
       "reason": "not_list_brief"
+    },
+    {
+      "action": "bid_sent",
+      "at": "2027-01-02T02:50:37.693572+00:00",
+      "bounty_id": "mx784yre5z5ce2v4dj77grspss8n9bcr",
+      "payout_cents": 4000,
+      "version": 1
     }
   ],
   "sample_enrichment_daily": {
