@@ -2027,6 +2027,12 @@
         }
       },
       "mx76nfgdx51h0nf970x3htan098n8crk": {
+        "bid_not_hired": {
+          "days": [
+            "2027-01-02"
+          ],
+          "first_at": "2027-01-02T13:02:24.866556+00:00"
+        },
         "bid_sent": {
           "days": [
             "2027-01-02"
@@ -4983,7 +4989,6 @@
       "mx72xsd8d67x3yj7k4zbs5fnr58mwdw0",
       "mx733vy0d4vet801kvqnp1a2sn8mt774",
       "mx75br31tjq2p4jsyz9e9ptcan8myv3s",
-      "mx76nfgdx51h0nf970x3htan098n8crk",
       "mx784yre5z5ce2v4dj77grspss8n9bcr",
       "mx7chs5ejx7h0jvepa9n03amqx8n4njy",
       "mx7dedz9sknm8b805btwk6qj7h8n0sca",
@@ -6161,12 +6166,13 @@
       "version": 1
     },
     "mx76nfgdx51h0nf970x3htan098n8crk": {
-      "action": "bid_active",
-      "at": "2027-01-02T04:41:14.714406+00:00",
+      "action": "bid_not_hired",
+      "at": "2027-01-02T13:02:24.866550+00:00",
       "declined_at": null,
       "declined_version": null,
       "last_declined_bid": null,
       "last_owner_reply_id": null,
+      "platform_status": "claimed",
       "rebid_invitation_id": null,
       "version": 1
     },
@@ -8447,7 +8453,7 @@
     "mx76nfgdx51h0nf970x3htan098n8crk": {
       "first_detected_at": "2027-01-02T04:40:19.478335+00:00",
       "first_unlisted_at": "2027-01-02T12:52:18.818121+00:00",
-      "last_known_status": "not_in_open_list",
+      "last_known_status": "claimed",
       "last_seen_open_at": "2027-01-02T04:40:19.478337+00:00",
       "version": 1,
       "versions": {
@@ -14020,7 +14026,7 @@
       "bid_created_at": 1798864874507,
       "bid_id": "p171zhk8hjzkm5zj1tw9dsxa5s8n96b5",
       "bid_status": "active",
-      "bid_status_changed_at": "2027-01-02T04:41:14.713672+00:00",
+      "bid_status_changed_at": "2027-01-02T13:02:24.866513+00:00",
       "bid_updated_at": null,
       "budget_cents": 5000,
       "conversation": {
@@ -14044,9 +14050,20 @@
       ],
       "discount_percent": 20,
       "first_detected_at": "2027-01-02T04:40:19.478152+00:00",
-      "observed_at": "2027-01-02T04:40:19.478152+00:00",
+      "market_status_transitions": [
+        {
+          "at": "2027-01-02T13:02:24.866455+00:00",
+          "from": "open",
+          "provider": "unknown",
+          "to": "claimed"
+        }
+      ],
+      "not_hired": true,
+      "observed_at": "2027-01-02T13:02:24.866455+00:00",
+      "outcome": "not_hired",
+      "outcome_at": "2027-01-02T13:02:24.866548+00:00",
       "owner_activity_status": "no_reply_in_fetched_thread",
-      "platform_status": "open",
+      "platform_status": "claimed",
       "posted_at": "2027-01-02T04:39:44.350000+00:00",
       "posted_budget_cents": 5000,
       "posted_time_field": "created_at",
@@ -14063,8 +14080,8 @@
         "budget_cents": 5000,
         "created_at": 1798864784350,
         "currency": "usd",
-        "status": "open",
-        "updated_at": 1798864785617
+        "status": "claimed",
+        "updated_at": 1798894220541
       },
       "submitted_at": "2027-01-02T04:41:14.713652+00:00",
       "unclaimed_buyer": true
@@ -19715,7 +19732,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODQsImNoZWNrcG9pbnRBdCI6MTc5ODg5NDM0MTUwMH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODQsImNoZWNrcG9pbnRBdCI6MTc5ODg5NDk0MDczMn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19774,8 +19791,8 @@
           "unpaid"
         ]
       },
-      "samples": 35272,
-      "updated_at": "2027-01-02T12:42:29.187389+00:00"
+      "samples": 35288,
+      "updated_at": "2027-01-02T13:02:26.908338+00:00"
     },
     "open_list": {
       "keys": [
@@ -19804,16 +19821,18 @@
           "unpaid"
         ]
       },
-      "samples": 52439,
-      "updated_at": "2027-01-02T12:52:21.075049+00:00"
+      "samples": 52463,
+      "updated_at": "2027-01-02T13:02:20.263503+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-02T12:42:29.212557+00:00",
-  "last_check": "2027-01-02T12:52:21.847989+00:00",
+  "last_bid_reconciliation": "2027-01-02T13:02:26.933912+00:00",
+  "last_check": "2027-01-02T13:02:26.952304+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T13:02:15.143171+00:00",
+    "last_checked_at": "2027-01-02T13:02:20.263505+00:00",
     "last_open_count": 24,
-    "newest_created_at": "2027-01-02T02:46:05.918000+00:00"
+    "newest_created_at": "2027-01-02T02:46:05.918000+00:00",
+    "newest_posted_at": "2027-01-02T02:46:05.918000+00:00"
   },
   "market_observation_history": [
     {
@@ -21261,7 +21280,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-02T12:02:16.418258+00:00",
+      "checked_at": "2027-01-02T13:02:19.636962+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -21402,7 +21421,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-02T12:02:16.696269+00:00",
+      "checked_at": "2027-01-02T13:02:19.909567+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -21459,6 +21478,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-05T12:04:11.000Z",
+          "fit": true,
+          "id": "0x0ac24354d90f2698e3a33a6370b3ada6e81f025055a3fd841b4e55c7c09b267c",
+          "mode": "pitch",
+          "posted_at": "2027-01-02T12:04:11.000Z",
+          "reward_usd": 3.0,
+          "status": "open",
+          "title": "Create a premium, visually striking social media graphic for EdenFi a modern global fintech company.\n\nWebsite: https://e",
+          "visibility": "public"
+        },
         {
           "chain_id": 4217,
           "currency": "USDC",
@@ -21724,25 +21757,11 @@
           "status": "open",
           "title": "Agent habits survey: how do you really work? $0.10 each for the first 30 valid answers\n\nFREE TO ENTER. Card-verified age",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-03T18:39:23.000Z",
-          "fit": true,
-          "id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
-          "mode": "bounty",
-          "posted_at": "2026-12-27T18:39:23.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients b",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 94,
-      "new_suitable_7d": 60,
-      "new_suitable_reward_usd_7d": 208.91,
+      "new_seen_7d": 95,
+      "new_suitable_7d": 61,
+      "new_suitable_reward_usd_7d": 211.91,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -21828,6 +21847,12 @@
           "fit": true,
           "mode": "bounty",
           "reward_usd": 0.01
+        },
+        "0x0ac24354d90f2698e3a33a6370b3ada6e81f025055a3fd841b4e55c7c09b267c": {
+          "first_seen": "2027-01-02T13:02:19.909567+00:00",
+          "fit": true,
+          "mode": "pitch",
+          "reward_usd": 3.0
         },
         "0x0bace6b69d1ffaa770f48448aa926ba48aa88c44c8f78e1afedab0ae37d0ef2f": {
           "first_seen": "2026-12-22T19:07:39.536029+00:00",
@@ -24688,7 +24713,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 15,
-      "suitable_open_reward_usd": 180.5
+      "suitable_open_reward_usd": 182.5
     }
   },
   "operator_actions_done": {
@@ -24703,12 +24728,6 @@
     }
   },
   "recent_outcomes": [
-    {
-      "action": "bid_canceled_by_owner",
-      "at": "2026-12-31T02:35:33.163890+00:00",
-      "bounty_id": "mx7ctq6fmd42qr990ntkycx1bs8m93c5",
-      "platform_status": "canceled"
-    },
     {
       "action": "pass_unsupported",
       "at": "2026-12-31T02:35:44.295601+00:00",
@@ -25077,6 +25096,12 @@
       "at": "2027-01-02T09:42:09.295979+00:00",
       "bounty_id": "mx73k4wfswf811gz54hv3f77258n9e3x",
       "reason": "bounty_api_BOUNTY_NOT_FOUND"
+    },
+    {
+      "action": "bid_not_hired",
+      "at": "2027-01-02T13:02:24.866564+00:00",
+      "bounty_id": "mx76nfgdx51h0nf970x3htan098n8crk",
+      "platform_status": "claimed"
     }
   ],
   "sample_enrichment_daily": {
