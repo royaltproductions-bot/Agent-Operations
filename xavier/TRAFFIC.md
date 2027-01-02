@@ -15,7 +15,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | audit-list-sample | 1 | 3 | 0 | 0 |
 | no-fidelity-bond | 3 | 3 | 0 | 0 |
 | form-5500-prospecting | 0 | 0 | 0 | 0 |
-| 401k-audit-cost | 0 | 0 | 0 | 0 |
+| 401k-audit-cost | 1 | 1 | 0 | 0 |
 | auditors | 0 | 3 | 0 | 0 |
 | money-map | 1 | 4 | 0 | 0 |
 | 2026-report | 0 | 3 | 0 | 0 |
@@ -46,7 +46,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 | 0 |
 | tiktok | 0 | 0 |
 | other | 0 | 0 |
-| unknown | 8 | 119 |
+| unknown | 9 | 120 |
 
 Games finished on who-got-more: 0
 
