@@ -15,3 +15,11 @@
 **Bookkeepers view (1 Jan, 7 PM ET run):** the bookkeepers card shows companies with up to $5.4 million, but its link opened on Databricks' $4.3 billion. `recently-funded-startups.html?for=bookkeepers` now opens on companies under $6 million (60 of 77 this week), with its own headline and a phone opener. Everyone gets a "Money received" filter.
 
 **Rival aimed at accountants:** [Fundraise Insider](https://fundraiseinsider.com/blog/how-to-grow-an-accounting-business/) calls funded companies the highest intent segment an accounting firm can prospect, suggests writing to the founder within about ten days, and quotes $149 and $299 one-time. That is the seller's own view, with no sales figures behind it. It does show somebody else is pitching this crowd, at five times our $29. Its lists come with executives' contacts; ours has company phone numbers.
+
+## Added 1 Jan, 9 PM ET run: not every reported dollar is new
+
+Read the 45 filings from outside California and New York one by one. Six say part of the amount is earlier notes, SAFEs or loans turned into shares: Zero-Gravity ($13,596,283 of $14,641,283), Medsense Health and ConverSight.ai (a part, no figure), Journey Foods ($1,724,450), Sidocel ($400,000) and Stoopa AI ($200,000). The automatic check then found two more among the rest: SonoMotion and ShiftIQ.
+
+So "got $X" can overstate new cash. The daily build now stores `older: true` for these and the page labels them. The check only sees what a company writes in the filing's notes, so others may do the same without saying so. Two more oddities: Gravity Haus Palisades reads like a property development (it pays a development fee), and Aevum Heritage counts $500,000 its members have only pledged.
+
+The card says "$200 million+", not the $243 million reported, to leave room for all of this.
