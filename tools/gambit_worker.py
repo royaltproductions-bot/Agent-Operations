@@ -756,6 +756,15 @@ def capture_new_details(state, waiting):
             continue
 
 
+def generic_recovery_safe(state, current, previous):
+    """Model-free assumption bids only for jobs within the cold-start cap."""
+    cap = cold_start_bid_cap_cents(state)
+    budget = int(current.get("budget_cents") or 0)
+    if cap is not None and budget > cap:
+        return False
+    return not str(previous.get("last_error") or "").startswith("bid_")
+
+
 def scope_commitment(current):
     """Short prospective commitment naming the job; never pastes or cuts the brief.
 
@@ -2790,6 +2799,17 @@ def handle_open(item, state):
     model_free_scope_recovery = (
         prebid_asked and stale_ask and (legacy_scope_recheck or failed_stale_review)
         and not gap)
+    if model_free_scope_recovery and failed_stale_review and \
+            not generic_recovery_safe(state, current, previous):
+        # Helper 01-01 #1: a generic "to the acceptance criteria" bid on a job
+        # whose price the cold-start cap would cut, or after a bid-text check
+        # failed, promises far more than Gambit can deliver. Pass instead.
+        previous.update(action="pass", reason="stale_review_unsafe_generic_bid",
+                        retry_at=None, at=timestamp())
+        state["bounties"][bounty_id] = previous
+        note(state, "pass", bounty_id, reason="stale_review_unsafe_generic_bid",
+             version=version)
+        return
     if model_free_scope_recovery:
         outgoing_questions = [
             str((m.get("content") or {}).get("text") or "").strip()
@@ -4065,7 +4085,7 @@ def safe_failure_reason(exc):
     if isinstance(exc, urllib.error.URLError):
         return "network_error"
     message = str(exc)
-    if isinstance(exc, ValueError) and re.fullmatch(r"(?:proposal|bid_format)_[a-z_]+", message):
+    if isinstance(exc, ValueError) and re.fullmatch(r"(?:proposal|bid)_[a-z_]+", message):
         return message[:96]
     if isinstance(exc, RuntimeError) and re.fullmatch(
             r"(?:openai_[a-z_]+|bounty_api_[A-Za-z0-9_]+|missing pagination cursor|"
