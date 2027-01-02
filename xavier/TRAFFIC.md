@@ -4,7 +4,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 
 | Page | Visits since 31 Dec | All visits | Buy clicks | Newsletter clicks |
 | --- | --- | --- | --- | --- |
-| index | 2 | 15 | 0 | 0 |
+| index | 4 | 17 | 0 | 0 |
 | funding-list-sample | 1 | 3 | 0 | 0 |
 | recently-funded-startups | 1 | 1 | 0 | 0 |
 | sell-to-startups | 3 | 5 | 0 | 0 |
@@ -35,7 +35,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 
 | Came from | Visits since 31 Dec | All visits |
 | --- | --- | --- |
-| bluesky | 0 | 0 |
+| bluesky | 1 | 1 |
 | x | 0 | 0 |
 | facebook | 2 | 4 |
 | google | 0 | 1 |
@@ -46,7 +46,7 @@ Totals since counting began on 27 Dec 2026. A buy click opens the checkout; it i
 | producthunt | 0 | 0 |
 | tiktok | 0 | 0 |
 | other | 0 | 0 |
-| unknown | 9 | 120 |
+| unknown | 10 | 121 |
 
 Games finished on who-got-more: 0
 
