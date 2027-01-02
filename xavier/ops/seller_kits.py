@@ -117,11 +117,11 @@ button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px s
 <h3>By email</h3><div id="mail">{html.escape('Subject: ' + k['subject'].format(co='[company]') + chr(10)*2 + k['email'].format(co='[company]'))}</div>
 <button id="copy" type="button">Copy the email</button> <span id="done" class="note" role="status"></span>
 </div></section>
-<section class="box next" id="list" aria-label="Get the full list"><p><strong id="more">Those are 10 of the 200 companies on this week's list.</strong><br>The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. These scripts come with it.</p>
+<section class="box next" id="list" aria-label="Get the full list"><p><strong>200 US companies with the best odds of new money next</strong><br><span id="more">You can try 10 of them free above.</span> The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. The scripts on this page come with it.</p>
 <div class="pick"><label>Where do you sell?<select id="st"><option value="">All over the US</option></select></label></div>
 <p id="near" aria-live="polite"></p>
 <a class="buy" target="_blank" rel="noopener" href="{BUY}">Get all 200 companies for $29</a>
-<p class="note">One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, call <a href="recently-funded-startups.html">companies that just got money</a> for free, or <a href="index.html">count the companies in your state</a>.</p></section>
+<p class="note">About 15 cents a company. One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, call <a href="recently-funded-startups.html">companies that just got money</a> for free, or <a href="index.html">count the companies in your state</a>.</p></section>
 {hiring_block()}<h2>Why call before the funding is news?</h2>
 <p>Because the hiring has already started. <a target="_blank" rel="noopener" href="https://pin.com/blog/how-to-get-clients-staffing-agency">Pin, a recruiting software company</a>, looked at rounds announced from 2018 to mid-2024. In the three months before the news, companies were already starting more people a month than they had 7 to 12 months before it: 45% more ahead of a seed round, 26% more ahead of a Series A and 15% more ahead of a Series B. New people need laptops, payroll, insurance and somewhere to sit.</p>
 <h2>One rule before you call</h2>
@@ -150,7 +150,12 @@ $("sell").onchange=$("co").onchange=show;show();
 const NAMES={{AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington, DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"}};let picks=[];
 function near(){{
   const s=$("st").value,v=picks.filter(r=>r[1]===s),n=v.length,ph=v.filter(r=>r[3]).length;
-  $("near").textContent=!s?"":`${{n}} of the 200 ${{n===1?"is":"are"}} in ${{NAMES[s]}}, ${{ph===n?(n===1?"with a phone number":"all with a phone number"):`${{ph}} with a phone number`}}.`}}
+  // expected filings: the sum of each company's own 90-day odds
+  const all=s?v:picks,sum=all.reduce((a,r)=>a+r[2],0),hits=Math.round(sum),top=picks.findIndex(r=>r[1]===s)+1;
+  const head=!s?"":`${{n}} of the 200 ${{n===1?"is":"are"}} in ${{NAMES[s]}}, ${{ph===n?(n===1?"with a phone number":"all with a phone number"):`${{ph}} with a phone number`}}. ${{n===1?"It ranks":"The highest ranks"}} number ${{top}}. `;
+  const est=!all.length||sum<1?"":`Going by our odds, about ${{hits}} of ${{s?"those "+n:"the 200"}} will report new funding to the SEC within 90 days. That's an estimate, and we don't know which ones. `;
+  $("near").textContent=head+est;
+  if(all.length){{const a=document.createElement("a");a.href="track-record.html";a.textContent="See which earlier picks already have";$("near").append(a,".")}}}}
 $("st").onchange=near;
 $("copy").onclick=async()=>{{
   try{{await navigator.clipboard.writeText($("mail").textContent);$("done").textContent="Copied. Fill in the square brackets before you send it."}}
@@ -158,7 +163,7 @@ $("copy").onclick=async()=>{{
   if(window.xavierHit)xavierHit("sell-email-copied")}};
 fetch("https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/data.json").then(r=>{{if(!r.ok)throw 0;return r.json()}}).then(d=>{{
   free=d.free;free.forEach((p,i)=>{{const o=document.createElement("option");o.value=i;o.textContent=`${{p.company}} (${{p.state}})`;$("co").append(o)}});
-  $("more").textContent=`Those are ${{free.length}} of the ${{d.total}} companies on this week's list.`;$("co").value="0";show();
+  $("more").textContent=`You can try ${{free.length}} of them free above.`;$("co").value="0";show();
   picks=d.all;[...new Set(picks.map(r=>r[1]))].filter(s=>NAMES[s]).sort((a,b)=>NAMES[a].localeCompare(NAMES[b])).forEach(s=>{{const o=document.createElement("option");o.value=s;o.textContent=NAMES[s];$("st").append(o)}});
   const q=(new URLSearchParams(location.search).get("state")||"").toUpperCase();if(NAMES[q]&&picks.some(r=>r[1]===q))$("st").value=q;near()}}).catch(()=>{{}});
 </script><script src="visits.js" defer></script></body></html>
