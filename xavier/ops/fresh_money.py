@@ -49,7 +49,7 @@ def main():
         seen.add(k)
         rows.append(dict(company=r["name"].title() if r["name"].isupper() and len(r["name"]) > 6 else r["name"],
                          city=r["city"].title(), state=r["state"], industry=re.sub(r"^Other (?=\S)", "", r["industry"]),
-                         got=r["sold"], sale=str(r["sale"] or ""), filed=filed, phone=phone(r["phone"]),
+                         got=r["sold"], older=r["older"], sale=str(r["sale"] or ""), filed=filed, phone=phone(r["phone"]),
                          sec=f"https://www.sec.gov/Archives/edgar/data/{r['cik']}/{r['acc'].replace('-', '')}/xslFormDX01/primary_doc.xml"))
     if not rows:
         raise SystemExit("no companies passed; the old list stays up")

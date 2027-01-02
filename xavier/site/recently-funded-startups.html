@@ -50,24 +50,26 @@ button{font:inherit;color:var(--text);background:var(--card);border:1px solid va
 <h2>What do you say when they pick up?</h2>
 <p><a href="sell-to-startups.html">Pick what you sell and get a phone opener and an email to copy</a>, free. There's one for recruiters, accountants, insurance brokers, software sales, agencies, and office and IT suppliers.</p>
 <h2>What this list is</h2>
-<p class="note">Companies usually have to tell the SEC about private funding within 15 days of the first sale, on a form called Form D. We read each new one, leave out investment funds, real estate, banks, mergers and share swaps, and keep companies that reported at least $250,000 received so far. Amounts are what the company reported, and can include loans that turn into shares. Not every company files, and some are older businesses rather than startups. Phone numbers are the ones the companies gave the SEC. Check do-not-call rules before you dial. Not investment advice.</p>
+<p class="note">Companies usually have to tell the SEC about private funding within 15 days of the first sale, on a form called Form D. We read each new one, leave out investment funds, real estate, banks, mergers and share swaps, and keep companies that reported at least $250,000 received so far. Amounts are what the company reported, and can include loans that turn into shares. Where a filing says part of the amount is earlier investments turned into shares, we say so next to the company. Not every company files, and some are older businesses rather than startups. Phone numbers are the ones the companies gave the SEC. Check do-not-call rules before you dial. Not investment advice.</p>
 <p class="note">Also free: <a href="money-map.html">who got the most new money in your state in 2026</a> and <a href="track-record.html">which of our picks have already filed</a>.</p>
 </div>
 <script>
 const $=id=>document.getElementById(id);let D,open=false;
 const books=/^(bookkeepers|accountants)$/.test(new URLSearchParams(location.search).get("for")||"");
 if(books){$("h1").textContent="They just got money. Who does their books?";$("books").hidden=false;$("size").value="6"}
+const away=!books&&new URLSearchParams(location.search).get("for")==="away";
+if(away)$("h1").textContent="They just got money, and they're not in California or New York.";
 const money=n=>n>=1e9?"$"+(n/1e9).toFixed(1).replace(/\.0$/,"")+"B":n>=1e6?"$"+(n/1e6).toFixed(n<1e7?1:0).replace(/\.0$/,"")+"M":"$"+Math.round(n/1e3)+"K";
 const day=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 function fill(id,key){const n={};D.rows.forEach(r=>n[r[key]]=(n[r[key]]||0)+1);Object.keys(n).sort().forEach(k=>{const o=el("option","",`${k} (${n[k]})`);o.value=k;$(id).append(o)})}
 function show(){
   const s=$("st").value,i=$("ind").value,k=$("ord").value,z=+$("size").value;
-  const v=D.rows.filter(r=>(!s||r.state===s)&&(!i||r.industry===i)&&(!z||r.got<z*1e6)).sort((a,b)=>k==="filed"?b.filed.localeCompare(a.filed)||b.got-a.got:b.got-a.got);
+  const v=D.rows.filter(r=>(s?r.state===s:!away||!/^(CA|NY)$/.test(r.state))&&(!i||r.industry===i)&&(!z||r.got<z*1e6)).sort((a,b)=>k==="filed"?b.filed.localeCompare(a.filed)||b.got-a.got:b.got-a.got);
   $("count").textContent=v.length?`${v.length} ${v.length===1?"company":"companies"}, ${money(v.reduce((a,r)=>a+r.got,0))} between them. Filed ${day(D.since)} to ${day(D.newest)}.`:"None this week. Try another state, type or amount.";
   $("list").replaceChildren(...(open?v:v.slice(0,30)).map(r=>{
     const li=el("li"),co=el("div","co",r.company),call=el("div","call");
-    co.append(el("span","meta",[r.industry==="Other"?"":r.industry,`${r.city}, ${r.state}`,r.sale?`money from ${day(r.sale)}`:"",`filed ${day(r.filed)}`].filter(Boolean).join(" · ")));
+    co.append(el("span","meta",[r.industry==="Other"?"":r.industry,`${r.city}, ${r.state}`,r.sale?`money from ${day(r.sale)}`:"",`filed ${day(r.filed)}`,r.older?"includes earlier investments turned into shares":""].filter(Boolean).join(" · ")));
     if(r.phone){const a=el("a","",r.phone);a.href="tel:+1"+r.phone.replace(/\D/g,"");call.append(a,el("br"))}
     const a=el("a","","SEC filing");a.href=r.sec;a.target="_blank";a.rel="noopener";call.append(a);
     li.append(el("div","got",money(r.got)),co,call);return li}));
@@ -75,6 +77,6 @@ function show(){
 fetch("https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/fresh-money.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;fill("st","state");fill("ind","industry");
   const q=(new URLSearchParams(location.search).get("state")||"").toUpperCase();if([...$("st").options].some(o=>o.value===q))$("st").value=q;
-  $("lead").replaceChildren(...(books?[(n=>el("b","",`${n} US companies just told the SEC they got up to $6 million each.`))(d.rows.filter(r=>r.got<6e6).length)," Small enough that the founder may still be doing the books. Free, no signup, updated every weekday."]:[el("b","",`${d.companies} US companies just told the SEC they got ${money(d.total)}.`),` ${d.withPhone} of them gave a phone number. Free, no signup, updated every weekday.`]));show()}).catch(()=>{$("count").textContent=$("list").children.length?"":"The list didn't load. Refresh the page to try again."});
+  $("lead").replaceChildren(...(books?[(n=>el("b","",`${n} US companies just told the SEC they got up to $6 million each.`))(d.rows.filter(r=>r.got<6e6).length)," Small enough that the founder may still be doing the books. Free, no signup, updated every weekday."]:away?(v=>[el("b","",`${v.length} companies in ${new Set(v.map(r=>r.state)).size} other states just told the SEC they got ${money(v.reduce((a,r)=>a+r.got,0))}.`)," Find the ones near you. Free, no signup, updated every weekday."])(d.rows.filter(r=>!/^(CA|NY)$/.test(r.state))):[el("b","",`${d.companies} US companies just told the SEC they got ${money(d.total)}.`),` ${d.withPhone} of them gave a phone number. Free, no signup, updated every weekday.`]));show()}).catch(()=>{$("count").textContent=$("list").children.length?"":"The list didn't load. Refresh the page to try again."});
 ["st","ind","size","ord"].forEach(i=>$(i).onchange=()=>{open=false;show()});$("all").onclick=()=>{open=true;show()};
 </script><script src="visits.js" defer></script></body></html>

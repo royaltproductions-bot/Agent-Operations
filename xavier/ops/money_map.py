@@ -26,6 +26,7 @@ SKIP = {
     2114584,  # a bank's share sale filed under "Other"
 }
 # Filers' own words for paper swaps rather than cash
+OLDER = re.compile(r"\bconver(?:sion|ted)\b", re.I)
 SWAP = re.compile(r"no cash|in exchange for|share exchange|reorgani[sz]ation|chapter 11|contribution of|consideration (?:for|in) (?:the )?(?:merger|acquisition)|purchase of .{0,30}subsidiar", re.I)
 OTHER = re.compile(r"\b(INSURANCE|EB-?5|AUTOMALL|SPONSOR|SURGERY CENTERS?|STREET|APARTMENTS?|TRANSCO)\b")
 
@@ -102,7 +103,9 @@ def read_filing(job):
     return dict(cik=int(g("cik", p) or cik), name=html.unescape(g("entityName", p)), city=html.unescape(g("city", p)),
                 state=g("stateOrCountry", p), phone=html.unescape(g("issuerPhoneNumber", p)), industry=html.unescape(g("industryGroupType")),
                 pooled="isPooledInvestmentFundType>true" in x, merger=g("isBusinessCombinationTransaction") == "true",
-                sold=num(g("totalAmountSold")), sale=day(g("value", g("dateOfFirstSale"))), swap=bool(SWAP.search(html.unescape(x))), acc=acc)
+                sold=num(g("totalAmountSold")), sale=day(g("value", g("dateOfFirstSale"))), swap=bool(SWAP.search(html.unescape(x))), acc=acc,
+                # the filing itself says some of the amount is earlier notes or SAFEs turned into shares, so not all of it is new cash
+                older=bool(OLDER.search(html.unescape(" ".join(re.findall(r"<clarificationOfResponse>(.*?)</clarificationOfResponse>", x, re.S))))))
 
 
 def from_filings(q):
