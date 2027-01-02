@@ -1,0 +1,26 @@
+name: xavier-audit-fees
+# Free page data: what companies pay for a 401(k) audit, by size, state and firm. Labor Department files update around the 1st.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 10 6 * *"
+permissions:
+  contents: write
+concurrency:
+  group: xavier-audit-fees
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python xavier/ops/audit_fees.py
+      - name: Save the page data
+        run: |
+          git config user.name "xavier-bot"
+          git config user.email "xavier-bot@users.noreply.github.com"
+          git add xavier/site/audit-fees.json
+          git diff --cached --quiet || (git commit -m "xavier: refresh 401(k) audit fees" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done)
