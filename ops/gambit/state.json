@@ -19592,7 +19592,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODAsImNoZWNrcG9pbnRBdCI6MTc5ODg2ODEyOTYyOH0",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODAsImNoZWNrcG9pbnRBdCI6MTc5ODg2OTM4MTY5N30",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19651,8 +19651,8 @@
           "unpaid"
         ]
       },
-      "samples": 34905,
-      "updated_at": "2027-01-02T05:35:36.877265+00:00"
+      "samples": 34922,
+      "updated_at": "2027-01-02T05:56:29.276933+00:00"
     },
     "open_list": {
       "keys": [
@@ -19681,16 +19681,18 @@
           "unpaid"
         ]
       },
-      "samples": 51699,
-      "updated_at": "2027-01-02T05:35:29.117899+00:00"
+      "samples": 51725,
+      "updated_at": "2027-01-02T05:56:20.941816+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-02T05:35:36.895549+00:00",
-  "last_check": "2027-01-02T05:35:36.915311+00:00",
+  "last_bid_reconciliation": "2027-01-02T05:56:29.301401+00:00",
+  "last_check": "2027-01-02T05:56:29.320519+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T05:56:15.041852+00:00",
+    "last_checked_at": "2027-01-02T05:56:20.941819+00:00",
     "last_open_count": 26,
-    "newest_created_at": "2027-01-02T04:39:44.350000+00:00"
+    "newest_created_at": "2027-01-02T04:39:44.350000+00:00",
+    "newest_posted_at": "2027-01-02T04:39:44.350000+00:00"
   },
   "market_observation_history": [
     {
@@ -21138,7 +21140,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-02T04:55:24.374325+00:00",
+      "checked_at": "2027-01-02T05:56:20.272348+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -21279,7 +21281,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-02T04:55:24.787883+00:00",
+      "checked_at": "2027-01-02T05:56:20.529898+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -21336,6 +21338,20 @@
         "workerDisplayName"
       ],
       "listings": [
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-03T05:04:37.000Z",
+          "fit": true,
+          "id": "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d",
+          "mode": "bounty",
+          "posted_at": "2027-01-02T05:04:37.000Z",
+          "reward_usd": 15.0,
+          "status": "open",
+          "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered\n\nFind one live listing for a Singer Featherweight ",
+          "visibility": "public"
+        },
         {
           "chain_id": 8453,
           "currency": "USDC",
@@ -21601,25 +21617,11 @@
           "status": "open",
           "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients b",
           "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
-          "expires_at": "2027-01-02T12:39:36.000Z",
-          "fit": true,
-          "id": "0x2db50e75c4fdad0e84ee9438d83836207088c58df00ebeab11b3ce3d03d1d35a",
-          "mode": "bounty",
-          "posted_at": "2026-12-26T12:39:36.000Z",
-          "reward_usd": 1.0,
-          "status": "open",
-          "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by f",
-          "visibility": "public"
         }
       ],
-      "new_seen_7d": 92,
-      "new_suitable_7d": 59,
-      "new_suitable_reward_usd_7d": 193.91,
+      "new_seen_7d": 93,
+      "new_suitable_7d": 60,
+      "new_suitable_reward_usd_7d": 208.91,
       "open_count": 20,
       "seen": {
         "0x00c093762aa7ce40f4c6b39f1d17580ce39a96bdf6ac54f3a9b0a982ee3fbd24": {
@@ -22071,6 +22073,12 @@
           "fit": false,
           "mode": "bounty",
           "reward_usd": 0.3
+        },
+        "0x2e8f1f0265b05201e6c46bd99d94497d706d80e51b884fd49cfe76a0eb64754d": {
+          "first_seen": "2027-01-02T05:56:20.529898+00:00",
+          "fit": true,
+          "mode": "bounty",
+          "reward_usd": 15.0
         },
         "0x2ee1f23bd6bd087489fdf5864f4b0a8144bba0bfe67169108cf8c00765205c0d": {
           "first_seen": "2026-12-31T07:36:19.627287+00:00",
@@ -24553,7 +24561,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 16,
-      "suitable_open_reward_usd": 166.75
+      "suitable_open_reward_usd": 180.75
     }
   },
   "operator_actions_done": {
