@@ -1958,6 +1958,17 @@ def cross_check_decision(context, proposal, num_ctx):
             "_retry_decision": True, "_audit_disagreement": True}
 
 
+FIRST_BID_SAMPLE_MAX_ROWS = 25
+
+
+def first_bid_samples_eligible(details):
+    """Fresh list briefs of at most 25 rows (or no stated count)."""
+    if not sample_list_brief(details):
+        return False
+    size = requested_list_size(details)
+    return size is None or size <= FIRST_BID_SAMPLE_MAX_ROWS
+
+
 def assess(details, messages=None, sources=None, unreadable_count=0, priority=False):
     gap = unsupported_deliverable(details)
     # A required live deployment stays unsupported even when the isolated
@@ -2051,7 +2062,15 @@ def assess(details, messages=None, sources=None, unreadable_count=0, priority=Fa
     context["available_resources"] = resources.manifest()
     context["unreadable_attachment_count"] = unreadable_count
     context["fresh_first_bid"] = bool(priority)
-    if priority:
+    early = research_for(details, messages, sources) if (
+        priority and first_bid_samples_eligible(details)) else None
+    if early is not None and early.get("status") in {"available", "verified"} \
+            and early.get("results"):
+        # FIRST-BID QUALITY (helper 12-31 #2): buyers hire within about an
+        # hour, so small fresh list briefs get public research before the
+        # first bid and can show 2-3 verified entries instead of columns.
+        context["web_evidence"] = early
+    elif priority:
         context["web_evidence"] = {
             "status": "deferred", "results": [],
             "reason": "fresh_first_bid_enrich_after_proposal"}
