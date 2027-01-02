@@ -99,7 +99,7 @@ def build_page(folder="xavier/site"):
 .out{{margin-top:22px;border-top:1px solid var(--line);padding-top:6px}}.out h3{{margin:18px 0 4px;font-size:16px;color:var(--gold)}}.out p{{margin:0}}
 #mail{{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;font:inherit;margin:6px 0 14px}}
 button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px solid var(--gold);color:var(--gold);padding:11px 20px;border-radius:10px}}button:hover{{background:#2a2110}}button:focus-visible{{outline:3px solid #a8d1ff;outline-offset:2px}}
-.next{{margin-top:28px}}.next p{{margin:0 0 16px}}
+.next{{margin-top:28px}}#near:empty{{display:none}}.next .pick{{margin:0 0 14px}}.peek{{margin:14px 0 0;font-size:15px}}.next p{{margin:0 0 16px}}
 </style></head><body><div class="wrap">
 <header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
 <main>
@@ -113,10 +113,13 @@ button{{font:inherit;font-weight:700;cursor:pointer;background:none;border:2px s
 <h3>Ask for</h3><p id="ask">{html.escape(k['ask'])}</p>
 <h3>Why now</h3><p id="why">{html.escape(k['why'])}</p>
 <h3>On the phone</h3><p id="call">{html.escape(k['call'].format(co='[company]'))}</p>
+<p class="peek">These ten are free. All 200 cost $29. <a href="#list">See how many are in your state</a></p>
 <h3>By email</h3><div id="mail">{html.escape('Subject: ' + k['subject'].format(co='[company]') + chr(10)*2 + k['email'].format(co='[company]'))}</div>
 <button id="copy" type="button">Copy the email</button> <span id="done" class="note" role="status"></span>
 </div></section>
-<section class="box next" aria-label="Get the full list"><p><strong id="more">Those are 10 of the 200 companies on this week's list.</strong><br>The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. These scripts come with it.</p>
+<section class="box next" id="list" aria-label="Get the full list"><p><strong id="more">Those are 10 of the 200 companies on this week's list.</strong><br>The full list has a phone number for nearly all of them, with address, odds and the reason each one ranks. These scripts come with it.</p>
+<div class="pick"><label>Where do you sell?<select id="st"><option value="">All over the US</option></select></label></div>
+<p id="near" aria-live="polite"></p>
 <a class="buy" target="_blank" rel="noopener" href="{BUY}">Get all 200 companies for $29</a>
 <p class="note">One payment, and the same link refreshes every Monday. <a href="funding-list-sample.html">See a sample first</a>, call <a href="recently-funded-startups.html">companies that just got money</a> for free, or <a href="index.html">count the companies in your state</a>.</p></section>
 {hiring_block()}<h2>Why call before the funding is news?</h2>
@@ -143,13 +146,21 @@ function show(){{
     $("about").append(`${{[c.industry,c.city,c.state].filter(x=>x&&x!=="Other").join(", ")}}. Odds of new funding in 90 days: ${{Math.round(c.raiseProbability90d*100)}}%. Phone: ${{c.phone||"on the full list"}}. `,...(n?[n," · "]:[]),a)}}
 }}
 $("sell").onchange=$("co").onchange=show;show();
+// State counts come from data.json and carry no company names.
+const NAMES={{AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington, DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"}};let picks=[];
+function near(){{
+  const s=$("st").value,v=picks.filter(r=>r[1]===s),n=v.length,ph=v.filter(r=>r[3]).length;
+  $("near").textContent=!s?"":`${{n}} of the 200 ${{n===1?"is":"are"}} in ${{NAMES[s]}}, ${{ph===n?(n===1?"with a phone number":"all with a phone number"):`${{ph}} with a phone number`}}.`}}
+$("st").onchange=near;
 $("copy").onclick=async()=>{{
   try{{await navigator.clipboard.writeText($("mail").textContent);$("done").textContent="Copied. Fill in the square brackets before you send it."}}
   catch{{getSelection().selectAllChildren($("mail"));$("done").textContent="Press Ctrl+C (or Cmd+C) to copy the selected text."}}
   if(window.xavierHit)xavierHit("sell-email-copied")}};
 fetch("https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/data.json").then(r=>{{if(!r.ok)throw 0;return r.json()}}).then(d=>{{
   free=d.free;free.forEach((p,i)=>{{const o=document.createElement("option");o.value=i;o.textContent=`${{p.company}} (${{p.state}})`;$("co").append(o)}});
-  $("more").textContent=`Those are ${{free.length}} of the ${{d.total}} companies on this week's list.`;$("co").value="0";show()}}).catch(()=>{{}});
+  $("more").textContent=`Those are ${{free.length}} of the ${{d.total}} companies on this week's list.`;$("co").value="0";show();
+  picks=d.all;[...new Set(picks.map(r=>r[1]))].filter(s=>NAMES[s]).sort((a,b)=>NAMES[a].localeCompare(NAMES[b])).forEach(s=>{{const o=document.createElement("option");o.value=s;o.textContent=NAMES[s];$("st").append(o)}});
+  const q=(new URLSearchParams(location.search).get("state")||"").toUpperCase();if(NAMES[q]&&picks.some(r=>r[1]===q))$("st").value=q;near()}}).catch(()=>{{}});
 </script><script src="visits.js" defer></script></body></html>
 """
     open(f"{folder}/sell-to-startups.html", "w").write(page)
