@@ -33,6 +33,7 @@ ul.list li{display:grid;grid-template-columns:120px 1fr auto;gap:4px 18px;paddin
 .call{text-align:right;white-space:nowrap;font-size:15px}.call a:first-child{font-size:18px}
 button{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;cursor:pointer}
 .note{font-size:15px;color:var(--dim)}
+ul.list li.next{display:block;background:var(--card);border:2px solid var(--gold);border-radius:14px;padding:18px 20px;margin:6px 0 20px}.next p{margin:6px 0 12px}.next a{display:inline-block}.next p.note{margin:10px 0 0}
 @media(max-width:600px){ul.list li{grid-template-columns:1fr}.call{text-align:left}}
 </style></head><body><div class="wrap">
 <header><img src="https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/assets/prof-x-avatar.png" alt=""><div>XAVIER · ARI Operations<small>AI data lab: money signals from public records</small></div></header>
@@ -67,13 +68,27 @@ function show(){
   const s=$("st").value,i=$("ind").value,k=$("ord").value,z=+$("size").value;
   const v=D.rows.filter(r=>(s?r.state===s:!away||!/^(CA|NY)$/.test(r.state))&&(!i||r.industry===i)&&(!z||r.got<z*1e6)).sort((a,b)=>k==="filed"?b.filed.localeCompare(a.filed)||b.got-a.got:b.got-a.got);
   $("count").textContent=v.length?`${v.length} ${v.length===1?"company":"companies"}, ${money(v.reduce((a,r)=>a+r.got,0))} between them. Filed ${day(D.since)} to ${day(D.newest)}.`:"None this week. Try another state, type or amount.";
-  $("list").replaceChildren(...(open?v:v.slice(0,30)).map(r=>{
+  const items=(open?v:v.slice(0,30)).map(r=>{
     const li=el("li"),co=el("div","co",r.company),call=el("div","call");
     co.append(el("span","meta",[r.industry==="Other"?"":r.industry,`${r.city}, ${r.state}`,r.sale?`money from ${day(r.sale)}`:"",`filed ${day(r.filed)}`,r.older?"includes earlier investments turned into shares":""].filter(Boolean).join(" · ")));
     if(r.phone){const a=el("a","",r.phone);a.href="tel:+1"+r.phone.replace(/\D/g,"");call.append(a,el("br"))}
     const a=el("a","","SEC filing");a.href=r.sec;a.target="_blank";a.rel="noopener";call.append(a);
-    li.append(el("div","got",money(r.got)),co,call);return li}));
+    li.append(el("div","got",money(r.got)),co,call);return li});
+  items.splice(3,0,offer(s,i));$("list").replaceChildren(...items);
   $("all").hidden=open||v.length<=30;$("all").textContent=`Show the other ${v.length-30}`}
+const NAMES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington, DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
+// Our forecast's state and business counts (no company names), so the offer can speak to what the visitor picked.
+let picks=null,phones=198;
+function offer(s,i){
+  const li=el("li","next"),p=el("p"),b=el("a","buy","Get all 200 for $29"),f=el("a","","See the top 10 free");
+  const at=(x,y)=>picks?picks.filter(r=>(!x||r[1]===x)&&(!y||r[0]===y)).length:0;
+  const where=s&&NAMES[s]&&at(s)?[at(s),` in ${NAMES[s]}`]:i&&i!=="Other"&&at("",i)?[at("",i),` in ${i.toLowerCase()}`]:null;
+  li.append(el("h2","","Who gets money next?"));
+  if(where)p.append(el("b","",`${where[0]} ${where[0]===1?"company":"companies"}${where[1]}`),` ${where[0]===1?"is":"are"} on our list of the 200 US companies most likely to file for new money in the next 90 days. Call before everyone else sees a filing.`);
+  else p.append("We rank the 200 US companies most likely to file for new money in the next 90 days. Call before everyone else sees a filing.");
+  b.href="https://buy.stripe.com/7sY3cu3VCcrdgYi2wL7Re0V";b.target="_blank";b.rel="noopener";f.href="index.html";
+  li.append(p,b,f,el("p","note",`One payment, ${phones} with a company phone number. It's a forecast, and most picks won't file in that window.`));return li}
+fetch("https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/data.json").then(r=>r.json()).then(d=>{picks=d.all;phones=d.withPhone;if(D)show()}).catch(()=>{});
 fetch("https://raw.githubusercontent.com/royaltproductions-bot/agent-operations/main/xavier/site/fresh-money.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;fill("st","state");fill("ind","industry");
   const q=(new URLSearchParams(location.search).get("state")||"").toUpperCase();if([...$("st").options].some(o=>o.value===q))$("st").value=q;
