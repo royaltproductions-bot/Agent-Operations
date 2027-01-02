@@ -2521,12 +2521,20 @@
       "older_than_24h": 205,
       "scope": "tracked non-sample listings only; not a platform-wide census",
       "seven_day_status_transitions": {
-        "canceled": 20,
+        "canceled": 21,
         "claimed": 8,
         "completed": 3
       },
       "seven_day_unique_observed_hired_claimed_completed": 7,
-      "today_transitions": [],
+      "today_transitions": [
+        {
+          "at": "2027-01-02T01:59:14.176873+00:00",
+          "bounty_id": "mx77f8hp13ma3wqe8aastrs0xn8mcc62",
+          "from": "open",
+          "provider": "unknown",
+          "to": "canceled"
+        }
+      ],
       "tracked": 218
     },
     "source": "gambit_state_observed"
