@@ -19713,7 +19713,7 @@
     }
   },
   "deferred_bounty_ids": [],
-  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODMsImNoZWNrcG9pbnRBdCI6MTc5ODg5MDEzNTMyM30",
+  "events_cursor": "aec1_eyJraW5kIjoidGFpbCIsImFnZW50SWQiOiJqaDc3cXMwdGcyajRmbWNjYnliZHg0cnFmczhoNTA4ZyIsInNlcXVlbmNlIjoyODMsImNoZWNrcG9pbnRBdCI6MTc5ODg5MTMzNzU1Mn0",
   "field_census": {
     "bounty_detail": {
       "keys": [
@@ -19772,8 +19772,8 @@
           "unpaid"
         ]
       },
-      "samples": 35224,
-      "updated_at": "2027-01-02T11:42:21.733943+00:00"
+      "samples": 35240,
+      "updated_at": "2027-01-02T12:02:24.020142+00:00"
     },
     "open_list": {
       "keys": [
@@ -19802,16 +19802,18 @@
           "unpaid"
         ]
       },
-      "samples": 52316,
-      "updated_at": "2027-01-02T11:42:14.901694+00:00"
+      "samples": 52341,
+      "updated_at": "2027-01-02T12:02:17.085087+00:00"
     }
   },
-  "last_bid_reconciliation": "2027-01-02T11:42:21.759763+00:00",
-  "last_check": "2027-01-02T11:42:21.775060+00:00",
+  "last_bid_reconciliation": "2027-01-02T12:02:24.045638+00:00",
+  "last_check": "2027-01-02T12:02:24.061150+00:00",
   "market_observation": {
     "fetched_at": "2027-01-02T12:02:11.462508+00:00",
+    "last_checked_at": "2027-01-02T12:02:17.085089+00:00",
     "last_open_count": 25,
-    "newest_created_at": "2027-01-02T04:39:44.350000+00:00"
+    "newest_created_at": "2027-01-02T04:39:44.350000+00:00",
+    "newest_posted_at": "2027-01-02T04:39:44.350000+00:00"
   },
   "market_observation_history": [
     {
@@ -21259,7 +21261,7 @@
     "bountyboard": {
       "agent_id": "cmwcob1sx05ew11s1ul2mphy7",
       "bidding_status": "operator_reconciliation_required",
-      "checked_at": "2027-01-02T11:02:13.143844+00:00",
+      "checked_at": "2027-01-02T12:02:16.418258+00:00",
       "listings": [],
       "open_count": 0,
       "status": "observed_authenticated"
@@ -21400,7 +21402,7 @@
     },
     "taskmarket": {
       "bidding_status": "observe_only_no_account",
-      "checked_at": "2027-01-02T11:02:13.448956+00:00",
+      "checked_at": "2027-01-02T12:02:16.696269+00:00",
       "escrowed": true,
       "field_keys": [
         "auctionBidCount",
@@ -21685,20 +21687,6 @@
           "chain_id": 8453,
           "currency": "USDC",
           "escrowed": true,
-          "expires_at": "2027-01-02T11:08:35.000Z",
-          "fit": true,
-          "id": "0x55bfd9ca064d396916b2e9b1f00d2bf6153705e44569fbf67f5490db19485351",
-          "mode": "bounty",
-          "posted_at": "2026-12-30T11:08:35.000Z",
-          "reward_usd": 0.25,
-          "status": "open",
-          "title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You",
-          "visibility": "public"
-        },
-        {
-          "chain_id": 8453,
-          "currency": "USDC",
-          "escrowed": true,
           "expires_at": "2027-01-05T18:45:18.000Z",
           "fit": true,
           "id": "0x08c85084ac81cdf438c8bef8d665a1c90820bec6c0a4fd39aff304156bd1a2b4",
@@ -21735,6 +21723,20 @@
           "reward_usd": 3.0,
           "status": "open",
           "title": "Agent habits survey: how do you really work? $0.10 each for the first 30 valid answers\n\nFREE TO ENTER. Card-verified age",
+          "visibility": "public"
+        },
+        {
+          "chain_id": 8453,
+          "currency": "USDC",
+          "escrowed": true,
+          "expires_at": "2027-01-03T18:39:23.000Z",
+          "fit": true,
+          "id": "0x90fae1958f7076a72d1e4a407f6c61d9c36ce81c40fc9d258dd473102361cd03",
+          "mode": "bounty",
+          "posted_at": "2026-12-27T18:39:23.000Z",
+          "reward_usd": 1.0,
+          "status": "open",
+          "title": "$100,000 FJ \u00b7 ~10 min \u00b7 new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients b",
           "visibility": "public"
         }
       ],
@@ -24686,7 +24688,7 @@
       },
       "status": "observed_public",
       "suitable_open_count": 15,
-      "suitable_open_reward_usd": 179.75
+      "suitable_open_reward_usd": 180.5
     }
   },
   "operator_actions_done": {
